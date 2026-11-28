@@ -1,7 +1,7 @@
-/* 소문(SOMUN) service worker — 앱 셸 오프라인 캐시. (v10: B안 쿨화이트 + 미드나잇 네이비 + 로즈 핑크)
+/* 소문(SOMUN) service worker — 앱 셸 오프라인 캐시. (v11: 파스텔 라벤더 + 굵은 세일 레드)
    화면(navigation)은 네트워크 우선, 실패하면 캐시된 index.html.
    https 배포 시에만 등록된다(build.py 의 index.html 참고). */
-const CACHE = "somun-v10";
+const CACHE = "somun-v11";
 const ASSETS = [
   "./",
   "./index.html",
