@@ -1,6 +1,6 @@
 {
   "as_of": "2026-11-28",
-  "as_of_time": "2026-11-28T21:46:49+09:00",
+  "as_of_time": "2026-11-28T21:48:59+09:00",
   "notice": "각 브랜드 공식몰과 보도자료를 2026-11-28에 점검한 값입니다. 할인율은 품목별 최대치이며, 재고·쿠폰 조건에 따라 달라질 수 있습니다. '기간 미표기'는 공홈에 종료일이 적혀 있지 않았다는 뜻입니다.",
   "events": [
     {
@@ -1691,7 +1691,7 @@
   "stats": {
     "events": 49,
     "archived_today": 0,
-    "checked": 49,
+    "checked": 0,
     "new_candidates": 0,
     "discovered_candidates": 0,
     "auto_added": 0
