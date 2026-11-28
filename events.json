@@ -1,6 +1,6 @@
 {
   "as_of": "2026-11-28",
-  "as_of_time": "2026-11-28T07:24:12+09:00",
+  "as_of_time": "2026-11-28T11:49:27+09:00",
   "notice": "각 브랜드 공식몰과 보도자료를 2026-11-28에 점검한 값입니다. 할인율은 품목별 최대치이며, 재고·쿠폰 조건에 따라 달라질 수 있습니다. '기간 미표기'는 공홈에 종료일이 적혀 있지 않았다는 뜻입니다.",
   "events": [
     {
@@ -29,10 +29,10 @@
       "check": {
         "http": 200,
         "final_url": "https://www.samsung.com/sec/",
-        "bytes": 441207,
+        "bytes": 441213,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-11-28T07:23:50+09:00"
+        "checked_at": "2026-11-28T11:48:52+09:00"
       }
     },
     {
@@ -64,7 +64,7 @@
         "bytes": 395464,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-11-28T07:23:52+09:00"
+        "checked_at": "2026-11-28T11:48:52+09:00"
       }
     },
     {
@@ -93,10 +93,10 @@
       "check": {
         "http": 200,
         "final_url": "https://www.thenorthfacekorea.co.kr/event/view/eventCategoryNF/93344",
-        "bytes": 2331329,
+        "bytes": 2331288,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-11-28T07:23:53+09:00"
+        "checked_at": "2026-11-28T11:48:55+09:00"
       }
     },
     {
@@ -123,12 +123,12 @@
       "evidence": "adidas.co.kr/cyber_monday (11.27 오픈, ~12.02)",
       "note": "코드 입력 없이 자동 적용 · 비회원도 가능",
       "check": {
-        "http": null,
+        "http": 403,
         "final_url": "https://www.adidas.co.kr/cyber_monday",
-        "bytes": 0,
-        "verdict": "error",
-        "note": "ReadTimeout: HTTPSConnectionPool(host='www.adidas.co.kr', port=443): Read timed out. (read timeout=12)",
-        "checked_at": "2026-11-28T07:24:02+09:00"
+        "bytes": 3366,
+        "verdict": "blocked",
+        "note": "봇 차단/접근 제한(HTTP 403)",
+        "checked_at": "2026-11-28T11:48:51+09:00"
       }
     },
     {
@@ -159,7 +159,7 @@
         "bytes": 375,
         "verdict": "blocked",
         "note": "봇 차단/접근 제한(HTTP 403)",
-        "checked_at": "2026-11-28T07:23:50+09:00"
+        "checked_at": "2026-11-28T11:48:51+09:00"
       }
     },
     {
@@ -190,7 +190,7 @@
         "bytes": 447,
         "verdict": "blocked",
         "note": "봇 차단/접근 제한(HTTP 403)",
-        "checked_at": "2026-11-28T07:23:50+09:00"
+        "checked_at": "2026-11-28T11:48:52+09:00"
       }
     },
     {
@@ -219,10 +219,10 @@
       "check": {
         "http": 200,
         "final_url": "https://m.ssfshop.com/main",
-        "bytes": 567257,
+        "bytes": 567029,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-11-28T07:23:51+09:00"
+        "checked_at": "2026-11-28T11:48:52+09:00"
       }
     },
     {
@@ -251,10 +251,10 @@
       "check": {
         "http": 403,
         "final_url": "https://www.oliveyoung.co.kr/store/main/getEventList.do",
-        "bytes": 49099,
+        "bytes": 49098,
         "verdict": "blocked",
         "note": "봇 차단/접근 제한(HTTP 403)",
-        "checked_at": "2026-11-28T07:23:50+09:00"
+        "checked_at": "2026-11-28T11:48:52+09:00"
       }
     },
     {
@@ -286,7 +286,7 @@
         "bytes": 574101,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-11-28T07:23:51+09:00"
+        "checked_at": "2026-11-28T11:48:52+09:00"
       }
     },
     {
@@ -318,7 +318,7 @@
         "bytes": 978742,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-11-28T07:23:50+09:00"
+        "checked_at": "2026-11-28T11:48:52+09:00"
       }
     },
     {
@@ -346,10 +346,10 @@
       "check": {
         "http": 200,
         "final_url": "https://www.ikea.com/kr/ko/campaigns/winter-sale-pubd9dd51f0/",
-        "bytes": 1462510,
+        "bytes": 1462212,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-11-28T07:23:51+09:00"
+        "checked_at": "2026-11-28T11:48:52+09:00"
       }
     },
     {
@@ -377,10 +377,10 @@
       "check": {
         "http": 200,
         "final_url": "https://www.lego.com/ko-kr/black-friday-deals",
-        "bytes": 1609216,
+        "bytes": 1609080,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-11-28T07:23:52+09:00"
+        "checked_at": "2026-11-28T11:48:53+09:00"
       }
     },
     {
@@ -412,7 +412,7 @@
         "bytes": 1180,
         "verdict": "shell",
         "note": "본문이 거의 없음(스크립트 렌더 의심)",
-        "checked_at": "2026-11-28T07:23:51+09:00"
+        "checked_at": "2026-11-28T11:48:52+09:00"
       }
     },
     {
@@ -443,7 +443,7 @@
         "bytes": 166667,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-11-28T07:23:52+09:00"
+        "checked_at": "2026-11-28T11:48:53+09:00"
       }
     },
     {
@@ -474,7 +474,7 @@
         "bytes": 158702,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-11-28T07:23:52+09:00"
+        "checked_at": "2026-11-28T11:48:53+09:00"
       }
     },
     {
@@ -506,7 +506,7 @@
         "bytes": 176022,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-11-28T07:23:53+09:00"
+        "checked_at": "2026-11-28T11:48:54+09:00"
       }
     },
     {
@@ -538,7 +538,7 @@
         "bytes": 753462,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-11-28T07:23:54+09:00"
+        "checked_at": "2026-11-28T11:48:54+09:00"
       }
     },
     {
@@ -569,7 +569,7 @@
         "bytes": 203785,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-11-28T07:23:53+09:00"
+        "checked_at": "2026-11-28T11:48:54+09:00"
       }
     },
     {
@@ -599,7 +599,7 @@
         "bytes": 205394,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-11-28T07:23:53+09:00"
+        "checked_at": "2026-11-28T11:48:54+09:00"
       }
     },
     {
@@ -631,7 +631,7 @@
         "bytes": 1209650,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-11-28T07:23:54+09:00"
+        "checked_at": "2026-11-28T11:48:54+09:00"
       }
     },
     {
@@ -661,7 +661,7 @@
         "bytes": 186045,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-11-28T07:23:54+09:00"
+        "checked_at": "2026-11-28T11:48:54+09:00"
       }
     },
     {
@@ -688,10 +688,10 @@
       "check": {
         "http": 200,
         "final_url": "https://lassong.com/",
-        "bytes": 283708,
+        "bytes": 283795,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-11-28T07:23:54+09:00"
+        "checked_at": "2026-11-28T11:48:55+09:00"
       }
     },
     {
@@ -719,10 +719,10 @@
       "check": {
         "http": 200,
         "final_url": "https://www.greyraise.com/m/index.html",
-        "bytes": 91802,
+        "bytes": 91800,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-11-28T07:23:54+09:00"
+        "checked_at": "2026-11-28T11:48:55+09:00"
       }
     },
     {
@@ -753,7 +753,7 @@
         "bytes": 611382,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-11-28T07:23:55+09:00"
+        "checked_at": "2026-11-28T11:48:55+09:00"
       }
     },
     {
@@ -785,7 +785,7 @@
         "bytes": 282200,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-11-28T07:23:55+09:00"
+        "checked_at": "2026-11-28T11:48:55+09:00"
       }
     },
     {
@@ -816,7 +816,7 @@
         "bytes": 135532,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-11-28T07:23:56+09:00"
+        "checked_at": "2026-11-28T11:48:56+09:00"
       }
     },
     {
@@ -845,10 +845,10 @@
       "check": {
         "http": 200,
         "final_url": "https://jmella.com/project/%F0%9F%92%962026-%EC%A0%9C%EC%9D%B4%EB%A9%9C%EB%9D%BC-%EB%B8%94%EB%9E%99%ED%94%84%EB%9D%BC%EC%9D%B4%EB%8D%B0%EC%9D%B4%F0%9F%92%96/428/",
-        "bytes": 215574,
+        "bytes": 215579,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-11-28T07:23:55+09:00"
+        "checked_at": "2026-11-28T11:48:55+09:00"
       }
     },
     {
@@ -880,7 +880,7 @@
         "bytes": 445927,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-11-28T07:23:55+09:00"
+        "checked_at": "2026-11-28T11:48:56+09:00"
       }
     },
     {
@@ -909,10 +909,10 @@
       "check": {
         "http": 200,
         "final_url": "https://www.homuro.co.kr/event",
-        "bytes": 1919175,
+        "bytes": 1919192,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-11-28T07:23:56+09:00"
+        "checked_at": "2026-11-28T11:48:56+09:00"
       }
     },
     {
@@ -940,10 +940,10 @@
       "check": {
         "http": 200,
         "final_url": "https://likethix.com/timedeal",
-        "bytes": 1179245,
+        "bytes": 1179262,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-11-28T07:23:56+09:00"
+        "checked_at": "2026-11-28T11:48:56+09:00"
       }
     },
     {
@@ -972,10 +972,10 @@
       "check": {
         "http": 200,
         "final_url": "https://mynormal.shop/245",
-        "bytes": 647174,
+        "bytes": 647191,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-11-28T07:23:56+09:00"
+        "checked_at": "2026-11-28T11:48:56+09:00"
       }
     },
     {
@@ -1007,7 +1007,7 @@
         "bytes": 368645,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-11-28T07:23:58+09:00"
+        "checked_at": "2026-11-28T11:48:57+09:00"
       }
     },
     {
@@ -1039,7 +1039,7 @@
         "bytes": 191657,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-11-28T07:23:58+09:00"
+        "checked_at": "2026-11-28T11:48:56+09:00"
       }
     },
     {
@@ -1070,7 +1070,7 @@
         "bytes": 187595,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-11-28T07:23:57+09:00"
+        "checked_at": "2026-11-28T11:48:57+09:00"
       }
     },
     {
@@ -1101,7 +1101,7 @@
         "bytes": 13497,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-11-28T07:23:57+09:00"
+        "checked_at": "2026-11-28T11:48:57+09:00"
       }
     },
     {
@@ -1131,7 +1131,7 @@
         "bytes": 228700,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-11-28T07:23:58+09:00"
+        "checked_at": "2026-11-28T11:48:57+09:00"
       }
     },
     {
@@ -1160,10 +1160,10 @@
       "check": {
         "http": 200,
         "final_url": "https://www.dorocy.co.kr/m/index.html",
-        "bytes": 271000,
+        "bytes": 271038,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-11-28T07:23:58+09:00"
+        "checked_at": "2026-11-28T11:48:58+09:00"
       }
     },
     {
@@ -1195,7 +1195,7 @@
         "bytes": 669193,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-11-28T07:23:57+09:00"
+        "checked_at": "2026-11-28T11:48:57+09:00"
       }
     },
     {
@@ -1226,15 +1226,336 @@
         "bytes": 1042885,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-11-28T07:23:59+09:00"
+        "checked_at": "2026-11-28T11:48:58+09:00"
+      }
+    },
+    {
+      "id": "charleskeith",
+      "brand": "찰스앤키스",
+      "brand_en": "CHARLES & KEITH",
+      "category": "잡화",
+      "types": [
+        "블프",
+        "자사몰 단독"
+      ],
+      "title": "블랙 프라이데이 · 최대 50% + 추가 10%",
+      "benefit": "최대 50%+10%",
+      "benefit_detail": "가방·슈즈·액세서리 최대 50% 할인 + 추가 10% 할인 · 토스페이 1% 즉시 할인 별도",
+      "tags": [
+        "추가 10%",
+        "토스페이 1%",
+        "회원 10%"
+      ],
+      "start": "2026-11-20",
+      "end": "2026-11-30",
+      "url": "https://www.charleskeith.com/kr/sale",
+      "found_via": "신규 워치리스트 세일 페이지 자동 수집 → 공식몰 직접 확인",
+      "evidence": "charleskeith.com/kr/sale 상단 배너 '블랙 프라이데이 11월 20일 - 30일 | 최대 50%할인 + 추가 10%할인*'(11.28 확인)",
+      "note": "추가 10%는 뉴스레터·회원 조건 안내 별도",
+      "check": {
+        "http": 200,
+        "final_url": "https://www.charleskeith.com/kr/sale",
+        "bytes": 1515633,
+        "verdict": "ok",
+        "note": "",
+        "checked_at": "2026-11-28T11:48:57+09:00"
+      }
+    },
+    {
+      "id": "innisfree",
+      "brand": "이니스프리",
+      "brand_en": "INNISFREE",
+      "category": "뷰티",
+      "types": [
+        "시즌오프",
+        "자사몰 단독"
+      ],
+      "title": "겨울 보습템 특가 ~50% + 증정",
+      "benefit": "최대 50%+증정",
+      "benefit_detail": "립밤·마스카라·핸드크림 등 최대 50%, 2026 홀리데이에디션 ~35%+추가 증정",
+      "tags": [
+        "겨울 보습",
+        "증정",
+        "선착순"
+      ],
+      "start": "2026-11-19",
+      "end": "2026-11-30",
+      "url": "https://www.innisfree.com/kr/ko/ca/event/106446",
+      "found_via": "신규 워치리스트 세일 페이지 자동 수집 → 공식몰 직접 확인",
+      "evidence": "이니스프리 공식몰 이벤트 페이지 '26.11.19(목) ~ 26.11.30(월)'(11.28 확인)",
+      "note": "이벤트별 기간 상이(11.19~11.30 진행 다수)",
+      "check": {
+        "http": 200,
+        "final_url": "https://www.innisfree.com/kr/ko/ca/event/106446",
+        "bytes": 1106335,
+        "verdict": "ok",
+        "note": "",
+        "checked_at": "2026-11-28T11:48:57+09:00"
+      }
+    },
+    {
+      "id": "mardimercredi",
+      "brand": "마르디 메크르디",
+      "brand_en": "MARDI MERCREDI",
+      "category": "패션",
+      "types": [
+        "시즌오프",
+        "멤버십"
+      ],
+      "title": "LAYERS OF WINTER · 20% 쿠폰",
+      "benefit": "20% 쿠폰",
+      "benefit_detail": "겨울 아우터·니트 등 기획전 상품 20% 쿠폰 적용가",
+      "tags": [
+        "20% 쿠폰",
+        "겨울 아우터",
+        "기간 한정"
+      ],
+      "start": "2026-11-23",
+      "end": "2026-11-29",
+      "url": "https://mardimercredi.com/product/project.html?cate_no=2820",
+      "found_via": "신규 워치리스트 세일 페이지 자동 수집 → 공식몰 직접 확인",
+      "evidence": "공식몰 메인 배너 '2026. 11. 23 - 2026. 11. 29 LAYERS OF WINTER 20% COUPON' + 기획전 상품 20% 할인가(11.28 확인)",
+      "note": "같은 기간 STAY COZY·Fil de Joie 기획전도 20% 쿠폰",
+      "check": {
+        "http": 200,
+        "final_url": "https://mardimercredi.com/product/project.html?cate_no=2820",
+        "bytes": 305637,
+        "verdict": "ok",
+        "note": "",
+        "checked_at": "2026-11-28T11:48:58+09:00"
+      }
+    },
+    {
+      "id": "fila",
+      "brand": "휠라",
+      "brand_en": "FILA",
+      "category": "패션",
+      "types": [
+        "블프",
+        "자사몰 단독"
+      ],
+      "title": "26 BLACK FRIDAY",
+      "benefit": "최대 53%",
+      "benefit_detail": "블랙프라이데이 컬렉션 신상·언더웨어 단독 할인, 확인된 상품가 최대 53%",
+      "tags": [
+        "블프",
+        "신상 할인",
+        "단독"
+      ],
+      "start": "2026-11-23",
+      "end": "2026-12-03",
+      "url": "https://www.fila.co.kr/pages/blackfriday2611",
+      "found_via": "신규 워치리스트 세일 페이지 자동 수집 → 공식몰 직접 확인",
+      "evidence": "fila.co.kr 'FILA BLACK FRIDAY(11/23~12/3)' 표기 + 컬렉션 상품가(11.28 확인)",
+      "note": "사전 고지 없이 변경·취소될 수 있다는 공식 안내 있음",
+      "check": {
+        "http": 200,
+        "final_url": "https://www.fila.co.kr/pages/blackfriday2611",
+        "bytes": 2146374,
+        "verdict": "ok",
+        "note": "",
+        "checked_at": "2026-11-28T11:48:58+09:00"
+      }
+    },
+    {
+      "id": "giordano",
+      "brand": "지오다노",
+      "brand_en": "GIORDANO",
+      "category": "패션",
+      "types": [
+        "블프",
+        "시즌오프"
+      ],
+      "title": "블랙프라이데이 ~70% OFF",
+      "benefit": "최대 70%",
+      "benefit_detail": "블랙프라이데이 기획전 아우터·티셔츠 등 ~70%, 9,900원 특가 라인 별도",
+      "tags": [
+        "블프",
+        "아우터 특가",
+        "9,900원"
+      ],
+      "start": null,
+      "end": null,
+      "url": "https://m.giordano.co.kr/shop/promotion.php?pno=342&cno1=2775",
+      "found_via": "신규 워치리스트 세일 페이지 자동 수집 → 공식몰 직접 확인",
+      "evidence": "지오다노 공식몰 메인 '블랙프라이데이 ~70% OFF' 배너·기획전(11.28 확인)",
+      "note": "기간 미표기 · 룰렛 이벤트는 26.11.27~11.30 별도",
+      "check": {
+        "http": 200,
+        "final_url": "https://m.giordano.co.kr/shop/promotion.php?pno=342&cno1=2775",
+        "bytes": 405950,
+        "verdict": "ok",
+        "note": "",
+        "checked_at": "2026-11-28T11:48:58+09:00"
+      }
+    },
+    {
+      "id": "calvinklein",
+      "brand": "캘빈클라인",
+      "brand_en": "CALVIN KLEIN",
+      "category": "패션",
+      "types": [
+        "자사몰 단독",
+        "멤버십"
+      ],
+      "title": "온라인 전용 상품 할인 · Outer Fest",
+      "benefit": "최대 30%",
+      "benefit_detail": "CKU 온라인 익스클루시브 최대 30%, 언더웨어 3pcs 25%, 신규 가입 5%",
+      "tags": [
+        "온라인 전용",
+        "언더웨어 25%",
+        "신규 5%"
+      ],
+      "start": null,
+      "end": null,
+      "url": "https://www.calvinklein.co.kr/ko/highlight/event/oe/",
+      "found_via": "신규 워치리스트 세일 페이지 자동 수집 → 공식몰 직접 확인",
+      "evidence": "calvinklein.co.kr '온라인 전용 상품 할인' 페이지(11.28 확인)",
+      "note": "기간 미표기",
+      "check": {
+        "http": 200,
+        "final_url": "https://www.calvinklein.co.kr/ko/highlight/event/oe/",
+        "bytes": 620294,
+        "verdict": "ok",
+        "note": "",
+        "checked_at": "2026-11-28T11:48:58+09:00"
+      }
+    },
+    {
+      "id": "skechers",
+      "brand": "스케쳐스",
+      "brand_en": "SKECHERS",
+      "category": "패션",
+      "types": [
+        "시즌오프",
+        "자사몰 단독"
+      ],
+      "title": "단독 특가! 아우터·슈즈 ~60%",
+      "benefit": "최대 60%",
+      "benefit_detail": "다운·패딩 ~60%, 슈즈 ~34% 자사몰 단독 특가",
+      "tags": [
+        "자사몰 단독",
+        "다운·패딩",
+        "슈즈"
+      ],
+      "start": null,
+      "end": null,
+      "url": "https://www.skecherskorea.co.kr/category/26WinterSale60",
+      "found_via": "신규 워치리스트 세일 페이지 자동 수집 → 공식몰 직접 확인",
+      "evidence": "스케쳐스 코리아 공식몰 '단독 특가! 아우터·슈즈 ~60%' 카테고리(11.28 확인)",
+      "note": "기간 미표기",
+      "check": {
+        "http": 200,
+        "final_url": "https://www.skecherskorea.co.kr/category/26WinterSale60",
+        "bytes": 1162319,
+        "verdict": "ok",
+        "note": "",
+        "checked_at": "2026-11-28T11:48:59+09:00"
+      }
+    },
+    {
+      "id": "drmartens",
+      "brand": "닥터마틴",
+      "brand_en": "DR. MARTENS",
+      "category": "패션",
+      "types": [
+        "블프",
+        "시즌오프"
+      ],
+      "title": "BLACK FRIDAY 세일",
+      "benefit": "최대 65%",
+      "benefit_detail": "1461 등 슈즈 라인 세일, 확인된 상품가 최대 65%",
+      "tags": [
+        "블프",
+        "슈즈",
+        "1461"
+      ],
+      "start": null,
+      "end": null,
+      "url": "https://www.drmartens.co.kr/collections/sale-all",
+      "found_via": "신규 워치리스트 세일 페이지 자동 수집 → 공식몰 직접 확인",
+      "evidence": "닥터마틴 공식몰 BLACK FRIDAY > SALE 컬렉션 상품가(11.28 확인)",
+      "note": "기간 미표기 · 신규 가입 10% 별도",
+      "check": {
+        "http": 200,
+        "final_url": "https://www.drmartens.co.kr/collections/sale-all",
+        "bytes": 476781,
+        "verdict": "ok",
+        "note": "",
+        "checked_at": "2026-11-28T11:48:58+09:00"
+      }
+    },
+    {
+      "id": "bose",
+      "brand": "보스",
+      "brand_en": "BOSE",
+      "category": "가전·디지털",
+      "types": [
+        "블프",
+        "자사몰 단독"
+      ],
+      "title": "블랙 프라이데이 이벤트",
+      "benefit": "최대 23%",
+      "benefit_detail": "헤드폰·이어버드·스피커 블프 특별 혜택가, 확인된 상품가 최대 23%",
+      "tags": [
+        "블프",
+        "헤드폰",
+        "이어버드"
+      ],
+      "start": null,
+      "end": null,
+      "url": "https://www.bose.co.kr/408/",
+      "found_via": "신규 워치리스트 세일 페이지 자동 수집 → 공식몰 직접 확인",
+      "evidence": "bose.co.kr 블랙 프라이데이 이벤트관 상품가(11.28 확인)",
+      "note": "기간 미표기",
+      "check": {
+        "http": 200,
+        "final_url": "https://www.bose.co.kr/408/",
+        "bytes": 919455,
+        "verdict": "ok",
+        "note": "",
+        "checked_at": "2026-11-28T11:48:59+09:00"
+      }
+    },
+    {
+      "id": "tempur",
+      "brand": "템퍼",
+      "brand_en": "TEMPUR",
+      "category": "라이프",
+      "types": [
+        "자사몰 단독",
+        "멤버십"
+      ],
+      "title": "베개 22% 할인 + 맞춤 커버 증정",
+      "benefit": "22%+커버 증정",
+      "benefit_detail": "베개 1개 구매 시 22% 할인 + 맞춤 베개 커버 증정(오리지널·에르고닉 등)",
+      "tags": [
+        "베개",
+        "증정",
+        "공식몰 단독"
+      ],
+      "start": null,
+      "end": null,
+      "url": "https://kr.tempur.com/",
+      "found_via": "신규 워치리스트 세일 페이지 자동 수집 → 공식몰 직접 확인",
+      "evidence": "kr.tempur.com 'Tempur.com Exclusive Benefit 베개 1개 구매시 22% 할인 + 맞춤 베개 커버 증정'(11.28 확인)",
+      "note": "기간 미표기",
+      "check": {
+        "http": 200,
+        "final_url": "https://kr.tempur.com/",
+        "bytes": 121260,
+        "verdict": "ok",
+        "note": "",
+        "checked_at": "2026-11-28T11:48:58+09:00"
       }
     }
   ],
   "stats": {
-    "events": 39,
+    "events": 49,
     "archived_today": 0,
-    "checked": 39,
-    "new_candidates": 123,
+    "checked": 49,
+    "new_candidates": 196,
+    "discovered_candidates": 28,
     "auto_added": 0
   }
 }
