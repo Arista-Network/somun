@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.aristanetwork.somun",
+      "sha256_cert_fingerprints": [
+        "04:11:EE:00:CB:CC:8A:EA:CB:8D:B3:AC:87:3C:B4:0D:58:B5:E5:8C:89:D6:7A:C4:09:B1:01:E1:D1:52:A6:B2"
+      ]
+    }
+  }
+]
