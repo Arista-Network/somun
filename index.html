@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>소문 (SOMUN) — 안 알려주던 세일</title>
 <meta name="description" content="안 알려주던 세일, 여기서만 소문. 각 브랜드 공식 홈페이지에서 진행 중인 할인과 이벤트를 모았습니다. 2026.11.28 기준.">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#1E1B4B">
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
 <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
@@ -46,10 +46,12 @@
   }
 
   :root{
-    --bg:#f5f6f8; --surface:#ffffff; --surface-2:#f2f4f6;
-    --ink:#17191c; --ink-2:#4e5968; --muted:#8b95a1; --faint:#b0b8c1;
-    --line:#e5e8eb; --hair:#eef1f4;
-    --mint:#2ac1bc; --mint-deep:#0f9d99; --mint-soft:#e5f7f6;
+    --bg:#f4f5fa; --surface:#ffffff; --surface-2:#eef0f7;
+    --ink:#191634; --ink-2:#4b4a6a; --muted:#8b8ba6; --faint:#b1b2c6;
+    --line:#e3e4f0; --hair:#edeef6;
+    --indigo:#1e1b4b; --indigo-deep:#151233; --indigo-mid:#302b6a;
+    --indigo-soft:#ecebf7;
+    --lime:#b8ff3b; --lime-bright:#c4ff4d; --lime-deep:#8fdc1f; --lime-soft:#f1ffd9;
     --sale:#f04452; --sale-deep:#d92b3a; --sale-soft:#fff0f1;
     --sans:"Pretendard","Pretendard Variable","Apple SD Gothic Neo","Noto Sans KR",
       "Malgun Gothic",-apple-system,BlinkMacSystemFont,system-ui,sans-serif;
@@ -79,14 +81,14 @@
     body{
       padding:18px; align-items:center;
       background:
-        radial-gradient(120% 90% at 50% 0%, #fbfcfd 0%, #eef1f5 55%, #e3e7ec 100%);
+        radial-gradient(120% 90% at 50% 0%, #fbfbff 0%, #ecebf7 55%, #dedcee 100%);
     }
     .app{
       height:min(880px, calc(100dvh - 36px)); max-height:none;
       border-radius:40px; box-shadow:
-        0 40px 90px -30px rgba(23,25,28,.38),
-        0 2px 6px rgba(23,25,28,.08),
-        0 0 0 1px rgba(23,25,28,.06);
+        0 40px 90px -30px rgba(30,27,75,.34),
+        0 2px 6px rgba(30,27,75,.10),
+        0 0 0 1px rgba(30,27,75,.07);
     }
   }
 
@@ -103,18 +105,18 @@
   .wordmark{display:flex; align-items:center; gap:8px; white-space:nowrap; margin-right:auto; padding:4px 0}
   .wordmark .ko{
     position:relative; display:inline-block; font-family:var(--cute); font-weight:400;
-    font-size:26px; line-height:1.06; letter-spacing:-.025em; color:var(--ink);
+    font-size:26px; line-height:1.06; letter-spacing:-.025em; color:var(--indigo);
   }
   .wordmark .ko .dot{
-    position:absolute; top:-1px; right:-8px; width:6px; height:6px; border-radius:50%;
-    background:var(--mint); box-shadow:0 0 0 2.5px var(--surface);
+    position:absolute; top:-2px; right:-9px; width:7px; height:7px; border-radius:50%;
+    background:var(--lime); box-shadow:0 0 0 2px var(--indigo);
   }
   .wordmark .en{
     font-style:normal; font-size:8.5px; font-weight:700; letter-spacing:.24em;
     color:var(--faint); text-transform:uppercase; transform:translateY(2px);
   }
   .bar-meta{display:inline-flex; align-items:center; gap:6px; font-size:10px; letter-spacing:.01em; color:var(--muted); white-space:nowrap; font-feature-settings:"tnum" 1}
-  .bar-meta s{width:5px; height:5px; border-radius:50%; background:var(--mint); display:block}
+  .bar-meta s{width:5px; height:5px; border-radius:50%; background:var(--indigo); display:block}
   .icon-btn{
     flex:none; width:44px; height:44px; display:grid; place-items:center;
     border:0; background:none; border-radius:50%; color:var(--ink-2); cursor:pointer;
@@ -132,7 +134,7 @@
     display:flex; align-items:center; gap:9px; height:44px; padding:0 13px;
     background:var(--surface-2); border:1px solid transparent; border-radius:12px;
   }
-  .appbar.searching .search{border-color:var(--mint); background:var(--surface)}
+  .appbar.searching .search{border-color:var(--indigo); background:var(--surface)}
   .search svg{width:16px; height:16px; flex:none; fill:none; stroke:var(--muted); stroke-width:2.2; stroke-linecap:round}
   .search input{
     flex:1; min-width:0; border:0; background:none; outline:none;
@@ -155,12 +157,12 @@
   .banner .tagline em{font-style:normal; font-weight:700; color:var(--ink)}
   .banner-pill{
     flex:none; display:inline-flex; align-items:center; gap:5px; height:28px; padding:0 11px;
-    border-radius:999px; border:0; background:var(--mint-soft);
-    color:var(--mint-deep); font-size:11px; font-weight:700; letter-spacing:-.01em;
+    border-radius:999px; border:0; background:var(--lime);
+    color:var(--indigo); font-size:11px; font-weight:800; letter-spacing:-.01em;
     cursor:pointer; font-feature-settings:"tnum" 1;
   }
-  .banner-pill s{width:4px; height:4px; border-radius:50%; background:var(--mint); display:block}
-  .banner-pill:active{background:#d7f3f1}
+  .banner-pill s{width:4px; height:4px; border-radius:50%; background:var(--indigo); display:block}
+  .banner-pill:active{background:var(--lime-deep)}
 
   /* ───────── 가로 스크롤 칩 ───────── */
   .chips{flex:none; padding-bottom:10px; background:var(--surface); border-bottom:1px solid var(--hair)}
@@ -178,8 +180,8 @@
     transition:background .14s, color .14s, border-color .14s;
   }
   .chip .n{font-size:10px; font-weight:500; color:var(--faint); font-feature-settings:"tnum" 1}
-  .chip[aria-pressed="true"]{background:var(--ink); border-color:var(--ink); color:#fff; font-weight:700}
-  .chip[aria-pressed="true"] .n{color:rgba(255,255,255,.56)}
+  .chip[aria-pressed="true"]{background:var(--indigo); border-color:var(--indigo); color:var(--lime); font-weight:700}
+  .chip[aria-pressed="true"] .n{color:rgba(184,255,59,.62)}
   .chip:active{transform:scale(.97)}
   .chiprow.types{padding-top:0; padding-left:8px}
   .chiprow.types .chip{
@@ -187,8 +189,8 @@
     color:var(--muted); font-size:11.5px; font-weight:500;
   }
   .chiprow.types .chip[aria-pressed="true"]{
-    background:var(--mint-soft); border-color:transparent;
-    color:var(--mint-deep); font-weight:700;
+    background:var(--lime-soft); border-color:transparent;
+    color:var(--indigo); font-weight:700;
   }
 
   /* ───────── 피드 ───────── */
@@ -206,7 +208,7 @@
 
   .card{
     background:var(--surface); border:0; border-radius:18px;
-    padding:16px 16px 14px; box-shadow:0 1px 2px rgba(23,25,28,.05), 0 0 0 1px rgba(23,25,28,.025);
+    padding:16px 16px 14px; box-shadow:0 1px 2px rgba(30,27,75,.06), 0 0 0 1px rgba(30,27,75,.03);
     animation:rise .22s ease both;
   }
   @keyframes rise{from{opacity:0; transform:translateY(5px)} to{opacity:1; transform:none}}
@@ -216,7 +218,7 @@
   .cat{display:block; font-size:10px; font-weight:700; letter-spacing:.02em; color:var(--muted)}
   .brand{
     margin:5px 0 0; font-weight:800; font-size:21px;
-    letter-spacing:-.042em; line-height:1.24; color:var(--ink);
+    letter-spacing:-.042em; line-height:1.24; color:var(--indigo);
     display:flex; align-items:baseline; gap:7px; flex-wrap:wrap;
   }
   .brand .en{font-size:8px; font-weight:700; letter-spacing:.14em; color:var(--faint); text-transform:uppercase}
@@ -235,8 +237,12 @@
   .benefit-row{display:flex; align-items:flex-end; justify-content:space-between; gap:10px; margin-top:12px}
   .benefit{
     font-weight:800; font-size:26px; letter-spacing:-.03em;
-    color:var(--sale); line-height:1.14;
+    color:var(--indigo); line-height:1.14;
     font-feature-settings:"tnum" 1;
+    /* 라임 형광펜 밑칠 — 글자 대비는 인디고로 유지 */
+    background:linear-gradient(180deg, transparent 58%, rgba(184,255,59,.72) 58%, rgba(184,255,59,.72) 92%, transparent 92%);
+    padding:0 2px; margin-left:-2px; display:inline-block;
+    -webkit-box-decoration-break:clone; box-decoration-break:clone;
   }
   .dday{
     flex:none; margin-bottom:3px;
@@ -244,8 +250,8 @@
     padding:4px 9px; border-radius:999px; background:var(--surface-2);
     font-feature-settings:"tnum" 1; white-space:nowrap;
   }
-  .dday.soon{color:var(--sale-deep); background:var(--sale-soft)}
-  .dday.now{color:#fff; background:var(--sale)}
+  .dday.soon{color:var(--indigo); background:var(--lime)}
+  .dday.now{color:var(--lime); background:var(--indigo)}
 
   .tags{display:flex; flex-wrap:wrap; gap:5px; margin-top:11px}
   .tags span{
@@ -258,12 +264,12 @@
   .period{font-size:10.5px; font-weight:500; color:var(--muted); letter-spacing:-.005em; font-feature-settings:"tnum" 1}
   .go{
     flex:none; display:inline-flex; align-items:center; gap:6px; height:44px; padding:0 16px;
-    border-radius:12px; background:var(--mint); color:#fff;
+    border-radius:12px; background:var(--indigo); color:var(--lime);
     font-size:13px; font-weight:700; letter-spacing:-.02em;
-    box-shadow:0 1px 2px rgba(42,193,188,.22);
+    box-shadow:0 1px 2px rgba(30,27,75,.20);
   }
-  .go svg{width:12px; height:12px; opacity:.9}
-  .go:active{background:var(--mint-deep); transform:scale(.985)}
+  .go svg{width:12px; height:12px; opacity:1; stroke:var(--lime)}
+  .go:active{background:var(--indigo-deep); transform:scale(.985)}
 
   .footnote{margin:18px 4px 0; font-size:10px; font-weight:500; line-height:1.7; color:var(--faint); letter-spacing:-.005em}
 
@@ -282,13 +288,13 @@
     appearance:none; text-align:left; cursor:pointer; min-height:98px;
     display:flex; flex-direction:column; gap:4px; padding:16px;
     background:var(--surface); border:0; border-radius:18px;
-    box-shadow:0 1px 2px rgba(23,25,28,.05), 0 0 0 1px rgba(23,25,28,.025);
+    box-shadow:0 1px 2px rgba(30,27,75,.06), 0 0 0 1px rgba(30,27,75,.03);
   }
   .cat-card:active{transform:scale(.985)}
-  .cat-card .nm{font-size:17px; font-weight:800; letter-spacing:-.035em; line-height:1.3; color:var(--ink)}
-  .cat-card .n{font-size:10.5px; color:var(--mint-deep); font-weight:700; font-feature-settings:"tnum" 1; order:-1}
+  .cat-card .nm{font-size:17px; font-weight:800; letter-spacing:-.035em; line-height:1.3; color:var(--indigo)}
+  .cat-card .n{font-size:10.5px; color:var(--indigo-mid); font-weight:700; font-feature-settings:"tnum" 1; order:-1}
   .cat-card .best{margin-top:auto; font-size:10.5px; font-weight:500; color:var(--ink-2); letter-spacing:-.01em; line-height:1.45}
-  .cat-card .best b{color:var(--sale); font-weight:700}
+  .cat-card .best b{color:var(--indigo); font-weight:800}
   .cat-card.all{grid-column:1 / -1; min-height:64px; flex-direction:row; align-items:center; justify-content:space-between}
   .cat-card.all .nm{font-size:14px}
   .cat-card.all .n{order:0; font-size:10.5px; color:var(--muted)}
@@ -306,17 +312,23 @@
   .tabbar button{
     appearance:none; border:0; background:none; cursor:pointer; position:relative;
     height:60px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:3px;
-    color:#b0b8c1; font-size:10.5px; font-weight:500; letter-spacing:-.02em;
+    color:#b1b2c6; font-size:10.5px; font-weight:500; letter-spacing:-.02em;
     transition:color .15s;
   }
   .tabbar svg{width:22px; height:22px; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round}
-  .tabbar button[aria-selected="true"]{color:var(--ink); font-weight:700}
-  .tabbar button[aria-selected="true"] svg{stroke-width:2.1}
-  .tabbar button[data-tab="wish"][aria-selected="true"] svg{fill:var(--ink)}
+  /* 활성 탭: 라임 알약 + 인디고 아이콘·라벨 */
+  .tabbar button[aria-selected="true"]{color:var(--indigo); font-weight:800}
+  .tabbar button[aria-selected="true"] svg{
+    box-sizing:content-box; width:18px; height:18px; padding:2px 8px;
+    background:var(--lime); border-radius:999px;
+    stroke:var(--indigo); stroke-width:2.2;
+  }
+  .tabbar button[data-tab="wish"][aria-selected="true"] svg{fill:var(--indigo)}
   .tabbar .badge{
     position:absolute; top:9px; left:calc(50% + 7px); min-width:15px; height:15px; padding:0 4px;
     display:none; align-items:center; justify-content:center; border-radius:999px;
-    background:var(--mint); color:#fff; font-size:9px; font-weight:800; line-height:1;
+    background:var(--indigo); color:var(--lime); font-size:9px; font-weight:800; line-height:1;
+    box-shadow:0 0 0 2px var(--surface);
     font-feature-settings:"tnum" 1;
   }
   .tabbar .badge.on{display:inline-flex}
