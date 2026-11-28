@@ -7,7 +7,7 @@
 
 - 서비스: <https://arista-network.github.io/somun/>
 - 홈 화면에 추가하면 앱처럼 열립니다(standalone·오프라인 앱 셸).
-- 시그니처 컬러: 딥 인디고 `#1E1B4B` + 형광 라임 `#B8FF3B` (카드 화이트 `#FFFFFF` · 배경 `#F4F5FA`)
+- 시그니처 컬러: 미드나잇 네이비 `#172554` + 로즈 핑크 `#DB2777` (쿨화이트 배경 `#F8FAFC` · 카드 `#FFFFFF` + `#E2E8F0` 경계)
 
 ## 화면
 
@@ -32,7 +32,7 @@
 | `index.html` | 앱 셸 (데이터가 안에 심겨 있어 file:// 로도 열림) |
 | `manifest.json` | PWA 매니페스트 — 아이콘 192/512, maskable 512, SVG |
 | `sw.js` | 서비스 워커 — 화면은 네트워크 우선, 실패 시 캐시 |
-| `icons/` | 딥 인디고(#1E1B4B) 바탕 + 형광 라임(#B8FF3B) 주아체 `소문` 아이콘 세트 |
+| `icons/` | 로즈 핑크(#F472B6) 바탕 + 미드나잇 네이비(#172554) 주아체 `소문` 아이콘 세트 |
 | `fonts/` | Pretendard(본문) · Jua(앱 이름) 셀프 호스팅 woff2 |
 | `events.json` | 발행 데이터 |
 

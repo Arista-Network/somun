@@ -13,8 +13,8 @@
     "minimal-ui"
   ],
   "orientation": "portrait",
-  "background_color": "#f4f5fa",
-  "theme_color": "#1E1B4B",
+  "background_color": "#f8fafc",
+  "theme_color": "#172554",
   "categories": [
     "shopping",
     "lifestyle"
