@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-01",
-  "as_of_time": "2026-12-01T08:22:12+09:00",
+  "as_of_time": "2026-12-01T08:26:29+09:00",
   "notice": "각 브랜드 공식몰과 보도자료를 2026-12-01에 점검한 값입니다. 할인율은 품목별 최대치이며, 재고·쿠폰 조건에 따라 달라질 수 있습니다. '기간 미표기'는 공홈에 종료일이 적혀 있지 않았다는 뜻입니다.",
   "events": [
     {
@@ -32,7 +32,7 @@
         "bytes": 2331370,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-12-01T08:22:06+09:00",
+        "checked_at": "2026-12-01T08:24:50+09:00",
         "discount_seen": [
           "최대 30%",
           "30%",
@@ -72,7 +72,7 @@
         "bytes": 3366,
         "verdict": "blocked",
         "note": "봇 차단/접근 제한(HTTP 403)",
-        "checked_at": "2026-12-01T08:22:03+09:00",
+        "checked_at": "2026-12-01T08:24:46+09:00",
         "discount_seen": []
       },
       "evidence_url": "https://www.adidas.co.kr/cyber_monday",
@@ -107,7 +107,7 @@
         "bytes": 422,
         "verdict": "blocked",
         "note": "봇 차단/접근 제한(HTTP 403)",
-        "checked_at": "2026-12-01T08:22:03+09:00",
+        "checked_at": "2026-12-01T08:24:46+09:00",
         "discount_seen": []
       },
       "link_kind": "sale",
@@ -141,7 +141,7 @@
         "bytes": 447,
         "verdict": "blocked",
         "note": "봇 차단/접근 제한(HTTP 403)",
-        "checked_at": "2026-12-01T08:22:03+09:00",
+        "checked_at": "2026-12-01T08:24:46+09:00",
         "discount_seen": []
       },
       "evidence_url": "https://www2.hm.com/ko_kr/ladies/deals/black-friday-member-prices.html",
@@ -173,10 +173,10 @@
       "check": {
         "http": 200,
         "final_url": "https://www.ikea.com/kr/ko/campaigns/winter-sale-pubd9dd51f0/",
-        "bytes": 1479962,
+        "bytes": 1458296,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-12-01T08:22:04+09:00",
+        "checked_at": "2026-12-01T08:24:47+09:00",
         "discount_seen": [
           "최대 80%",
           "70% 할인",
@@ -216,7 +216,7 @@
         "bytes": 176200,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-12-01T08:22:04+09:00",
+        "checked_at": "2026-12-01T08:24:48+09:00",
         "discount_seen": [
           "UP TO 70%",
           "100%",
@@ -256,7 +256,7 @@
         "bytes": 1217004,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-12-01T08:22:04+09:00",
+        "checked_at": "2026-12-01T08:24:48+09:00",
         "discount_seen": [
           "최대 35%",
           "50%",
@@ -293,7 +293,7 @@
         "bytes": 186101,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-12-01T08:22:04+09:00",
+        "checked_at": "2026-12-01T08:24:48+09:00",
         "discount_seen": [
           "15% 할인",
           "할인가",
@@ -332,7 +332,7 @@
         "bytes": 158688,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-12-01T08:22:04+09:00",
+        "checked_at": "2026-12-01T08:24:48+09:00",
         "discount_seen": [
           "96%"
         ]
@@ -368,7 +368,7 @@
         "bytes": 206290,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-12-01T08:22:04+09:00",
+        "checked_at": "2026-12-01T08:24:48+09:00",
         "discount_seen": [
           "10%",
           "~70%",
@@ -407,7 +407,7 @@
         "bytes": 230030,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-12-01T08:22:04+09:00",
+        "checked_at": "2026-12-01T08:24:48+09:00",
         "discount_seen": [
           "100%",
           "50% 할인"
@@ -442,10 +442,10 @@
       "check": {
         "http": 200,
         "final_url": "https://athebeauty.com/athe/event_detail.html?no=37880&board_no=8",
-        "bytes": 168183,
+        "bytes": 168171,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-12-01T08:22:05+09:00",
+        "checked_at": "2026-12-01T08:24:49+09:00",
         "discount_seen": [
           "쿠폰",
           "100%",
@@ -481,10 +481,10 @@
       "check": {
         "http": 200,
         "final_url": "https://jmella.com/project/%F0%9F%92%962026-%EC%A0%9C%EC%9D%B4%EB%A9%9C%EB%9D%BC-%EB%B8%94%EB%9E%99%ED%94%84%EB%9D%BC%EC%9D%B4%EB%8D%B0%EC%9D%B4%F0%9F%92%96/428/",
-        "bytes": 215597,
+        "bytes": 215712,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-12-01T08:22:05+09:00",
+        "checked_at": "2026-12-01T08:24:48+09:00",
         "discount_seen": [
           "특가",
           "100%",
@@ -524,7 +524,7 @@
         "bytes": 445927,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-12-01T08:22:05+09:00",
+        "checked_at": "2026-12-01T08:24:48+09:00",
         "discount_seen": [
           "100%",
           "0%",
@@ -564,7 +564,7 @@
         "bytes": 1919766,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-12-01T08:22:06+09:00",
+        "checked_at": "2026-12-01T08:24:50+09:00",
         "discount_seen": [
           "100%",
           "50%",
@@ -603,7 +603,7 @@
         "bytes": 1303618,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-12-01T08:22:05+09:00",
+        "checked_at": "2026-12-01T08:24:49+09:00",
         "discount_seen": [
           "100%",
           "50%",
@@ -643,7 +643,7 @@
         "bytes": 647355,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-12-01T08:22:06+09:00",
+        "checked_at": "2026-12-01T08:24:49+09:00",
         "discount_seen": [
           "특가",
           "100%",
@@ -683,7 +683,7 @@
         "bytes": 182428,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-12-01T08:22:07+09:00",
+        "checked_at": "2026-12-01T08:24:50+09:00",
         "discount_seen": [
           "증정",
           "20%",
@@ -722,7 +722,7 @@
         "bytes": 12986,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-12-01T08:22:06+09:00",
+        "checked_at": "2026-12-01T08:24:50+09:00",
         "discount_seen": [
           "100%",
           "50%",
@@ -761,7 +761,7 @@
         "bytes": 228700,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-12-01T08:22:07+09:00",
+        "checked_at": "2026-12-01T08:24:51+09:00",
         "discount_seen": [
           "10%",
           "쿠폰",
@@ -800,7 +800,7 @@
         "bytes": 1079324,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-12-01T08:22:07+09:00",
+        "checked_at": "2026-12-01T08:24:51+09:00",
         "discount_seen": [
           "100%",
           "쿠폰",
@@ -840,7 +840,7 @@
         "bytes": 2047919,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-12-01T08:22:06+09:00",
+        "checked_at": "2026-12-01T08:24:50+09:00",
         "discount_seen": [
           "50%",
           "0%",
@@ -877,10 +877,10 @@
       "check": {
         "http": 200,
         "final_url": "https://m.giordano.co.kr/shop/promotion.php?pno=342&cno1=2775",
-        "bytes": 403971,
+        "bytes": 404301,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-12-01T08:22:06+09:00",
+        "checked_at": "2026-12-01T08:24:50+09:00",
         "discount_seen": [
           "100%",
           "특가",
@@ -920,7 +920,7 @@
         "bytes": 613042,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-12-01T08:22:07+09:00",
+        "checked_at": "2026-12-01T08:24:51+09:00",
         "discount_seen": [
           "20% 할인",
           "최대 30%",
@@ -957,10 +957,10 @@
       "check": {
         "http": 200,
         "final_url": "https://www.skecherskorea.co.kr/category/26WinterSale60",
-        "bytes": 1142293,
+        "bytes": 1142267,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-12-01T08:22:08+09:00",
+        "checked_at": "2026-12-01T08:24:52+09:00",
         "discount_seen": [
           "특가",
           "~60%",
@@ -1000,7 +1000,7 @@
         "bytes": 476736,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-12-01T08:22:07+09:00",
+        "checked_at": "2026-12-01T08:24:51+09:00",
         "discount_seen": [
           "5%",
           "100%",
@@ -1040,7 +1040,7 @@
         "bytes": 229923,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-12-01T08:22:07+09:00",
+        "checked_at": "2026-12-01T08:24:51+09:00",
         "discount_seen": [
           "증정",
           "20% 할인",
@@ -1081,7 +1081,7 @@
         "bytes": 679821,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-12-01T08:22:07+09:00",
+        "checked_at": "2026-12-01T08:24:51+09:00",
         "discount_seen": [
           "100%"
         ]
@@ -1118,7 +1118,7 @@
         "bytes": 122717,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-12-01T08:22:08+09:00",
+        "checked_at": "2026-12-01T08:24:52+09:00",
         "discount_seen": [
           "쿠폰",
           "5%",
@@ -1157,7 +1157,7 @@
         "bytes": 594391,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-12-01T08:22:08+09:00",
+        "checked_at": "2026-12-01T08:24:52+09:00",
         "discount_seen": [
           "쿠폰",
           "30%",
@@ -1193,10 +1193,10 @@
       "check": {
         "http": 200,
         "final_url": "https://www.amoremall.com/kr/ko/display/event_detail?planDisplaySn=15396",
-        "bytes": 550372,
+        "bytes": 549756,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-12-01T08:22:08+09:00",
+        "checked_at": "2026-12-01T08:24:52+09:00",
         "discount_seen": [
           "쿠폰",
           "60%",
@@ -1232,10 +1232,10 @@
       "check": {
         "http": 200,
         "final_url": "https://www.amoremall.com/kr/ko/display/event_detail?planDisplaySn=15405",
-        "bytes": 543879,
+        "bytes": 543855,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-12-01T08:22:08+09:00",
+        "checked_at": "2026-12-01T08:24:51+09:00",
         "discount_seen": [
           "쿠폰",
           "60%",
@@ -1274,7 +1274,7 @@
         "bytes": 426351,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-12-01T08:22:09+09:00",
+        "checked_at": "2026-12-01T08:24:53+09:00",
         "discount_seen": [
           "100%",
           "92%",
@@ -1312,7 +1312,7 @@
         "bytes": 319983,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-12-01T08:22:09+09:00",
+        "checked_at": "2026-12-01T08:24:53+09:00",
         "discount_seen": [
           "50%",
           "100%",
@@ -1347,10 +1347,10 @@
       "check": {
         "http": 200,
         "final_url": "https://www.taylormadegolf.co.kr/taylormade-smartchoice/?lang=ko_KR",
-        "bytes": 327503,
+        "bytes": 327505,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-12-01T08:22:09+09:00",
+        "checked_at": "2026-12-01T08:24:53+09:00",
         "discount_seen": [
           "~50%",
           "100%",
@@ -1388,7 +1388,7 @@
         "bytes": 110106,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-12-01T08:22:09+09:00",
+        "checked_at": "2026-12-01T08:24:53+09:00",
         "discount_seen": [
           "쿠폰",
           "증정",
@@ -1426,7 +1426,7 @@
         "bytes": 332461,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-12-01T08:22:09+09:00",
+        "checked_at": "2026-12-01T08:24:53+09:00",
         "discount_seen": [
           "100%",
           "15%",
@@ -1465,7 +1465,7 @@
         "bytes": 229457,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-12-01T08:22:10+09:00",
+        "checked_at": "2026-12-01T08:24:54+09:00",
         "discount_seen": [
           "80% OFF",
           "100%",
@@ -1503,7 +1503,7 @@
         "bytes": 281110,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-12-01T08:22:09+09:00",
+        "checked_at": "2026-12-01T08:24:55+09:00",
         "discount_seen": [
           "0%",
           "100%",
@@ -1541,7 +1541,7 @@
         "bytes": 541078,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-12-01T08:22:09+09:00",
+        "checked_at": "2026-12-01T08:24:53+09:00",
         "discount_seen": [
           "100%",
           "5%",
@@ -1579,11 +1579,11 @@
         "bytes": 971213,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-12-01T08:22:09+09:00",
+        "checked_at": "2026-12-01T08:24:53+09:00",
         "discount_seen": [
           "100%",
           "0%",
-          "10%"
+          "50%"
         ]
       }
     },
@@ -1617,7 +1617,7 @@
         "bytes": 665652,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-12-01T08:22:09+09:00",
+        "checked_at": "2026-12-01T08:24:53+09:00",
         "discount_seen": [
           "100%",
           "0%",
@@ -1655,7 +1655,7 @@
         "bytes": 561799,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-12-01T08:22:10+09:00",
+        "checked_at": "2026-12-01T08:24:53+09:00",
         "discount_seen": [
           "100%",
           "150%",
@@ -1693,7 +1693,7 @@
         "bytes": 311039,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-12-01T08:22:10+09:00",
+        "checked_at": "2026-12-01T08:24:54+09:00",
         "discount_seen": [
           "100%",
           "증정",
@@ -1731,7 +1731,7 @@
         "bytes": 506629,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-12-01T08:22:10+09:00",
+        "checked_at": "2026-12-01T08:24:55+09:00",
         "discount_seen": [
           "50%",
           "100%",
@@ -1770,7 +1770,7 @@
         "bytes": 665573,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-12-01T08:22:10+09:00",
+        "checked_at": "2026-12-01T08:24:54+09:00",
         "discount_seen": [
           "쿠폰",
           "증정",
@@ -1808,7 +1808,7 @@
         "bytes": 1491256,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-12-01T08:22:10+09:00",
+        "checked_at": "2026-12-01T08:24:53+09:00",
         "discount_seen": [
           "15%",
           "쿠폰",
@@ -1846,7 +1846,7 @@
         "bytes": 140590,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-12-01T08:22:10+09:00",
+        "checked_at": "2026-12-01T08:24:54+09:00",
         "discount_seen": [
           "10%",
           "쿠폰",
@@ -1884,11 +1884,11 @@
         "bytes": 1005874,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-12-01T08:22:10+09:00",
+        "checked_at": "2026-12-01T08:24:54+09:00",
         "discount_seen": [
           "100%",
           "0%",
-          "360%"
+          "40%"
         ]
       }
     },
@@ -1919,10 +1919,10 @@
       "check": {
         "http": 200,
         "final_url": "https://www.nain.co.kr/m/index.html",
-        "bytes": 66617,
+        "bytes": 66457,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-12-01T08:22:11+09:00",
+        "checked_at": "2026-12-01T08:24:55+09:00",
         "discount_seen": [
           "~85%",
           "90%",
@@ -1961,7 +1961,7 @@
         "bytes": 566093,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-12-01T08:22:11+09:00",
+        "checked_at": "2026-12-01T08:24:55+09:00",
         "discount_seen": [
           "최대 74%",
           "74%",
@@ -1997,10 +1997,10 @@
       "check": {
         "http": 200,
         "final_url": "https://www.innisfree.com/kr/ko/ca/event/106840",
-        "bytes": 1034991,
+        "bytes": 1034777,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-12-01T08:22:11+09:00",
+        "checked_at": "2026-12-01T08:24:55+09:00",
         "discount_seen": [
           "특가",
           "~50%",
@@ -2036,10 +2036,10 @@
       "check": {
         "http": 200,
         "final_url": "https://m.ssfshop.com/special/125615/view",
-        "bytes": 181509,
+        "bytes": 181376,
         "verdict": "ok",
         "note": "",
-        "checked_at": "2026-12-01T08:22:12+09:00",
+        "checked_at": "2026-12-01T08:24:55+09:00",
         "discount_seen": [
           "특가",
           "증정",
@@ -2052,7 +2052,7 @@
     "events": 53,
     "archived_today": 0,
     "checked": 53,
-    "new_candidates": 0,
+    "new_candidates": 431,
     "discovered_candidates": 0,
     "auto_added": 0
   },
