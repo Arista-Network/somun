@@ -347,6 +347,52 @@
   }
   .tabbar .badge.on{display:inline-flex}
 
+  /* ───────── 인트로(스플래시) ─────────
+     첫 진입에 약 1.2초 보여 주고 페이드아웃한다(탭/클릭/키 입력 시 즉시 닫힘).
+     같은 세션에서는 sessionStorage 로 다시 띄우지 않는다.
+     상단~중앙은 비워 두고 브랜드·스폰서 광고를 얹을 자리(.splash-top)로 남긴다. */
+  .splash{
+    position:absolute; inset:0; z-index:90; display:none; flex-direction:column;
+    padding:calc(env(safe-area-inset-top) + 20px) 30px calc(env(safe-area-inset-bottom) + 46px);
+    background:radial-gradient(125% 72% at 50% 0%, #ffffff 0%, #f7f5fc 44%, #ece6fb 100%);
+    opacity:1; transition:opacity .46s ease; cursor:pointer;
+  }
+  .splash.on{display:flex}
+  .splash.out{opacity:0; pointer-events:none}
+  .splash-top{flex:1 1 auto; min-height:0}
+  .splash-brand{flex:none; display:flex; flex-direction:column; align-items:center; text-align:center}
+  .splash-icon{
+    display:block; width:84px; height:84px; border-radius:22px;
+    box-shadow:0 20px 36px -18px rgba(46,41,78,.34), 0 0 0 1px rgba(46,41,78,.05);
+    animation:splashRise .5s cubic-bezier(.22,.8,.26,1) both;
+  }
+  .splash-word{
+    margin:20px 0 0; display:flex; flex-direction:column; align-items:center; gap:6px;
+    animation:splashRise .55s .04s cubic-bezier(.22,.8,.26,1) both;
+  }
+  .splash-word .ko{
+    position:relative; display:inline-block; font-family:var(--cute); font-weight:400;
+    font-size:42px; line-height:1.04; letter-spacing:-.03em; color:var(--ink);
+  }
+  .splash-word .ko .dot{
+    position:absolute; top:-3px; right:-10px; width:9px; height:9px; border-radius:50%;
+    background:var(--red);
+  }
+  .splash-word .en{
+    font-style:normal; font-size:9.5px; font-weight:700; letter-spacing:.34em; text-indent:.34em;
+    color:var(--faint); text-transform:uppercase;
+  }
+  .splash-line{
+    margin:14px 0 0; font-size:14px; font-weight:500; color:var(--muted); letter-spacing:-.015em;
+    animation:splashRise .6s .09s cubic-bezier(.22,.8,.26,1) both;
+  }
+  .splash-line b{font-weight:800; color:var(--lav-deep)}
+  @keyframes splashRise{from{opacity:0; transform:translateY(10px)} to{opacity:1; transform:none}}
+  @media (prefers-reduced-motion:reduce){
+    .splash{transition:none}
+    .splash-icon,.splash-word,.splash-line{animation:none}
+  }
+
   @media (max-width:374px){
     .banner-pill{display:none}
   }
@@ -364,6 +410,17 @@
 <body>
 
 <div class="app" id="app">
+
+  <!-- 인트로(스플래시) — 첫 진입에만 1.2초 -->
+  <div class="splash" id="splash" role="presentation" aria-hidden="true">
+    <!-- 상단~중앙 여유 영역: 이후 브랜드·스폰서 광고를 얹을 자리 (지금은 비움) -->
+    <div class="splash-top" id="splashAd"></div>
+    <div class="splash-brand">
+      <img class="splash-icon" src="icons/icon.svg" width="84" height="84" alt="">
+      <p class="splash-word"><span class="ko">소문<i class="dot" aria-hidden="true"></i></span><span class="en">SOMUN</span></p>
+      <p class="splash-line">브랜드 공식몰 세일을 <b>한곳에</b></p>
+    </div>
+  </div>
 
   <!-- 상단 고정 앱 바 -->
   <header class="appbar" id="appbar">
@@ -726,6 +783,34 @@ document.addEventListener("click", ev => {
 if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
   window.addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
 }
+
+/* ───────── 인트로(스플래시) ───────── */
+const splashEl = $("splash");
+const SPLASH_KEY = "somun.splash.v1";
+const SPLASH_MS = 1200;
+let splashTimer = 0;
+let splashClosed = false;
+
+function closeSplash(ev){
+  if (splashClosed || !splashEl) return;
+  splashClosed = true;
+  clearTimeout(splashTimer);
+  document.removeEventListener("keydown", closeSplash);
+  splashEl.classList.add("out");
+  setTimeout(() => splashEl.classList.remove("on", "out"), 480);
+}
+function openSplash(){
+  if (!splashEl) return;
+  let seen = false;
+  try { seen = sessionStorage.getItem(SPLASH_KEY) === "1"; } catch (err) { seen = false; }
+  if (seen) return;                       // 같은 세션에서는 다시 띄우지 않는다
+  try { sessionStorage.setItem(SPLASH_KEY, "1"); } catch (err) { /* 사생활 보호 모드 등 */ }
+  splashEl.classList.add("on");
+  splashEl.addEventListener("click", closeSplash);
+  document.addEventListener("keydown", closeSplash);
+  splashTimer = setTimeout(closeSplash, SPLASH_MS);
+}
+openSplash();
 
 /* ───────── 시작 ───────── */
 buildChips();
