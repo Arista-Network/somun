@@ -7,7 +7,8 @@
       "namespace": "android_app",
       "package_name": "com.aristanetwork.somun",
       "sha256_cert_fingerprints": [
-        "04:11:EE:00:CB:CC:8A:EA:CB:8D:B3:AC:87:3C:B4:0D:58:B5:E5:8C:89:D6:7A:C4:09:B1:01:E1:D1:52:A6:B2"
+        "04:11:EE:00:CB:CC:8A:EA:CB:8D:B3:AC:87:3C:B4:0D:58:B5:E5:8C:89:D6:7A:C4:09:B1:01:E1:D1:52:A6:B2",
+        "5A:C9:CA:FD:D8:F1:EC:7F:36:B1:2D:CE:BC:2F:49:D5:D5:71:C9:7A:13:CF:73:E3:23:B1:29:9F:4F:E4:01:92"
       ]
     }
   }
