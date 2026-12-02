@@ -350,16 +350,28 @@
   /* ───────── 인트로(스플래시) ─────────
      첫 진입에 약 1.2초 보여 주고 페이드아웃한다(탭/클릭/키 입력 시 즉시 닫힘).
      같은 세션에서는 sessionStorage 로 다시 띄우지 않는다.
-     상단~중앙은 비워 두고 브랜드·스폰서 광고를 얹을 자리(.splash-top)로 남긴다. */
+     배치: 광고가 없으면 브랜드 블록이 화면 정중앙.
+     #splashAd(.splash-top)에 광고가 들어오면(.has-ad 또는 :has) 위쪽을 차지하고 브랜드는 하단으로. */
   .splash{
     position:absolute; inset:0; z-index:90; display:none; flex-direction:column;
-    padding:calc(env(safe-area-inset-top) + 20px) 30px calc(env(safe-area-inset-bottom) + 46px);
+    justify-content:center; align-items:stretch;
+    padding:calc(env(safe-area-inset-top) + 20px) 30px calc(env(safe-area-inset-bottom) + 20px);
     background:radial-gradient(125% 72% at 50% 0%, #ffffff 0%, #f7f5fc 44%, #ece6fb 100%);
     opacity:1; transition:opacity .46s ease; cursor:pointer;
   }
   .splash.on{display:flex}
   .splash.out{opacity:0; pointer-events:none}
-  .splash-top{flex:1 1 auto; min-height:0}
+  .splash-top{display:none; flex:0 0 auto; min-height:0}
+  /* 광고 자리가 채워지면: 위 영역이 남는 공간을 모두 차지 → 브랜드 블록은 하단 */
+  .splash.has-ad,
+  .splash:has(#splashAd:not(:empty)){
+    justify-content:flex-start;
+    padding-bottom:calc(env(safe-area-inset-bottom) + 46px);
+  }
+  .splash.has-ad .splash-top,
+  .splash:has(#splashAd:not(:empty)) .splash-top{
+    display:block; flex:1 1 auto; min-height:0; padding-bottom:20px;
+  }
   .splash-brand{flex:none; display:flex; flex-direction:column; align-items:center; text-align:center}
   .splash-icon{
     display:block; width:84px; height:84px; border-radius:22px;
@@ -413,7 +425,7 @@
 
   <!-- 인트로(스플래시) — 첫 진입에만 1.2초 -->
   <div class="splash" id="splash" role="presentation" aria-hidden="true">
-    <!-- 상단~중앙 여유 영역: 이후 브랜드·스폰서 광고를 얹을 자리 (지금은 비움) -->
+    <!-- 브랜드·스폰서 광고 자리. 비어 있으면 브랜드 블록이 정중앙, 채워지면 브랜드는 하단으로 내려간다. -->
     <div class="splash-top" id="splashAd"></div>
     <div class="splash-brand">
       <img class="splash-icon" src="icons/icon.svg" width="84" height="84" alt="">
@@ -786,6 +798,16 @@ if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
 
 /* ───────── 인트로(스플래시) ───────── */
 const splashEl = $("splash");
+/* 광고 자리(#splashAd)에 내용이 생기면 .has-ad 를 붙여 브랜드 블록을 하단으로 내린다.
+   (CSS :has() 를 지원하지 않는 브라우저용 보조 장치) */
+{
+  const adEl = $("splashAd");
+  if (splashEl && adEl) {
+    const syncAd = () => splashEl.classList.toggle("has-ad", adEl.children.length > 0);
+    syncAd();
+    new MutationObserver(syncAd).observe(adEl, { childList: true });
+  }
+}
 const SPLASH_KEY = "somun.splash.v1";
 const SPLASH_MS = 1200;
 let splashTimer = 0;
