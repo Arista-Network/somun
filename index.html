@@ -373,13 +373,8 @@
     display:block; flex:1 1 auto; min-height:0; padding-bottom:20px;
   }
   .splash-brand{flex:none; display:flex; flex-direction:column; align-items:center; text-align:center}
-  .splash-icon{
-    display:block; width:84px; height:84px; border-radius:22px;
-    box-shadow:0 20px 36px -18px rgba(46,41,78,.34), 0 0 0 1px rgba(46,41,78,.05);
-    animation:splashRise .5s cubic-bezier(.22,.8,.26,1) both;
-  }
   .splash-word{
-    margin:20px 0 0; display:flex; flex-direction:column; align-items:center; gap:6px;
+    margin:0; display:flex; flex-direction:column; align-items:center; gap:6px;
     animation:splashRise .55s .04s cubic-bezier(.22,.8,.26,1) both;
   }
   .splash-word .ko{
@@ -402,7 +397,7 @@
   @keyframes splashRise{from{opacity:0; transform:translateY(10px)} to{opacity:1; transform:none}}
   @media (prefers-reduced-motion:reduce){
     .splash{transition:none}
-    .splash-icon,.splash-word,.splash-line{animation:none}
+    .splash-word,.splash-line{animation:none}
   }
 
   @media (max-width:374px){
@@ -428,7 +423,6 @@
     <!-- 브랜드·스폰서 광고 자리. 비어 있으면 브랜드 블록이 정중앙, 채워지면 브랜드는 하단으로 내려간다. -->
     <div class="splash-top" id="splashAd"></div>
     <div class="splash-brand">
-      <img class="splash-icon" src="icons/icon.svg" width="84" height="84" alt="">
       <p class="splash-word"><span class="ko">소문<i class="dot" aria-hidden="true"></i></span><span class="en">SOMUN</span></p>
       <p class="splash-line">브랜드 공식몰 세일을 <b>한곳에</b></p>
     </div>
