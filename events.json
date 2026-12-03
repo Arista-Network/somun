@@ -1,2032 +1,1972 @@
 {
-  "as_of": "2026-12-03",
-  "as_of_time": "2026-12-03T11:45:00+09:00",
-  "notice": "각 브랜드 공식몰과 보도자료를 2026-12-03에 점검한 값입니다. 할인율은 품목별 최대치이며, 재고·쿠폰 조건에 따라 달라질 수 있습니다. '기간 미표기'는 공홈에 종료일이 적혀 있지 않았다는 뜻입니다.",
-  "events": [
-    {
-      "id": "northface",
-      "brand": "노스페이스",
-      "brand_en": "THE NORTH FACE",
-      "category": "패션",
-      "types": [
-        "블프",
-        "자사몰 단독"
-      ],
-      "title": "26 F/W 블랙프라이데이",
-      "benefit": "최대 30%",
-      "benefit_detail": "다운·패딩·플리스·키즈 다운·백팩·방한화, 일부 회원 전용",
-      "tags": [
-        "일부 회원",
-        "다운·패딩",
-        "조기 마감"
-      ],
-      "start": "2026-11-12",
-      "end": "2026-12-03",
-      "url": "https://www.thenorthfacekorea.co.kr/event/view/eventCategoryNF/93344",
-      "found_via": "공식몰 기획전 + 커뮤니티 게시",
-      "evidence": "공식몰 블프 기획전 페이지(11.12~12.03) + 디스팟·딜링크 게시",
-      "note": "특가 물량 소진 시 조기 마감",
-      "check": {
-        "http": 200,
-        "final_url": "https://www.thenorthfacekorea.co.kr/event/view/eventCategoryNF/93344",
-        "bytes": 2330802,
-        "verdict": "ok",
-        "note": "",
-        "checked_at": "2026-12-03T07:01:09+09:00",
-        "discount_seen": [
-          "최대 30%",
-          "30%",
-          "82%"
-        ]
-      },
-      "evidence_url": "https://www.thenorthfacekorea.co.kr/event/view/eventCategoryNF/93344",
-      "link_kind": "sale",
-      "note_link": "26 F/W 블랙프라이데이 이벤트 페이지 ('최대 30% 할인')"
-    },
-    {
-      "id": "uniqlo",
-      "brand": "유니클로",
-      "brand_en": "UNIQLO",
-      "category": "패션",
-      "types": [
-        "자사몰 단독"
-      ],
-      "title": "2026 겨울 감사제",
-      "benefit": "감사 가격 특가",
-      "benefit_detail": "1탄 11/27~12/3 · 2탄 12/4~12/10 · 10만원 이상 구매 시 사은품(1탄 파우치 세트, 2탄 더플백)",
-      "tags": [
-        "감사 가격",
-        "사은품 증정",
-        "2탄 12.10까지"
-      ],
-      "start": "2026-11-27",
-      "end": "2026-12-10",
-      "url": "https://www.uniqlo.com/kr/ko/special-feature/cp/thanksday",
-      "found_via": "유니클로 코리아 보도자료",
-      "evidence": "uniqlo.com/kr/ko/special-feature/cp/thanksday (2026-11-28 확인)",
-      "note": "페이지에 할인율 표기 없음(감사 가격 제품 목록만) — '최대 23%' 근거 없어 표기 변경",
-      "check": {
-        "http": 403,
-        "final_url": "https://www.uniqlo.com/kr/ko/special-feature/cp/thanksday",
-        "bytes": 422,
-        "verdict": "blocked",
-        "note": "봇 차단/접근 제한(HTTP 403)",
-        "checked_at": "2026-12-03T07:01:05+09:00",
-        "discount_seen": []
-      },
-      "link_kind": "sale",
-      "note_link": "2026 감사제 페이지 — 1탄 11/27~12/3, 2탄 12/4~12/10 확인"
-    },
-    {
-      "id": "hm",
-      "brand": "H&M",
-      "brand_en": "H&M",
-      "category": "패션",
-      "types": [
-        "블프"
-      ],
-      "title": "BLACK FRIDAY 멤버 특가",
-      "benefit": "최대 40%",
-      "benefit_detail": "여성·남성 전 품목 회원 특가, 별도 코드 없음",
-      "tags": [
-        "회원 특가",
-        "코드 불필요",
-        "전 품목"
-      ],
-      "start": "2026-11-27",
-      "end": null,
-      "url": "https://www2.hm.com/ko_kr/ladies/deals/black-friday-member-prices.html",
-      "found_via": "공식몰 프로모션 페이지",
-      "evidence": "H&M KR \"BLACK FRIDAY 최대 40% OFF\" 페이지",
-      "note": "공홈에 종료일 미표기 · 커뮤니티 게시 12.04까지",
-      "check": {
-        "http": 403,
-        "final_url": "https://www2.hm.com/ko_kr/ladies/deals/black-friday-member-prices.html",
-        "bytes": 447,
-        "verdict": "blocked",
-        "note": "봇 차단/접근 제한(HTTP 403)",
-        "checked_at": "2026-12-03T07:01:05+09:00",
-        "discount_seen": []
-      },
-      "evidence_url": "https://www2.hm.com/ko_kr/ladies/deals/black-friday-member-prices.html",
-      "link_kind": "sale",
-      "note_link": "BLACK FRIDAY 최대 40% OFF 목록 — 브라우저 확인"
-    },
-    {
-      "id": "ikea",
-      "brand": "이케아",
-      "brand_en": "IKEA",
-      "category": "라이프",
-      "types": [
-        "시즌오프"
-      ],
-      "title": "겨울 세일 · 460개 제품",
-      "benefit": "최대 80%",
-      "benefit_detail": "매주 이주의 특가 추가 할인, 자원순환 허브 전시품 포함",
-      "tags": [
-        "460개 품목",
-        "매주 특가",
-        "매장 한정"
-      ],
-      "start": "2026-11-26",
-      "end": "2026-12-22",
-      "url": "https://www.ikea.com/kr/ko/campaigns/winter-sale-pubd9dd51f0/",
-      "found_via": "이케아 공식 겨울세일 페이지 + 보도",
-      "evidence": "ikea.com 겨울세일 캠페인 페이지 + 연합뉴스 11.26",
-      "note": "첫 4일(11.26~29) 매장 한정 특가 별도",
-      "check": {
-        "http": 200,
-        "final_url": "https://www.ikea.com/kr/ko/campaigns/winter-sale-pubd9dd51f0/",
-        "bytes": 1461259,
-        "verdict": "ok",
-        "note": "",
-        "checked_at": "2026-12-03T07:01:06+09:00",
-        "discount_seen": [
-          "최대 80%",
-          "70% 할인",
-          "특가"
-        ]
-      },
-      "evidence_url": "https://www.ikea.com/kr/ko/campaigns/winter-sale-pubd9dd51f0/",
-      "link_kind": "sale",
-      "note_link": "2026 이케아 겨울세일 캠페인"
-    },
-    {
-      "id": "oeuva",
-      "brand": "우부아",
-      "brand_en": "OEUVA",
-      "category": "패션",
-      "types": [
-        "블프",
-        "오픈·신규"
-      ],
-      "title": "블랙프라이데이 + 아카이브 세일",
-      "benefit": "최대 70%",
-      "benefit_detail": "BLACK FRIDAY — THE ARCHIVE SALE, 페이지 배너 'UP TO 70% OFF' · 지난 시즌 아카이브 세일",
-      "tags": [
-        "UP TO 70%",
-        "아카이브 세일",
-        "기간 미표기"
-      ],
-      "start": null,
-      "end": null,
-      "url": "https://oeuva.com/product/list.html?cate_no=71",
-      "found_via": "보도자료 → 공홈 확인",
-      "evidence": "oeuva.com/product/list.html?cate_no=71 (2026-11-28 확인)",
-      "note": "기간 표기 없음 · 한남 쇼룸 예약제",
-      "check": {
-        "http": 200,
-        "final_url": "https://oeuva.com/product/list.html?cate_no=71",
-        "bytes": 170255,
-        "verdict": "ok",
-        "note": "",
-        "checked_at": "2026-12-03T07:01:06+09:00",
-        "discount_seen": [
-          "UP TO 70%",
-          "100%",
-          "50%"
-        ]
-      },
-      "evidence_url": "https://oeuva.com/category/shop/42/",
-      "link_kind": "sale",
-      "note_link": "ARCHIVE SALE 카테고리 배너 'UP TO 70% OFF' — 카드 45% → 70%, 기간 표기 없음"
-    },
-    {
-      "id": "lassong",
-      "brand": "라쏭",
-      "brand_en": "LASSONG",
-      "category": "패션",
-      "types": [
-        "오픈·신규"
-      ],
-      "title": "SALE 상시 기획전",
-      "benefit": "최대 50%",
-      "benefit_detail": "Sale 카테고리 47개 품목, 정상가 대비 40~50% 할인 (기간 표기 없음)",
-      "tags": [
-        "Sale 카테고리",
-        "40~50%",
-        "기간 미표기"
-      ],
-      "start": null,
-      "end": null,
-      "url": "https://lassong.com/product/list.html?cate_no=67",
-      "found_via": "브랜드 공홈 직접 확인",
-      "evidence": "lassong.com/product/list.html?cate_no=67 (2026-11-28 확인)",
-      "note": "기간 표기 없음 — 상시 세일 카테고리",
-      "check": {
-        "http": 200,
-        "final_url": "https://lassong.com/product/list.html?cate_no=67",
-        "bytes": 158688,
-        "verdict": "ok",
-        "note": "",
-        "checked_at": "2026-12-03T07:01:06+09:00",
-        "discount_seen": [
-          "96%"
-        ]
-      },
-      "link_kind": "sale",
-      "note_link": "Sale 카테고리(cate_no=67) 품목 가격 대조 — 40~50%, '신상 5%' 근거는 페이지에 없음"
-    },
-    {
-      "id": "greyraise",
-      "brand": "그레이레이즈",
-      "brand_en": "GREYRAISE",
-      "category": "패션",
-      "types": [
-        "자사몰 단독"
-      ],
-      "title": "only 자사몰특가 라인",
-      "benefit": "최대 70%",
-      "benefit_detail": "SALE 카테고리 30%SALE(131)·40%(138)·50%(161)·60%(5)·70%(4) · 자사몰 전용",
-      "tags": [
-        "SALE 카테고리",
-        "70% 라인 4건",
-        "상시"
-      ],
-      "start": null,
-      "end": null,
-      "url": "https://www.greyraise.com/m/product_list.html?xcode=032",
-      "found_via": "브랜드 공홈 직접 확인",
-      "evidence": "greyraise.com/m/product_list.html?xcode=032 (2026-11-28 확인)",
-      "note": "종료일 미표기 — 상시 세일 카테고리",
-      "check": {
-        "http": 200,
-        "final_url": "https://www.greyraise.com/m/product_list.html?xcode=032",
-        "bytes": 206302,
-        "verdict": "ok",
-        "note": "",
-        "checked_at": "2026-12-03T07:01:06+09:00",
-        "discount_seen": [
-          "10%",
-          "~70%",
-          "30%"
-        ]
-      },
-      "evidence_url": "https://www.greyraise.com/m/index.html",
-      "link_kind": "sale",
-      "note_link": "SALE 카테고리(xcode=032) 'SALE~70%' 및 70%SALE 4건 확인 — 카드 48% → 70%"
-    },
-    {
-      "id": "badblood",
-      "brand": "배드블러드",
-      "brand_en": "BADBLOOD",
-      "category": "패션",
-      "types": [
-        "블프"
-      ],
-      "title": "BLACK FRIDAY",
-      "benefit": "최대 70%",
-      "benefit_detail": "BLACK FRIDAY 카테고리 · 할인율 필터 ~30/~40/~50/~60/~70% (70% 품목 8건 확인)",
-      "tags": [
-        "할인율 필터 70%",
-        "시즌오프",
-        "기간 미표기"
-      ],
-      "start": null,
-      "end": null,
-      "url": "https://badbloodstores.com/product/list.html?cate_no=2228",
-      "found_via": "무신사 팝업 기사 → 공홈 역추적",
-      "evidence": "badbloodstores.com/product/list.html?cate_no=2228 (2026-11-28 확인)",
-      "note": "기간 미표기",
-      "check": {
-        "http": 200,
-        "final_url": "https://badbloodstores.com/product/list.html?cate_no=2228",
-        "bytes": 229889,
-        "verdict": "ok",
-        "note": "",
-        "checked_at": "2026-12-03T07:01:06+09:00",
-        "discount_seen": [
-          "100%",
-          "50% 할인"
-        ]
-      },
-      "link_kind": "sale",
-      "note_link": "BLACK FRIDAY 카테고리(cate_no=2228) + ~70% 필터(2237) 품목 8건 확인 — 카드 50% → 70%"
-    },
-    {
-      "id": "jmella",
-      "brand": "제이멜라",
-      "brand_en": "JMELLA",
-      "category": "뷰티",
-      "types": [
-        "블프",
-        "자사몰 단독"
-      ],
-      "title": "2026 블랙프라이데이 골라담기",
-      "benefit": "최대 82%",
-      "benefit_detail": "헤어·바디 500ml 4종 골라담기 52,000→19,900원 · 미르 민티 샴푸 2개 56,000→9,900원(82%) 등 62~82%",
-      "tags": [
-        "4종 19,900원",
-        "최대 82%",
-        "기간 미표기"
-      ],
-      "start": null,
-      "end": null,
-      "url": "https://jmella.com/project/%F0%9F%92%962026-%EC%A0%9C%EC%9D%B4%EB%A9%9C%EB%9D%BC-%EB%B8%94%EB%9E%99%ED%94%84%EB%9D%BC%EC%9D%B4%EB%8D%B0%EC%9D%B4%F0%9F%92%96/428/",
-      "found_via": "브랜드 공홈 직접 확인",
-      "evidence": "jmella.com/project/…/428/ (2026-11-28 확인)",
-      "note": "종료일 미표기",
-      "check": {
-        "http": 200,
-        "final_url": "https://jmella.com/project/%F0%9F%92%962026-%EC%A0%9C%EC%9D%B4%EB%A9%9C%EB%9D%BC-%EB%B8%94%EB%9E%99%ED%94%84%EB%9D%BC%EC%9D%B4%EB%8D%B0%EC%9D%B4%F0%9F%92%96/428/",
-        "bytes": 161985,
-        "verdict": "ok",
-        "note": "",
-        "checked_at": "2026-12-03T07:01:07+09:00",
-        "discount_seen": [
-          "특가",
-          "100%",
-          "99%"
-        ]
-      },
-      "evidence_url": "https://jmella.com/project/%F0%9F%92%962026-%EC%A0%9C%EC%9D%B4%EB%A9%9C%EB%9D%BC-%EB%B8%94%EB%9E%99%ED%94%84%EB%9D%BC%EC%9D%B4%EB%8D%B0%EC%9D%B4%F0%9F%92%96/428/",
-      "link_kind": "sale",
-      "note_link": "2026 블프 기획전 품목 가격 대조 — 최대 82%(56,000→9,900원)"
-    },
-    {
-      "id": "paulas",
-      "brand": "폴라초이스",
-      "brand_en": "PAULA'S CHOICE",
-      "category": "뷰티",
-      "types": [
-        "블프",
-        "자사몰 단독"
-      ],
-      "title": "2026 블랙프라이데이 · 공식몰 단독 기획",
-      "benefit": "최대 35%",
-      "benefit_detail": "블랙프라이데이 ~35%(일부 품목 25%와 상이) · 15만원 이상 구매 사은품 · 듀오세트 단독 구성",
-      "tags": [
-        "전 품목 20~35%",
-        "15만원 사은품",
-        "듀오세트"
-      ],
-      "start": "2026-11-24",
-      "end": "2026-12-08",
-      "url": "https://www.paulaschoice.co.kr/campaigns/202611-blackfriday",
-      "found_via": "브랜드 공홈 직접 확인",
-      "evidence": "paulaschoice.co.kr/campaigns/202611-blackfriday (2026-11-28 확인)",
-      "note": "페이지 표기 '~35%', 유의사항 '일부 품목 할인율은 25%와 상이'",
-      "check": {
-        "http": 200,
-        "final_url": "https://www.paulaschoice.co.kr/campaigns/202611-blackfriday",
-        "bytes": 445927,
-        "verdict": "ok",
-        "note": "",
-        "checked_at": "2026-12-03T07:01:07+09:00",
-        "discount_seen": [
-          "100%",
-          "0%",
-          "80%"
-        ]
-      },
-      "evidence_url": "https://www.paulaschoice.co.kr/campaigns/202611-blackfriday",
-      "link_kind": "sale",
-      "note_link": "2026 블랙프라이데이 캠페인 — '~35%' 표기 + 기간 11/24 10:00~12/08 10:00 확인"
-    },
-    {
-      "id": "homuro",
-      "brand": "호무로",
-      "brand_en": "HOMURO",
-      "category": "라이프",
-      "types": [
-        "블프",
-        "자사몰 단독"
-      ],
-      "title": "리커버리 데이 (블프 연장)",
-      "benefit": "최대 54%",
-      "benefit_detail": "30만·60만원 구매 시 시그니처 토퍼 증정, 추첨 이벤트",
-      "tags": [
-        "토퍼 증정",
-        "추첨 이벤트",
-        "클리어런스 81%"
-      ],
-      "start": "2026-11-26",
-      "end": "2026-12-03",
-      "url": "https://www.homuro.co.kr/event",
-      "found_via": "아임웹 사례 기사 → 공홈 역추적",
-      "evidence": "공식몰 이벤트 페이지",
-      "note": "별도 클리어런스 최대 81% 병행",
-      "check": {
-        "http": 200,
-        "final_url": "https://www.homuro.co.kr/event",
-        "bytes": 1932175,
-        "verdict": "ok",
-        "note": "",
-        "checked_at": "2026-12-03T07:01:08+09:00",
-        "discount_seen": [
-          "100%",
-          "50%",
-          "35%"
-        ]
-      },
-      "evidence_url": "https://www.homuro.co.kr/event",
-      "link_kind": "sale",
-      "note_link": "리커버리 데이(블프 연장) 이벤트 — 최대 54%"
-    },
-    {
-      "id": "mynormal",
-      "brand": "마이노멀",
-      "brand_en": "MYNORMAL",
-      "category": "라이프",
-      "types": [
-        "오픈·신규",
-        "자사몰 단독"
-      ],
-      "title": "2026 마세페 · 신제품 런칭 특가",
-      "benefit": "최대 62%",
-      "benefit_detail": "사이트 표기 '~62%' 마이노멀 세일페스타 · 두부면 27,900→15,900원(43%) · 저당 소스 18~32%",
-      "tags": [
-        "최대 62%",
-        "두부면 15,900원",
-        "저당 소스 32%"
-      ],
-      "start": null,
-      "end": null,
-      "url": "https://mynormal.shop/245",
-      "found_via": "아임웹 분석 기사 → 공홈 역추적",
-      "evidence": "mynormal.shop/245 (2026-11-28 확인)",
-      "note": "기간 미표기",
-      "check": {
-        "http": 200,
-        "final_url": "https://mynormal.shop/245",
-        "bytes": 647437,
-        "verdict": "ok",
-        "note": "",
-        "checked_at": "2026-12-03T07:01:07+09:00",
-        "discount_seen": [
-          "특가",
-          "100%",
-          "50%"
-        ]
-      },
-      "evidence_url": "https://mynormal.shop/245",
-      "link_kind": "sale",
-      "note_link": "공식몰 상단 '~62% 마이노멀세일페스타' 표기 — 카드 43% → 62%"
-    },
-    {
-      "id": "asotov",
-      "brand": "아소토브",
-      "brand_en": "ASOTOV",
-      "category": "라이프",
-      "types": [
-        "오픈·신규",
-        "자사몰 단독"
-      ],
-      "title": "11월 신상 + 크리스마스 라인",
-      "benefit": "신상 10% · 상시 20%",
-      "benefit_detail": "신상 11.27~11.30 10%, X-MAS 라인 12.31까지 20%",
-      "tags": [
-        "X-MAS 20%",
-        "11월 신상",
-        "12.31까지"
-      ],
-      "start": "2026-11-27",
-      "end": "2026-12-31",
-      "url": "https://asotov.kr/",
-      "found_via": "자사몰 패턴 검색",
-      "evidence": "공식몰 상품별 할인기간 표기",
-      "note": "도자기·리빙 소품 편집숍",
-      "check": {
-        "http": 200,
-        "final_url": "https://m.asotov.kr/",
-        "bytes": 182555,
-        "verdict": "ok",
-        "note": "",
-        "checked_at": "2026-12-03T07:01:08+09:00",
-        "discount_seen": [
-          "증정",
-          "20%",
-          "20% 할인"
-        ]
-      },
-      "evidence_url": "https://m.asotov.kr/",
-      "link_kind": "home",
-      "note_link": "메인 NEW ARRIVALS -10%(2026-11-27~11-30) + X-MAS -20%(~2026-12-31 23:55) 표기 확인"
-    },
-    {
-      "id": "lloyd",
-      "brand": "로이드",
-      "brand_en": "LLOYD",
-      "category": "잡화",
-      "types": [
-        "자사몰 단독"
-      ],
-      "title": "러브락 에디션 · 20% 쿠폰",
-      "benefit": "20% 쿠폰",
-      "benefit_detail": "10K·14K 골드/다이아 전 상품 적용",
-      "tags": [
-        "10K·14K",
-        "러브락 에디션",
-        "기간 미표기"
-      ],
-      "start": null,
-      "end": null,
-      "url": "https://m.lloydgift.com/newAndReleases/planDetail?plIdx=512",
-      "found_via": "자사몰 패턴 검색",
-      "evidence": "공식몰 기획전 페이지",
-      "note": "기간 미표기 — 쿠폰 상시 노출",
-      "check": {
-        "http": 200,
-        "final_url": "https://m.lloydgift.com/newAndReleases/planDetail?plIdx=512",
-        "bytes": 1076426,
-        "verdict": "ok",
-        "note": "",
-        "checked_at": "2026-12-03T07:01:08+09:00",
-        "discount_seen": [
-          "100%",
-          "쿠폰",
-          "UP TO 50%"
-        ]
-      },
-      "evidence_url": "https://m.lloydgift.com/newAndReleases/planDetail?plIdx=512",
-      "link_kind": "sale",
-      "note_link": "러브락 에디션 기획전 — '골드/다이아 전상품 20% 할인 쿠폰 사용시 적용' 표기 확인"
-    },
-    {
-      "id": "fila",
-      "brand": "휠라",
-      "brand_en": "FILA",
-      "category": "패션",
-      "types": [
-        "블프",
-        "자사몰 단독"
-      ],
-      "title": "26 BLACK FRIDAY",
-      "benefit": "최대 80%",
-      "benefit_detail": "FILA BLACK FRIDAY 컬렉션 품목별 40~80% (F+ DRILL BOOTS 279,000→55,800원 80%)",
-      "tags": [
-        "블프",
-        "최대 80%",
-        "11/23~12/3"
-      ],
-      "start": "2026-11-23",
-      "end": "2026-12-03",
-      "url": "https://www.fila.co.kr/pages/blackfriday2611",
-      "found_via": "신규 워치리스트 세일 페이지 자동 수집 → 공식몰 직접 확인",
-      "evidence": "fila.co.kr/pages/blackfriday2611 (2026-11-28 확인)",
-      "note": "사전 고지 없이 변경·취소될 수 있다는 공식 안내 있음",
-      "check": {
-        "http": 200,
-        "final_url": "https://www.fila.co.kr/pages/blackfriday2611",
-        "bytes": 2148433,
-        "verdict": "ok",
-        "note": "",
-        "checked_at": "2026-12-03T07:01:08+09:00",
-        "discount_seen": [
-          "50%",
-          "0%",
-          "49%"
-        ]
-      },
-      "evidence_url": "https://www.fila.co.kr/pages/blackfriday2611",
-      "link_kind": "sale",
-      "note_link": "26 BLACK FRIDAY(11/23~12/3) 품목 가격 대조 — 최대 80%"
-    },
-    {
-      "id": "giordano",
-      "brand": "지오다노",
-      "brand_en": "GIORDANO",
-      "category": "패션",
-      "types": [
-        "블프",
-        "시즌오프"
-      ],
-      "title": "블랙프라이데이 ~70% OFF",
-      "benefit": "최대 70%",
-      "benefit_detail": "블랙프라이데이 기획전 아우터·티셔츠 등 ~70%, 9,900원 특가 라인 별도",
-      "tags": [
-        "블프",
-        "아우터 특가",
-        "9,900원"
-      ],
-      "start": null,
-      "end": null,
-      "url": "https://m.giordano.co.kr/shop/promotion.php?pno=342&cno1=2775",
-      "found_via": "신규 워치리스트 세일 페이지 자동 수집 → 공식몰 직접 확인",
-      "evidence": "지오다노 공식몰 메인 '블랙프라이데이 ~70% OFF' 배너·기획전(11.28 확인)",
-      "note": "기간 미표기 · 룰렛 이벤트는 26.11.27~11.30 별도",
-      "check": {
-        "http": 200,
-        "final_url": "https://m.giordano.co.kr/shop/promotion.php?pno=342&cno1=2775",
-        "bytes": 406343,
-        "verdict": "ok",
-        "note": "",
-        "checked_at": "2026-12-03T07:01:08+09:00",
-        "discount_seen": [
-          "100%",
-          "특가",
-          "최대 50%"
-        ]
-      },
-      "evidence_url": "https://m.giordano.co.kr/shop/promotion.php?pno=342&cno1=2775",
-      "link_kind": "sale",
-      "note_link": "블랙프라이데이 ~70% 기획전"
-    },
-    {
-      "id": "calvinklein",
-      "brand": "캘빈클라인",
-      "brand_en": "CALVIN KLEIN",
-      "category": "패션",
-      "types": [
-        "자사몰 단독",
-        "멤버십"
-      ],
-      "title": "온라인 전용 상품 할인 · Outer Fest",
-      "benefit": "최대 30%",
-      "benefit_detail": "CKU 온라인 익스클루시브 최대 30%, 언더웨어 3pcs 25%, 신규 가입 5%",
-      "tags": [
-        "온라인 전용",
-        "언더웨어 25%",
-        "신규 5%"
-      ],
-      "start": null,
-      "end": null,
-      "url": "https://www.calvinklein.co.kr/ko/highlight/event/oe/",
-      "found_via": "신규 워치리스트 세일 페이지 자동 수집 → 공식몰 직접 확인",
-      "evidence": "calvinklein.co.kr '온라인 전용 상품 할인' 페이지(11.28 확인)",
-      "note": "기간 미표기",
-      "check": {
-        "http": 200,
-        "final_url": "https://www.calvinklein.co.kr/ko/highlight/event/oe/",
-        "bytes": 612786,
-        "verdict": "ok",
-        "note": "",
-        "checked_at": "2026-12-03T07:01:09+09:00",
-        "discount_seen": [
-          "20% 할인",
-          "최대 30%",
-          "Up to 20%"
-        ]
-      },
-      "evidence_url": "https://www.calvinklein.co.kr/ko/highlight/event/oe/",
-      "link_kind": "sale",
-      "note_link": "온라인 전용 상품 할인 · Outer Fest"
-    },
-    {
-      "id": "skechers",
-      "brand": "스케쳐스",
-      "brand_en": "SKECHERS",
-      "category": "패션",
-      "types": [
-        "시즌오프",
-        "자사몰 단독"
-      ],
-      "title": "단독 특가! 아우터·슈즈 ~60%",
-      "benefit": "최대 60%",
-      "benefit_detail": "다운·패딩 ~60%, 슈즈 ~34% 자사몰 단독 특가",
-      "tags": [
-        "자사몰 단독",
-        "다운·패딩",
-        "슈즈"
-      ],
-      "start": null,
-      "end": null,
-      "url": "https://www.skecherskorea.co.kr/category/26WinterSale60",
-      "found_via": "신규 워치리스트 세일 페이지 자동 수집 → 공식몰 직접 확인",
-      "evidence": "스케쳐스 코리아 공식몰 '단독 특가! 아우터·슈즈 ~60%' 카테고리(11.28 확인)",
-      "note": "기간 미표기",
-      "check": {
-        "http": 200,
-        "final_url": "https://www.skecherskorea.co.kr/category/26WinterSale60",
-        "bytes": 1148620,
-        "verdict": "ok",
-        "note": "",
-        "checked_at": "2026-12-03T07:01:10+09:00",
-        "discount_seen": [
-          "특가",
-          "~60%",
-          "82%"
-        ]
-      },
-      "evidence_url": "https://www.skecherskorea.co.kr/category/26WinterSale60",
-      "link_kind": "sale",
-      "note_link": "단독 특가! 아우터·슈즈 ~60%"
-    },
-    {
-      "id": "drmartens",
-      "brand": "닥터마틴",
-      "brand_en": "DR. MARTENS",
-      "category": "패션",
-      "types": [
-        "블프",
-        "시즌오프"
-      ],
-      "title": "BLACK FRIDAY 세일",
-      "benefit": "최대 65%",
-      "benefit_detail": "1461 등 슈즈 라인 세일, 확인된 상품가 최대 65%",
-      "tags": [
-        "블프",
-        "슈즈",
-        "1461"
-      ],
-      "start": null,
-      "end": null,
-      "url": "https://www.drmartens.co.kr/collections/sale-all",
-      "found_via": "신규 워치리스트 세일 페이지 자동 수집 → 공식몰 직접 확인",
-      "evidence": "닥터마틴 공식몰 BLACK FRIDAY > SALE 컬렉션 상품가(11.28 확인)",
-      "note": "기간 미표기 · 신규 가입 10% 별도",
-      "check": {
-        "http": 200,
-        "final_url": "https://www.drmartens.co.kr/collections/sale-all",
-        "bytes": 477633,
-        "verdict": "ok",
-        "note": "",
-        "checked_at": "2026-12-03T07:01:09+09:00",
-        "discount_seen": [
-          "5%",
-          "100%",
-          "10%"
-        ]
-      },
-      "evidence_url": "https://www.drmartens.co.kr/collections/sale-all",
-      "link_kind": "sale",
-      "note_link": "SALE 컬렉션 (최대 65%)"
-    },
-    {
-      "id": "tempur",
-      "brand": "템퍼",
-      "brand_en": "TEMPUR",
-      "category": "라이프",
-      "types": [
-        "자사몰 단독",
-        "멤버십"
-      ],
-      "title": "베개 22% 할인 + 맞춤 커버 증정",
-      "benefit": "22%+커버 증정",
-      "benefit_detail": "베개 1개 구매 시 22% 할인 + 맞춤 베개 커버 증정(오리지날·에르고플러스 XS-L) · 특별한 제안 페이지 표기 '베개 구매 시 최대 25%'(옵션별 상이)",
-      "tags": [
-        "베개",
-        "증정",
-        "공식몰 단독"
-      ],
-      "start": null,
-      "end": null,
-      "url": "https://kr.tempur.com/specialoffers-2/",
-      "found_via": "신규 워치리스트 세일 페이지 자동 수집 → 공식몰 직접 확인",
-      "evidence": "kr.tempur.com/specialoffers-2/ · 메인 'Tempur.com Exclusive Benefit 베개 22%+커버 증정' (2026-11-28 확인)",
-      "note": "기간 미표기 · 오리지날 L 커버 소진",
-      "check": {
-        "http": 200,
-        "final_url": "https://kr.tempur.com/specialoffers-2/",
-        "bytes": 229963,
-        "verdict": "ok",
-        "note": "",
-        "checked_at": "2026-12-03T07:01:09+09:00",
-        "discount_seen": [
-          "증정",
-          "20% 할인",
-          "25% 할인"
-        ]
-      },
-      "link_kind": "sale",
-      "note_link": "특별한 제안(할인 상품 목록) — 베개 최대 25%·에르고플러스 XS-L 핏커버 증정 표기 확인"
-    },
-    {
-      "id": "puma",
-      "brand": "푸마",
-      "brand_en": "PUMA",
-      "category": "패션",
-      "types": [
-        "블프"
-      ],
-      "title": "블랙프라이데이 이벤트",
-      "benefit": "스페셜 오퍼 20%",
-      "benefit_detail": "공식몰 블랙프라이데이 카테고리 850개 상품에 'Special Offer 20%' 표기(19,000→10,640원 등) · 온라인몰",
-      "tags": [
-        "850종",
-        "20% 특가",
-        "기간 미표기"
-      ],
-      "start": null,
-      "end": null,
-      "url": "https://kr.puma.com/kr/ko/%EB%B8%94%EB%9E%99%ED%94%84%EB%9D%BC%EC%9D%B4%EB%8D%B0%EC%9D%B4",
-      "link_kind": "sale",
-      "found_via": "공식몰 이벤트 메뉴 '블랙프라이데이' 직접 확인",
-      "evidence": "kr.puma.com 이벤트 '블랙프라이데이' 카테고리 — 상품별 Special Offer 20% (2026-11-29 확인)",
-      "note": "종료일 미표기",
-      "evidence_url": "https://kr.puma.com/kr/ko/%EB%B8%94%EB%9E%99%ED%94%84%EB%9D%BC%EC%9D%B4%EB%8D%B0%EC%9D%B4",
-      "note_link": "블랙프라이데이 이벤트 카테고리 — 상품별 Special Offer 20%",
-      "check": {
-        "http": 200,
-        "final_url": "https://kr.puma.com/kr/ko/%EC%97%94%EB%93%9C-%EC%98%A4%EB%B8%8C-%EC%8B%9C%EC%A6%8C-%EC%84%B8%EC%9D%BC",
-        "bytes": 679821,
-        "verdict": "ok",
-        "note": "",
-        "checked_at": "2026-12-03T07:01:09+09:00",
-        "discount_seen": [
-          "100%"
-        ]
-      }
-    },
-    {
-      "id": "torriden",
-      "brand": "토리든",
-      "brand_en": "TORRIDEN",
-      "category": "뷰티",
-      "types": [
-        "블프"
-      ],
-      "title": "블프특가 · 블랙딜",
-      "benefit": "최대 67%",
-      "benefit_detail": "블프특가 카테고리 14종 25~67% · [블랙딜] 다이브인 모델링팩 리필 5매 67%(7,900원), 토너 500ml 대용량기획 59%(11,900원), 마스크 10+10 4종 택2 52%",
-      "tags": [
-        "14종",
-        "최대 67%",
-        "기간 미표기"
-      ],
-      "start": null,
-      "end": null,
-      "url": "https://www.torriden.com/goods/goods_list.php?cateCd=011001",
-      "link_kind": "sale",
-      "found_via": "공식몰 상단 '블프특가' 메뉴 → 세일 카테고리 직접 확인",
-      "evidence": "torriden.com 블프특가 카테고리(cateCd=011001) 14종 25~67% (2026-11-29 확인)",
-      "note": "세일 카테고리 안내 페이지 · 종료일 미표기",
-      "evidence_url": "https://www.torriden.com/goods/goods_list.php?cateCd=011001",
-      "note_link": "블프특가 카테고리 14종 — 품목별 최대 67%",
-      "check": {
-        "http": 200,
-        "final_url": "https://m.torriden.com/goods/goods_list.php?cateCd=011001",
-        "bytes": 91234,
-        "verdict": "ok",
-        "note": "",
-        "checked_at": "2026-12-03T07:01:10+09:00",
-        "discount_seen": [
-          "쿠폰",
-          "5%",
-          "50%"
-        ]
-      }
-    },
-    {
-      "id": "converse",
-      "brand": "컨버스",
-      "brand_en": "CONVERSE",
-      "category": "패션",
-      "types": [
-        "시즌오프"
-      ],
-      "title": "Sale — 윈터 세일",
-      "benefit": "최대 20%",
-      "benefit_detail": "여성 Sale 카테고리 79종 · 척테일러 엘리먼츠 부츠 코지 20%(155,000→124,000원), 척 70·원스타·플로럴 10% · 남성·키즈 Sale 별도",
-      "tags": [
-        "79종",
-        "부츠 20%",
-        "기간 미표기"
-      ],
-      "start": null,
-      "end": null,
-      "url": "https://www.converse.co.kr/category/women-sale/1907/",
-      "link_kind": "sale",
-      "found_via": "공식몰 Sale 카테고리 직접 확인",
-      "evidence": "converse.co.kr 여성 Sale 카테고리 79종, 확인 품목 10~20% (2026-11-29 확인)",
-      "note": "일반 Sale 카테고리 · 종료일 미표기",
-      "evidence_url": "https://www.converse.co.kr/category/men-sale/1915/",
-      "note_link": "Sale 카테고리 — 확인 품목 10~20%, 최고 20%(엘리먼츠 부츠)",
-      "check": {
-        "http": 200,
-        "final_url": "https://www.converse.co.kr/category/women-sale/1907/",
-        "bytes": 596893,
-        "verdict": "ok",
-        "note": "",
-        "checked_at": "2026-12-03T07:01:10+09:00",
-        "discount_seen": [
-          "쿠폰",
-          "증정",
-          "30%"
-        ]
-      }
-    },
-    {
-      "id": "osulloc",
-      "brand": "오설록",
-      "brand_en": "OSULLOC",
-      "category": "라이프",
-      "types": [
-        "시즌오프"
-      ],
-      "title": "따뜻한 연말, 오설록 홀리데이",
-      "benefit": "최대 20%",
-      "benefit_detail": "프리미엄 티 컬렉션·티 에디션·티 푸드 5~20% 할인 (프리미엄 티 컬렉션 10종 20%, 티 에디션 아일랜드 15%, 마스터 블렌드 15%) · 아모레몰 기획전",
-      "tags": [
-        "티 세트",
-        "선물추천",
-        "최대 20%"
-      ],
-      "start": "2026-11-30",
-      "end": "2026-12-06",
-      "url": "https://www.amoremall.com/kr/ko/display/event_detail?planDisplaySn=15396",
-      "link_kind": "sale",
-      "evidence_url": "https://www.amoremall.com/kr/ko/display/event_detail?planDisplaySn=15396",
-      "note_link": "이벤트 페이지 상품마다 할인율(5~20%) 표기 · 아모레몰 이벤트 목록에 2026.11.30~2026.12.06 표기",
-      "found_via": "아모레몰 이벤트 목록 → 오설록 기획전 페이지 직접 확인",
-      "evidence": "amoremall.com 이벤트 '따뜻한 연말, 오설록 홀리데이🎄' — 티 세트·티 푸드 할인가(최대 20%) 표기 (2026-11-30 확인)",
-      "note": "아모레몰 기획전 · 조기 종료 가능 · 구매금액대 사은품·페이백 별도",
-      "check": {
-        "http": 200,
-        "final_url": "https://www.amoremall.com/kr/ko/display/event_detail?planDisplaySn=15396",
-        "bytes": 549761,
-        "verdict": "ok",
-        "note": "",
-        "checked_at": "2026-12-03T07:01:09+09:00",
-        "discount_seen": [
-          "쿠폰",
-          "60%",
-          "100%"
-        ]
-      }
-    },
-    {
-      "id": "aestura",
-      "brand": "에스트라",
-      "brand_en": "AESTURA",
-      "category": "뷰티",
-      "types": [
-        "오픈·신규"
-      ],
-      "title": "에스트라가 만들면 립밤도 달라요! · 아토베리어365 립 베리어 밤",
-      "benefit": "최대 30%",
-      "benefit_detail": "아토베리어365·리제덤365·더마UV·테라크네 등 에스트라 라인 15~30% 할인 (더마UV 트리플 30%, 리제덤365 25%)",
-      "tags": [
-        "립밤 출시",
-        "최대 30%",
-        "아토베리어365"
-      ],
-      "start": "2026-11-30",
-      "end": "2026-12-06",
-      "url": "https://www.amoremall.com/kr/ko/display/event_detail?planDisplaySn=15405",
-      "link_kind": "sale",
-      "evidence_url": "https://www.amoremall.com/kr/ko/display/event_detail?planDisplaySn=15405",
-      "note_link": "이벤트 페이지 상품마다 할인율(15~30%) 표기 · 아모레몰 이벤트 목록에 2026.11.30~2026.12.06 표기",
-      "found_via": "아모레몰 이벤트 목록 → 에스트라 기획전 페이지 직접 확인",
-      "evidence": "amoremall.com 이벤트 '[에스트라] 에스트라가 만들면 립밤도 달라요!' — 아토베리어365 립 베리어 밤 등 15~30% 할인가 표기 (2026-11-30 확인)",
-      "note": "아모레몰 기획전 · 조기 종료 가능 · 회원/비회원 사은품 조건 상이",
-      "check": {
-        "http": 200,
-        "final_url": "https://www.amoremall.com/kr/ko/display/event_detail?planDisplaySn=15405",
-        "bytes": 543855,
-        "verdict": "ok",
-        "note": "",
-        "checked_at": "2026-12-03T07:01:10+09:00",
-        "discount_seen": [
-          "쿠폰",
-          "60%",
-          "100%"
-        ]
-      }
-    },
-    {
-      "id": "kirsh",
-      "brand": "키르시",
-      "brand_en": "KIRSH",
-      "category": "패션",
-      "types": [
-        "블프",
-        "시즌오프"
-      ],
-      "title": "BLACK FRIDAY",
-      "benefit": "최대 92%",
-      "benefit_detail": "BLACK DEAL 9,900원~ · 아우터 세일 별도 · 시즌오프 존 최대 82%",
-      "tags": [
-        "블프",
-        "아우터",
-        "~92%"
-      ],
-      "start": null,
-      "end": null,
-      "url": "https://m.kirsh.co.kr/product/list.html?cate_no=610",
-      "link_kind": "sale",
-      "evidence_url": "https://m.kirsh.co.kr/",
-      "note_link": "메인 배너 '🔥BLACK FRIDAY ~92%' 표기 확인 · 세일 카테고리 목록에 50~82% 딜 노출",
-      "found_via": "확장 워치리스트(키르시) 세일 카테고리",
-      "evidence": "m.kirsh.co.kr 메인 배너·세일 카테고리 (2026-11-30 확인)",
-      "check": {
-        "http": 200,
-        "final_url": "https://m.kirsh.co.kr/product/list.html?cate_no=610",
-        "bytes": 421732,
-        "verdict": "ok",
-        "note": "",
-        "checked_at": "2026-12-03T07:01:11+09:00",
-        "discount_seen": [
-          "100%",
-          "92%",
-          "70%"
-        ]
-      }
-    },
-    {
-      "id": "acmedelavie",
-      "brand": "아크메드라비",
-      "brand_en": "ACME DE LA VIE",
-      "category": "패션",
-      "types": [
-        "시즌오프"
-      ],
-      "title": "26FW SEASON OFF",
-      "benefit": "최대 40%",
-      "benefit_detail": "재고 소진 시까지 · 26FW 시즌오프",
-      "tags": [
-        "26FW",
-        "시즌오프",
-        "재고 소진"
-      ],
-      "start": "2026-11-27",
-      "end": null,
-      "url": "https://m.acmedelavie.com/",
-      "link_kind": "home",
-      "evidence_url": "https://m.acmedelavie.com/",
-      "note_link": "메인 상단 배너 '26FW SEASON OFF UP TO 40% NOV 27, 2026 – WHILE STOCKS LAST' 확인",
-      "found_via": "확장 워치리스트(아크메드라비) 메인 배너",
-      "evidence": "m.acmedelavie.com 메인 배너 (2026-11-30 확인)",
-      "check": {
-        "http": 200,
-        "final_url": "https://m.acmedelavie.com/",
-        "bytes": 324564,
-        "verdict": "ok",
-        "note": "",
-        "checked_at": "2026-12-03T07:01:11+09:00",
-        "discount_seen": [
-          "50%",
-          "100%",
-          "3%"
-        ]
-      }
-    },
-    {
-      "id": "taylormade",
-      "brand": "테일러메이드",
-      "brand_en": "TaylorMade",
-      "category": "패션",
-      "types": [
-        "자사몰 단독"
-      ],
-      "title": "스마트 초이스",
-      "benefit": "최대 50%",
-      "benefit_detail": "클럽·백·액세서리·골프볼 스마트 초이스 카테고리 · 품목별 최대",
-      "tags": [
-        "골프",
-        "클럽",
-        "~50%"
-      ],
-      "start": null,
-      "end": null,
-      "url": "https://www.taylormadegolf.co.kr/taylormade-smartchoice",
-      "link_kind": "sale",
-      "evidence_url": "https://www.taylormadegolf.co.kr/",
-      "note_link": "메인 '스마트 초이스 ~50%' 배너와 '최대 50% 할인' 카테고리 페이지 확인",
-      "found_via": "확장 워치리스트(테일러메이드) 메인 배너 → 스마트 초이스",
-      "evidence": "taylormadegolf.co.kr 스마트 초이스 페이지 (2026-11-30 확인)",
-      "check": {
-        "http": 200,
-        "final_url": "https://www.taylormadegolf.co.kr/taylormade-smartchoice/?lang=ko_KR",
-        "bytes": 327503,
-        "verdict": "ok",
-        "note": "",
-        "checked_at": "2026-12-03T07:01:10+09:00",
-        "discount_seen": [
-          "~50%",
-          "100%",
-          "최대 50%"
-        ]
-      }
-    },
-    {
-      "id": "prospecs",
-      "brand": "프로스펙스",
-      "brand_en": "PRO-SPECS",
-      "category": "패션",
-      "types": [
-        "시즌오프"
-      ],
-      "title": "END OF SEASON",
-      "benefit": "30% 할인",
-      "benefit_detail": "전 상품 30%부터 · 2개 이상 구매 시 추가 10% · 11.27~12.06",
-      "tags": [
-        "시즌오프",
-        "2개↑ 10%",
-        "12.06까지"
-      ],
-      "start": "2026-11-27",
-      "end": "2026-12-06",
-      "url": "https://m.prospecs.com/display.do?cmd=mallMain",
-      "link_kind": "home",
-      "evidence_url": "https://m.prospecs.com/display.do?cmd=mallMain",
-      "note_link": "몰 메인 'FROM 30% END OF SEASON 11.27-12.06' 배너 확인(별도 세일 페이지 없음)",
-      "found_via": "확장 워치리스트(프로스펙스) 메인 배너",
-      "evidence": "m.prospecs.com 메인 배너 (2026-11-30 확인)",
-      "check": {
-        "http": 200,
-        "final_url": "https://m.prospecs.com/display.do?cmd=mallMain",
-        "bytes": 109667,
-        "verdict": "ok",
-        "note": "",
-        "checked_at": "2026-12-03T07:01:10+09:00",
-        "discount_seen": [
-          "쿠폰",
-          "증정",
-          "30%"
-        ]
-      }
-    },
-    {
-      "id": "marhenj",
-      "brand": "마르헨제이",
-      "brand_en": "MARHEN.J",
-      "category": "잡화",
-      "types": [
-        "블프"
-      ],
-      "title": "BLACK FRIDAY RICO SALE",
-      "benefit": "최대 55%",
-      "benefit_detail": "RICO SALE 15~25% / 30~40% / 45~55% 구간 운영",
-      "tags": [
-        "블프",
-        "가방",
-        "~55%"
-      ],
-      "start": null,
-      "end": null,
-      "url": "https://marhenj.com/",
-      "link_kind": "home",
-      "evidence_url": "https://marhenj.com/product/blackfriday_2026.html?cate_no=529",
-      "note_link": "메인·기획전 'BLACK FRIDAY RICO SALE 15-25% / 30-40% / 45-55% OFF' 확인",
-      "found_via": "확장 워치리스트(마르헨제이) 블랙프라이데이 기획전",
-      "evidence": "marhenj.com 블랙프라이데이 기획전 (2026-11-30 확인)",
-      "check": {
-        "http": 200,
-        "final_url": "https://marhenj.com/",
-        "bytes": 332461,
-        "verdict": "ok",
-        "note": "",
-        "checked_at": "2026-12-03T07:01:11+09:00",
-        "discount_seen": [
-          "100%",
-          "15%",
-          "25% OFF"
-        ]
-      }
-    },
-    {
-      "id": "mahagrid",
-      "brand": "마하그리드",
-      "brand_en": "MAHAGRID",
-      "category": "패션",
-      "types": [
-        "블프",
-        "시즌오프"
-      ],
-      "title": "EARLY BLACK FRIDAY · SEASON OFF",
-      "benefit": "최대 80%",
-      "benefit_detail": "시즌오프 ~30/~40/~50% · EARLY BLACK FRIDAY 80% · SWEAT ARCHIVE 80%",
-      "tags": [
-        "블프",
-        "시즌오프",
-        "~80%"
-      ],
-      "start": null,
-      "end": null,
-      "url": "https://www.mahagrid.com/",
-      "link_kind": "home",
-      "evidence_url": "https://www.mahagrid.com/product/list_sale.html?cate_no=321",
-      "note_link": "메인 'SEASON OFF 전체보기 ~30% ~40% ~50% / EARLY BLACK FRIDAY 80%' 배너 확인",
-      "found_via": "확장 워치리스트(마하그리드) 세일 목록",
-      "evidence": "mahagrid.com 세일 목록·메인 배너 (2026-11-30 확인)",
-      "check": {
-        "http": 200,
-        "final_url": "https://www.mahagrid.com/",
-        "bytes": 229457,
-        "verdict": "ok",
-        "note": "",
-        "checked_at": "2026-12-03T07:01:11+09:00",
-        "discount_seen": [
-          "80% OFF",
-          "100%",
-          "50%"
-        ]
-      }
-    },
-    {
-      "id": "itsskin",
-      "brand": "잇츠스킨",
-      "brand_en": "It's SKIN",
-      "category": "뷰티",
-      "types": [
-        "패밀리세일"
-      ],
-      "title": "잇츠스킨 패밀리세일",
-      "benefit": "최대 92%",
-      "benefit_detail": "역대 최저가 · 전 품목 패밀리세일",
-      "tags": [
-        "패밀리세일",
-        "최저가",
-        "~92%"
-      ],
-      "start": null,
-      "end": null,
-      "url": "https://m.itsskin.com/",
-      "link_kind": "home",
-      "evidence_url": "https://m.itsskin.com/",
-      "note_link": "메인 팝업·배너 '잇츠스킨 패밀리세일 역대 최저가 UPTO 92%' 확인",
-      "found_via": "확장 워치리스트(잇츠스킨) 메인 배너",
-      "evidence": "m.itsskin.com 메인 배너 (2026-11-30 확인)",
-      "check": {
-        "http": 200,
-        "final_url": "https://m.itsskin.com/",
-        "bytes": 281432,
-        "verdict": "ok",
-        "note": "",
-        "checked_at": "2026-12-03T07:01:11+09:00",
-        "discount_seen": [
-          "0%",
-          "100%",
-          "50%"
-        ]
-      }
-    },
-    {
-      "id": "mediheal",
-      "brand": "메디힐",
-      "brand_en": "MEDIHEAL",
-      "category": "뷰티",
-      "types": [
-        "블프"
-      ],
-      "title": "BLACK FRIDAY",
-      "benefit": "최대 80%",
-      "benefit_detail": "CLEARANCE·베스트셀러 세트 포함 · 마스크팩·패드 최대 65%",
-      "tags": [
-        "블프",
-        "마스크팩",
-        "~80%"
-      ],
-      "start": null,
-      "end": null,
-      "url": "https://mediheal.com/",
-      "link_kind": "home",
-      "evidence_url": "https://mediheal.com/",
-      "note_link": "메인 상단 'BLACK FRIDAY UP TO 80%' 배너 확인",
-      "found_via": "확장 워치리스트(메디힐) 메인 배너",
-      "evidence": "mediheal.com 메인 배너 (2026-11-30 확인)",
-      "check": {
-        "http": 200,
-        "final_url": "https://mediheal.com/",
-        "bytes": 534425,
-        "verdict": "ok",
-        "note": "",
-        "checked_at": "2026-12-03T07:01:11+09:00",
-        "discount_seen": [
-          "100%",
-          "5%",
-          "50%"
-        ]
-      }
-    },
-    {
-      "id": "beautyofjoseon",
-      "brand": "조선미녀",
-      "brand_en": "Beauty of Joseon",
-      "category": "뷰티",
-      "types": [
-        "블프"
-      ],
-      "title": "BFCM",
-      "benefit": "최대 60%",
-      "benefit_detail": "전 품목 최대 60% · 20% 할인 쿠폰 · 70달러 이상 무료배송",
-      "tags": [
-        "BFCM",
-        "선케어",
-        "~60%"
-      ],
-      "start": null,
-      "end": null,
-      "url": "https://beautyofjoseon.com/",
-      "link_kind": "home",
-      "evidence_url": "https://beautyofjoseon.com/",
-      "note_link": "메인 배너 'Black Friday is here! Up to 60% OFF everything' · 'BFCM UP TO 60% OFF' 확인",
-      "found_via": "확장 워치리스트(조선미녀) 메인 배너",
-      "evidence": "beautyofjoseon.com 메인 배너 (2026-11-30 확인)",
-      "check": {
-        "http": 200,
-        "final_url": "https://beautyofjoseon.com/",
-        "bytes": 878663,
-        "verdict": "ok",
-        "note": "",
-        "checked_at": "2026-12-03T07:01:11+09:00",
-        "discount_seen": [
-          "100%",
-          "0%",
-          "50%"
-        ]
-      }
-    },
-    {
-      "id": "sungbooneditor",
-      "brand": "성분에디터",
-      "brand_en": "SUNGBOON EDITOR",
-      "category": "뷰티",
-      "types": [
-        "블프"
-      ],
-      "title": "Black Friday",
-      "benefit": "최대 63%",
-      "benefit_detail": "Tox Toner 포함 · 40달러 이상 구매 시 사은품",
-      "tags": [
-        "블프",
-        "토너",
-        "~63%"
-      ],
-      "start": null,
-      "end": null,
-      "url": "https://sungbooneditor.com/",
-      "link_kind": "home",
-      "evidence_url": "https://sungbooneditor.com/",
-      "note_link": "상단 공지 'Black Friday ~63% OFF' 확인",
-      "found_via": "확장 워치리스트(성분에디터) 상단 배너",
-      "evidence": "sungbooneditor.com 상단 배너 (2026-11-30 확인)",
-      "check": {
-        "http": 200,
-        "final_url": "https://sungbooneditor.com/",
-        "bytes": 670027,
-        "verdict": "ok",
-        "note": "",
-        "checked_at": "2026-12-03T07:01:11+09:00",
-        "discount_seen": [
-          "100%",
-          "0%",
-          "𝟓%"
-        ]
-      }
-    },
-    {
-      "id": "myprotein",
-      "brand": "마이프로틴",
-      "brand_en": "Myprotein",
-      "category": "라이프",
-      "types": [
-        "블프"
-      ],
-      "title": "BLACK FRIDAY",
-      "benefit": "최대 75%",
-      "benefit_detail": "할인코드 BYEBF37 입력 시 추가 37% · 앱구매 전용 쇼핑지원금",
-      "tags": [
-        "블프",
-        "단백질",
-        "~75%"
-      ],
-      "start": null,
-      "end": null,
-      "url": "https://www.myprotein.co.kr/",
-      "link_kind": "home",
-      "evidence_url": "https://www.myprotein.co.kr/",
-      "note_link": "메인 '마감임박 최대 75%OFF +할인코드 BYEBF37 추가 37% 할인' 확인",
-      "found_via": "확장 워치리스트(마이프로틴) 메인 배너",
-      "evidence": "myprotein.co.kr 메인 배너 (2026-11-30 확인)",
-      "check": {
-        "http": 200,
-        "final_url": "https://www.myprotein.co.kr/",
-        "bytes": 561998,
-        "verdict": "ok",
-        "note": "",
-        "checked_at": "2026-12-03T07:01:11+09:00",
-        "discount_seen": [
-          "100%",
-          "150%",
-          "75%"
-        ]
-      }
-    },
-    {
-      "id": "sisterann",
-      "brand": "씨스터앤",
-      "brand_en": "SISTER ANN",
-      "category": "뷰티",
-      "types": [
-        "블프"
-      ],
-      "title": "1년에 단 한 번, 블랙프라이데이",
-      "benefit": "최대 65%",
-      "benefit_detail": "1년에 단 한 번 · 골라담기 구성 포함",
-      "tags": [
-        "블프",
-        "골라담기",
-        "~65%"
-      ],
-      "start": null,
-      "end": null,
-      "url": "https://sister-ann.com/",
-      "link_kind": "home",
-      "evidence_url": "https://sister-ann.com/",
-      "note_link": "메인 '1년에 단 한 번 블랙프라이데이 최대 65% OFF' 배너 확인",
-      "found_via": "확장 워치리스트(씨스터앤) 메인 배너",
-      "evidence": "sister-ann.com 메인 배너 (2026-11-30 확인)",
-      "check": {
-        "http": 200,
-        "final_url": "https://sister-ann.com/",
-        "bytes": 310174,
-        "verdict": "ok",
-        "note": "",
-        "checked_at": "2026-12-03T07:01:12+09:00",
-        "discount_seen": [
-          "쿠폰",
-          "100%",
-          "증정"
-        ]
-      }
-    },
-    {
-      "id": "arena",
-      "brand": "아레나",
-      "brand_en": "ARENA",
-      "category": "패션",
-      "types": [
-        "시즌오프"
-      ],
-      "title": "시즌오프",
-      "benefit": "최대 76%",
-      "benefit_detail": "수영복·수모·수경·아동 퍼포먼스 레저 포함",
-      "tags": [
-        "수영",
-        "시즌오프",
-        "~76%"
-      ],
-      "start": null,
-      "end": null,
-      "url": "https://www.arena.co.kr/",
-      "link_kind": "home",
-      "evidence_url": "https://www.arena.co.kr/",
-      "note_link": "메인 상단 'UPTO 76%' 배너 확인",
-      "found_via": "확장 워치리스트(아레나) 메인 배너",
-      "evidence": "arena.co.kr 메인 배너 (2026-11-30 확인)",
-      "check": {
-        "http": 200,
-        "final_url": "https://www.arena.co.kr/",
-        "bytes": 506959,
-        "verdict": "ok",
-        "note": "",
-        "checked_at": "2026-12-03T07:01:12+09:00",
-        "discount_seen": [
-          "50%",
-          "100%",
-          "0%"
-        ]
-      }
-    },
-    {
-      "id": "timberland",
-      "brand": "팀버랜드",
-      "brand_en": "Timberland",
-      "category": "패션",
-      "types": [
-        "블프",
-        "시즌오프"
-      ],
-      "title": "SALE · BIGGEST BENEFITS",
-      "benefit": "최대 50%",
-      "benefit_detail": "신발·의류·액세서리 SALE · 온라인 단독 컬렉션",
-      "tags": [
-        "부츠",
-        "SALE",
-        "~50%"
-      ],
-      "start": null,
-      "end": null,
-      "url": "https://www.timberland.co.kr/",
-      "link_kind": "home",
-      "evidence_url": "https://www.timberland.co.kr/",
-      "note_link": "메인 내비 'UP TO 50% BIGGEST BENEFITS'·SALE 카테고리 확인",
-      "found_via": "확장 워치리스트(팀버랜드) 메인 배너",
-      "evidence": "timberland.co.kr 메인 (2026-11-30 확인)",
-      "check": {
-        "http": 200,
-        "final_url": "https://www.timberland.co.kr/",
-        "bytes": 793302,
-        "verdict": "ok",
-        "note": "",
-        "checked_at": "2026-12-03T07:01:13+09:00",
-        "discount_seen": [
-          "쿠폰",
-          "증정",
-          "30 %"
-        ]
-      }
-    },
-    {
-      "id": "kolonmall",
-      "brand": "코오롱몰",
-      "brand_en": "KOLON MALL",
-      "category": "패션",
-      "types": [
-        "블프"
-      ],
-      "title": "아울렛 슈퍼위크",
-      "benefit": "최대 50% + 쿠폰 10%",
-      "benefit_detail": "아울렛 슈퍼위크 ~50% OFF + 10% 쿠폰 · 브랜드별 상이",
-      "tags": [
-        "아울렛",
-        "쿠폰 10%",
-        "~50%"
-      ],
-      "start": null,
-      "end": null,
-      "url": "https://www.kolonmall.com/",
-      "link_kind": "home",
-      "evidence_url": "https://www.kolonmall.com/",
-      "note_link": "메인 배너 '아울렛 슈퍼위크 아울렛, ~50% OFF+10% 쿠폰' 확인(아울렛 페이지는 스크립트 렌더)",
-      "found_via": "확장 워치리스트(코오롱몰) 메인 배너",
-      "evidence": "kolonmall.com 메인 배너 (2026-11-30 확인)",
-      "check": {
-        "http": 200,
-        "final_url": "https://www.kolonmall.com/",
-        "bytes": 1439114,
-        "verdict": "ok",
-        "note": "",
-        "checked_at": "2026-12-03T07:01:12+09:00",
-        "discount_seen": [
-          "증정",
-          "15%",
-          "쿠폰"
-        ]
-      }
-    },
-    {
-      "id": "xexymix",
-      "brand": "젝시믹스",
-      "brand_en": "XEXYMIX",
-      "category": "패션",
-      "types": [
-        "블프"
-      ],
-      "title": "애프터 블프 — 단 10일",
-      "benefit": "쿠폰 최대 40%",
-      "benefit_detail": "10/20/30/40% 쿠폰 스크래치(금액 조건별) · 카운트다운 특가 58~79%",
-      "tags": [
-        "애슬레저",
-        "쿠폰",
-        "단 10일"
-      ],
-      "start": null,
-      "end": null,
-      "url": "https://www.xexymix.com/m/product_list.html?type=Y&xcode=029",
-      "link_kind": "sale",
-      "evidence_url": "https://www.xexymix.com/",
-      "note_link": "'애프터 블프 단 10일, 다시 없을 마지막 혜택' 페이지 · 쿠폰 최대 40% 확인",
-      "found_via": "확장 워치리스트(젝시믹스) 애프터 블프 기획전",
-      "evidence": "xexymix.com 애프터 블프 기획전 (2026-11-30 확인)",
-      "check": {
-        "http": 200,
-        "final_url": "https://www.xexymix.com/m/product_list.html?type=Y&xcode=029",
-        "bytes": 122812,
-        "verdict": "ok",
-        "note": "",
-        "checked_at": "2026-12-03T07:01:12+09:00",
-        "discount_seen": [
-          "10%",
-          "쿠폰",
-          "특가"
-        ]
-      }
-    },
-    {
-      "id": "centellian24",
-      "brand": "센텔리안24",
-      "brand_en": "Centellian24",
-      "category": "뷰티",
-      "types": [
-        "블프"
-      ],
-      "title": "BLACK FRIDAY",
-      "benefit": "최대 30%",
-      "benefit_detail": "마데카 크림·PDRN 앰플 등 품목별 20~30% · 글로벌 공식몰 달러 표기",
-      "tags": [
-        "블프",
-        "마데카",
-        "~30%"
-      ],
-      "start": null,
-      "end": null,
-      "url": "https://centellian24.com/",
-      "link_kind": "home",
-      "evidence_url": "https://centellian24.com/",
-      "note_link": "메인 상품 목록 'BLACK FRIDAY 20~30% off' 표기 확인",
-      "found_via": "발굴 후보(동국제약 센텔리안24 메가 브랜드 세일) → 공식몰 직접 확인",
-      "evidence": "centellian24.com 메인 (2026-11-30 확인)",
-      "check": {
-        "http": 200,
-        "final_url": "https://centellian24.com/",
-        "bytes": 957954,
-        "verdict": "ok",
-        "note": "",
-        "checked_at": "2026-12-03T07:01:12+09:00",
-        "discount_seen": [
-          "100%",
-          "0%",
-          "360%"
-        ]
-      }
-    },
-    {
-      "id": "nain",
-      "brand": "나인",
-      "brand_en": "Atelier Nain",
-      "category": "패션",
-      "types": [
-        "블프"
-      ],
-      "title": "Early Bird SALE",
-      "benefit": "최대 85%",
-      "benefit_detail": "얼리버드 세일 ~85% · 카카오 채널 추가 90% 쿠폰 안내",
-      "tags": [
-        "얼리버드",
-        "블프",
-        "~85%"
-      ],
-      "start": null,
-      "end": null,
-      "url": "https://www.nain.co.kr/m/index.html",
-      "link_kind": "home",
-      "evidence_url": "https://www.nain.co.kr/",
-      "note_link": "메인 배너 'Early bird SALE ~85%' 확인",
-      "found_via": "발굴 후보(나인 창립14주년 이벤트) → 공식몰 직접 확인",
-      "evidence": "nain.co.kr 메인 배너 (2026-11-30 확인)",
-      "check": {
-        "http": 200,
-        "final_url": "https://www.nain.co.kr/m/index.html",
-        "bytes": 66555,
-        "verdict": "ok",
-        "note": "",
-        "checked_at": "2026-12-03T07:01:13+09:00",
-        "discount_seen": [
-          "~85%",
-          "~60%",
-          "쿠폰"
-        ]
-      }
-    },
-    {
-      "id": "amoremall",
-      "brand": "아모레몰",
-      "brand_en": "AMORE MALL",
-      "category": "뷰티",
-      "types": [
-        "자사몰 단독"
-      ],
-      "title": "12월 아모레위크",
-      "benefit": "최대 74%",
-      "benefit_detail": "아모레몰 통합 기획전 최대 74% + 누구나 5종 쿠폰팩(최대 20%) + 앱전용 5%·카카오플친 10% 쿠폰",
-      "tags": [
-        "쿠폰 중복 불가",
-        "앱 전용 쿠폰",
-        "조기 종료 가능"
-      ],
-      "start": "2026-12-01",
-      "end": "2026-12-06",
-      "url": "https://www.amoremall.com/kr/ko/display/event_detail?planDisplaySn=15400",
-      "link_kind": "sale",
-      "evidence_url": "https://www.amoremall.com/kr/ko/display/event_detail?planDisplaySn=15400",
-      "note_link": "아모레몰 12월 아모레위크 이벤트 페이지(제목·본문 '최대 74%SALE')",
-      "found_via": "워치리스트(아모레몰) 세일 페이지 후보",
-      "evidence": "아모레몰 이벤트 페이지(2026-12-01 직접 확인): 제목 '[통합] 12월 아모레위크! 최대 74% SALE', 본문 '최대 74%SALE' 섹션, 5종 쿠폰팩 12/1~12/6",
-      "note": "쿠폰팩은 타 쿠폰과 중복 불가·단독 사용. 기간은 페이지 내 5종 쿠폰팩(12/1~12/6)과 동일 주제 기획전 표기 기준",
-      "check": {
-        "http": 200,
-        "final_url": "https://www.amoremall.com/kr/ko/display/event_detail?planDisplaySn=15400",
-        "bytes": 566041,
-        "verdict": "ok",
-        "note": "",
-        "checked_at": "2026-12-03T07:01:12+09:00",
-        "discount_seen": [
-          "최대 74%",
-          "74%",
-          "쿠폰"
-        ]
-      }
-    },
-    {
-      "id": "innisfree",
-      "brand": "이니스프리",
-      "brand_en": "INNISFREE",
-      "category": "뷰티",
-      "types": [
-        "자사몰 단독"
-      ],
-      "title": "26년 마지막 특가템",
-      "benefit": "최대 50%+증정",
-      "benefit_detail": "클렌징 2개 이상 ~50%, 세럼·크림 20~40%, 블랙티+홀리데이 WEEK ~50%+추가증정",
-      "tags": [
-        "2개 이상 구매",
-        "앱푸시 쿠폰",
-        "회원 혜택"
-      ],
-      "start": "2026-12-01",
-      "end": "2026-12-06",
-      "url": "https://www.innisfree.com/kr/ko/ca/event/106840",
-      "link_kind": "sale",
-      "evidence_url": "https://www.innisfree.com/kr/ko/ca/event/106840",
-      "note_link": "이니스프리 '26년 마지막 특가템 ~50%+증정' 이벤트 페이지",
-      "found_via": "워치리스트(이니스프리) 세일 페이지 후보",
-      "evidence": "이니스프리 이벤트 페이지(2026-12-01 직접 확인): 제목 '26년 마지막 특가템⛄ ~50%+증정 혜택', 본문 '겨울 특가템'·'12월 특가템' 및 클렌징 2개이상 ~50%·세트 20~40% 표기, 블랙티+홀리데이 WEEK 12.1(화)~12.6(일)",
-      "note": "기간은 페이지 내 '블랙티+홀리데이 WEEK'·룰렛 배너의 12.1~12.6 표기 기준",
-      "check": {
-        "http": 200,
-        "final_url": "https://www.innisfree.com/kr/ko/ca/event/106840",
-        "bytes": 1045049,
-        "verdict": "ok",
-        "note": "",
-        "checked_at": "2026-12-03T07:01:13+09:00",
-        "discount_seen": [
-          "특가",
-          "~50%",
-          "증정"
-        ]
-      }
-    },
-    {
-      "id": "lg",
-      "brand": "LG전자",
-      "brand_en": "LGE.COM",
-      "category": "가전·디지털",
-      "types": [
-        "시즌오프"
-      ],
-      "title": "엘지닷 연말결산 파이널 세일",
-      "benefit": "쿠폰팩 100만원",
-      "benefit_detail": "앱전용 6종 쿠폰팩 100만원(12.31까지) + 결제 혜택(신한카드 50만원 이상 10% 캐시백, 현대카드M 20만원 이상 18만원 캐시백, 카카오페이X비씨 15만원 이상 8% 할인, 결제일 할인 7%) + 베스트셀러 세일·다품목 혜택",
-      "tags": [
-        "앱 전용",
-        "쿠폰팩",
-        "카드 혜택"
-      ],
-      "start": "2026-12-01",
-      "end": "2026-12-17",
-      "url": "https://www.lge.co.kr/benefits/exhibitions/detail-PE01056015",
-      "link_kind": "sale",
-      "evidence_url": "https://www.lge.co.kr/benefits/exhibitions/detail-PE01056015",
-      "note_link": "연말결산 파이널 세일 안내 페이지(12.1~12.17, 쿠폰팩·결제 혜택 표기 확인)",
-      "found_via": "워치리스트 후보(LG전자 세일 페이지 /benefits) → 공식몰 페이지 직접 확인",
-      "evidence": "2026-12-02 LGE.COM '엘지닷 연말결산 FINAL SALE' 페이지에서 기간 12.1~12.17, 쿠폰팩 100만원·카드 혜택 직접 확인",
-      "note": "쿠폰·카드 혜택 조건은 상품·카드별로 다름(페이지 유의사항)",
-      "check": {
-        "http": 200,
-        "final_url": "https://www.lge.co.kr/benefits/exhibitions/detail-PE01056015",
-        "bytes": 826852,
-        "verdict": "ok",
-        "note": "",
-        "checked_at": "2026-12-03T07:01:12+09:00",
-        "discount_seen": [
-          "쿠폰",
-          "특가",
-          "100%"
-        ]
-      }
-    },
-    {
-      "id": "dyson",
-      "brand": "다이슨",
-      "brand_en": "DYSON",
-      "category": "가전·디지털",
-      "types": [
-        "시즌오프"
-      ],
-      "title": "다이슨 홀리데이 카운트다운 딜",
-      "benefit": "매일 바뀌는 특가",
-      "benefit_detail": "12.1~12.23 매일 상품·혜택이 바뀌는 카운트다운 딜. 슈퍼소닉 뉴럴 599,000→439,000원(7만원 상당 사은품), 디지털 슬림 599,000→308,550원(삼성·롯데·하나카드 15% 추가할인 포함), r2 뉴로비 1,369,000→990,000원(4만원 상당 사은품)",
-      "tags": [
-        "사은품",
-        "카드 할인",
-        "매일 변경"
-      ],
-      "start": "2026-12-01",
-      "end": "2026-12-23",
-      "url": "https://www.dyson.co.kr/promotions/countdown-deal-2026",
-      "link_kind": "sale",
-      "evidence_url": "https://www.dyson.co.kr/promotions/countdown-deal-2026",
-      "note_link": "홀리데이 카운트다운 딜 페이지(12.1~12.23, 상품별 정상가·최대 혜택가 표기 확인)",
-      "found_via": "워치리스트 후보(다이슨 세일 페이지) → 공식몰 페이지 직접 확인",
-      "evidence": "2026-12-02 다이슨 공식몰 '홀리데이 카운트다운 딜' 페이지에서 기간 12.1~12.23, 상품별 정상가·최대 혜택가·사은품 직접 확인",
-      "note": "'최대 혜택가'는 카드사 추가 할인을 포함한 금액이라 결제 카드에 따라 달라짐",
-      "check": {
-        "http": 200,
-        "final_url": "https://www.dyson.co.kr/promotions/countdown-deal-2026",
-        "bytes": 547048,
-        "verdict": "ok",
-        "note": "",
-        "checked_at": "2026-12-03T07:01:12+09:00",
-        "discount_seen": [
-          "5%",
-          "쿠폰",
-          "2%"
-        ]
-      }
-    },
-    {
-      "id": "essa",
-      "brand": "에싸",
-      "brand_en": "ESSA",
-      "category": "라이프",
-      "types": [
-        "자사몰 단독"
-      ],
-      "title": "MERRY ESSA 2026 그랜드 피날레",
-      "benefit": "최대 30% + 사은품",
-      "benefit_detail": "공식몰 단독 최대 30% 할인(바크·하이델 컬렉션) + 가죽케어 키트·쿠션 2개 증정, 구매 시 신세계 상품권 3만원 증정, 전체 가죽 무료 업그레이드(최대 60만원 상당), 허그 등쿠션·스툴 반값",
-      "tags": [
-        "공식몰 단독",
-        "상품권 3만원",
-        "가죽 업그레이드"
-      ],
-      "start": null,
-      "end": null,
-      "url": "https://essasofa.co.kr/main/html.php?htmid=proc/event/jsm/2026/12/main_event.html&from=gnbTxt",
-      "link_kind": "sale",
-      "evidence_url": "https://essasofa.co.kr/main/html.php?htmid=proc/event/jsm/2026/12/main_event.html&from=gnbTxt",
-      "note_link": "2026 MERRY ESSA GRAND FINALE 이벤트 페이지('공식몰 단독 최대 30% 할인 + 사은품')",
-      "found_via": "워치리스트 후보(에싸 세일 페이지) → 공식몰 페이지 직접 확인",
-      "evidence": "2026-12-02 에싸 공식몰 '2026 MERRY ESSA - GRAND FINALE' 페이지에서 '공식몰 단독 최대 30% 할인 + 사은품 + 상품권 증정' 직접 확인",
-      "note": "행사 전체 기간 표기 없음(12/10 라이브 특집 별도)",
-      "check": {
-        "http": 200,
-        "final_url": "https://m.essasofa.co.kr/main/html.php?htmid=proc%2Fevent%2Fjsm%2F2026%2F12%2Fmain_event.html&from=gnbTxt",
-        "bytes": 314947,
-        "verdict": "ok",
-        "note": "",
-        "checked_at": "2026-12-03T07:01:14+09:00",
-        "discount_seen": [
-          "33%",
-          "50%",
-          "90%"
-        ]
-      }
-    },
-    {
-      "id": "ckdhc",
-      "brand": "종근당건강",
-      "brand_en": "CKD HEALTHCARE",
-      "category": "라이프",
-      "types": [
-        "멤버십"
-      ],
-      "title": "12월 메가적립위크",
-      "benefit": "최대 48% + 쿠폰 20%",
-      "benefit_detail": "연말 선물세트 최대 48% 할인(공식몰 배너 표기) · 장바구니 20% 쿠폰(10만원 이상, 최대 2.5만원)·15% 쿠폰(5만원 이상, 최대 1.5만원) 12/6까지 · 기획전 168개 상품 품목별 10~46%",
-      "tags": [
-        "쿠폰 20%",
-        "선물세트",
-        "쿠폰 ~12/6"
-      ],
-      "start": null,
-      "end": null,
-      "url": "https://ckdhcmall.co.kr/prdExhibitView.do?idx=558",
-      "link_kind": "sale",
-      "evidence_url": "https://ckdhcmall.co.kr/prdExhibitView.do?idx=558",
-      "note_link": "종근당건강몰 상단 '메가적립' 메뉴가 여는 12월 메가적립위크 기획전",
-      "found_via": "뉴스 발굴(종근당건강 CKD 블프 기사) → 공식몰 기획전 직접 확인",
-      "evidence": "2026-12-03 종근당건강 공식몰 '12월 메가적립위크'(idx=558)에서 20%·15% 장바구니 쿠폰(2026-12-06까지)·168개 상품·상단 '연말 선물세트 ~48%' 표기 확인",
-      "note": "행사 전체 기간 표기 없음(쿠폰 사용기간 ~2026-12-06)",
-      "check": {
-        "http": 200,
-        "final_url": "https://ckdhcmall.co.kr/prdExhibitView.do?idx=558",
-        "bytes": 677584,
-        "verdict": "ok",
-        "note": "",
-        "checked_at": "2026-12-03T07:01:13+09:00",
-        "discount_seen": [
-          "쿠폰",
-          "20%",
-          "15%"
-        ]
-      }
-    },
-    {
-      "id": "reebok",
-      "brand": "리복",
-      "brand_en": "REEBOK",
-      "category": "패션",
-      "types": [
-        "블프"
-      ],
-      "title": "리복 스페셜 블랙프라이데이",
-      "benefit": "~20% + 쿠폰 20%",
-      "benefit_detail": "코오롱몰 리복 브랜드관 블랙프라이데이 특별전, 상품 최대 20% 할인 + 리복 스페셜 쿠폰 2장(최대 20% 추가 할인)",
-      "tags": [
-        "쿠폰 2장",
-        "슈즈·어패럴",
-        "~12/8"
-      ],
-      "start": "2026-12-02",
-      "end": "2026-12-08",
-      "url": "https://www.kolonmall.com/Special/260726",
-      "link_kind": "sale",
-      "evidence_url": "https://www.kolonmall.com/Special/260726",
-      "note_link": "페이지 제목 '블랙프라이데이 ~20% OFF+최대 20% 쿠폰', 하단 브랜드관 기간 26.12.02~26.12.08",
-      "found_via": "워치리스트 후보(코오롱몰 기획전) → 리복 특별전 페이지 직접 확인",
-      "evidence": "2026-12-03 코오롱몰 '블랙프라이데이 ~20% OFF+최대 20% 쿠폰' 페이지에서 상품 10~36% 할인가·쿠폰 2장(최대 20%)·기간 26.12.02~26.12.08 확인",
-      "note": "코오롱몰 안 리복 공식 브랜드관",
-      "check": {
-        "http": 200,
-        "final_url": "https://www.kolonmall.com/Special/260726",
-        "bytes": 252277,
-        "verdict": "ok",
-        "note": "",
-        "checked_at": "2026-12-03T07:01:13+09:00",
-        "discount_seen": [
-          "~20%",
-          "최대 20%",
-          "쿠폰"
-        ]
-      }
-    },
-    {
-      "id": "chouetties",
-      "brand": "슈에띠즈",
-      "brand_en": "CHOUETTIES",
-      "category": "패션",
-      "types": [
-        "시즌오프"
-      ],
-      "title": "연말의 특별한 혜택 슈에띠즈 클리어런스",
-      "benefit": "최대 65%",
-      "benefit_detail": "26FW 클리어런스 최대 65% OFF, 니트·티셔츠 50% 구간은 12/2~12/6",
-      "tags": [
-        "26FW",
-        "니트 50%",
-        "~12/15"
-      ],
-      "start": "2026-12-02",
-      "end": "2026-12-15",
-      "url": "https://www.kolonmall.com/Special/260700",
-      "link_kind": "sale",
-      "evidence_url": "https://www.kolonmall.com/Special/260700",
-      "note_link": "페이지 상단 '최대 65% OFF' + 브랜드관 기간 26.12.02~26.12.15",
-      "found_via": "워치리스트 후보(코오롱몰 기획전) → 슈에띠즈 클리어런스 페이지 직접 확인",
-      "evidence": "2026-12-03 코오롱몰 '연말의 특별한 혜택 슈에띠즈 클리어런스' 페이지에서 '최대 65% OFF', 니트·티셔츠 50% OFF(12/2~12/6), 브랜드관 기간 26.12.02~26.12.15 확인",
-      "note": "코오롱몰 안 슈에띠즈(럭키슈에뜨) 브랜드관",
-      "check": {
-        "http": 200,
-        "final_url": "https://www.kolonmall.com/Special/260700",
-        "bytes": 633283,
-        "verdict": "ok",
-        "note": "",
-        "checked_at": "2026-12-03T07:01:13+09:00",
-        "discount_seen": [
-          "최대 65%",
-          "50% OFF",
-          "50%OFF"
-        ]
-      }
-    },
-    {
-      "id": "they",
-      "brand": "데이",
-      "brand_en": "THEY",
-      "category": "패션",
-      "types": [
-        "시즌오프",
-        "자사몰 단독"
-      ],
-      "title": "THEY 99데이 SALE",
-      "benefit": "최대 82%",
-      "benefit_detail": "26 F/W 시즌오프 — 니트·티셔츠·팬츠 9,900원부터, 자켓·패딩·데님까지 4개 가격대(9,900~99,000원) 특가. 품목별 최대 82%",
-      "tags": [
-        "26 F/W",
-        "9,900원부터",
-        "~12/14"
-      ],
-      "start": "2026-12-03",
-      "end": "2026-12-14",
-      "url": "https://they.kr/product/list.html?cate_no=583",
-      "link_kind": "sale",
-      "evidence_url": "https://they.kr/product/list.html?cate_no=583",
-      "note_link": "공식몰 상단 'T H E Y 99데이 SALE' 메뉴가 여는 세일 상품 목록(카테고리 583)",
-      "found_via": "사용자 요청(데이(THEY) 공식몰) → 공식몰 첫 화면·세일 페이지 직접 확인",
-      "evidence": "2026-12-03 they.kr 첫 화면 '99 DAY SALE' 배너·'UP TO 82% OFF' 표기, 카운트다운 스크립트상 행사 2026-12-03 11:00 ~ 2026-12-15 00:00, 세일 목록 4페이지 73개 상품에서 최대 82%(세미 크롭 라운드 니트 반팔 티셔츠 54,000→9,900원) 확인",
-      "note": "9,900원~99,000원 4개 가격대 구성, 일부 사이즈 예약 발송",
-      "check": {
-        "http": 200,
-        "final_url": "https://they.kr/product/list.html?cate_no=583",
-        "bytes": 213488,
-        "verdict": "ok",
-        "note": "할인율(%)은 상품 카드에서 스크립트로 표시 — 브라우저에서 최대 82% 확인",
-        "checked_at": "2026-12-03T11:35:32+09:00",
-        "discount_seen": [
-          "100%",
-          "10% 할인",
-          "쿠폰"
-        ]
-      }
-    }
-  ],
-  "stats": {
-    "events": 52,
-    "archived_today": 0,
-    "checked": 52,
-    "new_candidates": 217,
-    "discovered_candidates": 3,
-    "auto_added": 0
+ "as_of": "2026-12-04",
+ "as_of_time": "2026-12-04T06:58:41+09:00",
+ "notice": "각 브랜드 공식몰과 보도자료를 2026-12-04에 점검한 값입니다. 할인율은 품목별 최대치이며, 재고·쿠폰 조건에 따라 달라질 수 있습니다. '기간 미표기'는 공홈에 종료일이 적혀 있지 않았다는 뜻입니다.",
+ "events": [
+  {
+   "id": "uniqlo",
+   "brand": "유니클로",
+   "brand_en": "UNIQLO",
+   "category": "패션",
+   "types": [
+    "자사몰 단독"
+   ],
+   "title": "2026 겨울 감사제",
+   "benefit": "감사 가격 특가",
+   "benefit_detail": "1탄 11/27~12/3 · 2탄 12/4~12/10 · 10만원 이상 구매 시 사은품(1탄 파우치 세트, 2탄 더플백)",
+   "tags": [
+    "감사 가격",
+    "사은품 증정",
+    "2탄 12.10까지"
+   ],
+   "start": "2026-11-27",
+   "end": "2026-12-10",
+   "url": "https://www.uniqlo.com/kr/ko/special-feature/cp/thanksday",
+   "found_via": "유니클로 코리아 보도자료",
+   "evidence": "uniqlo.com/kr/ko/special-feature/cp/thanksday (2026-11-28 확인)",
+   "note": "페이지에 할인율 표기 없음(감사 가격 제품 목록만) — '최대 23%' 근거 없어 표기 변경",
+   "check": {
+    "http": 403,
+    "final_url": "https://www.uniqlo.com/kr/ko/special-feature/cp/thanksday",
+    "bytes": 422,
+    "verdict": "blocked",
+    "note": "봇 차단/접근 제한(HTTP 403)",
+    "checked_at": "2026-12-04T06:56:26+09:00",
+    "discount_seen": []
+   },
+   "link_kind": "sale",
+   "note_link": "2026 감사제 페이지 — 1탄 11/27~12/3, 2탄 12/4~12/10 확인"
   },
-  "audit": [
-    {
-      "at": "2026-11-28T22:08:55+09:00",
-      "kind": "전수 실사(2026-11-28)",
-      "note": "공홈 메인 13곳 재판정 + 전체 카드 할인율·기간 대조. 삭제 4건 / 수정 26건"
-    }
-  ]
+  {
+   "id": "hm",
+   "brand": "H&M",
+   "brand_en": "H&M",
+   "category": "패션",
+   "types": [
+    "블프"
+   ],
+   "title": "BLACK FRIDAY 멤버 특가",
+   "benefit": "최대 40%",
+   "benefit_detail": "여성·남성 전 품목 회원 특가, 별도 코드 없음",
+   "tags": [
+    "회원 특가",
+    "코드 불필요",
+    "전 품목"
+   ],
+   "start": "2026-11-27",
+   "end": null,
+   "url": "https://www2.hm.com/ko_kr/ladies/deals/black-friday-member-prices.html",
+   "found_via": "공식몰 프로모션 페이지",
+   "evidence": "H&M KR \"BLACK FRIDAY 최대 40% OFF\" 페이지",
+   "note": "공홈에 종료일 미표기 · 커뮤니티 게시 12.04까지",
+   "check": {
+    "http": 403,
+    "final_url": "https://www2.hm.com/ko_kr/ladies/deals/black-friday-member-prices.html",
+    "bytes": 447,
+    "verdict": "blocked",
+    "note": "봇 차단/접근 제한(HTTP 403)",
+    "checked_at": "2026-12-04T06:56:26+09:00",
+    "discount_seen": []
+   },
+   "evidence_url": "https://www2.hm.com/ko_kr/ladies/deals/black-friday-member-prices.html",
+   "link_kind": "sale",
+   "note_link": "BLACK FRIDAY 최대 40% OFF 목록 — 브라우저 확인"
+  },
+  {
+   "id": "ikea",
+   "brand": "이케아",
+   "brand_en": "IKEA",
+   "category": "라이프",
+   "types": [
+    "시즌오프"
+   ],
+   "title": "겨울 세일 · 460개 제품",
+   "benefit": "최대 80%",
+   "benefit_detail": "매주 이주의 특가 추가 할인, 자원순환 허브 전시품 포함",
+   "tags": [
+    "460개 품목",
+    "매주 특가",
+    "매장 한정"
+   ],
+   "start": "2026-11-26",
+   "end": "2026-12-22",
+   "url": "https://www.ikea.com/kr/ko/campaigns/winter-sale-pubd9dd51f0/",
+   "found_via": "이케아 공식 겨울세일 페이지 + 보도",
+   "evidence": "ikea.com 겨울세일 캠페인 페이지 + 연합뉴스 11.26",
+   "note": "첫 4일(11.26~29) 매장 한정 특가 별도",
+   "check": {
+    "http": 200,
+    "final_url": "https://www.ikea.com/kr/ko/campaigns/winter-sale-pubd9dd51f0/",
+    "bytes": 1461861,
+    "verdict": "ok",
+    "note": "",
+    "checked_at": "2026-12-04T06:56:27+09:00",
+    "discount_seen": [
+     "최대 80%",
+     "70% 할인",
+     "특가"
+    ]
+   },
+   "evidence_url": "https://www.ikea.com/kr/ko/campaigns/winter-sale-pubd9dd51f0/",
+   "link_kind": "sale",
+   "note_link": "2026 이케아 겨울세일 캠페인"
+  },
+  {
+   "id": "oeuva",
+   "brand": "우부아",
+   "brand_en": "OEUVA",
+   "category": "패션",
+   "types": [
+    "블프",
+    "오픈·신규"
+   ],
+   "title": "블랙프라이데이 + 아카이브 세일",
+   "benefit": "최대 70%",
+   "benefit_detail": "BLACK FRIDAY — THE ARCHIVE SALE, 페이지 배너 'UP TO 70% OFF' · 지난 시즌 아카이브 세일",
+   "tags": [
+    "UP TO 70%",
+    "아카이브 세일",
+    "기간 미표기"
+   ],
+   "start": null,
+   "end": null,
+   "url": "https://oeuva.com/product/list.html?cate_no=71",
+   "found_via": "보도자료 → 공홈 확인",
+   "evidence": "oeuva.com/product/list.html?cate_no=71 (2026-11-28 확인)",
+   "note": "기간 표기 없음 · 한남 쇼룸 예약제",
+   "check": {
+    "http": 200,
+    "final_url": "https://oeuva.com/product/list.html?cate_no=71",
+    "bytes": 170255,
+    "verdict": "ok",
+    "note": "",
+    "checked_at": "2026-12-04T06:56:27+09:00",
+    "discount_seen": [
+     "UP TO 70%",
+     "100%",
+     "50%"
+    ]
+   },
+   "evidence_url": "https://oeuva.com/category/shop/42/",
+   "link_kind": "sale",
+   "note_link": "ARCHIVE SALE 카테고리 배너 'UP TO 70% OFF' — 카드 45% → 70%, 기간 표기 없음"
+  },
+  {
+   "id": "lassong",
+   "brand": "라쏭",
+   "brand_en": "LASSONG",
+   "category": "패션",
+   "types": [
+    "오픈·신규"
+   ],
+   "title": "SALE 상시 기획전",
+   "benefit": "최대 50%",
+   "benefit_detail": "Sale 카테고리 47개 품목, 정상가 대비 40~50% 할인 (기간 표기 없음)",
+   "tags": [
+    "Sale 카테고리",
+    "40~50%",
+    "기간 미표기"
+   ],
+   "start": null,
+   "end": null,
+   "url": "https://lassong.com/product/list.html?cate_no=67",
+   "found_via": "브랜드 공홈 직접 확인",
+   "evidence": "lassong.com/product/list.html?cate_no=67 (2026-11-28 확인)",
+   "note": "기간 표기 없음 — 상시 세일 카테고리",
+   "check": {
+    "http": 200,
+    "final_url": "https://lassong.com/product/list.html?cate_no=67",
+    "bytes": 158688,
+    "verdict": "ok",
+    "note": "",
+    "checked_at": "2026-12-04T06:56:27+09:00",
+    "discount_seen": [
+     "96%"
+    ]
+   },
+   "link_kind": "sale",
+   "note_link": "Sale 카테고리(cate_no=67) 품목 가격 대조 — 40~50%, '신상 5%' 근거는 페이지에 없음"
+  },
+  {
+   "id": "greyraise",
+   "brand": "그레이레이즈",
+   "brand_en": "GREYRAISE",
+   "category": "패션",
+   "types": [
+    "자사몰 단독"
+   ],
+   "title": "only 자사몰특가 라인",
+   "benefit": "최대 70%",
+   "benefit_detail": "SALE 카테고리 30%SALE(131)·40%(138)·50%(161)·60%(5)·70%(4) · 자사몰 전용",
+   "tags": [
+    "SALE 카테고리",
+    "70% 라인 4건",
+    "상시"
+   ],
+   "start": null,
+   "end": null,
+   "url": "https://www.greyraise.com/m/product_list.html?xcode=032",
+   "found_via": "브랜드 공홈 직접 확인",
+   "evidence": "greyraise.com/m/product_list.html?xcode=032 (2026-11-28 확인)",
+   "note": "종료일 미표기 — 상시 세일 카테고리",
+   "check": {
+    "http": 200,
+    "final_url": "https://www.greyraise.com/m/product_list.html?xcode=032",
+    "bytes": 205723,
+    "verdict": "ok",
+    "note": "",
+    "checked_at": "2026-12-04T06:56:27+09:00",
+    "discount_seen": [
+     "10%",
+     "~70%",
+     "30%"
+    ]
+   },
+   "evidence_url": "https://www.greyraise.com/m/index.html",
+   "link_kind": "sale",
+   "note_link": "SALE 카테고리(xcode=032) 'SALE~70%' 및 70%SALE 4건 확인 — 카드 48% → 70%"
+  },
+  {
+   "id": "badblood",
+   "brand": "배드블러드",
+   "brand_en": "BADBLOOD",
+   "category": "패션",
+   "types": [
+    "블프"
+   ],
+   "title": "BLACK FRIDAY",
+   "benefit": "최대 70%",
+   "benefit_detail": "BLACK FRIDAY 카테고리 · 할인율 필터 ~30/~40/~50/~60/~70% (70% 품목 8건 확인)",
+   "tags": [
+    "할인율 필터 70%",
+    "시즌오프",
+    "기간 미표기"
+   ],
+   "start": null,
+   "end": null,
+   "url": "https://badbloodstores.com/product/list.html?cate_no=2228",
+   "found_via": "무신사 팝업 기사 → 공홈 역추적",
+   "evidence": "badbloodstores.com/product/list.html?cate_no=2228 (2026-11-28 확인)",
+   "note": "기간 미표기",
+   "check": {
+    "http": 200,
+    "final_url": "https://badbloodstores.com/product/list.html?cate_no=2228",
+    "bytes": 229889,
+    "verdict": "ok",
+    "note": "",
+    "checked_at": "2026-12-04T06:56:27+09:00",
+    "discount_seen": [
+     "100%",
+     "50% 할인"
+    ]
+   },
+   "link_kind": "sale",
+   "note_link": "BLACK FRIDAY 카테고리(cate_no=2228) + ~70% 필터(2237) 품목 8건 확인 — 카드 50% → 70%"
+  },
+  {
+   "id": "jmella",
+   "brand": "제이멜라",
+   "brand_en": "JMELLA",
+   "category": "뷰티",
+   "types": [
+    "블프",
+    "자사몰 단독"
+   ],
+   "title": "2026 블랙프라이데이 골라담기",
+   "benefit": "최대 82%",
+   "benefit_detail": "헤어·바디 500ml 4종 골라담기 52,000→19,900원 · 미르 민티 샴푸 2개 56,000→9,900원(82%) 등 62~82%",
+   "tags": [
+    "4종 19,900원",
+    "최대 82%",
+    "기간 미표기"
+   ],
+   "start": null,
+   "end": null,
+   "url": "https://jmella.com/project/%F0%9F%92%962026-%EC%A0%9C%EC%9D%B4%EB%A9%9C%EB%9D%BC-%EB%B8%94%EB%9E%99%ED%94%84%EB%9D%BC%EC%9D%B4%EB%8D%B0%EC%9D%B4%F0%9F%92%96/428/",
+   "found_via": "브랜드 공홈 직접 확인",
+   "evidence": "jmella.com/project/…/428/ (2026-11-28 확인)",
+   "note": "종료일 미표기",
+   "check": {
+    "http": 200,
+    "final_url": "https://jmella.com/project/%F0%9F%92%962026-%EC%A0%9C%EC%9D%B4%EB%A9%9C%EB%9D%BC-%EB%B8%94%EB%9E%99%ED%94%84%EB%9D%BC%EC%9D%B4%EB%8D%B0%EC%9D%B4%F0%9F%92%96/428/",
+    "bytes": 161984,
+    "verdict": "ok",
+    "note": "",
+    "checked_at": "2026-12-04T06:56:27+09:00",
+    "discount_seen": [
+     "특가",
+     "100%",
+     "99%"
+    ]
+   },
+   "evidence_url": "https://jmella.com/project/%F0%9F%92%962026-%EC%A0%9C%EC%9D%B4%EB%A9%9C%EB%9D%BC-%EB%B8%94%EB%9E%99%ED%94%84%EB%9D%BC%EC%9D%B4%EB%8D%B0%EC%9D%B4%F0%9F%92%96/428/",
+   "link_kind": "sale",
+   "note_link": "2026 블프 기획전 품목 가격 대조 — 최대 82%(56,000→9,900원)"
+  },
+  {
+   "id": "paulas",
+   "brand": "폴라초이스",
+   "brand_en": "PAULA'S CHOICE",
+   "category": "뷰티",
+   "types": [
+    "블프",
+    "자사몰 단독"
+   ],
+   "title": "2026 블랙프라이데이 · 공식몰 단독 기획",
+   "benefit": "최대 35%",
+   "benefit_detail": "블랙프라이데이 ~35%(일부 품목 25%와 상이) · 15만원 이상 구매 사은품 · 듀오세트 단독 구성",
+   "tags": [
+    "전 품목 20~35%",
+    "15만원 사은품",
+    "듀오세트"
+   ],
+   "start": "2026-11-24",
+   "end": "2026-12-08",
+   "url": "https://www.paulaschoice.co.kr/campaigns/202611-blackfriday",
+   "found_via": "브랜드 공홈 직접 확인",
+   "evidence": "paulaschoice.co.kr/campaigns/202611-blackfriday (2026-11-28 확인)",
+   "note": "페이지 표기 '~35%', 유의사항 '일부 품목 할인율은 25%와 상이'",
+   "check": {
+    "http": 200,
+    "final_url": "https://www.paulaschoice.co.kr/campaigns/202611-blackfriday",
+    "bytes": 445927,
+    "verdict": "ok",
+    "note": "",
+    "checked_at": "2026-12-04T06:56:28+09:00",
+    "discount_seen": [
+     "100%",
+     "0%",
+     "80%"
+    ]
+   },
+   "evidence_url": "https://www.paulaschoice.co.kr/campaigns/202611-blackfriday",
+   "link_kind": "sale",
+   "note_link": "2026 블랙프라이데이 캠페인 — '~35%' 표기 + 기간 11/24 10:00~12/08 10:00 확인"
+  },
+  {
+   "id": "mynormal",
+   "brand": "마이노멀",
+   "brand_en": "MYNORMAL",
+   "category": "라이프",
+   "types": [
+    "오픈·신규",
+    "자사몰 단독"
+   ],
+   "title": "2026 마세페 · 신제품 런칭 특가",
+   "benefit": "최대 62%",
+   "benefit_detail": "사이트 표기 '~62%' 마이노멀 세일페스타 · 두부면 27,900→15,900원(43%) · 저당 소스 18~32%",
+   "tags": [
+    "최대 62%",
+    "두부면 15,900원",
+    "저당 소스 32%"
+   ],
+   "start": null,
+   "end": null,
+   "url": "https://mynormal.shop/245",
+   "found_via": "아임웹 분석 기사 → 공홈 역추적",
+   "evidence": "mynormal.shop/245 (2026-11-28 확인)",
+   "note": "기간 미표기",
+   "check": {
+    "http": 200,
+    "final_url": "https://mynormal.shop/245",
+    "bytes": 655114,
+    "verdict": "ok",
+    "note": "",
+    "checked_at": "2026-12-04T06:56:28+09:00",
+    "discount_seen": [
+     "특가",
+     "100%",
+     "50%"
+    ]
+   },
+   "evidence_url": "https://mynormal.shop/245",
+   "link_kind": "sale",
+   "note_link": "공식몰 상단 '~62% 마이노멀세일페스타' 표기 — 카드 43% → 62%"
+  },
+  {
+   "id": "asotov",
+   "brand": "아소토브",
+   "brand_en": "ASOTOV",
+   "category": "라이프",
+   "types": [
+    "오픈·신규",
+    "자사몰 단독"
+   ],
+   "title": "11월 신상 + 크리스마스 라인",
+   "benefit": "신상 10% · 상시 20%",
+   "benefit_detail": "신상 11.27~11.30 10%, X-MAS 라인 12.31까지 20%",
+   "tags": [
+    "X-MAS 20%",
+    "11월 신상",
+    "12.31까지"
+   ],
+   "start": "2026-11-27",
+   "end": "2026-12-31",
+   "url": "https://asotov.kr/",
+   "found_via": "자사몰 패턴 검색",
+   "evidence": "공식몰 상품별 할인기간 표기",
+   "note": "도자기·리빙 소품 편집숍",
+   "check": {
+    "http": 200,
+    "final_url": "https://m.asotov.kr/",
+    "bytes": 180788,
+    "verdict": "ok",
+    "note": "",
+    "checked_at": "2026-12-04T06:56:30+09:00",
+    "discount_seen": [
+     "20%",
+     "10%",
+     "증정"
+    ]
+   },
+   "evidence_url": "https://m.asotov.kr/",
+   "link_kind": "home",
+   "note_link": "메인 NEW ARRIVALS -10%(2026-11-27~11-30) + X-MAS -20%(~2026-12-31 23:55) 표기 확인"
+  },
+  {
+   "id": "lloyd",
+   "brand": "로이드",
+   "brand_en": "LLOYD",
+   "category": "잡화",
+   "types": [
+    "자사몰 단독"
+   ],
+   "title": "러브락 에디션 · 20% 쿠폰",
+   "benefit": "20% 쿠폰",
+   "benefit_detail": "10K·14K 골드/다이아 전 상품 적용",
+   "tags": [
+    "10K·14K",
+    "러브락 에디션",
+    "기간 미표기"
+   ],
+   "start": null,
+   "end": null,
+   "url": "https://m.lloydgift.com/newAndReleases/planDetail?plIdx=512",
+   "found_via": "자사몰 패턴 검색",
+   "evidence": "공식몰 기획전 페이지",
+   "note": "기간 미표기 — 쿠폰 상시 노출",
+   "check": {
+    "http": 200,
+    "final_url": "https://m.lloydgift.com/newAndReleases/planDetail?plIdx=512",
+    "bytes": 1076426,
+    "verdict": "ok",
+    "note": "",
+    "checked_at": "2026-12-04T06:56:29+09:00",
+    "discount_seen": [
+     "100%",
+     "쿠폰",
+     "UP TO 50%"
+    ]
+   },
+   "evidence_url": "https://m.lloydgift.com/newAndReleases/planDetail?plIdx=512",
+   "link_kind": "sale",
+   "note_link": "러브락 에디션 기획전 — '골드/다이아 전상품 20% 할인 쿠폰 사용시 적용' 표기 확인"
+  },
+  {
+   "id": "giordano",
+   "brand": "지오다노",
+   "brand_en": "GIORDANO",
+   "category": "패션",
+   "types": [
+    "블프",
+    "시즌오프"
+   ],
+   "title": "블랙프라이데이 ~70% OFF",
+   "benefit": "최대 70%",
+   "benefit_detail": "블랙프라이데이 기획전 아우터·티셔츠 등 ~70%, 9,900원 특가 라인 별도",
+   "tags": [
+    "블프",
+    "아우터 특가",
+    "9,900원"
+   ],
+   "start": null,
+   "end": null,
+   "url": "https://m.giordano.co.kr/shop/promotion.php?pno=342&cno1=2775",
+   "found_via": "신규 워치리스트 세일 페이지 자동 수집 → 공식몰 직접 확인",
+   "evidence": "지오다노 공식몰 메인 '블랙프라이데이 ~70% OFF' 배너·기획전(11.28 확인)",
+   "note": "기간 미표기 · 룰렛 이벤트는 26.11.27~11.30 별도",
+   "check": {
+    "http": 200,
+    "final_url": "https://m.giordano.co.kr/shop/promotion.php?pno=342&cno1=2775",
+    "bytes": 404444,
+    "verdict": "ok",
+    "note": "",
+    "checked_at": "2026-12-04T06:56:31+09:00",
+    "discount_seen": [
+     "100%",
+     "특가",
+     "최대 50%"
+    ]
+   },
+   "evidence_url": "https://m.giordano.co.kr/shop/promotion.php?pno=342&cno1=2775",
+   "link_kind": "sale",
+   "note_link": "블랙프라이데이 ~70% 기획전"
+  },
+  {
+   "id": "calvinklein",
+   "brand": "캘빈클라인",
+   "brand_en": "CALVIN KLEIN",
+   "category": "패션",
+   "types": [
+    "자사몰 단독",
+    "멤버십"
+   ],
+   "title": "온라인 전용 상품 할인 · Outer Fest",
+   "benefit": "최대 30%",
+   "benefit_detail": "CKU 온라인 익스클루시브 최대 30%, 언더웨어 3pcs 25%, 신규 가입 5%",
+   "tags": [
+    "온라인 전용",
+    "언더웨어 25%",
+    "신규 5%"
+   ],
+   "start": null,
+   "end": null,
+   "url": "https://www.calvinklein.co.kr/ko/highlight/event/oe/",
+   "found_via": "신규 워치리스트 세일 페이지 자동 수집 → 공식몰 직접 확인",
+   "evidence": "calvinklein.co.kr '온라인 전용 상품 할인' 페이지(11.28 확인)",
+   "note": "기간 미표기",
+   "check": {
+    "http": 200,
+    "final_url": "https://www.calvinklein.co.kr/ko/highlight/event/oe/",
+    "bytes": 612794,
+    "verdict": "ok",
+    "note": "",
+    "checked_at": "2026-12-04T06:56:28+09:00",
+    "discount_seen": [
+     "20% 할인",
+     "최대 30%",
+     "Up to 20%"
+    ]
+   },
+   "evidence_url": "https://www.calvinklein.co.kr/ko/highlight/event/oe/",
+   "link_kind": "sale",
+   "note_link": "온라인 전용 상품 할인 · Outer Fest"
+  },
+  {
+   "id": "skechers",
+   "brand": "스케쳐스",
+   "brand_en": "SKECHERS",
+   "category": "패션",
+   "types": [
+    "시즌오프",
+    "자사몰 단독"
+   ],
+   "title": "단독 특가! 아우터·슈즈 ~60%",
+   "benefit": "최대 60%",
+   "benefit_detail": "다운·패딩 ~60%, 슈즈 ~34% 자사몰 단독 특가",
+   "tags": [
+    "자사몰 단독",
+    "다운·패딩",
+    "슈즈"
+   ],
+   "start": null,
+   "end": null,
+   "url": "https://www.skecherskorea.co.kr/category/26WinterSale60",
+   "found_via": "신규 워치리스트 세일 페이지 자동 수집 → 공식몰 직접 확인",
+   "evidence": "스케쳐스 코리아 공식몰 '단독 특가! 아우터·슈즈 ~60%' 카테고리(11.28 확인)",
+   "note": "기간 미표기",
+   "check": {
+    "http": 200,
+    "final_url": "https://www.skecherskorea.co.kr/category/26WinterSale60",
+    "bytes": 1153271,
+    "verdict": "ok",
+    "note": "",
+    "checked_at": "2026-12-04T06:56:30+09:00",
+    "discount_seen": [
+     "특가",
+     "~60%",
+     "82%"
+    ]
+   },
+   "evidence_url": "https://www.skecherskorea.co.kr/category/26WinterSale60",
+   "link_kind": "sale",
+   "note_link": "단독 특가! 아우터·슈즈 ~60%"
+  },
+  {
+   "id": "drmartens",
+   "brand": "닥터마틴",
+   "brand_en": "DR. MARTENS",
+   "category": "패션",
+   "types": [
+    "블프",
+    "시즌오프"
+   ],
+   "title": "BLACK FRIDAY 세일",
+   "benefit": "최대 65%",
+   "benefit_detail": "1461 등 슈즈 라인 세일, 확인된 상품가 최대 65%",
+   "tags": [
+    "블프",
+    "슈즈",
+    "1461"
+   ],
+   "start": null,
+   "end": null,
+   "url": "https://www.drmartens.co.kr/collections/sale-all",
+   "found_via": "신규 워치리스트 세일 페이지 자동 수집 → 공식몰 직접 확인",
+   "evidence": "닥터마틴 공식몰 BLACK FRIDAY > SALE 컬렉션 상품가(11.28 확인)",
+   "note": "기간 미표기 · 신규 가입 10% 별도",
+   "check": {
+    "http": 200,
+    "final_url": "https://www.drmartens.co.kr/collections/sale-all",
+    "bytes": 498154,
+    "verdict": "ok",
+    "note": "",
+    "checked_at": "2026-12-04T06:56:28+09:00",
+    "discount_seen": [
+     "5%",
+     "100%",
+     "10%"
+    ]
+   },
+   "evidence_url": "https://www.drmartens.co.kr/collections/sale-all",
+   "link_kind": "sale",
+   "note_link": "SALE 컬렉션 (최대 65%)"
+  },
+  {
+   "id": "tempur",
+   "brand": "템퍼",
+   "brand_en": "TEMPUR",
+   "category": "라이프",
+   "types": [
+    "자사몰 단독",
+    "멤버십"
+   ],
+   "title": "베개 22% 할인 + 맞춤 커버 증정",
+   "benefit": "22%+커버 증정",
+   "benefit_detail": "베개 1개 구매 시 22% 할인 + 맞춤 베개 커버 증정(오리지날·에르고플러스 XS-L) · 특별한 제안 페이지 표기 '베개 구매 시 최대 25%'(옵션별 상이)",
+   "tags": [
+    "베개",
+    "증정",
+    "공식몰 단독"
+   ],
+   "start": null,
+   "end": null,
+   "url": "https://kr.tempur.com/specialoffers-2/",
+   "found_via": "신규 워치리스트 세일 페이지 자동 수집 → 공식몰 직접 확인",
+   "evidence": "kr.tempur.com/specialoffers-2/ · 메인 'Tempur.com Exclusive Benefit 베개 22%+커버 증정' (2026-11-28 확인)",
+   "note": "기간 미표기 · 오리지날 L 커버 소진",
+   "check": {
+    "http": 200,
+    "final_url": "https://kr.tempur.com/specialoffers-2/",
+    "bytes": 229963,
+    "verdict": "ok",
+    "note": "",
+    "checked_at": "2026-12-04T06:56:28+09:00",
+    "discount_seen": [
+     "증정",
+     "20% 할인",
+     "25% 할인"
+    ]
+   },
+   "link_kind": "sale",
+   "note_link": "특별한 제안(할인 상품 목록) — 베개 최대 25%·에르고플러스 XS-L 핏커버 증정 표기 확인"
+  },
+  {
+   "id": "puma",
+   "brand": "푸마",
+   "brand_en": "PUMA",
+   "category": "패션",
+   "types": [
+    "블프"
+   ],
+   "title": "블랙프라이데이 이벤트",
+   "benefit": "스페셜 오퍼 20%",
+   "benefit_detail": "공식몰 블랙프라이데이 카테고리 850개 상품에 'Special Offer 20%' 표기(19,000→10,640원 등) · 온라인몰",
+   "tags": [
+    "850종",
+    "20% 특가",
+    "기간 미표기"
+   ],
+   "start": null,
+   "end": null,
+   "url": "https://kr.puma.com/kr/ko/%EB%B8%94%EB%9E%99%ED%94%84%EB%9D%BC%EC%9D%B4%EB%8D%B0%EC%9D%B4",
+   "link_kind": "sale",
+   "found_via": "공식몰 이벤트 메뉴 '블랙프라이데이' 직접 확인",
+   "evidence": "kr.puma.com 이벤트 '블랙프라이데이' 카테고리 — 상품별 Special Offer 20% (2026-11-29 확인)",
+   "note": "종료일 미표기",
+   "evidence_url": "https://kr.puma.com/kr/ko/%EB%B8%94%EB%9E%99%ED%94%84%EB%9D%BC%EC%9D%B4%EB%8D%B0%EC%9D%B4",
+   "note_link": "블랙프라이데이 이벤트 카테고리 — 상품별 Special Offer 20%",
+   "check": {
+    "http": 200,
+    "final_url": "https://kr.puma.com/kr/ko/%EC%97%94%EB%93%9C-%EC%98%A4%EB%B8%8C-%EC%8B%9C%EC%A6%8C-%EC%84%B8%EC%9D%BC",
+    "bytes": 3315851,
+    "verdict": "ok",
+    "note": "",
+    "checked_at": "2026-12-04T06:56:30+09:00",
+    "discount_seen": [
+     "20%",
+     "100%"
+    ]
+   }
+  },
+  {
+   "id": "torriden",
+   "brand": "토리든",
+   "brand_en": "TORRIDEN",
+   "category": "뷰티",
+   "types": [
+    "블프"
+   ],
+   "title": "블프특가 · 블랙딜",
+   "benefit": "최대 67%",
+   "benefit_detail": "블프특가 카테고리 14종 25~67% · [블랙딜] 다이브인 모델링팩 리필 5매 67%(7,900원), 토너 500ml 대용량기획 59%(11,900원), 마스크 10+10 4종 택2 52%",
+   "tags": [
+    "14종",
+    "최대 67%",
+    "기간 미표기"
+   ],
+   "start": null,
+   "end": null,
+   "url": "https://www.torriden.com/goods/goods_list.php?cateCd=011001",
+   "link_kind": "sale",
+   "found_via": "공식몰 상단 '블프특가' 메뉴 → 세일 카테고리 직접 확인",
+   "evidence": "torriden.com 블프특가 카테고리(cateCd=011001) 14종 25~67% (2026-11-29 확인)",
+   "note": "세일 카테고리 안내 페이지 · 종료일 미표기",
+   "evidence_url": "https://www.torriden.com/goods/goods_list.php?cateCd=011001",
+   "note_link": "블프특가 카테고리 14종 — 품목별 최대 67%",
+   "check": {
+    "http": 200,
+    "final_url": "https://m.torriden.com/goods/goods_list.php?cateCd=011001",
+    "bytes": 91234,
+    "verdict": "ok",
+    "note": "",
+    "checked_at": "2026-12-04T06:56:30+09:00",
+    "discount_seen": [
+     "쿠폰",
+     "5%",
+     "50%"
+    ]
+   }
+  },
+  {
+   "id": "converse",
+   "brand": "컨버스",
+   "brand_en": "CONVERSE",
+   "category": "패션",
+   "types": [
+    "시즌오프"
+   ],
+   "title": "Sale — 윈터 세일",
+   "benefit": "최대 20%",
+   "benefit_detail": "여성 Sale 카테고리 79종 · 척테일러 엘리먼츠 부츠 코지 20%(155,000→124,000원), 척 70·원스타·플로럴 10% · 남성·키즈 Sale 별도",
+   "tags": [
+    "79종",
+    "부츠 20%",
+    "기간 미표기"
+   ],
+   "start": null,
+   "end": null,
+   "url": "https://www.converse.co.kr/category/women-sale/1907/",
+   "link_kind": "sale",
+   "found_via": "공식몰 Sale 카테고리 직접 확인",
+   "evidence": "converse.co.kr 여성 Sale 카테고리 79종, 확인 품목 10~20% (2026-11-29 확인)",
+   "note": "일반 Sale 카테고리 · 종료일 미표기",
+   "evidence_url": "https://www.converse.co.kr/category/men-sale/1915/",
+   "note_link": "Sale 카테고리 — 확인 품목 10~20%, 최고 20%(엘리먼츠 부츠)",
+   "check": {
+    "http": 200,
+    "final_url": "https://www.converse.co.kr/category/women-sale/1907/",
+    "bytes": 596921,
+    "verdict": "ok",
+    "note": "",
+    "checked_at": "2026-12-04T06:56:30+09:00",
+    "discount_seen": [
+     "쿠폰",
+     "증정",
+     "30%"
+    ]
+   }
+  },
+  {
+   "id": "osulloc",
+   "brand": "오설록",
+   "brand_en": "OSULLOC",
+   "category": "라이프",
+   "types": [
+    "시즌오프"
+   ],
+   "title": "따뜻한 연말, 오설록 홀리데이",
+   "benefit": "최대 20%",
+   "benefit_detail": "프리미엄 티 컬렉션·티 에디션·티 푸드 5~20% 할인 (프리미엄 티 컬렉션 10종 20%, 티 에디션 아일랜드 15%, 마스터 블렌드 15%) · 아모레몰 기획전",
+   "tags": [
+    "티 세트",
+    "선물추천",
+    "최대 20%"
+   ],
+   "start": "2026-11-30",
+   "end": "2026-12-06",
+   "url": "https://www.amoremall.com/kr/ko/display/event_detail?planDisplaySn=15396",
+   "link_kind": "sale",
+   "evidence_url": "https://www.amoremall.com/kr/ko/display/event_detail?planDisplaySn=15396",
+   "note_link": "이벤트 페이지 상품마다 할인율(5~20%) 표기 · 아모레몰 이벤트 목록에 2026.11.30~2026.12.06 표기",
+   "found_via": "아모레몰 이벤트 목록 → 오설록 기획전 페이지 직접 확인",
+   "evidence": "amoremall.com 이벤트 '따뜻한 연말, 오설록 홀리데이🎄' — 티 세트·티 푸드 할인가(최대 20%) 표기 (2026-11-30 확인)",
+   "note": "아모레몰 기획전 · 조기 종료 가능 · 구매금액대 사은품·페이백 별도",
+   "check": {
+    "http": 200,
+    "final_url": "https://www.amoremall.com/kr/ko/display/event_detail?planDisplaySn=15396",
+    "bytes": 550348,
+    "verdict": "ok",
+    "note": "",
+    "checked_at": "2026-12-04T06:56:30+09:00",
+    "discount_seen": [
+     "쿠폰",
+     "60%",
+     "100%"
+    ]
+   }
+  },
+  {
+   "id": "aestura",
+   "brand": "에스트라",
+   "brand_en": "AESTURA",
+   "category": "뷰티",
+   "types": [
+    "오픈·신규"
+   ],
+   "title": "에스트라가 만들면 립밤도 달라요! · 아토베리어365 립 베리어 밤",
+   "benefit": "최대 30%",
+   "benefit_detail": "아토베리어365·리제덤365·더마UV·테라크네 등 에스트라 라인 15~30% 할인 (더마UV 트리플 30%, 리제덤365 25%)",
+   "tags": [
+    "립밤 출시",
+    "최대 30%",
+    "아토베리어365"
+   ],
+   "start": "2026-11-30",
+   "end": "2026-12-06",
+   "url": "https://www.amoremall.com/kr/ko/display/event_detail?planDisplaySn=15405",
+   "link_kind": "sale",
+   "evidence_url": "https://www.amoremall.com/kr/ko/display/event_detail?planDisplaySn=15405",
+   "note_link": "이벤트 페이지 상품마다 할인율(15~30%) 표기 · 아모레몰 이벤트 목록에 2026.11.30~2026.12.06 표기",
+   "found_via": "아모레몰 이벤트 목록 → 에스트라 기획전 페이지 직접 확인",
+   "evidence": "amoremall.com 이벤트 '[에스트라] 에스트라가 만들면 립밤도 달라요!' — 아토베리어365 립 베리어 밤 등 15~30% 할인가 표기 (2026-11-30 확인)",
+   "note": "아모레몰 기획전 · 조기 종료 가능 · 회원/비회원 사은품 조건 상이",
+   "check": {
+    "http": 200,
+    "final_url": "https://www.amoremall.com/kr/ko/display/event_detail?planDisplaySn=15405",
+    "bytes": 543855,
+    "verdict": "ok",
+    "note": "",
+    "checked_at": "2026-12-04T06:56:30+09:00",
+    "discount_seen": [
+     "쿠폰",
+     "60%",
+     "100%"
+    ]
+   }
+  },
+  {
+   "id": "kirsh",
+   "brand": "키르시",
+   "brand_en": "KIRSH",
+   "category": "패션",
+   "types": [
+    "블프",
+    "시즌오프"
+   ],
+   "title": "BLACK FRIDAY",
+   "benefit": "최대 92%",
+   "benefit_detail": "BLACK DEAL 9,900원~ · 아우터 세일 별도 · 시즌오프 존 최대 82%",
+   "tags": [
+    "블프",
+    "아우터",
+    "~92%"
+   ],
+   "start": null,
+   "end": null,
+   "url": "https://m.kirsh.co.kr/product/list.html?cate_no=610",
+   "link_kind": "sale",
+   "evidence_url": "https://m.kirsh.co.kr/",
+   "note_link": "메인 배너 '🔥BLACK FRIDAY ~92%' 표기 확인 · 세일 카테고리 목록에 50~82% 딜 노출",
+   "found_via": "확장 워치리스트(키르시) 세일 카테고리",
+   "evidence": "m.kirsh.co.kr 메인 배너·세일 카테고리 (2026-11-30 확인)",
+   "check": {
+    "http": 200,
+    "final_url": "https://m.kirsh.co.kr/product/list.html?cate_no=610",
+    "bytes": 422271,
+    "verdict": "ok",
+    "note": "",
+    "checked_at": "2026-12-04T06:56:31+09:00",
+    "discount_seen": [
+     "100%",
+     "92%",
+     "70%"
+    ]
+   }
+  },
+  {
+   "id": "acmedelavie",
+   "brand": "아크메드라비",
+   "brand_en": "ACME DE LA VIE",
+   "category": "패션",
+   "types": [
+    "시즌오프"
+   ],
+   "title": "26FW SEASON OFF",
+   "benefit": "최대 40%",
+   "benefit_detail": "재고 소진 시까지 · 26FW 시즌오프",
+   "tags": [
+    "26FW",
+    "시즌오프",
+    "재고 소진"
+   ],
+   "start": "2026-11-27",
+   "end": null,
+   "url": "https://m.acmedelavie.com/",
+   "link_kind": "home",
+   "evidence_url": "https://m.acmedelavie.com/",
+   "note_link": "메인 상단 배너 '26FW SEASON OFF UP TO 40% NOV 27, 2026 – WHILE STOCKS LAST' 확인",
+   "found_via": "확장 워치리스트(아크메드라비) 메인 배너",
+   "evidence": "m.acmedelavie.com 메인 배너 (2026-11-30 확인)",
+   "check": {
+    "http": 200,
+    "final_url": "https://m.acmedelavie.com/",
+    "bytes": 324600,
+    "verdict": "ok",
+    "note": "",
+    "checked_at": "2026-12-04T06:56:31+09:00",
+    "discount_seen": [
+     "50%",
+     "100%",
+     "3%"
+    ]
+   }
+  },
+  {
+   "id": "taylormade",
+   "brand": "테일러메이드",
+   "brand_en": "TaylorMade",
+   "category": "패션",
+   "types": [
+    "자사몰 단독"
+   ],
+   "title": "스마트 초이스",
+   "benefit": "최대 50%",
+   "benefit_detail": "클럽·백·액세서리·골프볼 스마트 초이스 카테고리 · 품목별 최대",
+   "tags": [
+    "골프",
+    "클럽",
+    "~50%"
+   ],
+   "start": null,
+   "end": null,
+   "url": "https://www.taylormadegolf.co.kr/taylormade-smartchoice",
+   "link_kind": "sale",
+   "evidence_url": "https://www.taylormadegolf.co.kr/",
+   "note_link": "메인 '스마트 초이스 ~50%' 배너와 '최대 50% 할인' 카테고리 페이지 확인",
+   "found_via": "확장 워치리스트(테일러메이드) 메인 배너 → 스마트 초이스",
+   "evidence": "taylormadegolf.co.kr 스마트 초이스 페이지 (2026-11-30 확인)",
+   "check": {
+    "http": 200,
+    "final_url": "https://www.taylormadegolf.co.kr/taylormade-smartchoice/?lang=ko_KR",
+    "bytes": 327673,
+    "verdict": "ok",
+    "note": "",
+    "checked_at": "2026-12-04T06:56:31+09:00",
+    "discount_seen": [
+     "~50%",
+     "100%",
+     "최대 50%"
+    ]
+   }
+  },
+  {
+   "id": "prospecs",
+   "brand": "프로스펙스",
+   "brand_en": "PRO-SPECS",
+   "category": "패션",
+   "types": [
+    "시즌오프"
+   ],
+   "title": "END OF SEASON",
+   "benefit": "30% 할인",
+   "benefit_detail": "전 상품 30%부터 · 2개 이상 구매 시 추가 10% · 11.27~12.06",
+   "tags": [
+    "시즌오프",
+    "2개↑ 10%",
+    "12.06까지"
+   ],
+   "start": "2026-11-27",
+   "end": "2026-12-06",
+   "url": "https://m.prospecs.com/display.do?cmd=mallMain",
+   "link_kind": "home",
+   "evidence_url": "https://m.prospecs.com/display.do?cmd=mallMain",
+   "note_link": "몰 메인 'FROM 30% END OF SEASON 11.27-12.06' 배너 확인(별도 세일 페이지 없음)",
+   "found_via": "확장 워치리스트(프로스펙스) 메인 배너",
+   "evidence": "m.prospecs.com 메인 배너 (2026-11-30 확인)",
+   "check": {
+    "http": 200,
+    "final_url": "https://m.prospecs.com/display.do?cmd=mallMain",
+    "bytes": 109630,
+    "verdict": "ok",
+    "note": "",
+    "checked_at": "2026-12-04T06:56:31+09:00",
+    "discount_seen": [
+     "쿠폰",
+     "증정",
+     "30%"
+    ]
+   }
+  },
+  {
+   "id": "marhenj",
+   "brand": "마르헨제이",
+   "brand_en": "MARHEN.J",
+   "category": "잡화",
+   "types": [
+    "블프"
+   ],
+   "title": "BLACK FRIDAY RICO SALE",
+   "benefit": "최대 55%",
+   "benefit_detail": "RICO SALE 15~25% / 30~40% / 45~55% 구간 운영",
+   "tags": [
+    "블프",
+    "가방",
+    "~55%"
+   ],
+   "start": null,
+   "end": null,
+   "url": "https://marhenj.com/",
+   "link_kind": "home",
+   "evidence_url": "https://marhenj.com/product/blackfriday_2026.html?cate_no=529",
+   "note_link": "메인·기획전 'BLACK FRIDAY RICO SALE 15-25% / 30-40% / 45-55% OFF' 확인",
+   "found_via": "확장 워치리스트(마르헨제이) 블랙프라이데이 기획전",
+   "evidence": "marhenj.com 블랙프라이데이 기획전 (2026-11-30 확인)",
+   "check": {
+    "http": 200,
+    "final_url": "https://marhenj.com/",
+    "bytes": 332461,
+    "verdict": "ok",
+    "note": "",
+    "checked_at": "2026-12-04T06:56:32+09:00",
+    "discount_seen": [
+     "100%",
+     "15%",
+     "25% OFF"
+    ]
+   }
+  },
+  {
+   "id": "mahagrid",
+   "brand": "마하그리드",
+   "brand_en": "MAHAGRID",
+   "category": "패션",
+   "types": [
+    "블프",
+    "시즌오프"
+   ],
+   "title": "EARLY BLACK FRIDAY · SEASON OFF",
+   "benefit": "최대 80%",
+   "benefit_detail": "시즌오프 ~30/~40/~50% · EARLY BLACK FRIDAY 80% · SWEAT ARCHIVE 80%",
+   "tags": [
+    "블프",
+    "시즌오프",
+    "~80%"
+   ],
+   "start": null,
+   "end": null,
+   "url": "https://www.mahagrid.com/",
+   "link_kind": "home",
+   "evidence_url": "https://www.mahagrid.com/product/list_sale.html?cate_no=321",
+   "note_link": "메인 'SEASON OFF 전체보기 ~30% ~40% ~50% / EARLY BLACK FRIDAY 80%' 배너 확인",
+   "found_via": "확장 워치리스트(마하그리드) 세일 목록",
+   "evidence": "mahagrid.com 세일 목록·메인 배너 (2026-11-30 확인)",
+   "check": {
+    "http": 200,
+    "final_url": "https://www.mahagrid.com/",
+    "bytes": 229457,
+    "verdict": "ok",
+    "note": "",
+    "checked_at": "2026-12-04T06:56:32+09:00",
+    "discount_seen": [
+     "80% OFF",
+     "100%",
+     "50%"
+    ]
+   }
+  },
+  {
+   "id": "itsskin",
+   "brand": "잇츠스킨",
+   "brand_en": "It's SKIN",
+   "category": "뷰티",
+   "types": [
+    "패밀리세일"
+   ],
+   "title": "잇츠스킨 패밀리세일",
+   "benefit": "최대 92%",
+   "benefit_detail": "역대 최저가 · 전 품목 패밀리세일",
+   "tags": [
+    "패밀리세일",
+    "최저가",
+    "~92%"
+   ],
+   "start": null,
+   "end": null,
+   "url": "https://m.itsskin.com/",
+   "link_kind": "home",
+   "evidence_url": "https://m.itsskin.com/",
+   "note_link": "메인 팝업·배너 '잇츠스킨 패밀리세일 역대 최저가 UPTO 92%' 확인",
+   "found_via": "확장 워치리스트(잇츠스킨) 메인 배너",
+   "evidence": "m.itsskin.com 메인 배너 (2026-11-30 확인)",
+   "check": {
+    "http": 200,
+    "final_url": "https://m.itsskin.com/",
+    "bytes": 281432,
+    "verdict": "ok",
+    "note": "",
+    "checked_at": "2026-12-04T06:56:32+09:00",
+    "discount_seen": [
+     "0%",
+     "100%",
+     "50%"
+    ]
+   }
+  },
+  {
+   "id": "mediheal",
+   "brand": "메디힐",
+   "brand_en": "MEDIHEAL",
+   "category": "뷰티",
+   "types": [
+    "블프"
+   ],
+   "title": "BLACK FRIDAY",
+   "benefit": "최대 80%",
+   "benefit_detail": "CLEARANCE·베스트셀러 세트 포함 · 마스크팩·패드 최대 65%",
+   "tags": [
+    "블프",
+    "마스크팩",
+    "~80%"
+   ],
+   "start": null,
+   "end": null,
+   "url": "https://mediheal.com/",
+   "link_kind": "home",
+   "evidence_url": "https://mediheal.com/",
+   "note_link": "메인 상단 'BLACK FRIDAY UP TO 80%' 배너 확인",
+   "found_via": "확장 워치리스트(메디힐) 메인 배너",
+   "evidence": "mediheal.com 메인 배너 (2026-11-30 확인)",
+   "check": {
+    "http": 200,
+    "final_url": "https://mediheal.com/",
+    "bytes": 534532,
+    "verdict": "ok",
+    "note": "",
+    "checked_at": "2026-12-04T06:56:31+09:00",
+    "discount_seen": [
+     "100%",
+     "5%",
+     "50%"
+    ]
+   }
+  },
+  {
+   "id": "beautyofjoseon",
+   "brand": "조선미녀",
+   "brand_en": "Beauty of Joseon",
+   "category": "뷰티",
+   "types": [
+    "블프"
+   ],
+   "title": "BFCM",
+   "benefit": "최대 60%",
+   "benefit_detail": "전 품목 최대 60% · 20% 할인 쿠폰 · 70달러 이상 무료배송",
+   "tags": [
+    "BFCM",
+    "선케어",
+    "~60%"
+   ],
+   "start": null,
+   "end": null,
+   "url": "https://beautyofjoseon.com/",
+   "link_kind": "home",
+   "evidence_url": "https://beautyofjoseon.com/",
+   "note_link": "메인 배너 'Black Friday is here! Up to 60% OFF everything' · 'BFCM UP TO 60% OFF' 확인",
+   "found_via": "확장 워치리스트(조선미녀) 메인 배너",
+   "evidence": "beautyofjoseon.com 메인 배너 (2026-11-30 확인)",
+   "check": {
+    "http": 200,
+    "final_url": "https://beautyofjoseon.com/",
+    "bytes": 910759,
+    "verdict": "ok",
+    "note": "",
+    "checked_at": "2026-12-04T06:56:32+09:00",
+    "discount_seen": [
+     "100%",
+     "0%",
+     "50%"
+    ]
+   }
+  },
+  {
+   "id": "sungbooneditor",
+   "brand": "성분에디터",
+   "brand_en": "SUNGBOON EDITOR",
+   "category": "뷰티",
+   "types": [
+    "블프"
+   ],
+   "title": "Black Friday",
+   "benefit": "최대 63%",
+   "benefit_detail": "Tox Toner 포함 · 40달러 이상 구매 시 사은품",
+   "tags": [
+    "블프",
+    "토너",
+    "~63%"
+   ],
+   "start": null,
+   "end": null,
+   "url": "https://sungbooneditor.com/",
+   "link_kind": "home",
+   "evidence_url": "https://sungbooneditor.com/",
+   "note_link": "상단 공지 'Black Friday ~63% OFF' 확인",
+   "found_via": "확장 워치리스트(성분에디터) 상단 배너",
+   "evidence": "sungbooneditor.com 상단 배너 (2026-11-30 확인)",
+   "check": {
+    "http": 200,
+    "final_url": "https://sungbooneditor.com/",
+    "bytes": 674395,
+    "verdict": "ok",
+    "note": "",
+    "checked_at": "2026-12-04T06:56:32+09:00",
+    "discount_seen": [
+     "100%",
+     "0%",
+     "2%"
+    ]
+   }
+  },
+  {
+   "id": "myprotein",
+   "brand": "마이프로틴",
+   "brand_en": "Myprotein",
+   "category": "라이프",
+   "types": [
+    "블프"
+   ],
+   "title": "BLACK FRIDAY",
+   "benefit": "최대 75%",
+   "benefit_detail": "할인코드 BYEBF37 입력 시 추가 37% · 앱구매 전용 쇼핑지원금",
+   "tags": [
+    "블프",
+    "단백질",
+    "~75%"
+   ],
+   "start": null,
+   "end": null,
+   "url": "https://www.myprotein.co.kr/",
+   "link_kind": "home",
+   "evidence_url": "https://www.myprotein.co.kr/",
+   "note_link": "메인 '마감임박 최대 75%OFF +할인코드 BYEBF37 추가 37% 할인' 확인",
+   "found_via": "확장 워치리스트(마이프로틴) 메인 배너",
+   "evidence": "myprotein.co.kr 메인 배너 (2026-11-30 확인)",
+   "check": {
+    "http": 200,
+    "final_url": "https://www.myprotein.co.kr/",
+    "bytes": 565142,
+    "verdict": "ok",
+    "note": "",
+    "checked_at": "2026-12-04T06:56:32+09:00",
+    "discount_seen": [
+     "100%",
+     "150%",
+     "75%"
+    ]
+   }
+  },
+  {
+   "id": "sisterann",
+   "brand": "씨스터앤",
+   "brand_en": "SISTER ANN",
+   "category": "뷰티",
+   "types": [
+    "블프"
+   ],
+   "title": "1년에 단 한 번, 블랙프라이데이",
+   "benefit": "최대 65%",
+   "benefit_detail": "1년에 단 한 번 · 골라담기 구성 포함",
+   "tags": [
+    "블프",
+    "골라담기",
+    "~65%"
+   ],
+   "start": null,
+   "end": null,
+   "url": "https://sister-ann.com/",
+   "link_kind": "home",
+   "evidence_url": "https://sister-ann.com/",
+   "note_link": "메인 '1년에 단 한 번 블랙프라이데이 최대 65% OFF' 배너 확인",
+   "found_via": "확장 워치리스트(씨스터앤) 메인 배너",
+   "evidence": "sister-ann.com 메인 배너 (2026-11-30 확인)",
+   "check": {
+    "http": 200,
+    "final_url": "https://sister-ann.com/",
+    "bytes": 310793,
+    "verdict": "ok",
+    "note": "",
+    "checked_at": "2026-12-04T06:56:33+09:00",
+    "discount_seen": [
+     "쿠폰",
+     "100%",
+     "증정"
+    ]
+   }
+  },
+  {
+   "id": "arena",
+   "brand": "아레나",
+   "brand_en": "ARENA",
+   "category": "패션",
+   "types": [
+    "시즌오프"
+   ],
+   "title": "시즌오프",
+   "benefit": "최대 76%",
+   "benefit_detail": "수영복·수모·수경·아동 퍼포먼스 레저 포함",
+   "tags": [
+    "수영",
+    "시즌오프",
+    "~76%"
+   ],
+   "start": null,
+   "end": null,
+   "url": "https://www.arena.co.kr/",
+   "link_kind": "home",
+   "evidence_url": "https://www.arena.co.kr/",
+   "note_link": "메인 상단 'UPTO 76%' 배너 확인",
+   "found_via": "확장 워치리스트(아레나) 메인 배너",
+   "evidence": "arena.co.kr 메인 배너 (2026-11-30 확인)",
+   "check": {
+    "http": 200,
+    "final_url": "https://www.arena.co.kr/",
+    "bytes": 506974,
+    "verdict": "ok",
+    "note": "",
+    "checked_at": "2026-12-04T06:56:33+09:00",
+    "discount_seen": [
+     "50%",
+     "100%",
+     "0%"
+    ]
+   }
+  },
+  {
+   "id": "timberland",
+   "brand": "팀버랜드",
+   "brand_en": "Timberland",
+   "category": "패션",
+   "types": [
+    "블프",
+    "시즌오프"
+   ],
+   "title": "SALE · BIGGEST BENEFITS",
+   "benefit": "최대 50%",
+   "benefit_detail": "신발·의류·액세서리 SALE · 온라인 단독 컬렉션",
+   "tags": [
+    "부츠",
+    "SALE",
+    "~50%"
+   ],
+   "start": null,
+   "end": null,
+   "url": "https://www.timberland.co.kr/",
+   "link_kind": "home",
+   "evidence_url": "https://www.timberland.co.kr/",
+   "note_link": "메인 내비 'UP TO 50% BIGGEST BENEFITS'·SALE 카테고리 확인",
+   "found_via": "확장 워치리스트(팀버랜드) 메인 배너",
+   "evidence": "timberland.co.kr 메인 (2026-11-30 확인)",
+   "check": {
+    "http": 200,
+    "final_url": "https://www.timberland.co.kr/",
+    "bytes": 793531,
+    "verdict": "ok",
+    "note": "",
+    "checked_at": "2026-12-04T06:56:33+09:00",
+    "discount_seen": [
+     "쿠폰",
+     "증정",
+     "30 %"
+    ]
+   }
+  },
+  {
+   "id": "kolonmall",
+   "brand": "코오롱몰",
+   "brand_en": "KOLON MALL",
+   "category": "패션",
+   "types": [
+    "블프"
+   ],
+   "title": "아울렛 슈퍼위크",
+   "benefit": "최대 50% + 쿠폰 10%",
+   "benefit_detail": "아울렛 슈퍼위크 ~50% OFF + 10% 쿠폰 · 브랜드별 상이",
+   "tags": [
+    "아울렛",
+    "쿠폰 10%",
+    "~50%"
+   ],
+   "start": null,
+   "end": null,
+   "url": "https://www.kolonmall.com/",
+   "link_kind": "home",
+   "evidence_url": "https://www.kolonmall.com/",
+   "note_link": "메인 배너 '아울렛 슈퍼위크 아울렛, ~50% OFF+10% 쿠폰' 확인(아울렛 페이지는 스크립트 렌더)",
+   "found_via": "확장 워치리스트(코오롱몰) 메인 배너",
+   "evidence": "kolonmall.com 메인 배너 (2026-11-30 확인)",
+   "check": {
+    "http": 200,
+    "final_url": "https://www.kolonmall.com/",
+    "bytes": 1455759,
+    "verdict": "ok",
+    "note": "",
+    "checked_at": "2026-12-04T06:56:33+09:00",
+    "discount_seen": [
+     "15%",
+     "쿠폰",
+     "~30%"
+    ]
+   }
+  },
+  {
+   "id": "xexymix",
+   "brand": "젝시믹스",
+   "brand_en": "XEXYMIX",
+   "category": "패션",
+   "types": [
+    "블프"
+   ],
+   "title": "애프터 블프 — 단 10일",
+   "benefit": "쿠폰 최대 40%",
+   "benefit_detail": "10/20/30/40% 쿠폰 스크래치(금액 조건별) · 카운트다운 특가 58~79%",
+   "tags": [
+    "애슬레저",
+    "쿠폰",
+    "단 10일"
+   ],
+   "start": null,
+   "end": null,
+   "url": "https://www.xexymix.com/m/product_list.html?type=Y&xcode=029",
+   "link_kind": "sale",
+   "evidence_url": "https://www.xexymix.com/",
+   "note_link": "'애프터 블프 단 10일, 다시 없을 마지막 혜택' 페이지 · 쿠폰 최대 40% 확인",
+   "found_via": "확장 워치리스트(젝시믹스) 애프터 블프 기획전",
+   "evidence": "xexymix.com 애프터 블프 기획전 (2026-11-30 확인)",
+   "check": {
+    "http": 200,
+    "final_url": "https://www.xexymix.com/m/product_list.html?type=Y&xcode=029",
+    "bytes": 122902,
+    "verdict": "ok",
+    "note": "",
+    "checked_at": "2026-12-04T06:56:33+09:00",
+    "discount_seen": [
+     "10%",
+     "쿠폰",
+     "특가"
+    ]
+   }
+  },
+  {
+   "id": "centellian24",
+   "brand": "센텔리안24",
+   "brand_en": "Centellian24",
+   "category": "뷰티",
+   "types": [
+    "블프"
+   ],
+   "title": "BLACK FRIDAY",
+   "benefit": "최대 30%",
+   "benefit_detail": "마데카 크림·PDRN 앰플 등 품목별 20~30% · 글로벌 공식몰 달러 표기",
+   "tags": [
+    "블프",
+    "마데카",
+    "~30%"
+   ],
+   "start": null,
+   "end": null,
+   "url": "https://centellian24.com/",
+   "link_kind": "home",
+   "evidence_url": "https://centellian24.com/",
+   "note_link": "메인 상품 목록 'BLACK FRIDAY 20~30% off' 표기 확인",
+   "found_via": "발굴 후보(동국제약 센텔리안24 메가 브랜드 세일) → 공식몰 직접 확인",
+   "evidence": "centellian24.com 메인 (2026-11-30 확인)",
+   "check": {
+    "http": 200,
+    "final_url": "https://centellian24.com/",
+    "bytes": 955435,
+    "verdict": "ok",
+    "note": "",
+    "checked_at": "2026-12-04T06:56:33+09:00",
+    "discount_seen": [
+     "100%",
+     "0%",
+     "360%"
+    ]
+   }
+  },
+  {
+   "id": "nain",
+   "brand": "나인",
+   "brand_en": "Atelier Nain",
+   "category": "패션",
+   "types": [
+    "블프"
+   ],
+   "title": "Early Bird SALE",
+   "benefit": "최대 85%",
+   "benefit_detail": "얼리버드 세일 ~85% · 카카오 채널 추가 90% 쿠폰 안내",
+   "tags": [
+    "얼리버드",
+    "블프",
+    "~85%"
+   ],
+   "start": null,
+   "end": null,
+   "url": "https://www.nain.co.kr/m/index.html",
+   "link_kind": "home",
+   "evidence_url": "https://www.nain.co.kr/",
+   "note_link": "메인 배너 'Early bird SALE ~85%' 확인",
+   "found_via": "발굴 후보(나인 창립14주년 이벤트) → 공식몰 직접 확인",
+   "evidence": "nain.co.kr 메인 배너 (2026-11-30 확인)",
+   "check": {
+    "http": 200,
+    "final_url": "https://www.nain.co.kr/m/index.html",
+    "bytes": 66432,
+    "verdict": "ok",
+    "note": "",
+    "checked_at": "2026-12-04T06:56:34+09:00",
+    "discount_seen": [
+     "~85%",
+     "쿠폰",
+     "100%"
+    ]
+   }
+  },
+  {
+   "id": "amoremall",
+   "brand": "아모레몰",
+   "brand_en": "AMORE MALL",
+   "category": "뷰티",
+   "types": [
+    "자사몰 단독"
+   ],
+   "title": "12월 아모레위크",
+   "benefit": "최대 74%",
+   "benefit_detail": "아모레몰 통합 기획전 최대 74% + 누구나 5종 쿠폰팩(최대 20%) + 앱전용 5%·카카오플친 10% 쿠폰",
+   "tags": [
+    "쿠폰 중복 불가",
+    "앱 전용 쿠폰",
+    "조기 종료 가능"
+   ],
+   "start": "2026-12-01",
+   "end": "2026-12-06",
+   "url": "https://www.amoremall.com/kr/ko/display/event_detail?planDisplaySn=15400",
+   "link_kind": "sale",
+   "evidence_url": "https://www.amoremall.com/kr/ko/display/event_detail?planDisplaySn=15400",
+   "note_link": "아모레몰 12월 아모레위크 이벤트 페이지(제목·본문 '최대 74%SALE')",
+   "found_via": "워치리스트(아모레몰) 세일 페이지 후보",
+   "evidence": "아모레몰 이벤트 페이지(2026-12-01 직접 확인): 제목 '[통합] 12월 아모레위크! 최대 74% SALE', 본문 '최대 74%SALE' 섹션, 5종 쿠폰팩 12/1~12/6",
+   "note": "쿠폰팩은 타 쿠폰과 중복 불가·단독 사용. 기간은 페이지 내 5종 쿠폰팩(12/1~12/6)과 동일 주제 기획전 표기 기준",
+   "check": {
+    "http": 200,
+    "final_url": "https://www.amoremall.com/kr/ko/display/event_detail?planDisplaySn=15400",
+    "bytes": 566041,
+    "verdict": "ok",
+    "note": "",
+    "checked_at": "2026-12-04T06:56:33+09:00",
+    "discount_seen": [
+     "최대 74%",
+     "74%",
+     "쿠폰"
+    ]
+   }
+  },
+  {
+   "id": "innisfree",
+   "brand": "이니스프리",
+   "brand_en": "INNISFREE",
+   "category": "뷰티",
+   "types": [
+    "자사몰 단독"
+   ],
+   "title": "26년 마지막 특가템",
+   "benefit": "최대 50%+증정",
+   "benefit_detail": "클렌징 2개 이상 ~50%, 세럼·크림 20~40%, 블랙티+홀리데이 WEEK ~50%+추가증정",
+   "tags": [
+    "2개 이상 구매",
+    "앱푸시 쿠폰",
+    "회원 혜택"
+   ],
+   "start": "2026-12-01",
+   "end": "2026-12-06",
+   "url": "https://www.innisfree.com/kr/ko/ca/event/106840",
+   "link_kind": "sale",
+   "evidence_url": "https://www.innisfree.com/kr/ko/ca/event/106840",
+   "note_link": "이니스프리 '26년 마지막 특가템 ~50%+증정' 이벤트 페이지",
+   "found_via": "워치리스트(이니스프리) 세일 페이지 후보",
+   "evidence": "이니스프리 이벤트 페이지(2026-12-01 직접 확인): 제목 '26년 마지막 특가템⛄ ~50%+증정 혜택', 본문 '겨울 특가템'·'12월 특가템' 및 클렌징 2개이상 ~50%·세트 20~40% 표기, 블랙티+홀리데이 WEEK 12.1(화)~12.6(일)",
+   "note": "기간은 페이지 내 '블랙티+홀리데이 WEEK'·룰렛 배너의 12.1~12.6 표기 기준",
+   "check": {
+    "http": 200,
+    "final_url": "https://www.innisfree.com/kr/ko/ca/event/106840",
+    "bytes": 1007555,
+    "verdict": "ok",
+    "note": "",
+    "checked_at": "2026-12-04T06:56:33+09:00",
+    "discount_seen": [
+     "특가",
+     "~50%",
+     "증정"
+    ]
+   }
+  },
+  {
+   "id": "lg",
+   "brand": "LG전자",
+   "brand_en": "LGE.COM",
+   "category": "가전·디지털",
+   "types": [
+    "시즌오프"
+   ],
+   "title": "엘지닷 연말결산 파이널 세일",
+   "benefit": "쿠폰팩 100만원",
+   "benefit_detail": "앱전용 6종 쿠폰팩 100만원(12.31까지) + 결제 혜택(신한카드 50만원 이상 10% 캐시백, 현대카드M 20만원 이상 18만원 캐시백, 카카오페이X비씨 15만원 이상 8% 할인, 결제일 할인 7%) + 베스트셀러 세일·다품목 혜택",
+   "tags": [
+    "앱 전용",
+    "쿠폰팩",
+    "카드 혜택"
+   ],
+   "start": "2026-12-01",
+   "end": "2026-12-17",
+   "url": "https://www.lge.co.kr/benefits/exhibitions/detail-PE01056015",
+   "link_kind": "sale",
+   "evidence_url": "https://www.lge.co.kr/benefits/exhibitions/detail-PE01056015",
+   "note_link": "연말결산 파이널 세일 안내 페이지(12.1~12.17, 쿠폰팩·결제 혜택 표기 확인)",
+   "found_via": "워치리스트 후보(LG전자 세일 페이지 /benefits) → 공식몰 페이지 직접 확인",
+   "evidence": "2026-12-02 LGE.COM '엘지닷 연말결산 FINAL SALE' 페이지에서 기간 12.1~12.17, 쿠폰팩 100만원·카드 혜택 직접 확인",
+   "note": "쿠폰·카드 혜택 조건은 상품·카드별로 다름(페이지 유의사항)",
+   "check": {
+    "http": 200,
+    "final_url": "https://www.lge.co.kr/benefits/exhibitions/detail-PE01056015",
+    "bytes": 824228,
+    "verdict": "ok",
+    "note": "",
+    "checked_at": "2026-12-04T06:56:34+09:00",
+    "discount_seen": [
+     "쿠폰",
+     "특가",
+     "100%"
+    ]
+   }
+  },
+  {
+   "id": "dyson",
+   "brand": "다이슨",
+   "brand_en": "DYSON",
+   "category": "가전·디지털",
+   "types": [
+    "시즌오프"
+   ],
+   "title": "다이슨 홀리데이 카운트다운 딜",
+   "benefit": "매일 바뀌는 특가",
+   "benefit_detail": "12.1~12.23 매일 상품·혜택이 바뀌는 카운트다운 딜. 슈퍼소닉 뉴럴 599,000→439,000원(7만원 상당 사은품), 디지털 슬림 599,000→308,550원(삼성·롯데·하나카드 15% 추가할인 포함), r2 뉴로비 1,369,000→990,000원(4만원 상당 사은품)",
+   "tags": [
+    "사은품",
+    "카드 할인",
+    "매일 변경"
+   ],
+   "start": "2026-12-01",
+   "end": "2026-12-23",
+   "url": "https://www.dyson.co.kr/promotions/countdown-deal-2026",
+   "link_kind": "sale",
+   "evidence_url": "https://www.dyson.co.kr/promotions/countdown-deal-2026",
+   "note_link": "홀리데이 카운트다운 딜 페이지(12.1~12.23, 상품별 정상가·최대 혜택가 표기 확인)",
+   "found_via": "워치리스트 후보(다이슨 세일 페이지) → 공식몰 페이지 직접 확인",
+   "evidence": "2026-12-02 다이슨 공식몰 '홀리데이 카운트다운 딜' 페이지에서 기간 12.1~12.23, 상품별 정상가·최대 혜택가·사은품 직접 확인",
+   "note": "'최대 혜택가'는 카드사 추가 할인을 포함한 금액이라 결제 카드에 따라 달라짐",
+   "check": {
+    "http": 200,
+    "final_url": "https://www.dyson.co.kr/promotions/countdown-deal-2026",
+    "bytes": 556658,
+    "verdict": "ok",
+    "note": "",
+    "checked_at": "2026-12-04T06:56:34+09:00",
+    "discount_seen": [
+     "5% 할인",
+     "쿠폰",
+     "2%"
+    ]
+   }
+  },
+  {
+   "id": "essa",
+   "brand": "에싸",
+   "brand_en": "ESSA",
+   "category": "라이프",
+   "types": [
+    "자사몰 단독"
+   ],
+   "title": "MERRY ESSA 2026 그랜드 피날레",
+   "benefit": "최대 30% + 사은품",
+   "benefit_detail": "공식몰 단독 최대 30% 할인(바크·하이델 컬렉션) + 가죽케어 키트·쿠션 2개 증정, 구매 시 신세계 상품권 3만원 증정, 전체 가죽 무료 업그레이드(최대 60만원 상당), 허그 등쿠션·스툴 반값",
+   "tags": [
+    "공식몰 단독",
+    "상품권 3만원",
+    "가죽 업그레이드"
+   ],
+   "start": null,
+   "end": null,
+   "url": "https://essasofa.co.kr/main/html.php?htmid=proc/event/jsm/2026/12/main_event.html&from=gnbTxt",
+   "link_kind": "sale",
+   "evidence_url": "https://essasofa.co.kr/main/html.php?htmid=proc/event/jsm/2026/12/main_event.html&from=gnbTxt",
+   "note_link": "2026 MERRY ESSA GRAND FINALE 이벤트 페이지('공식몰 단독 최대 30% 할인 + 사은품')",
+   "found_via": "워치리스트 후보(에싸 세일 페이지) → 공식몰 페이지 직접 확인",
+   "evidence": "2026-12-02 에싸 공식몰 '2026 MERRY ESSA - GRAND FINALE' 페이지에서 '공식몰 단독 최대 30% 할인 + 사은품 + 상품권 증정' 직접 확인",
+   "note": "행사 전체 기간 표기 없음(12/10 라이브 특집 별도)",
+   "check": {
+    "http": 200,
+    "final_url": "https://m.essasofa.co.kr/main/html.php?htmid=proc%2Fevent%2Fjsm%2F2026%2F12%2Fmain_event.html&from=gnbTxt",
+    "bytes": 314160,
+    "verdict": "ok",
+    "note": "",
+    "checked_at": "2026-12-04T06:56:36+09:00",
+    "discount_seen": [
+     "33%",
+     "50%",
+     "90%"
+    ]
+   }
+  },
+  {
+   "id": "ckdhc",
+   "brand": "종근당건강",
+   "brand_en": "CKD HEALTHCARE",
+   "category": "라이프",
+   "types": [
+    "멤버십"
+   ],
+   "title": "12월 메가적립위크",
+   "benefit": "최대 48% + 쿠폰 20%",
+   "benefit_detail": "연말 선물세트 최대 48% 할인(공식몰 배너 표기) · 장바구니 20% 쿠폰(10만원 이상, 최대 2.5만원)·15% 쿠폰(5만원 이상, 최대 1.5만원) 12/6까지 · 기획전 168개 상품 품목별 10~46%",
+   "tags": [
+    "쿠폰 20%",
+    "선물세트",
+    "쿠폰 ~12/6"
+   ],
+   "start": null,
+   "end": null,
+   "url": "https://ckdhcmall.co.kr/prdExhibitView.do?idx=558",
+   "link_kind": "sale",
+   "evidence_url": "https://ckdhcmall.co.kr/prdExhibitView.do?idx=558",
+   "note_link": "종근당건강몰 상단 '메가적립' 메뉴가 여는 12월 메가적립위크 기획전",
+   "found_via": "뉴스 발굴(종근당건강 CKD 블프 기사) → 공식몰 기획전 직접 확인",
+   "evidence": "2026-12-03 종근당건강 공식몰 '12월 메가적립위크'(idx=558)에서 20%·15% 장바구니 쿠폰(2026-12-06까지)·168개 상품·상단 '연말 선물세트 ~48%' 표기 확인",
+   "note": "행사 전체 기간 표기 없음(쿠폰 사용기간 ~2026-12-06)",
+   "check": {
+    "http": 200,
+    "final_url": "https://ckdhcmall.co.kr/prdExhibitView.do?idx=558",
+    "bytes": 273451,
+    "verdict": "ok",
+    "note": "",
+    "checked_at": "2026-12-04T06:56:34+09:00",
+    "discount_seen": [
+     "쿠폰",
+     "20%",
+     "15%"
+    ]
+   }
+  },
+  {
+   "id": "reebok",
+   "brand": "리복",
+   "brand_en": "REEBOK",
+   "category": "패션",
+   "types": [
+    "블프"
+   ],
+   "title": "리복 스페셜 블랙프라이데이",
+   "benefit": "~20% + 쿠폰 20%",
+   "benefit_detail": "코오롱몰 리복 브랜드관 블랙프라이데이 특별전, 상품 최대 20% 할인 + 리복 스페셜 쿠폰 2장(최대 20% 추가 할인)",
+   "tags": [
+    "쿠폰 2장",
+    "슈즈·어패럴",
+    "~12/8"
+   ],
+   "start": "2026-12-02",
+   "end": "2026-12-08",
+   "url": "https://www.kolonmall.com/Special/260726",
+   "link_kind": "sale",
+   "evidence_url": "https://www.kolonmall.com/Special/260726",
+   "note_link": "페이지 제목 '블랙프라이데이 ~20% OFF+최대 20% 쿠폰', 하단 브랜드관 기간 26.12.02~26.12.08",
+   "found_via": "워치리스트 후보(코오롱몰 기획전) → 리복 특별전 페이지 직접 확인",
+   "evidence": "2026-12-03 코오롱몰 '블랙프라이데이 ~20% OFF+최대 20% 쿠폰' 페이지에서 상품 10~36% 할인가·쿠폰 2장(최대 20%)·기간 26.12.02~26.12.08 확인",
+   "note": "코오롱몰 안 리복 공식 브랜드관",
+   "check": {
+    "http": 200,
+    "final_url": "https://www.kolonmall.com/Special/260726",
+    "bytes": 252463,
+    "verdict": "ok",
+    "note": "",
+    "checked_at": "2026-12-04T06:56:34+09:00",
+    "discount_seen": [
+     "~20%",
+     "최대 20%",
+     "쿠폰"
+    ]
+   }
+  },
+  {
+   "id": "chouetties",
+   "brand": "슈에띠즈",
+   "brand_en": "CHOUETTIES",
+   "category": "패션",
+   "types": [
+    "시즌오프"
+   ],
+   "title": "연말의 특별한 혜택 슈에띠즈 클리어런스",
+   "benefit": "최대 65%",
+   "benefit_detail": "26FW 클리어런스 최대 65% OFF, 니트·티셔츠 50% 구간은 12/2~12/6",
+   "tags": [
+    "26FW",
+    "니트 50%",
+    "~12/15"
+   ],
+   "start": "2026-12-02",
+   "end": "2026-12-15",
+   "url": "https://www.kolonmall.com/Special/260700",
+   "link_kind": "sale",
+   "evidence_url": "https://www.kolonmall.com/Special/260700",
+   "note_link": "페이지 상단 '최대 65% OFF' + 브랜드관 기간 26.12.02~26.12.15",
+   "found_via": "워치리스트 후보(코오롱몰 기획전) → 슈에띠즈 클리어런스 페이지 직접 확인",
+   "evidence": "2026-12-03 코오롱몰 '연말의 특별한 혜택 슈에띠즈 클리어런스' 페이지에서 '최대 65% OFF', 니트·티셔츠 50% OFF(12/2~12/6), 브랜드관 기간 26.12.02~26.12.15 확인",
+   "note": "코오롱몰 안 슈에띠즈(럭키슈에뜨) 브랜드관",
+   "check": {
+    "http": 200,
+    "final_url": "https://www.kolonmall.com/Special/260700",
+    "bytes": 639977,
+    "verdict": "ok",
+    "note": "",
+    "checked_at": "2026-12-04T06:56:34+09:00",
+    "discount_seen": [
+     "최대 65%",
+     "50% OFF",
+     "50%OFF"
+    ]
+   }
+  },
+  {
+   "id": "they",
+   "brand": "데이",
+   "brand_en": "THEY",
+   "category": "패션",
+   "types": [
+    "시즌오프",
+    "자사몰 단독"
+   ],
+   "title": "THEY 99데이 SALE",
+   "benefit": "최대 82%",
+   "benefit_detail": "26 F/W 시즌오프 — 니트·티셔츠·팬츠 9,900원부터, 자켓·패딩·데님까지 4개 가격대(9,900~99,000원) 특가. 품목별 최대 82%",
+   "tags": [
+    "26 F/W",
+    "9,900원부터",
+    "~12/14"
+   ],
+   "start": "2026-12-03",
+   "end": "2026-12-14",
+   "url": "https://they.kr/product/list.html?cate_no=583",
+   "link_kind": "sale",
+   "evidence_url": "https://they.kr/product/list.html?cate_no=583",
+   "note_link": "공식몰 상단 'T H E Y 99데이 SALE' 메뉴가 여는 세일 상품 목록(카테고리 583)",
+   "found_via": "사용자 요청(데이(THEY) 공식몰) → 공식몰 첫 화면·세일 페이지 직접 확인",
+   "evidence": "2026-12-03 they.kr 첫 화면 '99 DAY SALE' 배너·'UP TO 82% OFF' 표기, 카운트다운 스크립트상 행사 2026-12-03 11:00 ~ 2026-12-15 00:00, 세일 목록 4페이지 73개 상품에서 최대 82%(세미 크롭 라운드 니트 반팔 티셔츠 54,000→9,900원) 확인",
+   "note": "9,900원~99,000원 4개 가격대 구성, 일부 사이즈 예약 발송",
+   "check": {
+    "http": 200,
+    "final_url": "https://they.kr/product/list.html?cate_no=583",
+    "bytes": 213630,
+    "verdict": "ok",
+    "note": "",
+    "checked_at": "2026-12-04T06:56:35+09:00",
+    "discount_seen": [
+     "100%",
+     "10% 할인",
+     "쿠폰"
+    ]
+   }
+  },
+  {
+   "id": "ssfshop",
+   "brand": "SSF샵",
+   "brand_en": "SSF SHOP",
+   "category": "패션",
+   "types": [
+    "아울렛",
+    "패션"
+   ],
+   "title": "[KUHO PLUS] 아울렛 슈퍼 위크",
+   "benefit": "최대 60% + 5% 쿠폰",
+   "benefit_detail": "쿠호플러스 아울렛 슈퍼위크 — 상품 최대 60% 할인(결제 시 자동 적용) + 무제한 5% 쿠폰(최대 10만원, 상품 상세에서 다운로드)",
+   "tags": [
+    "최대 60%",
+    "5% 쿠폰",
+    "~12/11"
+   ],
+   "start": "2026-12-01",
+   "end": "2026-12-11",
+   "url": "https://www.ssfshop.com/special/125880/view",
+   "link_kind": "sale",
+   "evidence_url": "https://www.ssfshop.com/special/125880/view",
+   "note_link": "기획전 페이지 상단 'SUPER WEEK BENEFIT · 최대 60% OFF + 5% 쿠폰 혜택 · 12.1 10:00 - 12.11 09:59' 표기 확인",
+   "found_via": "워치리스트 후보(SSF샵 기획전) → 공식몰 기획전 페이지 직접 확인",
+   "evidence": "2026-12-04 ssfshop.com 기획전 페이지에서 '최대 60% OFF + 5% 쿠폰'(쿠폰 최대 10만원, 12.11 09:59까지), 행사 기간 12.1 10:00~12.11 09:59, 상품별 할인율(20~60%) 직접 확인",
+   "note": "삼성물산 패션부문 통합몰(SSF SHOP) 기획전 — 입점 브랜드 쿠호플러스(kuho plus) 아울렛 상품 대상"
+  },
+  {
+   "id": "kolonsport",
+   "brand": "코오롱스포츠",
+   "brand_en": "KOLON SPORT",
+   "category": "패션",
+   "types": [
+    "기획전",
+    "겨울"
+   ],
+   "title": "겨울의 매일을 위한 포근한 한 켤레 · 윈터슈즈 20% + 구매금액별 혜택",
+   "benefit": "20%",
+   "benefit_detail": "윈터슈즈(솟솟뮬·모카신·퍼피베드 등) 20% 할인 + 구매금액별 혜택, 일부 상품 제외 · 공식 온라인 스토어·코오롱몰에서만 진행",
+   "tags": [
+    "윈터슈즈",
+    "20%",
+    "~12/27"
+   ],
+   "start": "2026-12-04",
+   "end": "2026-12-27",
+   "url": "https://www.kolonsport.com/Special/251391",
+   "link_kind": "sale",
+   "evidence_url": "https://www.kolonsport.com/Special/251391",
+   "note_link": "기획전 페이지 '윈터슈즈 20% + 구매금액별 혜택', 행사 기간 2026.12.4 10:00 ~ 12.27 23:59 표기 확인",
+   "found_via": "워치리스트 후보(코오롱스포츠 기획전) → 공식몰 기획전 페이지 직접 확인",
+   "evidence": "2026-12-04 kolonsport.com 기획전 페이지에서 '윈터슈즈 20% + 구매금액별 혜택', 행사 기간 2026.12.4(금) 10:00 ~ 12.27(일) 23:59, 일부 상품 제외 문구 직접 확인",
+   "note": "12/4 10:00 오픈 · 코오롱몰에서도 동일 행사 진행"
+  }
+ ],
+ "stats": {
+  "events": 51,
+  "archived_today": 3,
+  "checked": 49,
+  "new_candidates": 697,
+  "discovered_candidates": 8,
+  "auto_added": 2
+ },
+ "audit": [
+  {
+   "at": "2026-11-28T22:08:55+09:00",
+   "kind": "전수 실사(2026-11-28)",
+   "note": "공홈 메인 13곳 재판정 + 전체 카드 할인율·기간 대조. 삭제 4건 / 수정 26건"
+  },
+  {
+   "at": "2026-12-04T07:30:00+09:00",
+   "kind": "신규 등재(2026-12-04)",
+   "note": "공식몰 페이지에서 할인·기간 확인한 2건 추가 — SSF샵 [KUHO PLUS] 아울렛 슈퍼 위크, 코오롱스포츠 윈터슈즈 20%"
+  }
+ ]
 }
