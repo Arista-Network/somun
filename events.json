@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-03",
-  "as_of_time": "2026-12-03T07:02:51+09:00",
+  "as_of_time": "2026-12-03T11:45:00+09:00",
   "notice": "각 브랜드 공식몰과 보도자료를 2026-12-03에 점검한 값입니다. 할인율은 품목별 최대치이며, 재고·쿠폰 조건에 따라 달라질 수 있습니다. '기간 미표기'는 공홈에 종료일이 적혀 있지 않았다는 뜻입니다.",
   "events": [
     {
@@ -1972,12 +1972,52 @@
           "50%OFF"
         ]
       }
+    },
+    {
+      "id": "they",
+      "brand": "데이",
+      "brand_en": "THEY",
+      "category": "패션",
+      "types": [
+        "시즌오프",
+        "자사몰 단독"
+      ],
+      "title": "THEY 99데이 SALE",
+      "benefit": "최대 82%",
+      "benefit_detail": "26 F/W 시즌오프 — 니트·티셔츠·팬츠 9,900원부터, 자켓·패딩·데님까지 4개 가격대(9,900~99,000원) 특가. 품목별 최대 82%",
+      "tags": [
+        "26 F/W",
+        "9,900원부터",
+        "~12/14"
+      ],
+      "start": "2026-12-03",
+      "end": "2026-12-14",
+      "url": "https://they.kr/product/list.html?cate_no=583",
+      "link_kind": "sale",
+      "evidence_url": "https://they.kr/product/list.html?cate_no=583",
+      "note_link": "공식몰 상단 'T H E Y 99데이 SALE' 메뉴가 여는 세일 상품 목록(카테고리 583)",
+      "found_via": "사용자 요청(데이(THEY) 공식몰) → 공식몰 첫 화면·세일 페이지 직접 확인",
+      "evidence": "2026-12-03 they.kr 첫 화면 '99 DAY SALE' 배너·'UP TO 82% OFF' 표기, 카운트다운 스크립트상 행사 2026-12-03 11:00 ~ 2026-12-15 00:00, 세일 목록 4페이지 73개 상품에서 최대 82%(세미 크롭 라운드 니트 반팔 티셔츠 54,000→9,900원) 확인",
+      "note": "9,900원~99,000원 4개 가격대 구성, 일부 사이즈 예약 발송",
+      "check": {
+        "http": 200,
+        "final_url": "https://they.kr/product/list.html?cate_no=583",
+        "bytes": 213488,
+        "verdict": "ok",
+        "note": "할인율(%)은 상품 카드에서 스크립트로 표시 — 브라우저에서 최대 82% 확인",
+        "checked_at": "2026-12-03T11:35:32+09:00",
+        "discount_seen": [
+          "100%",
+          "10% 할인",
+          "쿠폰"
+        ]
+      }
     }
   ],
   "stats": {
-    "events": 51,
+    "events": 52,
     "archived_today": 0,
-    "checked": 51,
+    "checked": 52,
     "new_candidates": 217,
     "discovered_candidates": 3,
     "auto_added": 0
