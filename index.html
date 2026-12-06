@@ -194,6 +194,22 @@
     color:var(--lav-deep); font-weight:800;
   }
 
+  /* 정렬 줄 — 카테고리·유형 필터와 구분되게 위에 얇은 선을 둔다 */
+  .sortrow{
+    display:flex; align-items:center; gap:6px;
+    margin-top:6px; padding:8px 16px 4px; border-top:1px solid var(--hair);
+  }
+  .sortrow .slabel{font-size:10.5px; font-weight:700; color:var(--faint); letter-spacing:-.01em}
+  .sortchip{
+    appearance:none; height:29px; padding:0 12px; border-radius:999px;
+    border:1px solid var(--line); background:var(--surface); color:var(--ink-2);
+    font-size:11.5px; font-weight:600; letter-spacing:-.01em; cursor:pointer;
+    display:inline-flex; align-items:center;
+    transition:background .14s, color .14s, border-color .14s;
+  }
+  .sortchip[aria-pressed="true"]{background:var(--lav-deep); border-color:var(--lav-deep); color:#ffffff; font-weight:800}
+  .sortchip:active{transform:scale(.97)}
+
   /* ───────── 피드 ───────── */
   .feed{
     flex:1 1 auto; min-height:0; overflow-y:auto; overscroll-behavior:contain;
@@ -454,6 +470,11 @@
   <div class="chips" id="chipWrap">
     <div class="chiprow" id="catChips" role="group" aria-label="카테고리"></div>
     <div class="chiprow types" id="typeChips" role="group" aria-label="유형"></div>
+    <div class="sortrow" id="sortRow" role="group" aria-label="정렬 기준">
+      <span class="slabel" aria-hidden="true">정렬</span>
+      <button class="sortchip" type="button" data-sort="soon" aria-pressed="true">마감임박순</button>
+      <button class="sortchip" type="button" data-sort="discount" aria-pressed="false">최대할인순</button>
+    </div>
   </div>
 
   <!-- 피드 -->
@@ -518,13 +539,21 @@ const TYPES = ["블프", "자사몰 단독", "시즌오프", "패밀리세일", 
 const AS_OF = new Date(DATA.as_of + "T00:00:00+09:00");
 const FAV_KEY = "somun.favs.v1";
 
+/* 혜택 문구에서 가장 큰 할인율(%)을 뽑는다. 없으면 null. */
+const pctOf = s => {
+  const m = String(s || "").match(/(\d{1,3})\s*%/g);
+  if (!m) return null;
+  const nums = m.map(x => parseInt(x, 10)).filter(n => n <= 100);
+  return nums.length ? Math.max(...nums) : null;
+};
+
 const EVENTS = DATA.events.map(e => {
   let days = null;
   if (e.end) {
     const end = new Date(e.end + "T00:00:00+09:00");
     days = Math.round((end - AS_OF) / 86400000);
   }
-  return {...e, days, tags: (e.tags || []).slice(0, 3)};
+  return {...e, days, disc: pctOf(e.benefit), tags: (e.tags || []).slice(0, 3)};
 });
 
 const $ = id => document.getElementById(id);
@@ -537,7 +566,7 @@ function saveFavs(){
   try { localStorage.setItem(FAV_KEY, JSON.stringify([...favs])); } catch (err) { /* 사생활 보호 모드 등 */ }
 }
 
-const state = {tab: "home", cat: "전체", type: null, q: ""};
+const state = {tab: "home", cat: "전체", type: null, q: "", sort: "soon"};
 
 /* ───────── 표기 헬퍼 ───────── */
 const fmtDate = s => { const [, m, d] = s.split("-"); return `${+m}.${d}`; };
@@ -609,12 +638,24 @@ function baseList(){
   }
   if (q) list = list.filter(e => hay(e).includes(q));
 
-  return list.sort((a, b) => {
+  /* 마감 임박 순 = 기간 미표기(상시)는 뒤로, 같으면 브랜드명 */
+  const bySoon = (a, b) => {
     const av = a.days === null ? 9999 : a.days;
     const bv = b.days === null ? 9999 : b.days;
     return av - bv || a.brand.localeCompare(b.brand, "ko");
-  });
+  };
+  if (state.sort === "discount") {
+    /* 최대 할인 순 = 할인율 큰 카드부터, 숫자 없는 카드는 맨 뒤 */
+    return list.sort((a, b) => {
+      const av = a.disc === null ? -1 : a.disc;
+      const bv = b.disc === null ? -1 : b.disc;
+      return bv - av || bySoon(a, b);
+    });
+  }
+  return list.sort(bySoon);
 }
+
+const sortLabel = () => state.sort === "discount" ? "최대 할인 순" : "마감 임박 순";
 
 function feedLabel(count){
   const q = state.q.trim();
@@ -622,8 +663,8 @@ function feedLabel(count){
   if (state.tab === "soon") return state.cat !== "전체" ? `${state.cat} · 3일 안에 마감` : "3일 안에 마감";
   if (state.tab === "wish") return "찜한 세일";
   if (state.tab === "category") return "검색 결과";
-  if (state.cat !== "전체") return `${state.cat} · 마감 임박 순`;
-  return "마감 임박 순";
+  if (state.cat !== "전체") return `${state.cat} · ${sortLabel()}`;
+  return sortLabel();
 }
 
 function emptyText(){
@@ -686,6 +727,8 @@ function syncChips(){
     b.setAttribute("aria-pressed", String(b.dataset.cat === state.cat)));
   document.querySelectorAll("#typeChips .chip").forEach(b =>
     b.setAttribute("aria-pressed", String(b.dataset.type === state.type)));
+  document.querySelectorAll("#sortRow .sortchip").forEach(b =>
+    b.setAttribute("aria-pressed", String(b.dataset.sort === state.sort)));
 }
 
 /* ───────── 화면 전환 ───────── */
@@ -768,6 +811,13 @@ document.addEventListener("click", ev => {
     const v = typeChip.dataset.type;
     state.type = state.type === v ? null : v;
     render(true);
+    return;
+  }
+
+  const sortChip = ev.target.closest("#sortRow .sortchip");
+  if (sortChip) {
+    const v = sortChip.dataset.sort;
+    if (state.sort !== v) { state.sort = v; render(true); }
     return;
   }
 
