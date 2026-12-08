@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>소문 (SOMUN) — 안 알려주던 세일</title>
 <meta name="description" content="안 알려주던 세일, 여기서만 소문. 각 브랜드 공식 홈페이지에서 진행 중인 할인과 이벤트를 모았습니다. 2026.12.08 기준.">
-<meta name="theme-color" content="#2e294e">
+<meta name="theme-color" content="#ffffff" id="themeColor">
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
 <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
@@ -15,6 +15,21 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="소문">
 <meta name="format-detection" content="telephone=no">
+<script>
+/* 테마 준비 — 첫 페인트 전에 정한다(깜박임 없음).
+   ① 저장된 선택(localStorage somun.theme) ② 그게 없으면 시스템 다크 모드 설정. */
+(function(){
+  var h = document.documentElement;
+  var saved = null;
+  try { saved = localStorage.getItem("somun.theme"); } catch (e) {}
+  if (saved !== "dark" && saved !== "light") saved = null;
+  var sysDark = false;
+  try { sysDark = !!(window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches); } catch (e) {}
+  h.setAttribute("data-theme", saved || (sysDark ? "dark" : "light"));
+  /* 앱(네이티브 WebView)에서는 시스템 바 자리를 네이티브가 비우므로 웹 안전영역 여백을 끈다(이중 여백 방지). */
+  if (/ SomunApp/.test(navigator.userAgent)) h.className += " in-app";
+})();
+</script>
 <style>
   /* ───────── 모던 고딕 (Pretendard · fonts/ 자체 호스팅) ─────────
      한글 전체 + 라틴 전체가 한 파일에 들어 있다. */
@@ -54,10 +69,44 @@
     --lav-soft:#ede9fe; --lav-tint:#f3f0ff;
     --red:#ef4444; --red-deep:#dc2626; --red-soft:#fee2e2;
     --lav-ink:#6d28d9;
+    /* 시스템 바 자리 — 브라우저(PWA)에서는 env(safe-area-inset-*)를 쓰고,
+       안드로이드 앱(WebView)에서는 네이티브가 인셋을 직접 비우므로 0 으로 둔다(이중 여백 방지). */
+    --safe-top:env(safe-area-inset-top,0px);
+    --safe-bottom:env(safe-area-inset-bottom,0px);
+    --appbar:rgba(255,255,255,.96);
+    --tabbar:rgba(255,255,255,.97);
+    --heart:#cfc9e0;
+    --card-shadow:rgba(46,41,78,.05);
+    --pill-bg:var(--ink); --pill-ink:var(--surface); --pill-bg-active:var(--ink-deep);
+    --page-g1:#ffffff; --page-g2:#f6f5fa; --page-g3:#e9e4f7;
     --sans:"Pretendard","Pretendard Variable","Apple SD Gothic Neo","Noto Sans KR",
       "Malgun Gothic",-apple-system,BlinkMacSystemFont,system-ui,sans-serif;
     --cute:"Jua",var(--sans);
   }
+
+  /* ───────── 다크 모드 ─────────
+     html[data-theme="dark"] — 시스템 설정(미디어 쿼리)과 상단 ☀️/🌙 버튼이 같은 값을 쓴다.
+     머리말 스크립트가 첫 페인트 전에 data-theme 를 정한다(저장값 → 시스템 설정 순).
+     앱 상태바·내비바 색(#111017)과 배경 --bg 를 정확히 같은 값으로 맞춘다. */
+  :root[data-theme="dark"]{
+    color-scheme:dark;
+    --bg:#111017; --surface:#191822; --surface-2:#232132;
+    --ink:#f0edf9; --ink-2:#d9d5ea; --muted:#a9a3c0; --faint:#8a84a2;
+    --line:#2b2839; --hair:#232030;
+    --ink-deep:#ffffff; --ink-soft:#262334;
+    --lav:#a78bfa; --lav-deep:#8b5cf6; --lav-pale:#c4b5fd;
+    --lav-soft:#2a2340; --lav-tint:#1e1b2c;
+    --red:#f87171; --red-deep:#ef4444; --red-soft:#3b2026;
+    --lav-ink:#c4b5fd;
+    --appbar:rgba(17,16,23,.94);
+    --tabbar:rgba(17,16,23,.96);
+    --heart:#4b4560;
+    --card-shadow:rgba(0,0,0,.34);
+    --pill-bg:#2c2544; --pill-ink:#dcd4ff; --pill-bg-active:#3a3160;
+    --page-g1:#1c1a27; --page-g2:#111017; --page-g3:#0b0a10;
+  }
+  /* 안드로이드 앱 — 시스템 바 자리는 네이티브 View 가 채운다 */
+  html.in-app{--safe-top:0px; --safe-bottom:0px}
   *{box-sizing:border-box; -webkit-tap-highlight-color:transparent}
   html{height:100%; -webkit-text-size-adjust:100%}
   body{
@@ -82,7 +131,7 @@
     body{
       padding:18px; align-items:center;
       background:
-        radial-gradient(120% 90% at 50% 0%, #ffffff 0%, #f6f5fa 55%, #e9e4f7 100%);
+        radial-gradient(120% 90% at 50% 0%, var(--page-g1) 0%, var(--page-g2) 55%, var(--page-g3) 100%);
     }
     .app{
       height:min(880px, calc(100dvh - 36px)); max-height:none;
@@ -96,8 +145,8 @@
   /* ───────── 상단 고정 앱 바 ───────── */
   .appbar{
     flex:none; position:relative; z-index:20;
-    padding-top:env(safe-area-inset-top);
-    background:rgba(255,255,255,.96);
+    padding-top:var(--safe-top);
+    background:var(--appbar);
     -webkit-backdrop-filter:saturate(180%) blur(14px);
     backdrop-filter:saturate(180%) blur(14px);
     border-bottom:1px solid var(--hair);
@@ -124,6 +173,12 @@
   }
   .icon-btn:active{background:var(--surface-2)}
   .icon-btn svg{width:21px; height:21px; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round}
+  /* 테마 전환(☀️/🌙) — 지금 테마의 반대 아이콘을 보여 준다 */
+  .theme-btn{width:40px; height:40px; color:var(--muted)}
+  .theme-btn .moon{display:none}
+  :root[data-theme="dark"] .theme-btn .sun{display:none}
+  :root[data-theme="dark"] .theme-btn .moon{display:block}
+  :root[data-theme="dark"] .theme-btn{color:var(--ink-2)}
 
   .searchwrap{
     overflow:hidden; max-height:0; opacity:0;
@@ -145,7 +200,7 @@
   .search input::-webkit-search-cancel-button,
   .search input::-webkit-search-decoration{-webkit-appearance:none; appearance:none; display:none}
   .search .clear{
-    flex:none; width:26px; height:26px; border:0; border-radius:50%; background:#cfc9e0;
+    flex:none; width:26px; height:26px; border:0; border-radius:50%; background:var(--heart);
     color:var(--surface); font-size:12px; line-height:1; cursor:pointer; display:none;
   }
   .search .clear.on{display:block}
@@ -158,12 +213,12 @@
   .banner .tagline em{font-style:normal; font-weight:700; color:var(--ink)}
   .banner-pill{
     flex:none; display:inline-flex; align-items:center; gap:5px; height:28px; padding:0 11px;
-    border-radius:999px; border:0; background:var(--ink);
-    color:#ffffff; font-size:11px; font-weight:800; letter-spacing:-.01em;
+    border-radius:999px; border:0; background:var(--pill-bg);
+    color:var(--surface); font-size:11px; font-weight:800; letter-spacing:-.01em;
     cursor:pointer; font-feature-settings:"tnum" 1;
   }
   .banner-pill s{width:4px; height:4px; border-radius:50%; background:var(--red); display:block}
-  .banner-pill:active{background:var(--ink-deep)}
+  .banner-pill:active{background:var(--pill-bg-active)}
 
   /* ───────── 가로 스크롤 칩 ───────── */
   .chips{flex:none; padding-bottom:10px; background:var(--surface); border-bottom:1px solid var(--hair)}
@@ -225,7 +280,7 @@
 
   .card{
     background:var(--surface); border:1px solid var(--line); border-radius:18px;
-    padding:15px 15px 13px; box-shadow:0 1px 2px rgba(46,41,78,.05);
+    padding:15px 15px 13px; box-shadow:0 1px 2px var(--card-shadow);
     animation:rise .22s ease both;
   }
   @keyframes rise{from{opacity:0; transform:translateY(5px)} to{opacity:1; transform:none}}
@@ -243,7 +298,7 @@
 
   .heart{
     flex:none; width:44px; height:44px; margin:-10px -10px 0 0; display:grid; place-items:center;
-    border:0; background:none; border-radius:50%; color:#cfc9e0; cursor:pointer;
+    border:0; background:none; border-radius:50%; color:var(--heart); cursor:pointer;
   }
   .heart svg{width:22px; height:22px; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linejoin:round}
   .heart[aria-pressed="true"]{color:var(--red)}
@@ -291,7 +346,7 @@
   .entry-cta{
     display:flex; align-items:center; gap:10px; margin:20px 4px 0; padding:14px 15px;
     background:var(--lav-soft); border:1px solid var(--line); border-radius:16px;
-    text-decoration:none; box-shadow:0 1px 2px rgba(46,41,78,.05);
+    text-decoration:none; box-shadow:0 1px 2px var(--card-shadow);
   }
   .entry-cta:active{transform:scale(.99)}
   .entry-cta .ec-txt{flex:1; min-width:0}
@@ -305,7 +360,7 @@
 
   .empty{display:none; padding:70px 20px 60px; text-align:center; color:var(--muted)}
   .empty.on{display:block}
-  .empty svg{width:30px; height:30px; margin:0 auto 14px; display:block; fill:none; stroke:#cfc9e0; stroke-width:1.7; stroke-linejoin:round}
+  .empty svg{width:30px; height:30px; margin:0 auto 14px; display:block; fill:none; stroke:var(--heart); stroke-width:1.7; stroke-linejoin:round}
   .empty b{display:block; color:var(--ink); font-size:14px; font-weight:700; letter-spacing:-.025em; margin-bottom:6px}
   .empty p{margin:0; font-size:11.5px; font-weight:500; line-height:1.7}
 
@@ -318,7 +373,7 @@
     appearance:none; text-align:left; cursor:pointer; min-height:98px;
     display:flex; flex-direction:column; gap:4px; padding:16px;
     background:var(--surface); border:1px solid var(--line); border-radius:18px;
-    box-shadow:0 1px 2px rgba(46,41,78,.05);
+    box-shadow:0 1px 2px var(--card-shadow);
   }
   .cat-card:active{transform:scale(.985)}
   .cat-card .nm{font-size:17px; font-weight:800; letter-spacing:-.035em; line-height:1.3; color:var(--ink)}
@@ -334,10 +389,10 @@
   /* ───────── 하단 탭 바 ───────── */
   .tabbar{
     flex:none; z-index:30; display:grid; grid-template-columns:repeat(4,1fr);
-    border-top:1px solid var(--hair); background:rgba(255,255,255,.97);
+    border-top:1px solid var(--hair); background:var(--tabbar);
     -webkit-backdrop-filter:saturate(180%) blur(14px);
     backdrop-filter:saturate(180%) blur(14px);
-    padding-bottom:env(safe-area-inset-bottom);
+    padding-bottom:var(--safe-bottom);
   }
   .tabbar button{
     appearance:none; border:0; background:none; cursor:pointer; position:relative;
@@ -366,7 +421,7 @@
   /* ───────── 뒤로가기 종료 안내 토스트 ─────────
      시스템 뒤로가기를 처음 누르면 하단에 2초 띄운다. 2초 안에 다시 누르면 앱이 닫힌다. */
   .toast{
-    position:absolute; left:50%; bottom:calc(60px + env(safe-area-inset-bottom) + 18px);
+    position:absolute; left:50%; bottom:calc(60px + var(--safe-bottom) + 18px);
     transform:translateX(-50%) translateY(8px);
     max-width:calc(100% - 44px); padding:11px 17px; border-radius:999px;
     background:rgba(24,21,46,.93); color:#ffffff;
@@ -382,6 +437,10 @@
 
   @media (max-width:374px){
     .banner-pill{display:none}
+    .bar{gap:2px; padding-left:14px}
+    .theme-btn{width:36px; height:36px}
+    .icon-btn{width:42px}
+    .wordmark .en{font-size:8px; letter-spacing:.18em}
   }
   @media (max-width:360px){
     .wordmark .ko{font-size:24px}
@@ -403,6 +462,10 @@
     <div class="bar">
       <a class="wordmark" href="index.html" aria-label="소문 홈"><span class="ko">소문<i class="dot" aria-hidden="true"></i></span><span class="en">SOMUN</span></a>
       <span class="bar-meta"><s></s>12.08 기준</span>
+      <button class="icon-btn theme-btn" id="themeToggle" type="button" aria-label="다크 모드로 전환" title="다크 모드로 전환">
+        <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.3M12 19.1v2.3M4.2 12H1.9M22.1 12h-2.3M6.3 6.3 4.7 4.7M19.3 19.3l-1.6-1.6M17.7 6.3l1.6-1.6M4.7 19.3l1.6-1.6"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.4 14.3A8.6 8.6 0 0 1 9.7 3.6a8.6 8.6 0 1 0 10.7 10.7z"/></svg>
+      </button>
       <button class="icon-btn" id="searchToggle" type="button" aria-label="검색" aria-expanded="false">
         <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>
       </button>
@@ -534,6 +597,54 @@ function saveFavs(){
 }
 
 const state = {tab: "home", cat: "전체", type: null, q: "", sort: "soon"};
+
+/* ───────── 테마 (라이트 / 다크) ─────────
+   머리말 스크립트가 이미 html[data-theme] 를 정해 두었다(저장값 → 시스템 설정).
+   여기서는 ① 상단 ☀️/🌙 버튼 ② 시스템 설정 변경 ③ 앱 네이티브 상태바·내비바 색을 맞춘다. */
+const THEME_KEY = "somun.theme";
+const themeColorMeta = $("themeColor");
+const themeBtn = $("themeToggle");
+const systemDarkMQ = window.matchMedia ? window.matchMedia("(prefers-color-scheme: dark)") : null;
+
+function savedTheme(){
+  try { const v = localStorage.getItem(THEME_KEY); return (v === "dark" || v === "light") ? v : null; }
+  catch (err) { return null; }
+}
+function currentTheme(){ return document.documentElement.getAttribute("data-theme") === "dark" ? "dark" : "light"; }
+
+function syncThemeChrome(t){
+  if (themeColorMeta) themeColorMeta.setAttribute("content", t === "dark" ? "#111017" : "#ffffff");
+  if (themeBtn) {
+    const next = t === "dark" ? "라이트" : "다크";
+    themeBtn.setAttribute("aria-label", next + " 모드로 전환");
+    themeBtn.setAttribute("title", next + " 모드로 전환");
+  }
+  /* 앱(네이티브 WebView)이면 상태바·내비바 색과 아이콘 밝기도 바로 맞춘다 */
+  try { if (window.SomunTheme && window.SomunTheme.setTheme) window.SomunTheme.setTheme(t); } catch (err) {}
+}
+function applyTheme(t){
+  document.documentElement.setAttribute("data-theme", t);
+  syncThemeChrome(t);
+}
+/* 네이티브가 보내는 시스템 테마(지금 실제로 다크인지) — 사용자가 직접 고른 값이 있으면 건드리지 않는다. */
+window.somunSetNativeTheme = function(mode){
+  if (savedTheme()) return;
+  applyTheme(mode === "dark" ? "dark" : "light");
+};
+
+if (themeBtn) {
+  themeBtn.addEventListener("click", () => {
+    const next = currentTheme() === "dark" ? "light" : "dark";
+    try { localStorage.setItem(THEME_KEY, next); } catch (err) { /* 사생활 보호 모드 등 */ }
+    applyTheme(next);
+  });
+}
+if (systemDarkMQ && systemDarkMQ.addEventListener) {
+  systemDarkMQ.addEventListener("change", ev => {
+    if (!savedTheme()) applyTheme(ev.matches ? "dark" : "light");
+  });
+}
+syncThemeChrome(currentTheme());   // 앱이면 지금 테마를 네이티브에 알려 상태바부터 맞춘다
 
 /* ───────── 표기 헬퍼 ───────── */
 const fmtDate = s => { const [, m, d] = s.split("-"); return `${+m}.${d}`; };
