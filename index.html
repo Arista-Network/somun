@@ -852,10 +852,11 @@ window.addEventListener("popstate", () => {
   setTimeout(armBackGuard, 2000);              // 2초가 지나면 다시 가드
 });
 
-/* 첫 터치·클릭·스크롤·키 입력 때도 가드를 채워 둔다(이미 있으면 아무 일도 하지 않는다). */
-["touchstart", "click", "keydown", "scroll"].forEach(ev =>
+/* Chrome History Manipulation Intervention 대응:
+   사용자 제스처 없이 pushState 를 걸면 브라우저가 뒤로가기 시 건너뛸 수 있다.
+   초기 로드 시에는 걸지 않고, 실제 pointerdown/touchstart/click/keydown 시점에 가드를 건다. */
+["pointerdown", "touchstart", "click", "keydown"].forEach(ev =>
   window.addEventListener(ev, armBackGuard, { passive: true }));
-armBackGuard();
 
 /* ───────── 시작 ───────── */
 buildChips();

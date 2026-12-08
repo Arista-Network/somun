@@ -1,7 +1,7 @@
 /* 소문(SOMUN) service worker — 앱 셸 오프라인 캐시. (v14: 인트로 제거 · 뒤로가기 두 번 종료 안내)
    화면(navigation)은 네트워크 우선, 실패하면 캐시된 index.html.
    https 배포 시에만 등록된다(build.py 의 index.html 참고). */
-const CACHE = "somun-v14";
+const CACHE = "somun-v15";
 const ASSETS = [
   "./",
   "./index.html",
