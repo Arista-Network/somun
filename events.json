@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-10",
-  "as_of_time": "2026-12-10T10:55:53+09:00",
+  "as_of_time": "2026-12-10T13:24:20+09:00",
   "notice": "각 브랜드 공식몰과 보도자료를 2026-12-10에 점검한 값입니다. 할인율은 품목별 최대치이며, 재고·쿠폰 조건에 따라 달라질 수 있습니다. '기간 미표기'는 공홈에 종료일이 적혀 있지 않았다는 뜻입니다.",
   "events": [
     {
@@ -2989,14 +2989,93 @@
           "0%"
         ]
       }
+    },
+    {
+      "id": "ilooo",
+      "brand": "일루",
+      "brand_en": "1555",
+      "category": "라이프",
+      "types": [
+        "시즌오프",
+        "자사몰 단독"
+      ],
+      "title": "연말 기획전 YEAR-END SALE",
+      "benefit": "최대 60%",
+      "benefit_detail": "퍼퓸시트·드라이시트 최대 40% · 도어스토퍼 귤 1개 30%·3개 40% · 구매 고객 전원 도어스토퍼 키링, 3만원 이상 리유저블백 증정(재고 소진 시까지)",
+      "tags": [
+        "최대 60%",
+        "키링 증정",
+        "12.31까지"
+      ],
+      "start": "2026-11-26",
+      "end": "2026-12-31",
+      "url": "https://ilooo.co.kr/product/project.html?cate_no=120",
+      "link_kind": "sale",
+      "found_via": "2026-12-10 네이버 발굴 신규몰 — 메인 배너·팝업 확인",
+      "evidence": "ilooo.co.kr 메인 배너·팝업 'YEAR-END SALE · 11.26 – 12.31 · 올해의 마지막, 최대 60%' · 기획전 페이지 '연말 기획전 최대 60% … 2026.11.26 – 12.31, 12월 31일까지' (2026-12-10 브라우저 확인)",
+      "note": "증정은 재고 소진 시까지",
+      "note_link": "기획전 페이지에 할인율·기간·증정이 그대로 보인다",
+      "check": {
+        "http": 200,
+        "final_url": "https://ilooo.co.kr/product/project.html?cate_no=120",
+        "bytes": 3159,
+        "verdict": "ok",
+        "via": "requests",
+        "note": "",
+        "checked_at": "2026-12-10T13:40:00+09:00",
+        "discount_seen": [
+          "최대 60%",
+          "30%",
+          "40%"
+        ]
+      }
+    },
+    {
+      "id": "harugonggan",
+      "brand": "하루의공간",
+      "brand_en": "HARUGONGGAN",
+      "category": "라이프",
+      "types": [
+        "시즌오프",
+        "자사몰 단독"
+      ],
+      "title": "크리스마스 타임딜",
+      "benefit": "최대 30%",
+      "benefit_detail": "연말 시즌한정 제품(발매트·식탁매트) 단 2일 타임딜 · 최대 30% 할인",
+      "tags": [
+        "최대 30%",
+        "2일 한정",
+        "12.11까지"
+      ],
+      "start": "2026-12-10",
+      "end": "2026-12-11",
+      "url": "https://harugonggan.com/",
+      "link_kind": "sale",
+      "found_via": "2026-12-10 네이버 발굴 신규몰 — 메인 배너·팝업 확인",
+      "evidence": "harugonggan.com 상단 배너 '12.10 THU - 12.11 FRI · 단 2일만 진행하는 타임딜 · 크리스마스 분위기 가득, 발매트와 식탁매트 한정특가' · 팝업 '크리스마스 타임딜, 연말 시즌한정 제품, 단 2일간 최대 30% 할인 중' (2026-12-10 브라우저 390px 확인)",
+      "note": "12.11 23:59 종료. 별도 기획전 페이지 문구에 기간이 없어 메인을 링크로 사용",
+      "note_link": "메인 상단 배너·팝업에 기간과 할인율이 보인다",
+      "check": {
+        "http": 200,
+        "final_url": "https://harugonggan.com/",
+        "bytes": 120000,
+        "verdict": "ok",
+        "via": "requests",
+        "note": "",
+        "checked_at": "2026-12-10T13:41:00+09:00",
+        "discount_seen": [
+          "최대 30%",
+          "30%"
+        ]
+      }
     }
   ],
   "stats": {
-    "events": 74,
+    "events": 76,
     "new_candidates": 1503,
     "discovered_candidates": 0,
     "archived_today": 0,
-    "checked": 74,
+    "checked": 0,
     "auto_added": 0,
     "chunks": {
       "expected": null,
