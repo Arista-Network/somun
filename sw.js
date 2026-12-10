@@ -1,7 +1,7 @@
-/* 소문(SOMUN) service worker — 앱 셸 오프라인 캐시. (v17: 카드 브랜드 로고 배지 · 공유 버튼 · OG/SEO)
+/* 소문(SOMUN) service worker — 앱 셸 오프라인 캐시. (v18: 브랜드 로고 2차 전수 반영 · 공유 버튼 · OG/SEO)
    화면(navigation)은 네트워크 우선, 실패하면 캐시된 index.html.
    https 배포 시에만 등록된다(build.py 의 index.html 참고). */
-const CACHE = "somun-v17";
+const CACHE = "somun-v18";
 const ASSETS = [
   "./",
   "./index.html",
