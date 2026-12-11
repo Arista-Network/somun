@@ -1122,7 +1122,7 @@ function brFiltered(){
 function brRow(r){
   const name = r[0], cat = BR.data.cats[r[1]] || "", url = r[2], sale = r[3], en = r[4] || "";
   const on = favBrands.has(name);
-  const ava = name.replace(/[^가-힣A-Za-z0-9]/g, "").slice(0, 2) || "?";
+  const ava = name.replace(/[^가-힣A-Za-z]/g, "").slice(0, 2) || name.slice(0, 2) || "?";
   return `<div class="brow">
     <a class="blink" href="https://${url}" target="_blank" rel="noopener">
       <span class="bava lc${hash8(name)}" aria-hidden="true">${ava}</span>
@@ -1174,7 +1174,7 @@ function renderBrands(reset){
     if (reset) $("brandview").scrollTop = 0;
   }
   const rows = brFiltered();
-  $("bStat").innerHTML = `<b>${rows.length.toLocaleString("ko-KR")}</b> / ${BR.data.n.toLocaleString("ko-KR")}곳`;
+  $("bStat").innerHTML = `<b>${rows.length.toLocaleString("ko-KR")}</b>곳`;
   if (!rows.length) {
     $("blist").innerHTML = `<p class="bmsg">조건에 맞는 브랜드가 없어요.<br>다른 이름이나 카테고리로 찾아보세요.</p>`;
     $("bMore").hidden = true;
