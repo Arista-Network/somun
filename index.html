@@ -289,23 +289,11 @@
     -webkit-overflow-scrolling:touch; padding:10px 14px 24px;
   }
   .feed-head{
-    display:flex; align-items:center; justify-content:space-between; gap:10px;
+    display:flex; align-items:baseline; justify-content:space-between; gap:10px;
     padding:2px 4px 10px; font-size:10.5px; color:var(--muted); letter-spacing:-.005em;
   }
-  .feed-head .fh-cnt{min-width:0; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
   .feed-head b{color:var(--ink); font-weight:700; font-size:13px; letter-spacing:-.02em; font-feature-settings:"tnum" 1}
-  /* 할인율 순환 알약 — 필터 줄을 없애고 카운트 바 오른쪽에 하나만 둔다 */
-  .discbtn{
-    flex:none; appearance:none; display:inline-flex; align-items:center; gap:3px;
-    height:26px; padding:0 9px; border-radius:999px;
-    border:1px solid var(--line); background:var(--surface); color:var(--ink-2);
-    font-size:11px; font-weight:700; letter-spacing:-.02em; cursor:pointer;
-    transition:background .14s, color .14s, border-color .14s;
-  }
-  .discbtn svg{width:9px; height:9px; fill:none; stroke:currentColor; stroke-width:3; stroke-linecap:round; stroke-linejoin:round; opacity:.7}
-  .discbtn[aria-pressed="true"]{background:var(--lav-deep); border-color:var(--lav-deep); color:#ffffff; font-weight:800}
-  .discbtn[aria-pressed="true"] svg{opacity:.9}
-  .discbtn:active{transform:scale(.97)}
+  .feed-head .hint{font-size:10px; color:var(--faint); white-space:nowrap}
   .cards{display:flex; flex-direction:column; gap:8px}
 
   .card{
@@ -665,11 +653,8 @@
   <!-- 피드 -->
   <main class="feed" id="feed">
     <div class="feed-head">
-      <span class="fh-cnt"><b id="count">0</b>개 · <span id="countLabel">마감 임박 순</span></span>
-      <button class="discbtn" id="discBtn" type="button" aria-pressed="false" aria-label="할인율 전체">
-        <span id="discLabel">전체 할인</span>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
-      </button>
+      <span><b id="count">0</b>개 · <span id="countLabel">마감 임박 순</span></span>
+      <span class="hint">할인율은 품목별 최대</span>
     </div>
     <button class="favbar" id="favBar" type="button" hidden>
       <span id="favLabel">⭐ 관심 브랜드</span>
@@ -686,7 +671,7 @@
       <span class="ec-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></span>
     </a>
     <p class="footnote">데이터 기준일 2026.12.11 · 브랜드 공식몰 직링크 · 중간 수수료 0원<br>
-    할인율은 품목별 최대 할인 기준입니다. 재고·쿠폰 조건은 브랜드 사정에 따라 바뀔 수 있으니 구매 전 공식몰에서 확인하세요.<br>
+    할인율·재고·쿠폰 조건은 브랜드 사정에 따라 바뀔 수 있으니 구매 전 공식몰에서 확인하세요.<br>
     <a href="privacy.html" style="text-decoration:underline">개인정보처리방침</a></p>
   </main>
 
@@ -816,7 +801,7 @@ function saveFavBrands(){
   try { localStorage.setItem(FAVB_KEY, JSON.stringify([...favBrands])); } catch (err) { /* 사생활 보호 모드 등 */ }
 }
 
-const state = {tab: "home", cat: "전체", type: null, q: "", sort: "soon", minDisc: 0, favOnly: false};
+const state = {tab: "home", cat: "전체", type: null, q: "", sort: "soon", favOnly: false};
 
 /* v22 소급 적용 — 이전 버전에서 ♡로 찜해 둔 세일의 브랜드도 관심 브랜드로 한 번만 맞춰 준다.
    (v22 부터는 ♡를 누를 때 바로 연동되지만, 그 전에 찜한 카드는 브랜드가 비어 있다.) */
@@ -964,8 +949,6 @@ function baseList(){
     if (state.cat !== "전체") list = list.filter(e => e.category === state.cat);
     if (state.type) list = list.filter(e => e.types.includes(state.type));
   }
-  /* 할인율 구간(50%↑·70%↑) — 카드 큰 글자·행사명에 적힌 가장 큰 할인율 기준 */
-  if (state.minDisc) list = list.filter(e => e.disc !== null && e.disc >= state.minDisc);
   /* 관심 브랜드만 */
   if (state.favOnly) list = list.filter(e => favBrands.has(e.brand));
   if (q) list = list.filter(e => hay(e).includes(q));
@@ -1002,7 +985,6 @@ function feedLabel(count){
   else if (state.tab === "wish") parts.push("찜한 세일");
   else if (state.tab === "category") parts.push("검색 결과");
   else if (state.cat !== "전체") parts.push(state.cat);
-  if (state.minDisc) parts.push(`${state.minDisc}% 이상 할인`);
   if (state.favOnly) parts.push("관심 브랜드");
   parts.push(sortLabel());
   return parts.join(" · ");
@@ -1011,7 +993,6 @@ function feedLabel(count){
 function emptyText(){
   if (state.q.trim()) return ["검색 결과가 없어요", "브랜드명이나 이벤트 이름을 다른 말로 찾아보세요."];
   if (state.favOnly) return ["관심 브랜드의 세일이 없어요", "브랜드 도감에서 관심 브랜드를 등록해 보세요."];
-  if (state.minDisc) return [`${state.minDisc}% 이상 할인하는 세일이 없어요`, "할인 폭을 낮추거나 다른 조건으로 찾아보세요."];
   if (state.tab === "wish") return ["아직 찜한 세일이 없어요", "카드 오른쪽 하트를 누르면 여기에 모여요."];
   if (state.tab === "soon") return ["3일 안에 끝나는 세일이 없어요", "홈에서 전체 세일을 둘러보세요."];
   return ["조건에 맞는 세일이 없어요", "카테고리나 유형을 바꿔 보세요."];
@@ -1223,7 +1204,6 @@ function openBrandSale(brand){
   state.tab = "home";
   state.cat = "전체";
   state.type = null;
-  state.minDisc = 0;
   state.favOnly = false;
   state.q = brand;
   qInput.value = brand;
@@ -1251,13 +1231,6 @@ function syncChips(){
     b.setAttribute("aria-pressed", String(b.dataset.type === state.type)));
   document.querySelectorAll("#sortRow .sortchip").forEach(b =>
     b.setAttribute("aria-pressed", String(b.dataset.sort === state.sort)));
-  /* 할인율 순환 알약 — 고른 구간만 진보라로 채운다 */
-  const discBtn = $("discBtn");
-  if (discBtn) {
-    discBtn.setAttribute("aria-pressed", String(state.minDisc > 0));
-    discBtn.setAttribute("aria-label", state.minDisc ? `할인율 ${state.minDisc}% 이상` : "할인율 전체");
-    $("discLabel").textContent = state.minDisc ? `${state.minDisc}%↑` : "전체 할인";
-  }
 }
 
 /* ───────── 화면 전환 ───────── */
@@ -1314,12 +1287,11 @@ $("qClear").addEventListener("click", () => {
 qInput.addEventListener("input", ev => {
   state.q = ev.target.value;
   if (state.q.trim()) {
-    /* 검색어를 치면 전체 범위에서 찾는다 — 남아 있던 카테고리·유형·할인·관심 필터는 풀린다.
+    /* 검색어를 치면 전체 범위에서 찾는다 — 남아 있던 카테고리·유형·관심 필터는 풀린다.
        (해제하지 않으면 '카테고리에서 찾아보고 검색했더니 0건'이 되어 헷갈린다.) */
     state.tab = "home";
     state.cat = "전체";
     state.type = null;
-    state.minDisc = 0;
     state.favOnly = false;
   }
   $("qClear").classList.toggle("on", state.q.length > 0);
@@ -1402,13 +1374,6 @@ document.addEventListener("click", ev => {
 
   const bsale = ev.target.closest("[data-bsale]");
   if (bsale) { ev.preventDefault(); openBrandSale(bsale.dataset.bsale); return; }
-
-  /* 할인율 알약 — 누를 때마다 전체 할인 → 50%↑ → 70%↑ → 전체 할인 순환 */
-  if (ev.target.closest("#discBtn")) {
-    state.minDisc = state.minDisc === 0 ? 50 : state.minDisc === 50 ? 70 : 0;
-    render(true);
-    return;
-  }
 
   /* 찜한 세일 탭의 관심 브랜드 띠 → 브랜드 도감(관심 브랜드만)으로 넘긴다 */
   if (ev.target.closest("#favBar")) {
