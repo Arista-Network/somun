@@ -1,8 +1,8 @@
-/* 소문(SOMUN) service worker — 앱 셸 오프라인 캐시. (v21: NEW 배지·최신순 / 브랜드 도감 / 할인율 칩 / 관심 브랜드)
+/* 소문(SOMUN) service worker — 앱 셸 오프라인 캐시. (v22: 상단 필터·카드 단순화 — 카드 ♡ 하나로 찜+관심, 할인율 순환 알약)
    화면(navigation)은 네트워크 우선, 실패하면 캐시된 index.html.
    데이터(brands.json 등 .json)도 네트워크 우선 — 데일리 갱신이 캐시에 가리지 않게 한다.
    https 배포 시에만 등록된다(build.py 의 index.html 참고). */
-const CACHE = "somun-v21";
+const CACHE = "somun-v22";
 const ASSETS = [
   "./",
   "./index.html",

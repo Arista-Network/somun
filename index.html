@@ -289,11 +289,23 @@
     -webkit-overflow-scrolling:touch; padding:10px 14px 24px;
   }
   .feed-head{
-    display:flex; align-items:baseline; justify-content:space-between; gap:10px;
+    display:flex; align-items:center; justify-content:space-between; gap:10px;
     padding:2px 4px 10px; font-size:10.5px; color:var(--muted); letter-spacing:-.005em;
   }
+  .feed-head .fh-cnt{min-width:0; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
   .feed-head b{color:var(--ink); font-weight:700; font-size:13px; letter-spacing:-.02em; font-feature-settings:"tnum" 1}
-  .feed-head .hint{font-size:10px; color:var(--faint); white-space:nowrap}
+  /* 할인율 순환 알약 — 필터 줄을 없애고 카운트 바 오른쪽에 하나만 둔다 */
+  .discbtn{
+    flex:none; appearance:none; display:inline-flex; align-items:center; gap:3px;
+    height:26px; padding:0 9px; border-radius:999px;
+    border:1px solid var(--line); background:var(--surface); color:var(--ink-2);
+    font-size:11px; font-weight:700; letter-spacing:-.02em; cursor:pointer;
+    transition:background .14s, color .14s, border-color .14s;
+  }
+  .discbtn svg{width:9px; height:9px; fill:none; stroke:currentColor; stroke-width:3; stroke-linecap:round; stroke-linejoin:round; opacity:.7}
+  .discbtn[aria-pressed="true"]{background:var(--lav-deep); border-color:var(--lav-deep); color:#ffffff; font-weight:800}
+  .discbtn[aria-pressed="true"] svg{opacity:.9}
+  .discbtn:active{transform:scale(.97)}
   .cards{display:flex; flex-direction:column; gap:8px}
 
   .card{
@@ -499,43 +511,24 @@
     .toast{transition:none}
   }
 
-  /* ───────── NEW 배지 · 관심 브랜드 · 할인율 칩 ─────────
+  /* ───────── NEW 배지 · 관심 브랜드 ─────────
      NEW: 최근 1일 안에 새로 등록된 세일(first_seen). 브랜드명 앞에 붙인다.
-     관심: 세일 카드(.bstar 작은 알약)와 브랜드 도감(.bbstar 원형) 양쪽에서 토글한다. */
+     관심: 세일 카드는 ♡ 하나(찜하면 브랜드도 관심으로), 관심 브랜드 토글은 브랜드 도감(.bbstar)에만 둔다. */
   .newp{
     flex:none; align-self:center; font-style:normal;
     font-size:9px; font-weight:900; letter-spacing:.06em; line-height:1;
     color:#ffffff; background:var(--red-deep); padding:3px 5px; border-radius:5px;
     font-feature-settings:"tnum" 1;
   }
-  .bmeta2{display:flex; align-items:center; gap:6px; margin-top:3px}
-  .bmeta2 .cat{margin:0; flex:0 1 auto; min-width:0; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
-  .bstar{
-    flex:none; appearance:none; height:24px; padding:0 7px; border-radius:999px;
-    border:1px solid var(--line); background:var(--surface-2); color:var(--muted);
-    font-size:10px; font-weight:800; letter-spacing:-.02em; cursor:pointer;
-    display:inline-flex; align-items:center; gap:2px;
+  /* 찜한 세일 탭 위 관심 브랜드 띠 — 브랜드 도감으로 넘기는 한 줄 */
+  .favbar{
+    display:flex; align-items:center; justify-content:space-between; gap:8px; width:100%;
+    margin:0 0 10px; padding:10px 12px; border-radius:12px; cursor:pointer;
+    background:var(--lav-soft); border:1px solid var(--line); text-align:left;
+    font-size:11.5px; font-weight:800; color:var(--lav-deep); letter-spacing:-.02em;
   }
-  .bstar[aria-pressed="true"]{background:var(--lav-soft); border-color:transparent; color:var(--lav-deep)}
-  .bstar:active{transform:scale(.96)}
-
-  /* 할인율·관심 브랜드 칩 줄 — 카테고리/유형 칩과 같은 모양, 높이만 조금 낮춘다 */
-  .chiprow.disc{padding-top:0}
-  .chiprow.disc .chip{height:30px; padding:0 11px; font-size:12px}
-
-  /* 피드 상단 관심 브랜드 세일 띠 */
-  .favstrip{margin:0 0 10px; padding:10px 12px; border-radius:14px; background:var(--lav-tint); border:1px solid var(--line)}
-  .favstrip .fslab{display:block; font-size:10.5px; font-weight:800; color:var(--lav-deep); letter-spacing:-.02em; margin-bottom:7px}
-  .fslist{display:flex; gap:6px; overflow-x:auto; scrollbar-width:none; -webkit-overflow-scrolling:touch}
-  .fslist::-webkit-scrollbar{display:none}
-  .fsb{
-    flex:none; appearance:none; display:inline-flex; align-items:center; gap:5px;
-    height:30px; padding:0 11px; border-radius:999px;
-    background:var(--surface); border:1px solid var(--line); color:var(--ink);
-    font-size:11.5px; font-weight:700; letter-spacing:-.02em; cursor:pointer;
-  }
-  .fsb b{color:var(--red); font-weight:900; font-feature-settings:"tnum" 1}
-  .fsb:active{transform:scale(.97)}
+  .favbar .fsgo{display:inline-flex; align-items:center; gap:3px; font-size:10.5px; font-weight:700; color:var(--muted)}
+  .favbar .fsgo svg{width:11px; height:11px; fill:none; stroke:currentColor; stroke-width:2.6; stroke-linecap:round; stroke-linejoin:round}
 
   /* ───────── 브랜드 도감 화면 ───────── */
   .brandview{display:none; flex:1 1 auto; min-height:0; overflow-y:auto; overscroll-behavior:contain; padding:14px 14px 26px}
@@ -610,7 +603,6 @@
   }
   @media (max-width:360px){
     .brow .bsale{display:none}
-    .bstar{height:22px; font-size:9.5px}
     .wordmark .ko{font-size:24px}
     .banner .tagline{font-size:12px}
     .brand{font-size:18.5px}
@@ -662,12 +654,6 @@
   <div class="chips" id="chipWrap">
     <div class="chiprow" id="catChips" role="group" aria-label="카테고리"></div>
     <div class="chiprow types" id="typeChips" role="group" aria-label="유형"></div>
-    <div class="chiprow disc" id="discChips" role="group" aria-label="할인율·관심 브랜드">
-      <button class="chip" type="button" data-min="0" aria-pressed="true">할인 전체</button>
-      <button class="chip" type="button" data-min="50" aria-pressed="false">50%↑<span class="n" id="n50"></span></button>
-      <button class="chip" type="button" data-min="70" aria-pressed="false">70%↑<span class="n" id="n70"></span></button>
-      <button class="chip" type="button" data-favbrand="1" aria-pressed="false">⭐ 관심 브랜드</button>
-    </div>
     <div class="sortrow" id="sortRow" role="group" aria-label="정렬 기준">
       <span class="slabel" aria-hidden="true">정렬</span>
       <button class="sortchip" type="button" data-sort="soon" aria-pressed="true">마감임박순</button>
@@ -679,13 +665,16 @@
   <!-- 피드 -->
   <main class="feed" id="feed">
     <div class="feed-head">
-      <span><b id="count">0</b>개 · <span id="countLabel">마감 임박 순</span></span>
-      <span class="hint">할인율은 품목별 최대</span>
+      <span class="fh-cnt"><b id="count">0</b>개 · <span id="countLabel">마감 임박 순</span></span>
+      <button class="discbtn" id="discBtn" type="button" aria-pressed="false" aria-label="할인율 전체">
+        <span id="discLabel">전체 할인</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+      </button>
     </div>
-    <div class="favstrip" id="favStrip" hidden>
-      <span class="fslab" id="favLabel">관심 브랜드 세일</span>
-      <div class="fslist" id="favList"></div>
-    </div>
+    <button class="favbar" id="favBar" type="button" hidden>
+      <span id="favLabel">⭐ 관심 브랜드</span>
+      <span class="fsgo">도감에서 관리 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></span>
+    </button>
     <div class="cards" id="cards"></div>
     <div class="empty" id="empty">
       <svg viewBox="0 0 24 24"><path d="M12 20.3s-7.6-4.6-7.6-9.7A4.4 4.4 0 0 1 12 7.6a4.4 4.4 0 0 1 7.6 3c0 5.1-7.6 9.7-7.6 9.7z"/></svg>
@@ -697,7 +686,7 @@
       <span class="ec-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></span>
     </a>
     <p class="footnote">데이터 기준일 2026.12.11 · 브랜드 공식몰 직링크 · 중간 수수료 0원<br>
-    할인율·재고·쿠폰 조건은 브랜드 사정에 따라 바뀔 수 있으니 구매 전 공식몰에서 확인하세요.<br>
+    할인율은 품목별 최대 할인 기준입니다. 재고·쿠폰 조건은 브랜드 사정에 따라 바뀔 수 있으니 구매 전 공식몰에서 확인하세요.<br>
     <a href="privacy.html" style="text-decoration:underline">개인정보처리방침</a></p>
   </main>
 
@@ -912,17 +901,12 @@ function logoHTML(e){
 
 function cardHTML(e){
   const on = favs.has(e.id);
-  const bOn = favBrands.has(e.brand);
   return `<article class="card" data-id="${e.id}">
     <div class="card-top">
       ${logoHTML(e)}
       <div class="card-body">
         <h2 class="brand">${e.isNew ? `<i class="newp">NEW</i>` : ""}${esc(e.brand)}<span class="en">${esc(e.brand_en)}</span></h2>
-        <div class="bmeta2">
-          <span class="cat">${e.category} · ${e.types[0] || ""}</span>
-          <button class="bstar" type="button" data-bfav="${esc(e.brand)}" aria-pressed="${bOn}"
-                  aria-label="${esc(e.brand)} 관심 브랜드 ${bOn ? "해제" : "등록"}">${bOn ? "★" : "☆"} 관심</button>
-        </div>
+        <span class="cat">${e.category} · ${e.types[0] || ""}</span>
       </div>
       <button class="heart" type="button" data-fav="${e.id}" aria-pressed="${on}"
               aria-label="${e.brand} ${on ? "찜 해제" : "찜하기"}">
@@ -1031,26 +1015,20 @@ function renderFeed(resetScroll){
     $("emptyTitle").textContent = t;
     $("emptyBody").textContent = b;
   }
-  renderFavStrip();
+  renderFavBar();
   if (resetScroll) feed.scrollTop = 0;
 }
 
-/* ───────── 관심 브랜드 띠 (피드 상단) ─────────
-   관심 브랜드의 진행 중인 세일을 카드 목록 위에 모아 보여 준다. 누르면 그 브랜드로 검색. */
-function renderFavStrip(){
-  const strip = $("favStrip"), list = $("favList");
-  if (!strip || !list) return;
-  if (!favBrands.size || !(state.tab === "home" || state.tab === "soon")) { strip.hidden = true; return; }
-  const active = EVENTS.filter(e => favBrands.has(e.brand)).sort((a, b) => {
-    const av = a.days === null ? 9999 : a.days, bv = b.days === null ? 9999 : b.days;
-    return av - bv;
-  });
-  if (!active.length) { strip.hidden = true; return; }
-  strip.hidden = false;
-  $("favLabel").textContent = `⭐ 관심 브랜드 세일 ${active.length}건`;
-  list.innerHTML = active.map(e =>
-    `<button class="fsb" type="button" data-bsale="${esc(e.brand)}">${esc(e.brand)}${e.disc !== null ? `<b>${e.disc}%</b>` : ""}</button>`
-  ).join("");
+/* ───────── 관심 브랜드 띠 (찜한 세일 탭) ─────────
+   카드의 ♡를 누르면 그 브랜드도 관심 브랜드(`somun.brands.v1`)로 남는다. 목록을 보고 해제하는 곳은
+   브랜드 도감(⭐·관심 브랜드만)이므로, 찜한 세일 탭 위에는 몇 곳인지만 알려 주고 도감으로 넘긴다.
+   홈 피드는 카드만 남긴다(카드마다 ♡ 상태가 이미 보여서 띠를 또 두면 같은 브랜드가 두 번 보인다). */
+function renderFavBar(){
+  const bar = $("favBar");
+  if (!bar) return;
+  const show = state.tab === "wish" && favBrands.size > 0;
+  bar.hidden = !show;
+  if (show) $("favLabel").textContent = `⭐ 관심 브랜드 ${favBrands.size.toLocaleString("ko-KR")}곳`;
 }
 
 /* ───────── 카테고리 화면 ───────── */
@@ -1195,19 +1173,33 @@ function syncBChips(){
   $("bFavOnly").setAttribute("aria-pressed", String(brState.favOnly));
 }
 
-/* 관심 브랜드 토글 — 카드 알약(.bstar)·도감 원형(.bbstar) 모두 한 함수로 처리 */
-function toggleBrandFav(name){
-  const on = !favBrands.has(name);
-  if (on) favBrands.add(name); else favBrands.delete(name);
-  saveFavBrands();
+/* 관심 브랜드 표시 동기화 — 지금 화면에 있는 별 버튼(도감 .bbstar)을 모두 같은 상태로 맞춘다 */
+function syncBrandFav(name, on){
   document.querySelectorAll("[data-bfav]").forEach(b => {
     if (b.dataset.bfav !== name) return;
     b.setAttribute("aria-pressed", String(on));
     b.setAttribute("aria-label", `${name} 관심 브랜드 ${on ? "해제" : "등록"}`);
-    if (b.classList.contains("bbstar")) b.textContent = on ? "★" : "☆";
-    else b.innerHTML = (on ? "★" : "☆") + " 관심";
+    b.textContent = on ? "★" : "☆";
   });
-  renderFavStrip();
+}
+
+/* 관심 브랜드 등록 — 카드 ♡(toggleFav)와 도감 별(toggleBrandFav)이 함께 쓴다. 이미 있으면 그대로. */
+function addBrandFav(name){
+  if (!name || favBrands.has(name)) return;
+  favBrands.add(name);
+  saveFavBrands();
+  syncBrandFav(name, true);
+  renderFavBar();
+}
+
+/* 도감 별 토글 — 해제는 여기서만 한다. 카드 ♡를 풀어도 관심 브랜드는 남긴다
+   (관심 브랜드는 '행사가 끝나도 남는 브랜드 목록'이라 카드 하나를 뺐다고 브랜드까지 지울 이유가 없다). */
+function toggleBrandFav(name){
+  const on = !favBrands.has(name);
+  if (on) favBrands.add(name); else favBrands.delete(name);
+  saveFavBrands();
+  syncBrandFav(name, on);
+  renderFavBar();
   if (state.favOnly) renderFeed(false);
   if (state.tab === "brands" && brState.favOnly) renderBrands(true);
 }
@@ -1236,11 +1228,6 @@ function buildChips(){
   $("typeChips").innerHTML = TYPES.map(v =>
     `<button class="chip" type="button" data-type="${v}" aria-pressed="${state.type === v}">${v}</button>`
   ).join("");
-  /* 할인율 구간 칩의 개수 — 지금 조건(카테고리·유형·검색)과 무관한 전체 기준 */
-  const n50 = EVENTS.filter(e => e.disc !== null && e.disc >= 50).length;
-  const n70 = EVENTS.filter(e => e.disc !== null && e.disc >= 70).length;
-  $("n50").textContent = n50;
-  $("n70").textContent = n70;
 }
 
 function syncChips(){
@@ -1250,10 +1237,13 @@ function syncChips(){
     b.setAttribute("aria-pressed", String(b.dataset.type === state.type)));
   document.querySelectorAll("#sortRow .sortchip").forEach(b =>
     b.setAttribute("aria-pressed", String(b.dataset.sort === state.sort)));
-  document.querySelectorAll("#discChips .chip").forEach(b => {
-    if (b.dataset.favbrand) b.setAttribute("aria-pressed", String(state.favOnly));
-    else b.setAttribute("aria-pressed", String((+b.dataset.min || 0) === state.minDisc));
-  });
+  /* 할인율 순환 알약 — 고른 구간만 진보라로 채운다 */
+  const discBtn = $("discBtn");
+  if (discBtn) {
+    discBtn.setAttribute("aria-pressed", String(state.minDisc > 0));
+    discBtn.setAttribute("aria-label", state.minDisc ? `할인율 ${state.minDisc}% 이상` : "할인율 전체");
+    $("discLabel").textContent = state.minDisc ? `${state.minDisc}%↑` : "전체 할인";
+  }
 }
 
 /* ───────── 화면 전환 ───────── */
@@ -1333,7 +1323,9 @@ function toggleFav(id, btn){
   btn.setAttribute("aria-label", `${e ? e.brand : ""} ${on ? "찜 해제" : "찜하기"}`);
   btn.classList.remove("pop"); void btn.offsetWidth; btn.classList.add("pop");
   updateBadge();
-  if (state.tab === "wish" && !on) renderFeed(false);
+  /* 찜 = 그 브랜드도 관심 브랜드로 — 하트 하나가 세일 찜과 브랜드 챙기기를 함께 한다 */
+  if (on && e) addBrandFav(e.brand);
+  if (state.tab === "wish") renderFeed(false);
 }
 
 /* ───────── 공유 ─────────
@@ -1397,11 +1389,21 @@ document.addEventListener("click", ev => {
   const bsale = ev.target.closest("[data-bsale]");
   if (bsale) { ev.preventDefault(); openBrandSale(bsale.dataset.bsale); return; }
 
-  const discChip = ev.target.closest("#discChips .chip");
-  if (discChip) {
-    if (discChip.dataset.favbrand) state.favOnly = !state.favOnly;
-    else state.minDisc = (+discChip.dataset.min || 0);
+  /* 할인율 알약 — 누를 때마다 전체 할인 → 50%↑ → 70%↑ → 전체 할인 순환 */
+  if (ev.target.closest("#discBtn")) {
+    state.minDisc = state.minDisc === 0 ? 50 : state.minDisc === 50 ? 70 : 0;
     render(true);
+    return;
+  }
+
+  /* 찜한 세일 탭의 관심 브랜드 띠 → 브랜드 도감(관심 브랜드만)으로 넘긴다 */
+  if (ev.target.closest("#favBar")) {
+    state.tab = "brands";
+    state.q = ""; qInput.value = ""; $("qClear").classList.remove("on");
+    brState.favOnly = true; brState.cat = "전체"; brState.q = "";
+    $("bq").value = ""; $("bqClear").classList.remove("on");
+    render(true);
+    syncBChips();
     return;
   }
 
