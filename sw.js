@@ -1,7 +1,8 @@
-/* 소문(SOMUN) service worker — 앱 셸 오프라인 캐시. (v20: 브랜드 로고 45개 전수 재조사 · 카드 상단 1안 레이아웃)
+/* 소문(SOMUN) service worker — 앱 셸 오프라인 캐시. (v21: NEW 배지·최신순 / 브랜드 도감 / 할인율 칩 / 관심 브랜드)
    화면(navigation)은 네트워크 우선, 실패하면 캐시된 index.html.
+   데이터(brands.json 등 .json)도 네트워크 우선 — 데일리 갱신이 캐시에 가리지 않게 한다.
    https 배포 시에만 등록된다(build.py 의 index.html 참고). */
-const CACHE = "somun-v20";
+const CACHE = "somun-v21";
 const ASSETS = [
   "./",
   "./index.html",
@@ -53,12 +54,18 @@ self.addEventListener("fetch", (event) => {
   }
 
   if (new URL(req.url).origin === location.origin) {
+    const isJson = new URL(req.url).pathname.endsWith(".json");
     event.respondWith(
-      caches.match(req).then((hit) => hit || fetch(req).then((res) => {
-        const copy = res.clone();
-        caches.open(CACHE).then((cache) => cache.put(req, copy));
-        return res;
-      }))
+      caches.match(req).then((hit) => {
+        if (hit && !isJson) return hit;          // 이미지·폰트 등 정적 자산은 캐시 우선
+        return fetch(req)
+          .then((res) => {
+            const copy = res.clone();
+            caches.open(CACHE).then((cache) => cache.put(req, copy));
+            return res;
+          })
+          .catch(() => hit);                     // 오프라인이면 마지막 캐시(brands.json 등)
+      })
     );
   }
 });
