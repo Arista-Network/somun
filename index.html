@@ -1514,11 +1514,18 @@ if ($("bq")) {
     $("bqClear").classList.toggle("on", brState.q.length > 0);
     renderBrands(true);
   });
-  /* 바닥 근처까지 내리면 다음 60개를 자동으로 붙인다(버튼도 그대로 둔다). */
+  /* 바닥 근처까지 내리면 다음 60개를 자동으로 붙인다(버튼도 그대로 둔다).
+     400ms 쿨다운 — 레이아웃이 늘어나는 동안 같은 스크롤 이벤트로 연속 호출되지 않게. */
+  let brCooldown = 0;
   $("brandview").addEventListener("scroll", () => {
     const v = $("brandview");
     if (!BR.data || $("bMore").hidden) return;
-    if (v.scrollTop + v.clientHeight > v.scrollHeight - 260) brAppend();
+    const now = Date.now();
+    if (now - brCooldown < 400) return;
+    if (v.scrollTop + v.clientHeight > v.scrollHeight - 260) {
+      brCooldown = now;
+      brAppend();
+    }
   }, { passive: true });
 }
 
