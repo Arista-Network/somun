@@ -818,6 +818,20 @@ function saveFavBrands(){
 
 const state = {tab: "home", cat: "전체", type: null, q: "", sort: "soon", minDisc: 0, favOnly: false};
 
+/* v22 소급 적용 — 이전 버전에서 ♡로 찜해 둔 세일의 브랜드도 관심 브랜드로 한 번만 맞춰 준다.
+   (v22 부터는 ♡를 누를 때 바로 연동되지만, 그 전에 찜한 카드는 브랜드가 비어 있다.) */
+(function syncFavBrandsOnce(){
+  const KEY = "somun.favbrands.sync22";
+  try { if (localStorage.getItem(KEY)) return; } catch (err) { return; }
+  let changed = false;
+  favs.forEach(id => {
+    const e = EVENTS.find(x => x.id === id);
+    if (e && !favBrands.has(e.brand)) { favBrands.add(e.brand); changed = true; }
+  });
+  if (changed) saveFavBrands();
+  try { localStorage.setItem(KEY, "1"); } catch (err) { /* 사생활 보호 모드 등 */ }
+})();
+
 /* ───────── 테마 (라이트 / 다크) ─────────
    머리말 스크립트가 이미 html[data-theme] 를 정해 두었다(저장값 → 시스템 설정).
    여기서는 ① 상단 ☀️/🌙 버튼 ② 시스템 설정 변경 ③ 앱 네이티브 상태바·내비바 색을 맞춘다. */
