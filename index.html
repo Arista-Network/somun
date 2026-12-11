@@ -1077,7 +1077,7 @@ function renderCats(){
    sources.json 8,626곳을 brands.json(경량 배열)으로 받아 검색·카테고리·관심 브랜드로 걸러 본다.
    성능: 배열 8,626개를 한 번에 DOM 에 그리지 않고 60개씩만 늘린다(초기 60 + '더 보기' + 스크롤 바닥 자동).
    brands.json 은 이 탭을 처음 열 때 한 번만 받는다(첫 화면 전송량에 영향 없음). */
-const BR = { data: null, promise: null, rows: 0, key: "" };
+const BR = { data: null, promise: null, rows: 0, key: "", keys: [] };
 const brState = { q: "", cat: "전체", favOnly: false };
 const BR_PAGE = 60;
 
@@ -1097,15 +1097,24 @@ const hash8 = s => {
   return h % 8;
 };
 
+/* 검색용 키 — 브랜드명·영문명(sources.json 에 있는 곳만) + 공식몰 도메인 이름.
+   영문명이 비어 있는 브랜드도 'nike' 같은 도메인 단어로 찾을 수 있게 한다. */
+const domKey = u => {
+  const host = String(u || "").split("/")[0].replace(/^www\./, "");
+  const stop = ["co", "or", "ne", "go", "ac", "kr", "com", "net", "shop", "store"];
+  return host.split(".").filter(p => p.length > 2 && stop.indexOf(p) < 0).join(" ");
+};
+const brKey = r => (r[0] + " " + (r[4] || "") + " " + domKey(r[2])).toLowerCase();
+
 function brFiltered(){
   const d = BR.data;
   if (!d) return [];
   const q = brState.q.trim().toLowerCase();
   if (!q && brState.cat === "전체" && !brState.favOnly) return d.brands;
-  return d.brands.filter(r => {
+  return d.brands.filter((r, i) => {
     if (brState.cat !== "전체" && d.cats[r[1]] !== brState.cat) return false;
     if (brState.favOnly && !favBrands.has(r[0])) return false;
-    if (q && !(r[0] + " " + (r[4] || "")).toLowerCase().includes(q)) return false;
+    if (q && !(BR.keys[i] || (BR.keys[i] = brKey(r))).includes(q)) return false;
     return true;
   });
 }
