@@ -1215,6 +1215,10 @@ function toggleBrandFav(name){
 /* 도감의 '세일 중'·관심 띠를 누르면 홈에서 그 브랜드 카드만 보여 준다 */
 function openBrandSale(brand){
   state.tab = "home";
+  state.cat = "전체";
+  state.type = null;
+  state.minDisc = 0;
+  state.favOnly = false;
   state.q = brand;
   qInput.value = brand;
   $("qClear").classList.add("on");
@@ -1305,7 +1309,15 @@ $("qClear").addEventListener("click", () => {
 });
 qInput.addEventListener("input", ev => {
   state.q = ev.target.value;
-  if (state.tab === "category" || state.tab === "brands") state.tab = "home";  // 목록이 아닌 화면 위에서는 결과 목록으로
+  if (state.q.trim()) {
+    /* 검색어를 치면 전체 범위에서 찾는다 — 남아 있던 카테고리·유형·할인·관심 필터는 풀린다.
+       (해제하지 않으면 '카테고리에서 찾아보고 검색했더니 0건'이 되어 헷갈린다.) */
+    state.tab = "home";
+    state.cat = "전체";
+    state.type = null;
+    state.minDisc = 0;
+    state.favOnly = false;
+  }
   $("qClear").classList.toggle("on", state.q.length > 0);
   render(true);
 });
