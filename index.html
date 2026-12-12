@@ -635,7 +635,10 @@
     font-size:11px; font-weight:800; letter-spacing:-.04em; line-height:1;
     background:var(--lg-bg,#efecf9); color:var(--lg-fg,#4a4560);
     box-shadow:inset 0 0 0 1px var(--lg-line,#e4e0f4);
+    overflow:hidden;
   }
+  .bava.hasimg{background:#ffffff; color:transparent; box-shadow:inset 0 0 0 1px rgba(20,18,30,.08)}
+  .bava img{width:100%; height:100%; object-fit:contain; display:block}
   .btxt{min-width:0}
   .btxt b{display:block; font-size:14px; font-weight:700; letter-spacing:-.03em; color:var(--ink); line-height:1.35; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
   .btxt .bcat2{display:block; font-size:10px; font-weight:600; color:var(--muted); letter-spacing:.01em}
@@ -1206,11 +1209,20 @@ function brFiltered(){
 
 function brRow(r){
   const name = r[0], cat = BR.data.cats[r[1]] || "", url = r[2], sale = r[3], en = r[4] || "";
+  const logo = r[5];
   const on = favBrands.has(name);
   const ava = name.replace(/[^가-힣A-Za-z]/g, "").slice(0, 2) || name.slice(0, 2) || "?";
+  /* 로고가 있으면 34px 배지에 실제 마크를 얹고, 이미지가 깨지면 타이포 모노그램으로 되돌린다.
+     도감은 60개씩만 그리므로 로고도 그때그때 받는다(loading=lazy). */
+  const badge = logo
+    ? `<span class="bava hasimg lc${hash8(name)}" data-mono="${esc(ava)}" aria-hidden="true">`
+      + `<img src="${esc(logo)}" alt="" width="34" height="34" loading="lazy" decoding="async"`
+      + ` onerror="var p=this.parentNode;p.classList.remove('hasimg');p.textContent=p.dataset.mono;"></span>`
+      + `</span>`
+    : `<span class="bava lc${hash8(name)}" aria-hidden="true">${ava}</span>`;
   return `<div class="brow">
     <a class="blink" href="https://${url}" target="_blank" rel="noopener">
-      <span class="bava lc${hash8(name)}" aria-hidden="true">${ava}</span>
+      ${badge}
       <span class="btxt"><b>${esc(name)}</b><span class="bcat2">${cat}${en ? " · " + esc(en) : ""}</span></span>
     </a>
     ${sale ? `<button class="bsale" type="button" data-bsale="${esc(name)}" aria-label="${esc(name)} 세일 보기">세일 중</button>` : ""}
@@ -1462,7 +1474,20 @@ async function doShare(id){
   const e = EVENTS.find(x => x.id === id);
   if (!e) return;
   const text = shareText(e);
+  const brand = `[${e.brand}] ${e.title}`;
   const ok = await copyText(text);
+  /* 소문 1.0.4 안드로이드 앱은 window.SomunShare 브릿지로 시스템 공유 시트(카톡·메시지·전체 앱)를 연다.
+     문구는 미리 클립보드에 넣어 두고 시트를 띄운다 — 공유 대상이 텍스트를 못 받는 앱이어도 붙여넣기로 이어진다.
+     1.0.3 이하 앱·데스크톱 브라우저에는 브릿지가 없으므로 기존 웹 바텀 시트로 넘어간다. */
+  if (window.SomunShare && typeof window.SomunShare.share === "function") {
+    try {
+      window.SomunShare.share(brand, text);
+      showToast(ok ? "공유 문구를 복사했어요" : "공유 창을 열었어요");
+      return;
+    } catch (err) {
+      /* 브릿지 오류는 웹 시트로 폴백한다 */
+    }
+  }
   openShareSheet(e, text, ok);
 }
 
