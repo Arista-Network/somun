@@ -1,8 +1,8 @@
-/* 소문(SOMUN) service worker — 앱 셸 오프라인 캐시. (v27: 브랜드 로고 6,415곳 — 7차 워드마크·외부 채널·앱·위키 수집, 도메인 교정 반영)
+/* 소문(SOMUN) service worker — 앱 셸 오프라인 캐시. (v28: 죽은 공식몰 7곳·중복 222건 정리, 작은 파비콘 728곳 128px 보정)
    화면(navigation)은 네트워크 우선, 실패하면 캐시된 index.html.
    데이터(brands.json 등 .json)도 네트워크 우선 — 데일리 갱신이 캐시에 가리지 않게 한다.
    https 배포 시에만 등록된다(build.py 의 index.html 참고). */
-const CACHE = "somun-v27";
+const CACHE = "somun-v28";
 const ASSETS = [
   "./",
   "./index.html",
