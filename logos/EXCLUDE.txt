@@ -1,0 +1,272 @@
+# 배지에 넣지 않는 로고 — 다음 수집(brand_logos.py · brands_logos_all.py)에서도 건너뛴다.
+#
+# 2026-12-13 브랜드 도감(전체 탭) 전수 수집 — 10,275곳 중 3,354곳에 실물 로고를 넣었다.
+#   · tools/brands_logos_all.py: 64스레드로 sources.json 전체를 돌며 apple-touch-icon → 큰 rel=icon →
+#     헤더 logo 이미지 → og:image(정사각·저색수) → /apple-touch-icon.png·favicon.ico → Google favicon 순으로 평가.
+#   · 거른 것: 48px 미만, 2:1 초과 워드마크, 단색·거의 흰 이미지, 사진(엣지밀도), 플랫폼 기본 아이콘
+#     (`defaultShopIcon`, `/data/commonimg/` 등 URL 패턴 + 같은 파일 SHA-256이 3곳 이상이면 일괄 제거).
+#   · 육안 검수: tools/logo_montage.py 몬타주 28장(3,256개 전수) + 범주별 표본 → 사진·배너·콜라주 56개 제거.
+#   · 로고가 없는 6,921곳: 16~32px 파비콘뿐이거나(배지 40px에서 뭉개짐) 사이트가 봇 차단·폐쇄라 쓸 만한 마크가 없다.
+#     → 타이포 모노그램 유지. 나중에 쓸 만한 마크가 확인되면 logos/{id}.png 로 넣으면 다음 빌드에 자동 반영된다.
+#
+# 2026-12-13 5차 전수 재조사: 미매칭 35곳을 공식몰 헤더/터치 아이콘/파비콘/JSON-LD 로고/공식 앱 아이콘
+#   (Google Play)까지 확인했다. 16곳은 실물 로고로 넣었고(logos/{id}.png, 128px),
+#   아래 21곳은 '배지에 쓸 만한 공식 마크'가 없어 타이포 로고로 남긴다.
+#   이번에 넣은 14곳: lassong greyraise beautyofjoseon sungbooneditor sisterann they mmlg ilooo
+#                     dunlopillo brighton ohora iamshop dulgotzam micronics
+#   · 판단 기준: 배지는 36~40px. 공식 마크의 가로:세로가 3.4:1 을 넘으면 글자 높이가 6px 미만이 되어 뭉개진다.
+#   · 16px 파비콘은 40px 로 늘리면 흐려져 쓰지 않는다(48px 이상이면 쓴다 — sisterann 48, they 100 등).
+#   · 카페24 턴스타일 챌린지는 헤드리스 브라우저 10~20초 대기 또는 리더 프록시로 통과했다.
+asotov                     # 5차: 헤더·og 모두 'Asotov' 세리프 워드마크 334×81(4.1:1)뿐 — 심볼 없음
+drmartens                  # 5차: 헤더는 'Dr. Martens AirWair' 워드마크 106×60, 파비콘(faviconFile.png 152px)은 테마 기본 '노랑 플러스' — 브랜드 마크 아님
+chouetties                 # 5차: 자사몰 없음(콜론몰 입점) — 콜론몰 파비콘·앱 아이콘만 나옴
+jungoneshop                # 5차: 터치 아이콘 100px 가 '정원/e/샵' 3행 텍스트, 모바일 로고 SVG 74×25 — 40px에서 뭉개짐
+elroel                     # 5차: 헤더·푸터 logo.svg 104×19(5.5:1) 워드마크뿐
+dermayouth                 # 5차: 모바일 logo.svg 122×22(5.5:1), 파비콘 16px 'D' 원형뿐
+lghmall                    # 5차: 판매처 LGH몰·브랜드는 닥터슈라클 — '% Dr.Ceuracle' 228×32(7:1)뿐, 파비콘 16px
+oqido                      # 5차: 헤더 워드마크 777×187(4.2:1)뿐, 파비콘 16px
+pesade                     # 5차: 공식몰이 카페24 턴스타일로 계속 막힘(리더 프록시로도 헤더 로고 미노출) — 확인 불가
+ashrolen                   # 5차: 워드마크 352×66(5.3:1)뿐, 파비콘 16px 'A'
+haesool                    # 5차: 헤더·공식 앱 아이콘(해수엘 Haesool) 모두 'HAESOOL' 워드마크 482×90(5.4:1)
+atelierquince              # 5차: 헤더 로고 이미지 없음(상품·모델컷만) — 공식 마크 미확보
+sartu                      # 5차: 로고가 og 배너 1200×628 뿐, 파비콘 19px
+dominas                    # 5차: 워드마크 1345×193(7:1)뿐, 파비콘 16px
+intheraw                   # 5차: 공식몰이 응답하지 않음(직접·리더 프록시 2회 모두 실패) — 확인 불가
+snowbuddy                  # 5차: 'Snow Buddy' 컬러 스크립트 워드마크 175×31(5.6:1)뿐
+oustaleti                  # 5차: 워드마크 145×33(4.4:1)뿐, 파비콘 16px 'O'
+hellotoy                   # 5차: 파비콘 16px 원형 마크가 전부(50×50 짜리 이미지도 빈 파일) — 40px 확대 불가
+nff                        # 5차: 후보 둘 다 40px 에서 뭉개짐 — 파비콘 48px 원형은 회색 얼룩, JSON-LD 흘림체 'nff' 1279×1113 은 40px 에서 실선이 사라짐
+drcircle                   # 5차: 공식 앱/파비콘 48px 이 보라 원 안 흰 글자 — 40px 에서 글자가 뭉개져 보라 점으로만 보임
+glasslock                  # 5차: 로고가 1050×167(6.3:1) 워드마크, 파비콘 16px 은 모회사 SGC 로고
+avandress        # 카페24 기본 파비콘만 있고 브랜드 마크 없음(헤더는 워드마크 183x44)
+mamaforest       # 카페24 기본 파비콘만 있고 브랜드 마크 없음(헤더 워드마크 151x43)
+saeang           # 카페24 기본 파비콘만 있고 브랜드 마크 없음(헤더 워드마크 120x30)
+
+# 2026-12-13 6차 추가 수집(정적 재조사 6,859곳 + 인라인 SVG 2,017곳 + flat 재판정 158곳)에서
+#   실제로 채운 곳: 3,332 → 3,913곳(10,308곳의 38.0%). 아래는 이번에 붙였다가 육안 검수에서 뺀 id.
+#   · 인라인 SVG 1,593개는 1차 통과했지만 대부분 쇼핑몰 스킨의 장바구니·돋보기·메뉴 아이콘이었다
+#     → 문맥(class·aria-label) 단서가 있는 9개만 남기고 전량 폐기, 남은 416개도 이 목록으로 제외.
+#   · 브라우저(헤드리스 크로미움)로 헤더를 직접 훑는 방식도 60곳 표본에서 4곳이 상품 사진이라
+#     채택하지 않았다(소규모 쇼핑몰은 헤더 상단이 배너·상품컷이다).
+#   · 아래 id 는 '배지 40px에서 브랜드 마크로 읽히지 않는' 것들이다 —
+#     장바구니·돋보기·메뉴·X·화살표 아이콘 / 상품 사진·모델컷·배너 / 16px대 저해상도 /
+#     다른 브랜드와 같은 파일(플랫폼 기본 아이콘). 다시 수집해도 넣지 않는다.
+100yak-co-kr
+100yearhealth-co-kr
+1618cosmetic-com
+17hours-co-kr
+1993studio-com
+1stnail-com
+20u-co-kr
+2basekit-com
+2centi-kr
+2feelgood-kr
+2hmedical-co-kr
+3boon1-com
+3mstore-co-kr
+82wheelslife-com
+abibi-co-kr-2
+adonaishop-net
+aquato-co-kr
+badpixel-kr
+basicstore-kr
+bchefactory-com
+beddingkorea-com
+bestpuzzle-net
+biounsu-shop
+brand254
+business-livemarket-pro
+bxdlingerie-com
+carenology95
+celebdolls-co-kr
+cellbycell
+changane-com-2
+changchang-co-kr
+chuksarang-com
+corsomilano-com
+crowcanyon-co-kr
+dajungdam-clickn-co-kr
+dak01-co-kr
+derqueen-kr
+dexlevomall-com
+disongbeni-com
+dndline-com
+dolfinswimwear-co-kr
+dollstory-co-kr
+dontforgetme-co-kr
+dosishop-co-kr
+drumkorea-com
+during-kr
+ebulter-com
+engbrox-co-kr
+enuf-co-kr
+eunyeong-co-kr
+febroasters-com
+forwood-artsys-co-kr
+fourcomma-kr
+frankly
+gaegoods-com
+gemsocks-co-kr
+gestel-studio
+ggumdalmall-com-2
+gibone-com-2
+goldbeauty-co-kr
+gpnix-co-kr
+habitude-co-kr
+haewoldong-com
+haloworldmall-com
+headlinejeju-co-kr
+hipsisters-co-kr
+horsecar-co-kr
+hushpuppies
+icoda-co-kr
+idoido-co-kr
+ilmode-co-kr
+imstore-co-kr
+insideskin-co-kr
+ipiacosmetic-co-kr
+irionmall-co-kr
+irkudos-co-kr
+jagheng-com
+japanbuyscout-com
+juriette-com
+justgreen-kr
+kangolkids
+kcdfshop-kr
+kimcmarket-com
+kimdoh
+kityanolja-com
+ksdkorea-co-kr
+kumdanje-co-kr
+kusports-co-kr
+kwh-kr
+lapomme-co-kr-2
+lavieen
+leanbacktory-co-kr
+lkmn-to
+lovemini-co-kr-2
+marinmori
+market-8892-house-com
+mascolanza-com
+maybe-baby-co-kr-2
+melixir
+miskos-co-kr
+mochistory-co-kr
+modooya-co-kr
+moissa-co-kr
+moonoks-com
+mtwey-com
+necktiegift-com
+nerdy
+nomia-co-kr
+nomia-co-kr-2
+nstore-edupre-co-kr
+nutsandberries-co-kr
+ode-co-kr
+oottbebe-co-kr
+ownerclan-com
+padadak-co-kr
+pepejeans
+petitlapin-co-kr
+pettreepark-store
+phj2231i-flexg-shop
+play-wagzak-io
+playmax-co-kr
+raydel-co-kr
+rire
+robo-co-kr
+roughment-kr
+safecoatkorea-com
+sangminkorea-com
+saongwonmall-com
+scaletto
+sejinist-com
+serendipia-kr
+sheepbaby-co-kr
+shop-levase-com
+shopvlog-co-kr
+shower486-store
+simeomall-com
+site-weadd-co-kr
+sj0110ms-com
+skygunnersshop-co-kr
+smile24-kr
+soonshop-co-kr
+souju-glass
+ssg
+sunderland-co-kr
+sunpanel-kr
+supsokdress-com
+talentcloset-co-kr
+teqoya-co-kr
+touchground-co-kr
+traviche-co-kr
+ttmax-co-kr
+ttstory-co-kr
+vasto-kr
+vidfolio-kr
+villaerbatium
+volvik-wivismall-com
+web-bonne-maman-co-kr
+withfurniture-com
+withty-co-kr
+xn-cw0bo1qk4uba-com
+yangyang-mall-com
+yegahanbok
+yogadesignlab-kr
+
+# 2026-12-13 7차 워드마크 채택 중 육안 검수에서 뺀 id — 사진·배너·잘린 로고·거의 흰 로고·다른 브랜드 공용 마크
+onedayend-co-kr                     # 7차: 육안 검수 제외(사진/배너/저대비/오매칭)
+fourthelement-kr                     # 7차: 육안 검수 제외(사진/배너/저대비/오매칭)
+tovy-co-kr                     # 7차: 육안 검수 제외(사진/배너/저대비/오매칭)
+manwonyori-com                     # 7차: 육안 검수 제외(사진/배너/저대비/오매칭)
+aarum-net                     # 7차: 육안 검수 제외(사진/배너/저대비/오매칭)
+upex-co-kr                     # 7차: 육안 검수 제외(사진/배너/저대비/오매칭)
+shichidashop-com                     # 7차: 육안 검수 제외(사진/배너/저대비/오매칭)
+vivelab                     # 7차: 육안 검수 제외(사진/배너/저대비/오매칭)
+lefilleo                     # 7차: 육안 검수 제외(사진/배너/저대비/오매칭)
+jongga                     # 7차: 육안 검수 제외(사진/배너/저대비/오매칭)
+caimankorea-co-kr                     # 7차: 육안 검수 제외(사진/배너/저대비/오매칭)
+choumondekorea-com                     # 7차: 육안 검수 제외(사진/배너/저대비/오매칭)
+lonnebyron-com                     # 7차: 육안 검수 제외(사진/배너/저대비/오매칭)
+7pan-com                     # 7차: 육안 검수 제외(사진/배너/저대비/오매칭)
+mypx-co-kr                     # 7차: 육안 검수 제외(사진/배너/저대비/오매칭)
+netshop-impress-co-jp                     # 7차: 육안 검수 제외(사진/배너/저대비/오매칭)
+amily-kr                     # 7차: 육안 검수 제외(사진/배너/저대비/오매칭)
+uspx-co-kr                     # 7차: 육안 검수 제외(사진/배너/저대비/오매칭)
+
+# 2026-12-13 7차 외부 채널(앱·유튜브·헤더) 수집 중 육안 검수에서 뺀 id — 사진/상품컷/결제·플랫폼 배지/다른 브랜드
+lotteshopping                     # 7차 채널: 육안 검수 제외(사진/플랫폼 배지/오매칭)
+kits                     # 7차 채널: 육안 검수 제외(사진/플랫폼 배지/오매칭)
+pinkarchive                     # 7차 채널: 육안 검수 제외(사진/플랫폼 배지/오매칭)
+callizone                     # 7차 채널: 육안 검수 제외(사진/플랫폼 배지/오매칭)
+blindnara                     # 7차 채널: 육안 검수 제외(사진/플랫폼 배지/오매칭)
+shabath                     # 7차 채널: 육안 검수 제외(사진/플랫폼 배지/오매칭)
+seatandmore-co-kr                     # 7차 채널: 육안 검수 제외(사진/플랫폼 배지/오매칭)
+sagang-co-kr                     # 7차 채널: 육안 검수 제외(사진/플랫폼 배지/오매칭)
+ddasaroom-com                     # 7차 채널: 육안 검수 제외(사진/플랫폼 배지/오매칭)
+ggagganara-com                     # 7차 채널: 육안 검수 제외(사진/플랫폼 배지/오매칭)
+arnewstyle-com                     # 7차 채널: 육안 검수 제외(사진/플랫폼 배지/오매칭)
+beaubebe-co-kr                     # 7차 채널: 육안 검수 제외(사진/플랫폼 배지/오매칭)
+happyannmall-com                     # 7차 채널: 육안 검수 제외(사진/플랫폼 배지/오매칭)
+mosimwig-com                     # 7차 채널: 육안 검수 제외(사진/플랫폼 배지/오매칭)
+luar-kr                     # 7차 채널: 육안 검수 제외(사진/플랫폼 배지/오매칭)
+readspeaker-co-kr                     # 7차 채널: 육안 검수 제외(사진/플랫폼 배지/오매칭)
+rodall-co-kr                     # 7차 채널: 육안 검수 제외(사진/플랫폼 배지/오매칭)
+sbisports-co-kr                     # 7차 채널: 육안 검수 제외(사진/플랫폼 배지/오매칭)
+saintcrew-co-kr                     # 7차 채널: 육안 검수 제외(사진/플랫폼 배지/오매칭)
+s-kids-co-kr                     # 7차 채널: 육안 검수 제외(사진/플랫폼 배지/오매칭)
+xn-o39aj8ij6h6sj-kr                     # 7차 채널: 육안 검수 제외(사진/플랫폼 배지/오매칭)
+turtlehip-com                     # 7차 채널: 육안 검수 제외(사진/플랫폼 배지/오매칭)
+yeoncheon-grandculture-net                     # 7차 채널: 육안 검수 제외(사진/플랫폼 배지/오매칭)
+apportion-co-kr                     # 7차 채널: 육안 검수 제외(사진/플랫폼 배지/오매칭)
+gleefs-com                     # 7차 채널: 육안 검수 제외(사진/플랫폼 배지/오매칭)
+tvtel-co-kr                     # 7차 채널: 육안 검수 제외(사진/플랫폼 배지/오매칭)
+byn-kr                     # 7차 채널: 육안 검수 제외(사진/플랫폼 배지/오매칭)
+solb                     # 7차: 와코루 모회사 마크 공용 — 자사 로고 아님
+venus                    # 7차: 와코루 모회사 마크 공용 — 자사 로고 아님
+detailshop-co-kr                     # 7차 채널: 육안 검수 제외(사진/배너)
+samsungpmall-com                     # 7차 채널: 육안 검수 제외(사진/배너)
+yaguno1-com                     # 7차 채널: 육안 검수 제외(사진/배너)
+president-carrier-com-2                     # 7차 채널: 육안 검수 제외(사진/배너)
+president-carrier-com                     # 7차 채널: 육안 검수 제외(사진/배너)

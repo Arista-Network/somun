@@ -1,0 +1,1657 @@
+[
+ {
+  "id": "uniqlo",
+  "brand": "유니클로",
+  "home": "https://www.uniqlo.com/kr/",
+  "picked": null,
+  "tried": [],
+  "error": "page fetch failed"
+ },
+ {
+  "id": "ikea",
+  "brand": "이케아",
+  "home": "https://www.ikea.com/kr/ko/",
+  "picked": null,
+  "tried": [
+   {
+    "url": "https://www.ikea.com/global/assets/dwf/nav/favicon.ico",
+    "err": "reject"
+   },
+   {
+    "url": "https://www.ikea.com/global/assets/logos/brand/ikea.svg",
+    "err": "reject"
+   }
+  ],
+  "home_used": "https://www.ikea.com/kr/ko/"
+ },
+ {
+  "id": "oeuva",
+  "brand": "우부아",
+  "home": "https://oeuva.com/",
+  "picked": null,
+  "tried": [],
+  "error": "page fetch failed"
+ },
+ {
+  "id": "lassong",
+  "brand": "라쏭",
+  "home": "https://lassong.com/",
+  "picked": null,
+  "tried": [],
+  "error": "page fetch failed"
+ },
+ {
+  "id": "greyraise",
+  "brand": "그레이레이즈",
+  "home": "https://www.greyraise.com/",
+  "picked": {
+   "source": "https://www.greyraise.com/design/grey82/onedesign/images/NEW_logo.gif",
+   "w": 77,
+   "h": 82,
+   "kind": "img"
+  },
+  "tried": [
+   {
+    "url": "https://www.greyraise.com/shopimages/grey82/favicon.ico",
+    "err": "reject"
+   },
+   {
+    "url": "https://www.greyraise.com/shopimages/grey82/mobile_web_icon.png",
+    "err": "reject"
+   },
+   {
+    "url": "https://www.greyraise.com/design/grey82/onedesign/images/NEW_logo.gif",
+    "w": 77,
+    "h": 82,
+    "score": 39.6
+   }
+  ],
+  "home_used": "https://www.greyraise.com/",
+  "saved": "logos/greyraise.png",
+  "bytes": 4702,
+  "sha1": "75d2197992f0"
+ },
+ {
+  "id": "badblood",
+  "brand": "배드블러드",
+  "home": "https://badbloodstores.com/",
+  "picked": null,
+  "tried": [],
+  "error": "page fetch failed"
+ },
+ {
+  "id": "mynormal",
+  "brand": "마이노멀",
+  "home": "https://mynormal.shop/",
+  "picked": {
+   "source": "https://cdn.imweb.me/thumbnail/20200703/9644d8dd5dbbc.png",
+   "w": 101,
+   "h": 68,
+   "kind": "touch"
+  },
+  "tried": [
+   {
+    "url": "https://cdn.imweb.me/thumbnail/20200703/9644d8dd5dbbc.png",
+    "w": 101,
+    "h": 68,
+    "score": 28.5
+   },
+   {
+    "url": "https://cdn.imweb.me/thumbnail/20200703/1ea60ca44000a.png",
+    "w": 128,
+    "h": 88,
+    "score": 11.0
+   }
+  ],
+  "home_used": "https://mynormal.shop/",
+  "saved": "logos/mynormal.png",
+  "bytes": 6589,
+  "sha1": "3a94c6d5e1db"
+ },
+ {
+  "id": "asotov",
+  "brand": "아소토브",
+  "home": "https://asotov.kr/",
+  "picked": null,
+  "tried": [],
+  "error": "page fetch failed"
+ },
+ {
+  "id": "lloyd",
+  "brand": "로이드",
+  "home": "https://www.lloydgift.com/",
+  "picked": null,
+  "tried": [
+   {
+    "url": "https://img.lloydgift.com/images/web/Component/PC/favicon.ico",
+    "err": "reject"
+   },
+   {
+    "url": "https://www.lloydgift.com/static/images/logo.png",
+    "err": "reject"
+   }
+  ],
+  "home_used": "https://www.lloydgift.com/"
+ },
+ {
+  "id": "giordano",
+  "brand": "지오다노",
+  "home": "https://www.giordano.co.kr/",
+  "picked": null,
+  "tried": [
+   {
+    "url": "https://www.giordano.co.kr/_gio_on/_skin/icon/favicon.ico",
+    "err": "reject"
+   },
+   {
+    "url": "https://www.giordano.co.kr/_skin/js/yt_logo_mono_dark.png",
+    "err": "reject"
+   }
+  ],
+  "home_used": "https://www.giordano.co.kr/"
+ },
+ {
+  "id": "calvinklein",
+  "brand": "캘빈클라인",
+  "home": "https://www.calvinklein.co.kr/",
+  "picked": {
+   "source": "https://www.calvinklein.co.kr/on/demandware.static/Sites-CK_KR-Site/-/default/dwa9db5e91/images/favicon.ico",
+   "w": 96,
+   "h": 56,
+   "kind": "fav"
+  },
+  "tried": [
+   {
+    "url": "https://www.calvinklein.co.kr/on/demandware.static/Sites-CK_KR-Site/-/default/dwa9db5e91/images/favicon.ico",
+    "w": 96,
+    "h": 56,
+    "score": 7.0
+   },
+   {
+    "url": "https://www.calvinklein.co.kr/on/demandware.static/-/Library-Sites-calvin-klein-shared-library/default/dw65bf7326/header/full-logo.svg",
+    "err": "reject"
+   }
+  ],
+  "home_used": "https://www.calvinklein.co.kr/",
+  "saved": "logos/calvinklein.png",
+  "bytes": 1685,
+  "sha1": "17743e226626"
+ },
+ {
+  "id": "skechers",
+  "brand": "스케쳐스",
+  "home": "https://www.skecherskorea.co.kr/",
+  "picked": null,
+  "tried": [
+   {
+    "url": "https://image.skecherskorea.co.kr/cmsstatic/theme/2/skechers_favicon.ico",
+    "err": "reject"
+   },
+   {
+    "url": "https://image.skecherskorea.co.kr/cmsstatic/theme/3/og_logo.jpg",
+    "err": "reject"
+   },
+   {
+    "url": "https://image.skecherskorea.co.kr/cmsstatic/theme/1/logo.svg",
+    "err": "reject"
+   }
+  ],
+  "home_used": "https://www.skecherskorea.co.kr/"
+ },
+ {
+  "id": "drmartens",
+  "brand": "닥터마틴",
+  "home": "https://www.drmartens.co.kr/",
+  "picked": null,
+  "tried": [
+   {
+    "url": "https://www.drmartens.co.kr/cdn/shop/files/faviconFile.png?crop=center&height=32&v=1739147650&width=32",
+    "err": "reject"
+   },
+   {
+    "url": "https://www.drmartens.co.kr/cdn/shop/files/DM_Logo.svg?v=1739146745&amp;width=600",
+    "err": "reject"
+   }
+  ],
+  "home_used": "https://www.drmartens.co.kr/"
+ },
+ {
+  "id": "tempur",
+  "brand": "템퍼",
+  "home": "https://kr.tempur.com/",
+  "picked": {
+   "source": "https://kr.tempur.com/on/demandware.static/Sites-tem_kr-Site/-/default/dw39be5717/images/favicons/icon.svg",
+   "w": 1080,
+   "h": 1080
+  },
+  "tried": [
+   {
+    "url": "https://kr.tempur.com/on/demandware.static/Sites-tem_kr-Site/-/default/dwe36c5332/images/favicon.ico",
+    "err": "reject"
+   },
+   {
+    "url": "https://kr.tempur.com/on/demandware.static/Sites-tem_kr-Site/-/default/dw39be5717/images/favicons/icon.svg",
+    "w": 1080,
+    "h": 1080,
+    "score": 95.0
+   },
+   {
+    "url": "https://kr.tempur.com/on/demandware.static/Sites-tem_kr-Site/-/default/dw976adf2c/images/favicons/apple-touch-icon.png",
+    "w": 180,
+    "h": 180,
+    "score": 42.5
+   }
+  ],
+  "home_used": "https://kr.tempur.com/",
+  "saved": "logos/tempur.svg",
+  "bytes": 670,
+  "sha1": "6852921d396f"
+ },
+ {
+  "id": "puma",
+  "brand": "푸마",
+  "home": "https://kr.puma.com/",
+  "picked": {
+   "source": "https://kr.puma.com/on/demandware.static/Sites-KR-Site/-/default/dw037c90be/images/favicons/favicon-152x152.png",
+   "w": 152,
+   "h": 152,
+   "kind": "fav"
+  },
+  "tried": [
+   {
+    "url": "https://kr.puma.com/on/demandware.static/Sites-KR-Site/-/default/dwbd64690e/images/favicons/favicon.ico",
+    "err": "reject"
+   },
+   {
+    "url": "https://kr.puma.com/on/demandware.static/Sites-KR-Site/-/default/dw2b8a2b56/images/favicons/favicon-16x16.png",
+    "err": "reject"
+   },
+   {
+    "url": "https://kr.puma.com/on/demandware.static/Sites-KR-Site/-/default/dw967b29ee/images/favicons/favicon-32x32.png",
+    "err": "reject"
+   },
+   {
+    "url": "https://kr.puma.com/on/demandware.static/Sites-KR-Site/-/default/dweeb4086f/images/favicons/favicon-72x72.png",
+    "w": 72,
+    "h": 72,
+    "score": 9.0
+   },
+   {
+    "url": "https://kr.puma.com/on/demandware.static/Sites-KR-Site/-/default/dw037c90be/images/favicons/favicon-152x152.png",
+    "w": 152,
+    "h": 152,
+    "score": 19.0
+   },
+   {
+    "url": "https://kr.puma.com/on/demandware.static/Sites-KR-Site/-/default/dw952fcad9/images/favicons/safari-pinned-tab.svg",
+    "err": "reject"
+   }
+  ],
+  "home_used": "https://kr.puma.com/",
+  "saved": "logos/puma.png",
+  "bytes": 9688,
+  "sha1": "0b29c69c2202"
+ },
+ {
+  "id": "torriden",
+  "brand": "토리든",
+  "home": "https://www.torriden.com/",
+  "picked": null,
+  "tried": [
+   {
+    "url": "https://www.torriden.com/data/common/favicon.ico",
+    "err": "reject"
+   }
+  ],
+  "home_used": "https://www.torriden.com/"
+ },
+ {
+  "id": "converse",
+  "brand": "컨버스",
+  "home": "https://www.converse.co.kr/",
+  "picked": null,
+  "tried": [],
+  "error": "page fetch failed"
+ },
+ {
+  "id": "kirsh",
+  "brand": "키르시",
+  "home": "https://m.kirsh.co.kr",
+  "picked": null,
+  "tried": [],
+  "error": "page fetch failed"
+ },
+ {
+  "id": "acmedelavie",
+  "brand": "아크메드라비",
+  "home": "https://m.acmedelavie.com/",
+  "picked": null,
+  "tried": [],
+  "error": "page fetch failed"
+ },
+ {
+  "id": "taylormade",
+  "brand": "테일러메이드",
+  "home": "https://www.taylormadegolf.co.kr/",
+  "picked": {
+   "source": "https://www.taylormadegolf.co.kr/on/demandware.static/Sites-TMaG-KR-Site/-/ko_KR/v1796879231090/images/taylormade/apple-touch-icon-152x152.png",
+   "w": 138,
+   "h": 133,
+   "kind": "touch"
+  },
+  "tried": [
+   {
+    "url": "https://www.taylormadegolf.co.kr/on/demandware.static/Sites-TMaG-KR-Site/-/ko_KR/v1796879231090/images/taylormade/96x96.png",
+    "w": 88,
+    "h": 84,
+    "score": 10.5
+   },
+   {
+    "url": "https://www.taylormadegolf.co.kr/on/demandware.static/Sites-TMaG-KR-Site/-/ko_KR/v1796879231090/images/taylormade/32x32.png",
+    "err": "reject"
+   },
+   {
+    "url": "https://www.taylormadegolf.co.kr/on/demandware.static/Sites-TMaG-KR-Site/-/ko_KR/v1796879231090/images/taylormade/128.png",
+    "w": 117,
+    "h": 112,
+    "score": 14.0
+   },
+   {
+    "url": "https://www.taylormadegolf.co.kr/on/demandware.static/Sites-TMaG-KR-Site/-/ko_KR/v1796879231090/images/taylormade/apple-touch-icon-76x76.png",
+    "w": 70,
+    "h": 67,
+    "score": 28.4
+   },
+   {
+    "url": "https://www.taylormadegolf.co.kr/on/demandware.static/Sites-TMaG-KR-Site/-/ko_KR/v1796879231090/images/taylormade/apple-touch-icon-120x120.png",
+    "w": 109,
+    "h": 105,
+    "score": 33.1
+   },
+   {
+    "url": "https://www.taylormadegolf.co.kr/on/demandware.static/Sites-TMaG-KR-Site/-/ko_KR/v1796879231090/images/taylormade/apple-touch-icon-152x152.png",
+    "w": 138,
+    "h": 133,
+    "score": 36.6
+   },
+   {
+    "url": "https://www.taylormadegolf.co.kr/on/demandware.static/-/Sites-TMaG-KR-Library/ko_KR/v1796879231090/logos/header-logo-taylormade.svg",
+    "err": "reject"
+   },
+   {
+    "url": "https://www.taylormadegolf.co.kr/on/demandware.static/-/Sites-tmag-storefront-catalog-kr/ko_KR/v1796879231090/categories/spider/SpiderLogo-Nav-FullLockup.svg",
+    "err": "reject"
+   },
+   {
+    "url": "https://www.taylormadegolf.co.kr/on/demandware.static/Sites-TMaG-KR-Site/-/ko_KR/v1796879231090/images/Google_G_logo.svg",
+    "err": "reject"
+   },
+   {
+    "url": "https://www.taylormadegolf.co.kr/on/demandware.static/Sites-TMaG-KR-Site/-/ko_KR/v1796879231090/images/KakaoTalk_logo.png",
+    "err": "platform-default"
+   },
+   {
+    "url": "https://assets.tmcontent.com//images/TeamTM-Logo.jpg",
+    "err": "reject"
+   }
+  ],
+  "home_used": "https://www.taylormadegolf.co.kr/",
+  "saved": "logos/taylormade.png",
+  "bytes": 7841,
+  "sha1": "c04e4cd47c98"
+ },
+ {
+  "id": "itsskin",
+  "brand": "잇츠스킨",
+  "home": "https://m.itsskin.com/",
+  "picked": {
+   "source": "https://m.itsskin.com/data/mobile/defaultShopIcon.png",
+   "w": 100,
+   "h": 100,
+   "kind": "touch"
+  },
+  "tried": [
+   {
+    "url": "https://m.itsskin.com/data/common/favicon.ico",
+    "err": "reject"
+   },
+   {
+    "url": "https://m.itsskin.com/data/mobile/defaultShopIcon.png",
+    "w": 100,
+    "h": 100,
+    "score": 32.5
+   }
+  ],
+  "home_used": "https://m.itsskin.com/",
+  "saved": "logos/itsskin.png",
+  "bytes": 3072,
+  "sha1": "d82a7be713f2"
+ },
+ {
+  "id": "mediheal",
+  "brand": "메디힐",
+  "home": "https://mediheal.com/",
+  "picked": null,
+  "tried": [
+   {
+    "url": "https://mediheal.com/cdn/shop/files/favicon_1.png?crop=center&height=32&v=1703199816&width=32",
+    "err": "reject"
+   }
+  ],
+  "home_used": "https://mediheal.com/"
+ },
+ {
+  "id": "beautyofjoseon",
+  "brand": "조선미녀",
+  "home": "https://beautyofjoseon.com/",
+  "picked": null,
+  "tried": [
+   {
+    "url": "https://beautyofjoseon.com/cdn/shop/files/favicon-32x32_a44cdd13-dd46-4769-8e4f-8474f428f33c.png?crop=center&height=32&v=1738690375&width=32",
+    "err": "reject"
+   }
+  ],
+  "home_used": "https://beautyofjoseon.com/"
+ },
+ {
+  "id": "sungbooneditor",
+  "brand": "성분에디터",
+  "home": "https://sungbooneditor.com/",
+  "picked": null,
+  "tried": [
+   {
+    "url": "https://sungbooneditor.com/cdn/shop/files/Untitled-2.png?v=1755702592&width=96",
+    "err": "reject"
+   },
+   {
+    "url": "https://sungbooneditor.com/cdn/shop/files/Untitled-2.png?v=1755702592&width=180",
+    "err": "reject"
+   }
+  ],
+  "home_used": "https://sungbooneditor.com/"
+ },
+ {
+  "id": "myprotein",
+  "brand": "마이프로틴",
+  "home": "https://www.myprotein.co.kr/",
+  "picked": null,
+  "tried": [
+   {
+    "url": "https://www.myprotein.co.kr/ssr-assets/myprotein/favicon.ico?v=1",
+    "err": "reject"
+   }
+  ],
+  "home_used": "https://www.myprotein.co.kr/"
+ },
+ {
+  "id": "sisterann",
+  "brand": "씨스터앤",
+  "home": "https://sister-ann.com/",
+  "picked": null,
+  "tried": [],
+  "error": "page fetch failed"
+ },
+ {
+  "id": "arena",
+  "brand": "아레나",
+  "home": "https://www.arena.co.kr/",
+  "picked": null,
+  "tried": [],
+  "error": "page fetch failed"
+ },
+ {
+  "id": "timberland",
+  "brand": "팀버랜드",
+  "home": "https://www.timberland.co.kr/",
+  "picked": {
+   "source": "https://www.timberland.co.kr/cmsstatic/theme/2/favicon.ico",
+   "w": 256,
+   "h": 256,
+   "kind": "fav"
+  },
+  "tried": [
+   {
+    "url": "https://www.timberland.co.kr/cmsstatic/theme/2/favicon.ico",
+    "w": 256,
+    "h": 256,
+    "score": 32.0
+   },
+   {
+    "url": "https://image.timberland.co.kr/cmsstatic/blandLogo.png",
+    "err": "reject"
+   }
+  ],
+  "home_used": "https://www.timberland.co.kr/",
+  "saved": "logos/timberland.png",
+  "bytes": 15897,
+  "sha1": "e7701b78e061"
+ },
+ {
+  "id": "kolonmall",
+  "brand": "코오롱몰",
+  "home": "https://www.kolonmall.com/",
+  "picked": {
+   "source": "https://www.kolonmall.com/api/logo/favicon.ico",
+   "w": 256,
+   "h": 256,
+   "kind": "fav"
+  },
+  "tried": [
+   {
+    "url": "https://www.kolonmall.com/api/logo/favicon.ico",
+    "w": 256,
+    "h": 256,
+    "score": 32.0
+   }
+  ],
+  "home_used": "https://www.kolonmall.com/",
+  "saved": "logos/kolonmall.png",
+  "bytes": 3021,
+  "sha1": "4b4b2ab0ec65"
+ },
+ {
+  "id": "xexymix",
+  "brand": "젝시믹스",
+  "home": "https://www.xexymix.com/m/index.html",
+  "picked": null,
+  "tried": [
+   {
+    "url": "https://www.xexymix.com/shopimages/xexymix/mobile_web_icon.png",
+    "w": 114,
+    "h": 114,
+    "score": 34.2
+   },
+   {
+    "url": "https://www.xexymix.com/design/xexymix/image/common/xexymix.ico",
+    "err": "reject"
+   },
+   {
+    "url": "https://xexymix.jpg3.kr/xexymix/main/mobile/2025/xexy_logo.png",
+    "err": "reject"
+   },
+   {
+    "url": "https://xexymix.jpg3.kr/xexymix/main/mobile/2025/drop_logo_rx.png?t=2605221748",
+    "err": "reject"
+   },
+   {
+    "url": "https://xexymix.jpg3.kr/xexymix/main/mobile/2026/mv_gyj_logo_260922.png?t=2609221031",
+    "err": "reject"
+   },
+   {
+    "url": "https://xexymix.jpg3.kr/xexymix/sub/fabric/xexy_logo.png",
+    "err": "reject"
+   },
+   {
+    "url": "https://xexymix.jpg3.kr/xexymix/main/mobile/2026/mv_rx_logo_261022.png",
+    "err": "reject"
+   },
+   {
+    "url": "https://xexymix.jpg3.kr/xexymix/2020/main/header_logo_bk.png",
+    "err": "reject"
+   },
+   {
+    "url": "https://xexymix.jpg3.kr/xexymix/main/mobile/2025/yoga_em_m.png",
+    "w": 200,
+    "h": 216,
+    "score": 55.0
+   },
+   {
+    "url": "https://xexymix.jpg3.kr/xexymix/2020/main/isms_img_c.png",
+    "w": 100,
+    "h": 91,
+    "score": 41.4
+   }
+  ],
+  "home_used": "https://www.xexymix.com/m/index.html",
+  "excluded": true
+ },
+ {
+  "id": "centellian24",
+  "brand": "센텔리안24",
+  "home": "https://centellian24.com/",
+  "picked": null,
+  "tried": [
+   {
+    "url": "https://centellian24.com/cdn/shop/files/Centellian24_Favicon.png?crop=center&height=32&v=1732524440&width=32",
+    "err": "reject"
+   }
+  ],
+  "home_used": "https://centellian24.com/"
+ },
+ {
+  "id": "lg",
+  "brand": "LG전자",
+  "home": "https://www.lge.co.kr/",
+  "picked": {
+   "source": "https://www.lge.co.kr/lg5-common/images/favicon.ico",
+   "w": 226,
+   "h": 226,
+   "kind": "fav"
+  },
+  "tried": [
+   {
+    "url": "https://www.lge.co.kr/lg5-common/images/favicon.ico",
+    "w": 226,
+    "h": 226,
+    "score": 28.2
+   },
+   {
+    "url": "https://www.lge.co.kr/kr/images/nextjs/gnb/lg_logo_new.svg",
+    "err": "reject"
+   },
+   {
+    "url": "https://static.lge.co.kr/kr/images/nextjs/gnb/brand/brand_logo_lg_ai.png",
+    "err": "platform-default"
+   },
+   {
+    "url": "https://static.lge.co.kr/kr/images/nextjs/gnb/brand/brand_logo_sks.png",
+    "err": "reject"
+   },
+   {
+    "url": "https://static.lge.co.kr/kr/images/nextjs/gnb/brand/brand_logo_lg_signature.png",
+    "err": "reject"
+   },
+   {
+    "url": "https://static.lge.co.kr/kr/images/nextjs/gnb/brand/brand_logo_lg_thinq.png",
+    "err": "reject"
+   },
+   {
+    "url": "https://static.lge.co.kr/kr/images/nextjs/gnb/brand/brand_logo_lets_gram.png",
+    "err": "reject"
+   }
+  ],
+  "home_used": "https://www.lge.co.kr/",
+  "saved": "logos/lg.png",
+  "bytes": 10379,
+  "sha1": "716e0643c19e"
+ },
+ {
+  "id": "dyson",
+  "brand": "다이슨",
+  "home": "https://www.dyson.co.kr/",
+  "picked": {
+   "source": "https://www.dyson.co.kr/media/icons/apple-touch-icon.png",
+   "w": 180,
+   "h": 180,
+   "kind": "touch"
+  },
+  "tried": [
+   {
+    "url": "https://www.dyson.co.kr/static/version1793203608/frontend/Dyson/commerce/ko_KR/Magento_Enterprise/favicon.ico",
+    "err": "reject"
+   },
+   {
+    "url": "https://www.dyson.co.kr/media/icons/apple-touch-icon.png",
+    "w": 180,
+    "h": 180,
+    "score": 42.5
+   },
+   {
+    "url": "https://www.dyson.co.kr/media/icons/apple-touch-icon-120x120.png",
+    "w": 120,
+    "h": 120,
+    "score": 35.0
+   },
+   {
+    "url": "https://www.dyson.co.kr/media/icons/apple-touch-icon-152x152.png",
+    "w": 152,
+    "h": 152,
+    "score": 39.0
+   },
+   {
+    "url": "https://www.dyson.co.kr/media/icons/apple-touch-icon-precomposed.png",
+    "w": 57,
+    "h": 57,
+    "score": 27.1
+   },
+   {
+    "url": "https://www.dyson.co.kr/media/icons/apple-touch-icon-120x120-precomposed.png",
+    "w": 120,
+    "h": 120,
+    "score": 35.0
+   },
+   {
+    "url": "https://www.dyson.co.kr/media/icons/apple-touch-icon-152x152-precomposed.png",
+    "w": 152,
+    "h": 152,
+    "score": 39.0
+   }
+  ],
+  "home_used": "https://www.dyson.co.kr/",
+  "saved": "logos/dyson.png",
+  "bytes": 2240,
+  "sha1": "d5594cb65250"
+ },
+ {
+  "id": "essa",
+  "brand": "에싸",
+  "home": "https://essasofa.co.kr/",
+  "picked": {
+   "source": "https://essasofa.co.kr/data/common/favicon.ico",
+   "w": 48,
+   "h": 48,
+   "kind": "fav"
+  },
+  "tried": [
+   {
+    "url": "https://essasofa.co.kr/data/common/favicon.ico",
+    "w": 48,
+    "h": 48,
+    "score": 6.0
+   }
+  ],
+  "home_used": "https://essasofa.co.kr/",
+  "saved": "logos/essa.png",
+  "bytes": 422,
+  "sha1": "5331f0bb2fb2"
+ },
+ {
+  "id": "ckdhc",
+  "brand": "종근당건강",
+  "home": "https://ckdhc.com/",
+  "picked": null,
+  "tried": [
+   {
+    "url": "https://ckdhc.com/images/pc/common/favicon.ico",
+    "err": "reject"
+   },
+   {
+    "url": "https://ckdhc.com/index/images/logo.png?ver=20261211",
+    "err": "reject"
+   }
+  ],
+  "home_used": "https://ckdhc.com/"
+ },
+ {
+  "id": "chouetties",
+  "brand": "슈에띠즈",
+  "home": "https://www.kolonmall.com/",
+  "picked": null,
+  "tried": [
+   {
+    "url": "https://www.kolonmall.com/api/logo/favicon.ico",
+    "w": 256,
+    "h": 256,
+    "score": 32.0
+   }
+  ],
+  "home_used": "https://www.kolonmall.com/",
+  "excluded": true
+ },
+ {
+  "id": "they",
+  "brand": "데이",
+  "home": "https://they.kr/",
+  "picked": null,
+  "tried": [],
+  "error": "page fetch failed"
+ },
+ {
+  "id": "ssfshop",
+  "brand": "SSF샵",
+  "home": "https://www.ssfshop.com/",
+  "picked": {
+   "source": "https://www.ssfshop.com/v3/images/base/favicon.ico",
+   "w": 48,
+   "h": 48,
+   "kind": "fav"
+  },
+  "tried": [
+   {
+    "url": "https://www.ssfshop.com/v3/images/base/favicon.ico",
+    "w": 48,
+    "h": 48,
+    "score": 6.0
+   },
+   {
+    "url": "https://www.ssfshop.com/v3/images/svgs/logo.svg?timestamp=20251120",
+    "err": "reject"
+   },
+   {
+    "url": "https://www.ssfshop.com/v3/images/svgs/logo-10cc.svg",
+    "err": "reject"
+   },
+   {
+    "url": "https://www.ssfshop.com/v3/images/svgs/logo-beaker.svg",
+    "err": "reject"
+   },
+   {
+    "url": "https://www.ssfshop.com/v3/images/svgs/logo-another.svg",
+    "err": "reject"
+   }
+  ],
+  "home_used": "https://www.ssfshop.com/",
+  "saved": "logos/ssfshop.png",
+  "bytes": 2786,
+  "sha1": "a9f1ad96b8c3"
+ },
+ {
+  "id": "kolonsport",
+  "brand": "코오롱스포츠",
+  "home": "https://www.kolonsport.com/",
+  "picked": {
+   "source": "https://www.kolonsport.com/_ui/img/favicon/kolonsport/favicon-152.png",
+   "w": 140,
+   "h": 110,
+   "kind": "touch"
+  },
+  "tried": [
+   {
+    "url": "https://www.kolonsport.com/_ui/img/favicon/kolonsport/favicon.ico",
+    "err": "reject"
+   },
+   {
+    "url": "https://www.kolonsport.com/_ui/img/favicon/kolonsport/favicon-32.png",
+    "err": "reject"
+   },
+   {
+    "url": "https://www.kolonsport.com/_ui/img/favicon/kolonsport/favicon-128.png",
+    "w": 117,
+    "h": 93,
+    "score": 11.6
+   },
+   {
+    "url": "https://www.kolonsport.com/_ui/img/favicon/kolonsport/favicon-152.png",
+    "w": 140,
+    "h": 110,
+    "score": 33.8
+   },
+   {
+    "url": "https://images3.kolonmall.com/upload/content/e34f8f2b-52cb-4ac5-83a3-3bdbcd7d464b/WM_logo_3.svg",
+    "err": "reject"
+   }
+  ],
+  "home_used": "https://www.kolonsport.com/",
+  "saved": "logos/kolonsport.png",
+  "bytes": 12419,
+  "sha1": "3d5508cc18a3"
+ },
+ {
+  "id": "ceragem",
+  "brand": "세라젬",
+  "home": "https://www.ceragemmall.co.kr/",
+  "picked": null,
+  "tried": [
+   {
+    "url": "https://ceragemmall.co.kr/data/common/favicon.ico",
+    "err": "reject"
+   }
+  ],
+  "home_used": "https://www.ceragemmall.co.kr/"
+ },
+ {
+  "id": "biteme",
+  "brand": "바잇미",
+  "home": "https://www.biteme.co.kr/shop/main",
+  "picked": null,
+  "tried": [
+   {
+    "url": "https://www.biteme.co.kr/asset/images/default/favicon.ico",
+    "err": "reject"
+   },
+   {
+    "url": "https://www.biteme.co.kr/asset/images/default/logo_gnb.png",
+    "err": "reject"
+   }
+  ],
+  "home_used": "https://www.biteme.co.kr/shop/main"
+ },
+ {
+  "id": "jungoneshop",
+  "brand": "대상 정원e샵",
+  "home": "https://m.jungoneshop.com/",
+  "picked": {
+   "source": "https://m.jungoneshop.com/data/mobile/defaultShopIcon.png",
+   "w": 72,
+   "h": 88,
+   "kind": "touch"
+  },
+  "tried": [
+   {
+    "url": "https://m.jungoneshop.com/data/common/favicon.ico",
+    "err": "reject"
+   },
+   {
+    "url": "https://m.jungoneshop.com/data/common/favicon-16x16.png",
+    "err": "reject"
+   },
+   {
+    "url": "https://m.jungoneshop.com/data/mobile/defaultShopIcon.png",
+    "w": 72,
+    "h": 88,
+    "score": 29.0
+   },
+   {
+    "url": "https://jungone2022.cdn-nhncommerce.com/data/skin/mobile/jungone_mo_renewal/img/layout/logo/main_logo.svg",
+    "err": "reject"
+   }
+  ],
+  "home_used": "https://m.jungoneshop.com/",
+  "saved": "logos/jungoneshop.png",
+  "bytes": 5379,
+  "sha1": "fe95d4bac71a"
+ },
+ {
+  "id": "micronics",
+  "brand": "한미마이크로닉스",
+  "home": "https://www.micronics.co.kr/micronics/index.php",
+  "picked": null,
+  "tried": [
+   {
+    "url": "http://www.micronics.co.kr/micronics/images/mini-header-logo.png",
+    "err": "reject"
+   },
+   {
+    "url": "https://www.micronics.co.kr/micronics/images/white2_micronics_logo.png",
+    "err": "reject"
+   },
+   {
+    "url": "https://www.micronics.co.kr/micronics/images/white_micronics_logo.png",
+    "w": 620,
+    "h": 622,
+    "score": 94.0
+   }
+  ],
+  "home_used": "https://www.micronics.co.kr/micronics/index.php",
+  "excluded": true
+ },
+ {
+  "id": "amoremall",
+  "brand": "아모레몰",
+  "home": "https://www.amoremall.com/",
+  "picked": {
+   "source": "https://images-kr.amoremall.com/favicon/favicon_60.png",
+   "w": 180,
+   "h": 180,
+   "kind": "touch"
+  },
+  "tried": [
+   {
+    "url": "https://images-kr.amoremall.com/favicon/favicon.ico",
+    "w": 256,
+    "h": 256,
+    "score": 32.0
+   },
+   {
+    "url": "https://images-kr.amoremall.com/favicon/favicon_57.png",
+    "w": 57,
+    "h": 57,
+    "score": 27.1
+   },
+   {
+    "url": "https://images-kr.amoremall.com/favicon/favicon_60.png",
+    "w": 180,
+    "h": 180,
+    "score": 42.5
+   },
+   {
+    "url": "https://images-kr.amoremall.com/favicon/favicon_72.png",
+    "w": 72,
+    "h": 72,
+    "score": 29.0
+   },
+   {
+    "url": "https://images-kr.amoremall.com/favicon/favicon_76.png",
+    "w": 152,
+    "h": 152,
+    "score": 39.0
+   },
+   {
+    "url": "https://images-kr.amoremall.com/favicon/favicon_114.png",
+    "w": 114,
+    "h": 114,
+    "score": 34.2
+   },
+   {
+    "url": "https://images-kr.amoremall.com/favicon/favicon_120.png",
+    "w": 120,
+    "h": 120,
+    "score": 35.0
+   },
+   {
+    "url": "https://images-kr.amoremall.com/favicon/favicon_144.png",
+    "w": 144,
+    "h": 144,
+    "score": 38.0
+   },
+   {
+    "url": "https://images-kr.amoremall.com/favicon/favicon_152.png",
+    "w": 152,
+    "h": 152,
+    "score": 39.0
+   },
+   {
+    "url": "https://images-kr.amoremall.com/favicon/favicon_180.png",
+    "w": 180,
+    "h": 180,
+    "score": 42.5
+   },
+   {
+    "url": "https://images-kr.amoremall.com/favicon/favicon_192.png",
+    "w": 192,
+    "h": 192,
+    "score": 24.0
+   },
+   {
+    "url": "https://images-kr.amoremall.com/favicon/favicon_32.png",
+    "err": "reject"
+   },
+   {
+    "url": "https://images-kr.amoremall.com/favicon/favicon_96.png",
+    "w": 96,
+    "h": 96,
+    "score": 12.0
+   },
+   {
+    "url": "https://images-kr.amoremall.com/favicon/favicon_16.png",
+    "err": "reject"
+   }
+  ],
+  "home_used": "https://www.amoremall.com/",
+  "saved": "logos/amoremall.png",
+  "bytes": 6813,
+  "sha1": "5a99c31603d7"
+ },
+ {
+  "id": "dorocy",
+  "brand": "도로시",
+  "home": "https://www.dorocy.co.kr/",
+  "picked": null,
+  "tried": [
+   {
+    "url": "https://www.dorocy.co.kr/shopimages/dorocyshop/favicon.ico",
+    "err": "reject"
+   },
+   {
+    "url": "https://www.dorocy.co.kr/shopimages/dorocyshop/mobile_web_icon.png",
+    "w": 57,
+    "h": 57,
+    "score": 27.1
+   },
+   {
+    "url": "https://dorocyshop.img9.kr/snapskin/image/pc/main_logo.png",
+    "err": "reject"
+   }
+  ],
+  "home_used": "https://www.dorocy.co.kr/",
+  "excluded": true
+ },
+ {
+  "id": "ssfshop-2",
+  "brand": "SSF샵",
+  "home": "https://www.ssfshop.com/",
+  "picked": {
+   "source": "https://www.ssfshop.com/v3/images/base/favicon.ico",
+   "w": 48,
+   "h": 48,
+   "kind": "fav"
+  },
+  "tried": [
+   {
+    "url": "https://www.ssfshop.com/v3/images/base/favicon.ico",
+    "w": 48,
+    "h": 48,
+    "score": 6.0
+   },
+   {
+    "url": "https://www.ssfshop.com/v3/images/svgs/logo.svg?timestamp=20251120",
+    "err": "reject"
+   },
+   {
+    "url": "https://www.ssfshop.com/v3/images/svgs/logo-10cc.svg",
+    "err": "reject"
+   },
+   {
+    "url": "https://www.ssfshop.com/v3/images/svgs/logo-beaker.svg",
+    "err": "reject"
+   },
+   {
+    "url": "https://www.ssfshop.com/v3/images/svgs/logo-another.svg",
+    "err": "reject"
+   }
+  ],
+  "home_used": "https://www.ssfshop.com/",
+  "saved": "logos/ssfshop-2.png",
+  "bytes": 2786,
+  "sha1": "a9f1ad96b8c3"
+ },
+ {
+  "id": "naturerepublic",
+  "brand": "네이처리퍼블릭",
+  "home": "https://www.naturerepublic.com/",
+  "picked": {
+   "source": "https://www.naturerepublic.com/img/favicon_180.png",
+   "w": 173,
+   "h": 176,
+   "kind": "touch"
+  },
+  "tried": [
+   {
+    "url": "https://www.naturerepublic.com/img/favicon.ico",
+    "err": "reject"
+   },
+   {
+    "url": "https://www.naturerepublic.com/img/favicon_180.png",
+    "w": 173,
+    "h": 176,
+    "score": 41.6
+   },
+   {
+    "url": "https://www.naturerepublic.com/img/favicon_16.png",
+    "err": "reject"
+   },
+   {
+    "url": "https://www.naturerepublic.com/img/favicon_32.png",
+    "err": "reject"
+   },
+   {
+    "url": "https://www.naturerepublic.com/img/favicon_96.png",
+    "w": 93,
+    "h": 94,
+    "score": 11.6
+   }
+  ],
+  "home_used": "https://www.naturerepublic.com/",
+  "saved": "logos/naturerepublic.png",
+  "bytes": 8095,
+  "sha1": "0f2bb2a1a2e2"
+ },
+ {
+  "id": "nuc",
+  "brand": "엔유씨",
+  "home": "https://m.nucmall.com/",
+  "picked": null,
+  "tried": [],
+  "error": "page fetch failed"
+ },
+ {
+  "id": "hanssem",
+  "brand": "한샘",
+  "home": "https://www.hanssem.com/",
+  "picked": null,
+  "tried": [
+   {
+    "url": "https://res.remodeling.hanssem.com/web/store/favicon.ico",
+    "err": "reject"
+   }
+  ],
+  "home_used": "https://www.hanssem.com/"
+ },
+ {
+  "id": "littledept",
+  "brand": "리틀뎁",
+  "home": "https://littledept.co.kr/",
+  "picked": null,
+  "tried": [],
+  "error": "page fetch failed"
+ },
+ {
+  "id": "unifriend",
+  "brand": "유니프랜드",
+  "home": "https://m.unifriend.co.kr/",
+  "picked": null,
+  "tried": [
+   {
+    "url": "https://m.unifriend.co.kr/web/upload/favicon-5e01e21d2afa0deb7a1ca90458f9e26a.ico",
+    "err": "reject"
+   }
+  ],
+  "home_used": "https://m.unifriend.co.kr/uni_event?from=menu"
+ },
+ {
+  "id": "splashabout",
+  "brand": "스플래쉬어바웃",
+  "home": "https://splashabout.co.kr/",
+  "picked": null,
+  "tried": [
+   {
+    "url": "https://ecimg.cafe24img.com/pg977b78206796004/sammiglobal/web/upload/favicon-da0700c01f4c0a5703da783a1b8b8ddc.ico",
+    "err": "reject"
+   },
+   {
+    "url": "https://splashabout.co.kr/SkinImg/img/logo.svg",
+    "err": "reject"
+   }
+  ],
+  "home_used": "https://splashabout.co.kr/project/time-sale/133/"
+ },
+ {
+  "id": "searang",
+  "brand": "세아랑",
+  "home": "https://se-arang.com/",
+  "picked": null,
+  "tried": [],
+  "error": "page fetch failed"
+ },
+ {
+  "id": "elroel",
+  "brand": "엘로엘",
+  "home": "https://www.elroel.com/",
+  "picked": null,
+  "tried": [],
+  "error": "page fetch failed"
+ },
+ {
+  "id": "dermayouth",
+  "brand": "더마유스",
+  "home": "https://m.dermayouth.co.kr/",
+  "picked": null,
+  "tried": [],
+  "error": "page fetch failed"
+ },
+ {
+  "id": "lghmall",
+  "brand": "닥터슈라클",
+  "home": "https://lghmall.co.kr/",
+  "picked": null,
+  "tried": [
+   {
+    "url": "https://lghmall.co.kr/data/common/favicon.ico",
+    "err": "reject"
+   },
+   {
+    "url": "https://lghmaltr8820.cdn-nhncommerce.com/data/skin/front/mplshop_210225_C/img/design2102/kakao_logo.png",
+    "err": "platform-default"
+   },
+   {
+    "url": "https://lghmaltr8820.cdn-nhncommerce.com/data/skin/front/mplshop_210225_C_C/_mplshop/images/bottom_logo/bot_logo_01.gif",
+    "err": "reject"
+   },
+   {
+    "url": "https://lghmaltr8820.cdn-nhncommerce.com/data/skin/front/mplshop_210225_C_C/_mplshop/images/bottom_logo/bot_logo_02.gif",
+    "err": "reject"
+   },
+   {
+    "url": "https://lghmaltr8820.cdn-nhncommerce.com/data/skin/front/mplshop_210225_C_C/_mplshop/images/bottom_logo/bot_logo_03.gif",
+    "err": "reject"
+   },
+   {
+    "url": "https://lghmaltr8820.cdn-nhncommerce.com/data/skin/front/mplshop_210225_C_C/_mplshop/images/bottom_logo/bot_logo_04.gif",
+    "err": "reject"
+   },
+   {
+    "url": "https://lghmaltr8820.cdn-nhncommerce.com/data/skin/front/mplshop_210225_C_C/_mplshop/images/bottom_logo/bot_logo_06.gif",
+    "err": "reject"
+   },
+   {
+    "url": "https://lghmaltr8820.cdn-nhncommerce.com/data/skin/front/mplshop_210225_C_C/_mplshop/images/bottom_logo/bot_logo_07.gif",
+    "err": "reject"
+   },
+   {
+    "url": "https://lghmaltr8820.cdn-nhncommerce.com/data/skin/front/mplshop_210225_C_C/_mplshop/images/bottom_logo/bot_logo_08.gif",
+    "err": "reject"
+   },
+   {
+    "url": "https://lghmaltr8820.cdn-nhncommerce.com/data/skin/front/mplshop_210225_C_C/_mplshop/images/bottom_logo/bot_logo_09.gif",
+    "err": "reject"
+   },
+   {
+    "url": "https://lghmaltr8820.cdn-nhncommerce.com/data/skin/front/mplshop_210225_C_C/_mplshop/images/bottom_logo/bot_logo_10.gif",
+    "err": "reject"
+   },
+   {
+    "url": "https://lghmaltr8820.cdn-nhncommerce.com/data/skin/front/mplshop_210225_C_C/_mplshop/images/bottom_logo/bot_logo_11.gif",
+    "err": "reject"
+   },
+   {
+    "url": "https://lghmaltr8820.cdn-nhncommerce.com/data/skin/front/mplshop_210225_C_C/_mplshop/images/bottom_logo/bot_logo_12.gif",
+    "err": "reject"
+   },
+   {
+    "url": "https://lghmaltr8820.cdn-nhncommerce.com/data/skin/front/mplshop_210225_C_C/_mplshop/images/bottom_logo/bot_logo_13.gif",
+    "err": "reject"
+   },
+   {
+    "url": "https://lghmaltr8820.cdn-nhncommerce.com/data/skin/front/mplshop_210225_C_C/_mplshop/images/bottom_logo/bot_logo_14.gif",
+    "err": "reject"
+   },
+   {
+    "url": "https://lghmaltr8820.cdn-nhncommerce.com/data/skin/front/mplshop_210225_C_C/_mplshop/images/bottom_logo/bot_logo_15.gif",
+    "err": "reject"
+   },
+   {
+    "url": "https://lghmaltr8820.cdn-nhncommerce.com/data/skin/front/mplshop_210225_C_C/_mplshop/images/bottom_logo/bot_logo_16.gif",
+    "err": "reject"
+   },
+   {
+    "url": "https://lghmaltr8820.cdn-nhncommerce.com/data/skin/front/mplshop_210225_C_C/_mplshop/images/bottom_logo/bot_logo_17.gif",
+    "err": "reject"
+   },
+   {
+    "url": "https://lghmaltr8820.cdn-nhncommerce.com/data/skin/front/mplshop_210225_C_C/_mplshop/images/bottom_logo/bot_logo_18.gif",
+    "err": "reject"
+   },
+   {
+    "url": "https://lghmaltr8820.cdn-nhncommerce.com/data/skin/front/mplshop_210225_C_C/_mplshop/images/bottom_logo/bot_logo_19.gif",
+    "err": "reject"
+   },
+   {
+    "url": "https://lghmaltr8820.cdn-nhncommerce.com/data/skin/front/mplshop_210225_C_C/_mplshop/images/bottom_logo/bot_logo_20.gif",
+    "err": "reject"
+   },
+   {
+    "url": "https://lghmaltr8820.cdn-nhncommerce.com/data/skin/front/mplshop_210225_C_C/_mplshop/images/bottom_logo/bot_logo_21.gif",
+    "err": "reject"
+   },
+   {
+    "url": "https://lghmaltr8820.cdn-nhncommerce.com/data/skin/front/mplshop_210225_C_C/_mplshop/images/bottom_logo/bot_logo_22.gif",
+    "err": "reject"
+   }
+  ],
+  "home_used": "https://lghmall.co.kr/"
+ },
+ {
+  "id": "nff",
+  "brand": "엔프프",
+  "home": "https://nff.kr/",
+  "picked": null,
+  "tried": [],
+  "error": "page fetch failed"
+ },
+ {
+  "id": "grayroom",
+  "brand": "그레이룸",
+  "home": "https://grayroom.co.kr/",
+  "picked": null,
+  "tried": [],
+  "error": "page fetch failed"
+ },
+ {
+  "id": "mmlg",
+  "brand": "엠엠엘지",
+  "home": "https://mmlg.co.kr/",
+  "picked": null,
+  "tried": [],
+  "error": "page fetch failed"
+ },
+ {
+  "id": "oqido",
+  "brand": "오키도",
+  "home": "https://oqido.kr/",
+  "picked": null,
+  "tried": [],
+  "error": "page fetch failed"
+ },
+ {
+  "id": "pesade",
+  "brand": "페사드",
+  "home": "https://pesade.kr/",
+  "picked": null,
+  "tried": [],
+  "error": "page fetch failed"
+ },
+ {
+  "id": "sabona",
+  "brand": "사보나",
+  "home": "https://sabonamall.co.kr/",
+  "picked": null,
+  "tried": [],
+  "error": "page fetch failed"
+ },
+ {
+  "id": "skincure",
+  "brand": "스킨큐어",
+  "home": "https://skincuremall.com/",
+  "picked": null,
+  "tried": [],
+  "error": "page fetch failed"
+ },
+ {
+  "id": "ashrolen",
+  "brand": "애쉬로렌",
+  "home": "https://ashrolen.com/",
+  "picked": null,
+  "tried": [],
+  "error": "page fetch failed"
+ },
+ {
+  "id": "nabita",
+  "brand": "나비타",
+  "home": "https://nabita.co.kr/",
+  "picked": null,
+  "tried": [],
+  "error": "page fetch failed"
+ },
+ {
+  "id": "haesool",
+  "brand": "해수엘",
+  "home": "https://haesool.co.kr/",
+  "picked": null,
+  "tried": [],
+  "error": "page fetch failed"
+ },
+ {
+  "id": "sharkninja",
+  "brand": "샤크닌자",
+  "home": "https://sharkninja.co.kr/",
+  "picked": null,
+  "tried": [],
+  "error": "page fetch failed"
+ },
+ {
+  "id": "atelierquince",
+  "brand": "아틀리에 퀸스",
+  "home": "https://atelierquince.co.kr/",
+  "picked": null,
+  "tried": [],
+  "error": "page fetch failed"
+ },
+ {
+  "id": "kwangdong",
+  "brand": "광동제약",
+  "home": "https://kwangdongmart.com/",
+  "picked": {
+   "source": "https://kwangdongmart.com/assets/templet/enterprise/images/common/icons/favicon256_2.ico?version=3593792030",
+   "w": 256,
+   "h": 256,
+   "kind": "touch"
+  },
+  "tried": [
+   {
+    "url": "https://kwangdongmart.com/assets/templet/enterprise/images/common/icons/favicon_2.ico?version=3593792030",
+    "w": 256,
+    "h": 256,
+    "score": 32.0
+   },
+   {
+    "url": "https://kwangdongmart.com/assets/templet/enterprise/images/common/icons/favicon256_2.ico?version=3593792030",
+    "w": 256,
+    "h": 256,
+    "score": 52.0
+   },
+   {
+    "url": "https://kwangdongmart.com/assets/templet/enterprise/images/fr/common/logo-animated.gif?version=3593792030",
+    "err": "reject"
+   }
+  ],
+  "home_used": "https://kwangdongmart.com/",
+  "saved": "logos/kwangdong.png",
+  "bytes": 4332,
+  "sha1": "fb6423ed9236"
+ },
+ {
+  "id": "drshin",
+  "brand": "닥터신",
+  "home": "https://drshinmall.com/",
+  "picked": null,
+  "tried": [
+   {
+    "url": "https://drshinmall.com/data/common/favicon.ico",
+    "err": "reject"
+   },
+   {
+    "url": "https://cdn-pro-web-223-233.cdn-nhncommerce.com/snjmedi1_godomall_com/data/drshin/shin_logo.png",
+    "err": "reject"
+   },
+   {
+    "url": "https://cdn-pro-web-223-233.cdn-nhncommerce.com/snjmedi1_godomall_com/data/drshin/main/tab_icon_PT100.png",
+    "err": "reject"
+   },
+   {
+    "url": "https://cdn-pro-web-223-233.cdn-nhncommerce.com/snjmedi1_godomall_com/data/drshin/f_logo_new.png",
+    "err": "reject"
+   }
+  ],
+  "home_used": "https://drshinmall.com/"
+ },
+ {
+  "id": "sartu",
+  "brand": "사르투",
+  "home": "https://sartu.co/",
+  "picked": null,
+  "tried": [],
+  "error": "page fetch failed"
+ },
+ {
+  "id": "dominas",
+  "brand": "도미나스",
+  "home": "https://m.dominas.co.kr/",
+  "picked": null,
+  "tried": [],
+  "error": "page fetch failed"
+ },
+ {
+  "id": "roughment",
+  "brand": "러프먼트",
+  "home": "https://roughment.kr/",
+  "picked": null,
+  "tried": [],
+  "error": "page fetch failed"
+ },
+ {
+  "id": "mavenwatches",
+  "brand": "메이븐",
+  "home": "https://kr.mavenwatches.com/",
+  "picked": null,
+  "tried": [
+   {
+    "url": "https://kr.mavenwatches.com/cdn/shop/files/favicon_96x.jpg?v=1793849841",
+    "w": 59,
+    "h": 61,
+    "score": 7.4
+   },
+   {
+    "url": "https://kr.mavenwatches.com/cdn/shop/files/MAVENlogo_60x.png?v=1649660366",
+    "w": 54,
+    "h": 32,
+    "score": 34.0
+   }
+  ],
+  "home_used": "https://kr.mavenwatches.com/",
+  "excluded": true
+ },
+ {
+  "id": "ilooo",
+  "brand": "일루",
+  "home": "https://ilooo.co.kr/",
+  "picked": null,
+  "tried": [],
+  "error": "page fetch failed"
+ },
+ {
+  "id": "harugonggan",
+  "brand": "하루의공간",
+  "home": "https://harugonggan.com/",
+  "picked": null,
+  "tried": [],
+  "error": "page fetch failed"
+ },
+ {
+  "id": "dunlopillo",
+  "brand": "던롭필로",
+  "home": "https://www.dunlopillokorea.com/",
+  "picked": {
+   "source": "https://www.dunlopillokorea.com/data/mobile/defaultShopIcon.png",
+   "w": 60,
+   "h": 80,
+   "kind": "touch"
+  },
+  "tried": [
+   {
+    "url": "https://www.dunlopillokorea.com/data/mobile/defaultShopIcon.png",
+    "w": 60,
+    "h": 80,
+    "score": 27.5
+   },
+   {
+    "url": "https://www.dunlopillokorea.com/data/common/favicon.ico",
+    "err": "reject"
+   }
+  ],
+  "home_used": "https://www.dunlopillokorea.com/",
+  "saved": "logos/dunlopillo.png",
+  "bytes": 1229,
+  "sha1": "21939388ff94"
+ },
+ {
+  "id": "jthefloor",
+  "brand": "제이더플로어",
+  "home": "https://jthefloor.co.kr/",
+  "picked": {
+   "source": "https://jthefloor.co.kr/web/upload/favicon-4b2c4133db0d37dffc47b5dd88313770.ico",
+   "w": 256,
+   "h": 256,
+   "kind": "fav"
+  },
+  "tried": [
+   {
+    "url": "https://jthefloor.co.kr/web/upload/favicon-4b2c4133db0d37dffc47b5dd88313770.ico",
+    "w": 256,
+    "h": 256,
+    "score": 32.0
+   }
+  ],
+  "home_used": "https://jthefloor.co.kr/pages/?module=2612_jweek_13",
+  "saved": "logos/jthefloor.png",
+  "bytes": 5484,
+  "sha1": "0cea72dcd56b"
+ },
+ {
+  "id": "dulgotzam",
+  "brand": "들꽃잠",
+  "home": "https://dulgotzam.com/",
+  "picked": null,
+  "tried": [],
+  "error": "page fetch failed"
+ },
+ {
+  "id": "snowbuddy",
+  "brand": "스노우버디",
+  "home": "https://drbob.co.kr/",
+  "picked": null,
+  "tried": [],
+  "error": "page fetch failed"
+ },
+ {
+  "id": "oustaleti",
+  "brand": "OUSTALETI",
+  "home": "https://oustaleti.com/",
+  "picked": null,
+  "tried": [],
+  "error": "page fetch failed"
+ },
+ {
+  "id": "avandress",
+  "brand": "어반드레스",
+  "home": "https://avandress.com/",
+  "picked": null,
+  "tried": [],
+  "error": "page fetch failed"
+ },
+ {
+  "id": "mamaforest",
+  "brand": "마마포레스트",
+  "home": "https://mamaforest.co.kr/",
+  "picked": null,
+  "tried": [],
+  "error": "page fetch failed"
+ },
+ {
+  "id": "saeang",
+  "brand": "새앙머리",
+  "home": "https://www.saeang.com/",
+  "picked": null,
+  "tried": [],
+  "error": "page fetch failed"
+ }
+]
