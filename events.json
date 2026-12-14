@@ -1,8 +1,132 @@
 {
   "as_of": "2026-12-14",
-  "as_of_time": "2026-12-14T11:43:05+09:00",
+  "as_of_time": "2026-12-14T11:55:13+09:00",
   "notice": "각 브랜드 공식몰과 보도자료를 2026-12-14에 점검한 값입니다. 할인율은 품목별 최대치이며, 재고·쿠폰 조건에 따라 달라질 수 있습니다. '기간 미표기'는 공홈에 종료일이 적혀 있지 않았다는 뜻입니다.",
   "events": [
+    {
+      "id": "armedes",
+      "brand": "아르메데스",
+      "brand_en": "ARMEDES",
+      "category": "패션",
+      "types": [
+        "시즌오프"
+      ],
+      "title": "시즌오프 ON SALE",
+      "benefit": "최대 71%",
+      "benefit_detail": "ON SALE 카테고리 19종 · 발열내의 상하의 세트 27,000→7,900원(71%) · 후드 패딩 점퍼 68%",
+      "tags": [
+        "ON SALE",
+        "최대 71%",
+        "기간 미표기"
+      ],
+      "start": null,
+      "end": null,
+      "url": "https://armedes.co.kr/category/ON-SALE/62/",
+      "link_kind": "sale",
+      "evidence_url": "https://armedes.co.kr/category/ON-SALE/62/",
+      "note_link": "상단 메뉴 'ON SALE' 카테고리",
+      "note": "종료일 표기 없음 — 기간 미표기로 둔다",
+      "found_via": "2026-12-14 후보(candidates) → 공식몰 ON SALE 카테고리 확인",
+      "evidence": "armedes.co.kr ON SALE 카테고리 19종, 최대 71% 할인 (2026-12-14 브라우저 확인)",
+      "manual_verify": "2026-12-14 브라우저 직접 확인 — ON SALE 카테고리 19종, [AR-45] 남성 발열내의 세트 27,000→7,900원(71%), [AR-902] 후드 패딩 점퍼 79,800→25,900원(68%).",
+      "first_seen": "2026-12-14",
+      "check": {
+        "http": 200,
+        "final_url": "https://armedes.co.kr/category/ON-SALE/62/",
+        "bytes": 180249,
+        "verdict": "ok",
+        "via": "requests",
+        "note": "",
+        "checked_at": "2026-12-14T11:54:10+09:00",
+        "discount_seen": [
+          "쿠폰",
+          "50%"
+        ]
+      }
+    },
+    {
+      "id": "battract",
+      "brand": "베트랙트",
+      "brand_en": "BATTRACT",
+      "category": "패션",
+      "types": [
+        "시즌오프",
+        "연말"
+      ],
+      "title": "YEAR END CLEARANCE SALE",
+      "benefit": "최대 68%",
+      "benefit_detail": "메인 배너 'YEAR END CLEARANCE SALE UP TO 68%' · 후드집업 92,000→50,600원(45%) 등 노출",
+      "tags": [
+        "연말 결산",
+        "UP TO 68%",
+        "기간 미표기"
+      ],
+      "start": null,
+      "end": null,
+      "url": "https://battract.com/",
+      "link_kind": "sale",
+      "evidence_url": "https://battract.com/",
+      "note_link": "메인 상단 배너 → SALE 카테고리(/category/sale/119/)",
+      "note": "SALE 카테고리(/category/sale/119/)가 비어 있어(0개) 메인 배너 기준으로 적었다 · 종료일 표기 없음",
+      "found_via": "2026-12-14 후보(candidates) → 공식몰 메인 배너 확인",
+      "evidence": "battract.com 메인 배너 'YEAR END CLEARANCE SALE UP TO 68%' (2026-12-14 브라우저 확인)",
+      "manual_verify": "2026-12-14 브라우저 직접 확인 — 메인 배너에 'YEAR END CLEARANCE SALE UP TO 68%' 노출, 신상품 목록에 92,000→50,600원 등 할인가. SALE 카테고리는 상품 0개.",
+      "first_seen": "2026-12-14",
+      "check": {
+        "http": 200,
+        "final_url": "https://battract.com/",
+        "bytes": 178899,
+        "verdict": "ok",
+        "via": "requests",
+        "note": "",
+        "checked_at": "2026-12-14T11:54:10+09:00",
+        "discount_seen": [
+          "100%",
+          "35%"
+        ]
+      }
+    },
+    {
+      "id": "alternativestereo",
+      "brand": "얼터너티브스테레오",
+      "brand_en": "ALTERNATIVE STEREO",
+      "category": "뷰티",
+      "types": [
+        "연말",
+        "자사몰 단독"
+      ],
+      "title": "FAMILY SALE — 2026 마지막 최대 세일",
+      "benefit": "최대 95%",
+      "benefit_detail": "전 품목 UP TO 95% 할인 · 2.4.6만원 금액대별 구매 사은품 · 본품 증정 기획세트 · 12.10(목) 15:00 ~ 12.24(목) 23:59",
+      "tags": [
+        "FAMILY SALE",
+        "UP TO 95%",
+        "~12/24"
+      ],
+      "start": "2026-12-10",
+      "end": "2026-12-24",
+      "url": "https://alternativestereo.com/category/family-sale%F0%9F%8E%81/138/",
+      "link_kind": "sale",
+      "evidence_url": "https://alternativestereo.com/category/family-sale%F0%9F%8E%81/138/",
+      "note_link": "FAMILY SALE 카테고리 상단 배너",
+      "found_via": "2026-12-14 후보(candidates) → 공식몰 FAMILY SALE 카테고리 확인",
+      "evidence": "alternativestereo.com FAMILY SALE 카테고리 배너 'family sale 2026년 마지막 최대 세일! UP TO 95% 전 품목 할인 · 2.4.6 금액대별 구매 사은품 · 본품 증정 2가지 기획 세트' · '2026.12.10(목) 15:00 ~ 12.24(목) 23:59' (2026-12-14 브라우저 확인)",
+      "manual_verify": "2026-12-14 브라우저 직접 확인 — 배너 이미지에 기간 12.10 15:00~12.24 23:59와 UP TO 95% 표기, 카테고리 상품 84%·81%·80%·70% 할인 노출.",
+      "first_seen": "2026-12-14",
+      "check": {
+        "http": 200,
+        "final_url": "https://alternativestereo.com/category/family-sale%F0%9F%8E%81/138/",
+        "bytes": 183054,
+        "verdict": "ok",
+        "via": "requests",
+        "note": "",
+        "checked_at": "2026-12-14T11:54:10+09:00",
+        "discount_seen": [
+          "특가",
+          "80%"
+        ]
+      }
+    },
     {
       "id": "anoutfitofficial",
       "brand": "언아웃핏",
@@ -32,11 +156,11 @@
       "check": {
         "http": 200,
         "final_url": "https://anoutfitofficial.shop/category/SEASON-OFF/182/",
-        "bytes": 170965,
+        "bytes": 170968,
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:07+09:00",
+        "checked_at": "2026-12-14T11:54:12+09:00",
         "discount_seen": [
           "UP TO 80%"
         ]
@@ -76,7 +200,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:07+09:00",
+        "checked_at": "2026-12-14T11:54:10+09:00",
         "discount_seen": [
           "50%",
           "100%",
@@ -113,7 +237,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:06+09:00",
+        "checked_at": "2026-12-14T11:54:09+09:00",
         "discount_seen": [
           "최대 80%",
           "70% 할인",
@@ -151,11 +275,11 @@
       "check": {
         "http": 200,
         "final_url": "https://oeuva.com/product/list.html?cate_no=71",
-        "bytes": 176222,
+        "bytes": 176215,
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:07+09:00",
+        "checked_at": "2026-12-14T11:54:10+09:00",
         "discount_seen": [
           "10% OFF",
           "100%",
@@ -196,7 +320,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:07+09:00",
+        "checked_at": "2026-12-14T11:54:11+09:00",
         "discount_seen": [
           "96%"
         ]
@@ -230,11 +354,11 @@
       "check": {
         "http": 200,
         "final_url": "https://www.greyraise.com/m/product_list.html?xcode=032",
-        "bytes": 205948,
+        "bytes": 205868,
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:07+09:00",
+        "checked_at": "2026-12-14T11:54:11+09:00",
         "discount_seen": [
           "10%",
           "~70%",
@@ -276,7 +400,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:07+09:00",
+        "checked_at": "2026-12-14T11:54:11+09:00",
         "discount_seen": [
           "100%",
           "40% 할인",
@@ -318,7 +442,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:08+09:00",
+        "checked_at": "2026-12-14T11:54:11+09:00",
         "discount_seen": [
           "특가",
           "100%",
@@ -361,7 +485,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:09+09:00",
+        "checked_at": "2026-12-14T11:54:13+09:00",
         "discount_seen": [
           "10%",
           "20%",
@@ -403,7 +527,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:08+09:00",
+        "checked_at": "2026-12-14T11:54:12+09:00",
         "discount_seen": [
           "100%",
           "쿠폰",
@@ -441,11 +565,11 @@
       "check": {
         "http": 200,
         "final_url": "https://m.giordano.co.kr/shop/promotion.php?pno=342&cno1=2775",
-        "bytes": 402021,
+        "bytes": 401254,
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:07+09:00",
+        "checked_at": "2026-12-14T11:54:13+09:00",
         "discount_seen": [
           "100%",
           "특가",
@@ -488,7 +612,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:08+09:00",
+        "checked_at": "2026-12-14T11:54:12+09:00",
         "discount_seen": [
           "증정",
           "5%",
@@ -526,11 +650,11 @@
       "check": {
         "http": 200,
         "final_url": "https://www.skecherskorea.co.kr/category/26WinterSale60",
-        "bytes": 1156872,
+        "bytes": 1156888,
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:09+09:00",
+        "checked_at": "2026-12-14T11:54:13+09:00",
         "discount_seen": [
           "특가",
           "~60%",
@@ -567,11 +691,11 @@
       "check": {
         "http": 200,
         "final_url": "https://www.drmartens.co.kr/collections/sale-all",
-        "bytes": 507782,
+        "bytes": 509127,
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:08+09:00",
+        "checked_at": "2026-12-14T11:54:13+09:00",
         "discount_seen": [
           "5%",
           "100%",
@@ -614,7 +738,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:08+09:00",
+        "checked_at": "2026-12-14T11:54:13+09:00",
         "discount_seen": [
           "증정",
           "20% 할인",
@@ -654,11 +778,11 @@
       "check": {
         "http": 200,
         "final_url": "https://kr.puma.com/kr/ko/%EC%97%94%EB%93%9C-%EC%98%A4%EB%B8%8C-%EC%8B%9C%EC%A6%8C-%EC%84%B8%EC%9D%BC",
-        "bytes": 3238038,
+        "bytes": 3238097,
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:09+09:00",
+        "checked_at": "2026-12-14T11:54:13+09:00",
         "discount_seen": [
           "20%",
           "100%"
@@ -699,7 +823,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:09+09:00",
+        "checked_at": "2026-12-14T11:54:13+09:00",
         "discount_seen": [
           "쿠폰",
           "5%",
@@ -741,7 +865,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:09+09:00",
+        "checked_at": "2026-12-14T11:54:14+09:00",
         "discount_seen": [
           "쿠폰",
           "증정",
@@ -782,7 +906,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:10+09:00",
+        "checked_at": "2026-12-14T11:54:14+09:00",
         "discount_seen": [
           "100%",
           "92%",
@@ -819,15 +943,15 @@
       "evidence": "m.acmedelavie.com 메인 배너 (2026-11-30 확인)",
       "check": {
         "http": 200,
-        "final_url": "https://veritas-hub.cafe24.com/challenge?auth=b4qW-_iQhZbQO9fXbChm1_PwkoJu1RWGImQ4t3c3xxp_O-o7VxzI8TsfBjl-biwpCmbrNeJXu9YfummqWvEDk25qKSeguEEjD5kl1wOI-UKwhJ9hGAZT1UGpHMhJA8grbOZzIKeHJO5Y3iNbCYopuIlrarM3yqECsz-Heq9rgWkoBXY-PO4UGMmwvVjcl47ulQ&url=aHR0cHM6Ly9tLmFjbWVkZWxhdmllLmNvbS8",
+        "final_url": "https://veritas-hub.cafe24.com/challenge?auth=b4qW-_jkzBoSfKbFkZoR78JdmQCKWK7XCZlbJ_239h2ioHIqWbxbCIxdW99JpQnTv5p9PhgcUfhMSOcIk6D2CPkKZRHjD77P5oGx0V6_Aar9z8443NWxXEi8y-JKJ_l14EwBQIhQF13stPVTVEIcatfWen9WnvRJ_hhIOHNqLX8i-a70yCfxxGj4M1Z-Y7ocfg&url=aHR0cHM6Ly9tLmFjbWVkZWxhdmllLmNvbS8",
         "bytes": 5398,
         "verdict": "blocked",
         "via": "requests",
         "note": "봇 확인(challenge) 페이지로 이동",
-        "checked_at": "2026-12-14T11:42:10+09:00",
+        "checked_at": "2026-12-14T11:54:14+09:00",
         "discount_seen": []
       },
-      "manual_verify": "2026-12-13 브라우저 직접 확인 — 메인 상단 배너 `26FW Season Off – Up to 40% Off / WHILE STOCKS LAST` 노출(카드 최대 40%와 일치). 카페24 challenge로 스크립트 점검은 blocked.",
+      "manual_verify": "2026-12-14 브라우저 직접 확인 — 메인 상단 배너 '26FW Season Off – Up to 40% Off / WHILE STOCKS LAST' 노출(카드 최대 40%와 일치). 카페24 challenge로 스크립트 점검은 blocked.",
       "first_seen": "2026-12-01"
     },
     {
@@ -857,11 +981,11 @@
       "check": {
         "http": 200,
         "final_url": "https://www.taylormadegolf.co.kr/taylormade-smartchoice/?lang=ko_KR",
-        "bytes": 324098,
+        "bytes": 324078,
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:10+09:00",
+        "checked_at": "2026-12-14T11:54:14+09:00",
         "discount_seen": [
           "~50%",
           "최대 50%",
@@ -901,7 +1025,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:09+09:00",
+        "checked_at": "2026-12-14T11:54:13+09:00",
         "discount_seen": [
           "100%",
           "5%",
@@ -943,11 +1067,11 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:10+09:00",
+        "checked_at": "2026-12-14T11:54:14+09:00",
         "discount_seen": [
           "100%",
           "0%",
-          "10%"
+          "20% off"
         ]
       },
       "note": "2026-12-07 확인: BFCM 60% → 'Holiday Glow Up to 50%' 배너로 교체",
@@ -981,11 +1105,11 @@
       "check": {
         "http": 200,
         "final_url": "https://sungbooneditor.com/",
-        "bytes": 702049,
+        "bytes": 702040,
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:10+09:00",
+        "checked_at": "2026-12-14T11:54:14+09:00",
         "discount_seen": [
           "100%",
           "0%",
@@ -1027,7 +1151,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:10+09:00",
+        "checked_at": "2026-12-14T11:54:14+09:00",
         "discount_seen": [
           "100%",
           "150%",
@@ -1069,7 +1193,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:11+09:00",
+        "checked_at": "2026-12-14T11:54:15+09:00",
         "discount_seen": [
           "쿠폰",
           "50% 할인",
@@ -1111,7 +1235,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:13+09:00",
+        "checked_at": "2026-12-14T11:54:16+09:00",
         "discount_seen": [
           "UPTO 76%",
           "50%",
@@ -1154,7 +1278,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:11+09:00",
+        "checked_at": "2026-12-14T11:54:15+09:00",
         "discount_seen": [
           "쿠폰",
           "증정",
@@ -1190,15 +1314,15 @@
       "check": {
         "http": 200,
         "final_url": "https://www.kolonmall.com/View/Outlet",
-        "bytes": 2690870,
+        "bytes": 3038197,
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:14+09:00",
+        "checked_at": "2026-12-14T11:54:15+09:00",
         "discount_seen": [
+          "최대 75%",
           "특가",
-          "~65%",
-          "20%"
+          "~72%"
         ]
       },
       "note": "2026-12-07 확인: 슈퍼위크 페이지(/Special/258906)가 메인으로 리다이렉트(종료) → 아울렛으로 교체",
@@ -1237,7 +1361,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:11+09:00",
+        "checked_at": "2026-12-14T11:54:15+09:00",
         "discount_seen": [
           "10%",
           "쿠폰",
@@ -1279,7 +1403,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:11+09:00",
+        "checked_at": "2026-12-14T11:54:15+09:00",
         "discount_seen": [
           "100%",
           "0%",
@@ -1318,11 +1442,11 @@
       "check": {
         "http": 200,
         "final_url": "https://www.lge.co.kr/benefits/exhibitions/detail-PE01056015",
-        "bytes": 830641,
+        "bytes": 831313,
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:11+09:00",
+        "checked_at": "2026-12-14T11:54:15+09:00",
         "discount_seen": [
           "쿠폰",
           "특가",
@@ -1363,7 +1487,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:11+09:00",
+        "checked_at": "2026-12-14T11:54:15+09:00",
         "discount_seen": [
           "증정",
           "2%",
@@ -1404,7 +1528,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:13+09:00",
+        "checked_at": "2026-12-14T11:54:17+09:00",
         "discount_seen": [
           "33%",
           "50%",
@@ -1446,7 +1570,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:12+09:00",
+        "checked_at": "2026-12-14T11:54:16+09:00",
         "discount_seen": [
           "쿠폰",
           "25%",
@@ -1484,11 +1608,11 @@
       "check": {
         "http": 200,
         "final_url": "https://www.kolonmall.com/Special/260700",
-        "bytes": 630868,
+        "bytes": 631153,
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:11+09:00",
+        "checked_at": "2026-12-14T11:54:16+09:00",
         "discount_seen": [
           "최대 65%",
           "30%",
@@ -1530,7 +1654,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:13+09:00",
+        "checked_at": "2026-12-14T11:54:17+09:00",
         "discount_seen": [
           "100%",
           "10% 할인",
@@ -1569,11 +1693,11 @@
       "check": {
         "http": 200,
         "final_url": "https://www.kolonsport.com/Special/251391",
-        "bytes": 209012,
+        "bytes": 209008,
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:12+09:00",
+        "checked_at": "2026-12-14T11:54:16+09:00",
         "discount_seen": [
           "쿠폰",
           "100%",
@@ -1615,7 +1739,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:14+09:00",
+        "checked_at": "2026-12-14T11:54:18+09:00",
         "discount_seen": [
           "80%",
           "100%",
@@ -1633,35 +1757,40 @@
         "시즌오프",
         "자사몰 단독"
       ],
-      "title": "바잇미 연말결산 · 무제한 20% 쿠폰 + 최대 42% 특가",
-      "benefit": "최대 60% + 20% 쿠폰",
-      "benefit_detail": "연말결산 최대 60% 특가 + 무제한 20% 쿠폰(구간별 25% 쿠폰) · 11/30 11:00~12/14 11:00",
+      "title": "겨울 월동준비 ~77% + 추가쿠폰",
+      "benefit": "최대 77% + 추가쿠폰",
+      "benefit_detail": "겨울철 월동준비 UP TO 77% · 5%쿠폰 적용 시 4,757원부터 · 12/14 11시 ~ 12/21 11시",
       "tags": [
-        "최대 60%",
-        "20% 쿠폰",
-        "~12/14"
+        "월동준비",
+        "UP TO 77%",
+        "~12/21"
       ],
-      "start": "2026-11-30",
-      "end": "2026-12-14",
-      "url": "https://www.biteme.co.kr/shop/product/event_product_lists?group_cd=100006879",
+      "start": "2026-12-14",
+      "end": "2026-12-21",
+      "url": "https://www.biteme.co.kr/shop/product/event_product_lists?group_cd=100006934",
       "link_kind": "sale",
-      "evidence_url": "https://www.biteme.co.kr/shop/product/event_product_lists?group_cd=100006879",
-      "note_link": "이벤트 페이지 제목 '바잇미 연말결산 무제한 20%쿠폰', 상단 25%·20% 쿠폰 카테고리와 상품별 최대 42% 할인가 표기 확인(종료일 표기는 없음)",
+      "evidence_url": "https://www.biteme.co.kr/shop/product/event_product_lists?group_cd=100006934",
+      "note_link": "메인 상단 '월동준비~77%' → 기획전 group_cd=100006934",
       "found_via": "신규 워치리스트(바잇미) 후보 → 공식몰 이벤트 페이지 직접 확인",
-      "evidence": "2026-12-05 biteme.co.kr 연말결산 이벤트 페이지에서 제목 '바잇미 연말결산 무제한 20%쿠폰', 쿠폰 카테고리 25%·20%, 상품 '젤리곰 라운드 페이스콤 42% 6,900원' 등 할인가 표기 확인",
-      "note": "2026-12-07 확인: 페이지 명시 '11월 30일 오전 11시부터 12월 14일 오전 11시까지'",
+      "evidence": "biteme.co.kr 기획전 페이지 제목 '겨울아이템 ~77%+추가쿠폰', 유의사항 '12월 14일 11시부터 12월 21일 11시까지 진행되는 기획전', 배너 '12.14 - 12.20 겨울철 월동준비' (2026-12-14 브라우저 확인)",
+      "note": "기존 연말결산 카드(2026-11-30 11:00~12-14 11:00)는 페이지가 '진행중인 기획전이 아닙니다'로 메인 리다이렉트되어 종료. 같은 날 시작한 월동준비 기획전으로 교체.",
       "check": {
         "http": 200,
-        "final_url": "https://www.biteme.co.kr/shop/product/event_product_lists?group_cd=100006879",
-        "bytes": 169,
-        "verdict": "shell",
+        "final_url": "https://www.biteme.co.kr/shop/product/event_product_lists?group_cd=100006934",
+        "bytes": 437134,
+        "verdict": "ok",
         "via": "requests",
-        "note": "본문이 거의 없음(스크립트 렌더 의심) · 할인 표기 미확인",
-        "checked_at": "2026-12-14T11:42:13+09:00",
-        "discount_seen": []
+        "note": "",
+        "checked_at": "2026-12-14T11:54:17+09:00",
+        "discount_seen": [
+          "~77%",
+          "쿠폰",
+          "45%"
+        ]
       },
-      "verified_at": "2026-12-07",
-      "first_seen": "2026-12-06"
+      "verified_at": "2026-12-14",
+      "first_seen": "2026-12-12",
+      "manual_verify": "2026-12-14 브라우저 직접 확인 — 배너 이미지에 12.14–12.20 표기, 페이지 유의사항에 12/14 11시~12/21 11시, 204종 아우터 등 할인 노출."
     },
     {
       "id": "jungoneshop",
@@ -1696,7 +1825,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:15+09:00",
+        "checked_at": "2026-12-14T11:54:19+09:00",
         "discount_seen": [
           "최대 60%",
           "73%",
@@ -1738,7 +1867,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:14+09:00",
+        "checked_at": "2026-12-14T11:54:17+09:00",
         "discount_seen": [
           "특가",
           "100%",
@@ -1776,11 +1905,11 @@
       "check": {
         "http": 200,
         "final_url": "https://www.amoremall.com/kr/ko/display/event_detail?planDisplaySn=15274",
-        "bytes": 801778,
+        "bytes": 801758,
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:13+09:00",
+        "checked_at": "2026-12-14T11:54:17+09:00",
         "discount_seen": [
           "쿠폰",
           "60%",
@@ -1818,11 +1947,11 @@
       "check": {
         "http": 200,
         "final_url": "https://www.dorocy.co.kr/m/index.html",
-        "bytes": 286155,
+        "bytes": 286140,
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:15+09:00",
+        "checked_at": "2026-12-14T11:54:18+09:00",
         "discount_seen": [
           "10%",
           "15%",
@@ -1865,7 +1994,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:14+09:00",
+        "checked_at": "2026-12-14T11:54:18+09:00",
         "discount_seen": [
           "100%",
           "쿠폰",
@@ -1903,11 +2032,11 @@
       "check": {
         "http": 200,
         "final_url": "https://m.nucmall.com/article/%EA%B8%B0%ED%9A%8D%EC%A0%84%EC%9D%B4%EB%B2%A4%ED%8A%B8/8/16655/",
-        "bytes": 119719,
+        "bytes": 119722,
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:15+09:00",
+        "checked_at": "2026-12-14T11:54:18+09:00",
         "discount_seen": [
           "up to 70%",
           "특가",
@@ -1949,7 +2078,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:14+09:00",
+        "checked_at": "2026-12-14T11:54:18+09:00",
         "discount_seen": [
           "최대 50%",
           "특가",
@@ -1992,7 +2121,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:15+09:00",
+        "checked_at": "2026-12-14T11:54:18+09:00",
         "discount_seen": [
           "쿠폰",
           "100%",
@@ -2034,7 +2163,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:15+09:00",
+        "checked_at": "2026-12-14T11:54:19+09:00",
         "discount_seen": [
           "0%",
           "88%",
@@ -2076,7 +2205,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:16+09:00",
+        "checked_at": "2026-12-14T11:54:20+09:00",
         "discount_seen": [
           "30% 할인",
           "25% 할인"
@@ -2116,7 +2245,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:16+09:00",
+        "checked_at": "2026-12-14T11:54:19+09:00",
         "discount_seen": [
           "30%"
         ]
@@ -2156,7 +2285,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:16+09:00",
+        "checked_at": "2026-12-14T11:54:19+09:00",
         "discount_seen": [
           "97%",
           "98%",
@@ -2194,11 +2323,11 @@
       "check": {
         "http": 200,
         "final_url": "https://m.dermayouth.co.kr/",
-        "bytes": 143057,
+        "bytes": 143062,
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:16+09:00",
+        "checked_at": "2026-12-14T11:54:20+09:00",
         "discount_seen": [
           "쿠폰",
           "증정",
@@ -2234,11 +2363,11 @@
       "check": {
         "http": 200,
         "final_url": "https://m.lghmall.co.kr/goods/event_sale.php?sno=62",
-        "bytes": 90688,
+        "bytes": 90831,
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:17+09:00",
+        "checked_at": "2026-12-14T11:54:21+09:00",
         "discount_seen": [
           "특가",
           "쿠폰",
@@ -2278,7 +2407,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:17+09:00",
+        "checked_at": "2026-12-14T11:54:21+09:00",
         "discount_seen": [
           "25%",
           "100%"
@@ -2318,7 +2447,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:17+09:00",
+        "checked_at": "2026-12-14T11:54:21+09:00",
         "discount_seen": [
           "쿠폰",
           "UP TO 70%",
@@ -2359,7 +2488,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:18+09:00",
+        "checked_at": "2026-12-14T11:54:21+09:00",
         "discount_seen": [
           "10% 할인",
           "쿠폰",
@@ -2393,15 +2522,15 @@
       "evidence": "pesade.kr 상단 배너 'WELCOME 신규회원 쿠폰 · 카카오 플친 추가 3천원 쿠폰 · 전 제품 구매 시 미니퍼퓸 증정' (2026-12-08 브라우저 확인)",
       "note": "종료일 표기 없음 — 기간 미표기로 둔다",
       "note_link": "배너가 보이는 공식몰 첫 화면",
-      "manual_verify": "2026-12-13 브라우저 직접 확인 — 상단 띠배너 `WELCOME 신규회원 쿠폰 · 카카오 플친 추가 3천원 쿠폰 · 전 제품 구매 시 미니퍼퓸 증정` 노출. 카페24 challenge로 스크립트 점검은 blocked.",
+      "manual_verify": "2026-12-14 브라우저 직접 확인 — 상단 띠배너 'WELCOME 신규회원 쿠폰 · 카카오 플친 추가 3천원 쿠폰 · 전 제품 구매 시 미니퍼퓸 증정' 노출. 카페24 challenge로 스크립트 점검은 blocked.",
       "check": {
         "http": 200,
-        "final_url": "https://veritas-hub.cafe24.com/challenge?auth=b4qW-_hAeDLXFSi0qHyaKxsnhhbgLkAGcQG2rBPTHjOeumuQ9JgLspUcA4ZKS2umsic9bGmnPZFYHaX2kJcTHmo__NQ3KZbtAPmF1aBXZoObYzHfdO-qsbCj9qjYvMx7xQTSp2t8Mf_4eSlQ7XrPmb2UliJJ35gd9gaaUI3cwUdGinybeYxcG0Ox9PqhXNoXSw&url=aHR0cHM6Ly9wZXNhZGUua3Iv",
+        "final_url": "https://veritas-hub.cafe24.com/challenge?auth=b4qW-_gAX6gcTKSXzQ8hXPto26I401ecKhrMovuXIXpn2bR_0A9S1gO12ri3QTjb-bxQ3MNRLdCGRc__HgEq7zbvZ2zRT3Ivd_HkuoPMTf3W32AY4R7xGRf27bixPZf5cD50aqYJnEd_TqvxR_D1VSmrWtyh8il4MlPuOXZWaBV-wJvSAo1j9JauWcpABlUw3g&url=aHR0cHM6Ly9wZXNhZGUua3Iv",
         "bytes": 5390,
         "verdict": "blocked",
         "via": "requests",
         "note": "봇 확인(challenge) 페이지로 이동",
-        "checked_at": "2026-12-14T11:42:17+09:00",
+        "checked_at": "2026-12-14T11:54:21+09:00",
         "discount_seen": []
       },
       "first_seen": "2026-12-09"
@@ -2438,7 +2567,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:18+09:00",
+        "checked_at": "2026-12-14T11:54:22+09:00",
         "discount_seen": [
           "10% 할인",
           "100%",
@@ -2478,7 +2607,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:18+09:00",
+        "checked_at": "2026-12-14T11:54:22+09:00",
         "discount_seen": [
           "증정",
           "15% 할인",
@@ -2518,7 +2647,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:18+09:00",
+        "checked_at": "2026-12-14T11:54:22+09:00",
         "discount_seen": [
           "쿠폰",
           "50%",
@@ -2558,7 +2687,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:19+09:00",
+        "checked_at": "2026-12-14T11:54:22+09:00",
         "discount_seen": [
           "쿠폰",
           "UP TO 84%",
@@ -2598,7 +2727,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:19+09:00",
+        "checked_at": "2026-12-14T11:54:23+09:00",
         "discount_seen": [
           "30% 할인",
           "15% 할인",
@@ -2638,7 +2767,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:20+09:00",
+        "checked_at": "2026-12-14T11:54:23+09:00",
         "discount_seen": [
           "증정",
           "쿠폰",
@@ -2679,7 +2808,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:20+09:00",
+        "checked_at": "2026-12-14T11:54:24+09:00",
         "discount_seen": [
           "~20%",
           "40%",
@@ -2720,7 +2849,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:19+09:00",
+        "checked_at": "2026-12-14T11:54:23+09:00",
         "discount_seen": [
           "쿠폰",
           "특가",
@@ -2761,7 +2890,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:20+09:00",
+        "checked_at": "2026-12-14T11:54:24+09:00",
         "discount_seen": [
           "90%",
           "95%",
@@ -2802,7 +2931,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:20+09:00",
+        "checked_at": "2026-12-14T11:54:23+09:00",
         "discount_seen": [
           "100%",
           "UP TO 37%",
@@ -2839,11 +2968,11 @@
       "check": {
         "http": 200,
         "final_url": "https://m.dominas.co.kr/article/event/8/58/",
-        "bytes": 126265,
+        "bytes": 126274,
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:20+09:00",
+        "checked_at": "2026-12-14T11:54:24+09:00",
         "discount_seen": [
           "쿠폰",
           "특가",
@@ -2879,11 +3008,11 @@
       "check": {
         "http": 200,
         "final_url": "https://roughment.kr/category/WINTER-%E2%9D%84%EF%B8%8F-BIG-SALE-~30/59/",
-        "bytes": 153314,
+        "bytes": 153309,
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:21+09:00",
+        "checked_at": "2026-12-14T11:54:25+09:00",
         "discount_seen": [
           "~30%",
           "특가",
@@ -2924,7 +3053,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:20+09:00",
+        "checked_at": "2026-12-14T11:54:24+09:00",
         "discount_seen": [
           "최대 20%",
           "100%",
@@ -2965,7 +3094,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:21+09:00",
+        "checked_at": "2026-12-14T11:54:25+09:00",
         "discount_seen": [
           "최대 60%",
           "쿠폰",
@@ -3007,7 +3136,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:21+09:00",
+        "checked_at": "2026-12-14T11:54:25+09:00",
         "discount_seen": [
           "쿠폰",
           "최대 40%",
@@ -3049,7 +3178,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:21+09:00",
+        "checked_at": "2026-12-14T11:54:24+09:00",
         "discount_seen": [
           "최대 80%",
           "UP to 80%",
@@ -3090,7 +3219,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:21+09:00",
+        "checked_at": "2026-12-14T11:54:25+09:00",
         "discount_seen": [
           "최대 80%",
           "5%",
@@ -3131,7 +3260,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:22+09:00",
+        "checked_at": "2026-12-14T11:54:26+09:00",
         "discount_seen": [
           "쿠폰",
           "최대 90%",
@@ -3171,7 +3300,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:22+09:00",
+        "checked_at": "2026-12-14T11:54:26+09:00",
         "discount_seen": [
           "최대 71%",
           "최대 36%",
@@ -3212,7 +3341,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:24+09:00",
+        "checked_at": "2026-12-14T11:54:27+09:00",
         "discount_seen": [
           "60%",
           "~40%",
@@ -3252,7 +3381,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:23+09:00",
+        "checked_at": "2026-12-14T11:54:26+09:00",
         "discount_seen": [
           "50%",
           "100%",
@@ -3292,7 +3421,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:23+09:00",
+        "checked_at": "2026-12-14T11:54:27+09:00",
         "discount_seen": [
           "쿠폰",
           "최대 67%",
@@ -3332,7 +3461,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:24+09:00",
+        "checked_at": "2026-12-14T11:54:27+09:00",
         "discount_seen": [
           "100%",
           "50%",
@@ -3373,7 +3502,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:23+09:00",
+        "checked_at": "2026-12-14T11:54:27+09:00",
         "discount_seen": [
           "100%",
           "50%",
@@ -3413,7 +3542,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:24+09:00",
+        "checked_at": "2026-12-14T11:54:27+09:00",
         "discount_seen": [
           "쿠폰",
           "100%"
@@ -3452,7 +3581,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:24+09:00",
+        "checked_at": "2026-12-14T11:54:27+09:00",
         "discount_seen": [
           "100%",
           "45%",
@@ -3492,7 +3621,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:25+09:00",
+        "checked_at": "2026-12-14T11:54:28+09:00",
         "discount_seen": [
           "~80%",
           "최대 80%",
@@ -3532,7 +3661,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:25+09:00",
+        "checked_at": "2026-12-14T11:54:28+09:00",
         "discount_seen": [
           "50%",
           "48%",
@@ -3572,7 +3701,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:25+09:00",
+        "checked_at": "2026-12-14T11:54:29+09:00",
         "discount_seen": [
           "쿠폰",
           "10%",
@@ -3613,7 +3742,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:25+09:00",
+        "checked_at": "2026-12-14T11:54:29+09:00",
         "discount_seen": [
           "63%",
           "최대 63%",
@@ -3656,7 +3785,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-14T11:42:26+09:00",
+        "checked_at": "2026-12-14T11:54:28+09:00",
         "discount_seen": [
           "쿠폰",
           "특가",
@@ -3666,14 +3795,14 @@
     }
   ],
   "stats": {
-    "events": 89,
+    "events": 92,
     "new_candidates": 5074,
-    "discovered_candidates": 2,
-    "archived_today": 4,
-    "checked": 89,
+    "discovered_candidates": 0,
+    "archived_today": 0,
+    "checked": 92,
     "auto_added": 0,
     "chunks": {
-      "expected": 18,
+      "expected": null,
       "found": [
         1,
         2,
@@ -3751,5 +3880,5 @@
       "note": "배너 이미지까지 확인해 종료 2건 삭제(마하그리드·마르헨제이) · 잇츠스킨·나인·아레나·씨스터앤을 실제 배너 기준으로 수정. 최종 52건."
     }
   ],
-  "updated": "2026-12-11"
+  "updated": "2026-12-14"
 }
