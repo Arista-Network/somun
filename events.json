@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-16",
-  "as_of_time": "2026-12-16T11:30:53+09:00",
+  "as_of_time": "2026-12-16T11:32:48+09:00",
   "notice": "각 브랜드 공식몰과 보도자료를 2026-12-16에 점검한 값입니다. 할인율은 품목별 최대치이며, 재고·쿠폰 조건에 따라 달라질 수 있습니다. '기간 미표기'는 공홈에 종료일이 적혀 있지 않았다는 뜻입니다.",
   "events": [
     {
@@ -501,7 +501,9 @@
       "evidence_url": "https://m.lloydgift.com/newAndReleases/planDetail?plIdx=512",
       "link_kind": "sale",
       "note_link": "러브락 에디션 기획전 — '골드/다이아 전상품 20% 할인 쿠폰 사용시 적용' 표기 확인",
-      "first_seen": "2026-11-28"
+      "first_seen": "2026-11-28",
+      "manual_verify": "2026-12-16 브라우저 확인 — m.lloydgift.com 기획전·메인 모두 흰 화면(shell, 본문 0줄)으로 확인 불가. 차단은 종료가 아니므로 유지, 다음 점검에서 재확인 필요.",
+      "verify_1216": "2026-12-16 브라우저 확인 — m.lloydgift.com 기획전·메인 모두 흰 화면(shell, 본문 0줄)으로 확인 불가. 차단은 종료가 아니므로 유지, 다음 점검에서 재확인 필요."
     },
     {
       "id": "giordano",
@@ -2333,7 +2335,8 @@
         "checked_at": "2026-12-16T11:29:41+09:00",
         "discount_seen": []
       },
-      "first_seen": "2026-12-09"
+      "first_seen": "2026-12-09",
+      "verify_1216": "2026-12-16 브라우저 직접 확인 — 상단 띠배너 'WELCOME 신규회원 쿠폰·카카오 플친 추가 3천원 쿠폰·전 제품 구매 시 미니퍼퓸 증정' 그대로 노출(할인율 표기 없는 증정 혜택 카드)."
     },
     {
       "id": "sabona",
@@ -2909,7 +2912,9 @@
         "checked_at": "2026-12-16T11:29:44+09:00",
         "discount_seen": []
       },
-      "first_seen": "2026-12-10"
+      "first_seen": "2026-12-10",
+      "manual_verify": "2026-12-16 브라우저 직접 확인 — 클리어런스 세일 카테고리(/product/list.html?cate_no=176) 배너 '전제품 최대 80% 할인률·UP to 80% OFF', 품목 80% 표시(다수 품절).",
+      "verify_1216": "2026-12-16 브라우저 직접 확인 — 클리어런스 세일 카테고리(/product/list.html?cate_no=176) 배너 '전제품 최대 80% 할인률·UP to 80% OFF', 품목 80% 표시(다수 품절)."
     },
     {
       "id": "artid",
@@ -3610,10 +3615,10 @@
     "new_candidates": 850,
     "discovered_candidates": 0,
     "archived_today": 0,
-    "checked": 89,
+    "checked": 0,
     "auto_added": 0,
     "chunks": {
-      "expected": 18,
+      "expected": null,
       "found": [
         1,
         2,
