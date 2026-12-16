@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-16",
-  "as_of_time": "2026-12-16T11:18:35+09:00",
+  "as_of_time": "2026-12-16T11:30:53+09:00",
   "notice": "각 브랜드 공식몰과 보도자료를 2026-12-16에 점검한 값입니다. 할인율은 품목별 최대치이며, 재고·쿠폰 조건에 따라 달라질 수 있습니다. '기간 미표기'는 공홈에 종료일이 적혀 있지 않았다는 뜻입니다.",
   "events": [
     {
@@ -33,55 +33,16 @@
       "check": {
         "http": 200,
         "final_url": "https://armedes.co.kr/category/ON-SALE/62/",
-        "bytes": 16721,
+        "bytes": 16772,
         "verdict": "ok",
         "via": "reader",
         "note": "requests HTTP 403 · curl 403 → 렌더링 텍스트 폴백 200",
-        "checked_at": "2026-12-16T11:15:53+09:00",
+        "checked_at": "2026-12-16T11:29:26+09:00",
         "discount_seen": [
           "95%",
           "84%",
           "5%"
         ]
-      }
-    },
-    {
-      "id": "battract",
-      "brand": "베트랙트",
-      "brand_en": "BATTRACT",
-      "category": "패션",
-      "types": [
-        "시즌오프",
-        "연말"
-      ],
-      "title": "YEAR END CLEARANCE SALE",
-      "benefit": "최대 68%",
-      "benefit_detail": "메인 배너 'YEAR END CLEARANCE SALE UP TO 68%' · 후드집업 92,000→50,600원(45%) 등 노출",
-      "tags": [
-        "연말 결산",
-        "UP TO 68%",
-        "기간 미표기"
-      ],
-      "start": null,
-      "end": null,
-      "url": "https://battract.com/",
-      "link_kind": "sale",
-      "evidence_url": "https://battract.com/",
-      "note_link": "메인 상단 배너 → SALE 카테고리(/category/sale/119/)",
-      "note": "SALE 카테고리(/category/sale/119/)가 비어 있어(0개) 메인 배너 기준으로 적었다 · 종료일 표기 없음",
-      "found_via": "2026-12-14 후보(candidates) → 공식몰 메인 배너 확인",
-      "evidence": "battract.com 메인 배너 'YEAR END CLEARANCE SALE UP TO 68%' (2026-12-14 브라우저 확인)",
-      "manual_verify": "2026-12-14 브라우저 직접 확인 — 메인 배너에 'YEAR END CLEARANCE SALE UP TO 68%' 노출, 신상품 목록에 92,000→50,600원 등 할인가. SALE 카테고리는 상품 0개.",
-      "first_seen": "2026-12-14",
-      "check": {
-        "http": 200,
-        "final_url": "https://battract.com/",
-        "bytes": 10574,
-        "verdict": "ok",
-        "via": "reader",
-        "note": "requests HTTP 403 · curl 403 → 렌더링 텍스트 폴백 200 · 할인 표기 미확인",
-        "checked_at": "2026-12-16T11:15:56+09:00",
-        "discount_seen": []
       }
     },
     {
@@ -118,7 +79,7 @@
         "verdict": "ok",
         "via": "reader",
         "note": "requests HTTP 403 · curl 403 → 렌더링 텍스트 폴백 200",
-        "checked_at": "2026-12-16T11:16:04+09:00",
+        "checked_at": "2026-12-16T11:29:26+09:00",
         "discount_seen": [
           "0%",
           "쿠폰",
@@ -159,7 +120,7 @@
         "verdict": "ok",
         "via": "reader",
         "note": "requests HTTP 403 · curl 403 → 렌더링 텍스트 폴백 200",
-        "checked_at": "2026-12-16T11:15:58+09:00",
+        "checked_at": "2026-12-16T11:29:26+09:00",
         "discount_seen": [
           "6%",
           "0%",
@@ -201,7 +162,7 @@
         "verdict": "ok",
         "via": "reader",
         "note": "requests HTTP 403 · curl 403 → 렌더링 텍스트 폴백 200",
-        "checked_at": "2026-12-16T11:15:57+09:00",
+        "checked_at": "2026-12-16T11:29:26+09:00",
         "discount_seen": [
           "최대 72%",
           "82%",
@@ -238,7 +199,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-16T11:15:48+09:00",
+        "checked_at": "2026-12-16T11:29:25+09:00",
         "discount_seen": [
           "최대 80%",
           "70% 할인",
@@ -280,7 +241,7 @@
         "verdict": "ok",
         "via": "reader",
         "note": "requests HTTP 403 · curl 403 → 렌더링 텍스트 폴백 200",
-        "checked_at": "2026-12-16T11:15:56+09:00",
+        "checked_at": "2026-12-16T11:29:26+09:00",
         "discount_seen": [
           "30%",
           "99%",
@@ -321,7 +282,7 @@
         "verdict": "ok",
         "via": "reader",
         "note": "requests HTTP 403 · curl 403 → 렌더링 텍스트 폴백 200",
-        "checked_at": "2026-12-16T11:16:02+09:00",
+        "checked_at": "2026-12-16T11:29:26+09:00",
         "discount_seen": [
           "3%",
           "6%",
@@ -357,11 +318,11 @@
       "check": {
         "http": 200,
         "final_url": "https://www.greyraise.com/m/product_list.html?xcode=032",
-        "bytes": 212411,
+        "bytes": 212510,
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-16T11:15:57+09:00",
+        "checked_at": "2026-12-16T11:29:27+09:00",
         "discount_seen": [
           "10%",
           "~70%",
@@ -403,7 +364,7 @@
         "verdict": "ok",
         "via": "reader",
         "note": "requests HTTP 403 · curl 403 → 렌더링 텍스트 폴백 200",
-        "checked_at": "2026-12-16T11:16:08+09:00",
+        "checked_at": "2026-12-16T11:29:28+09:00",
         "discount_seen": [
           "100%",
           "20% OFF",
@@ -445,7 +406,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-16T11:15:58+09:00",
+        "checked_at": "2026-12-16T11:29:27+09:00",
         "discount_seen": [
           "특가",
           "100%",
@@ -488,7 +449,7 @@
         "verdict": "ok",
         "via": "reader",
         "note": "requests HTTP 403 · curl 403 → 렌더링 텍스트 폴백 200",
-        "checked_at": "2026-12-16T11:16:06+09:00",
+        "checked_at": "2026-12-16T11:29:27+09:00",
         "discount_seen": [
           "0%",
           "94%",
@@ -524,14 +485,18 @@
       "evidence": "공식몰 기획전 페이지",
       "note": "기간 미표기 — 쿠폰 상시 노출",
       "check": {
-        "http": 308,
+        "http": 200,
         "final_url": "https://m.lloydgift.com/newAndReleases/planDetail?plIdx=512",
-        "bytes": 72,
-        "verdict": "shell",
+        "bytes": 1073506,
+        "verdict": "ok",
         "via": "requests",
-        "note": "본문이 거의 없음(스크립트 렌더 의심) · 할인 표기 미확인",
-        "checked_at": "2026-12-16T11:15:58+09:00",
-        "discount_seen": []
+        "note": "",
+        "checked_at": "2026-12-16T11:29:29+09:00",
+        "discount_seen": [
+          "100%",
+          "쿠폰",
+          "UP TO 50%"
+        ]
       },
       "evidence_url": "https://m.lloydgift.com/newAndReleases/planDetail?plIdx=512",
       "link_kind": "sale",
@@ -564,11 +529,11 @@
       "check": {
         "http": 200,
         "final_url": "https://m.giordano.co.kr/shop/promotion.php?pno=342&cno1=2775",
-        "bytes": 402311,
+        "bytes": 402677,
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-16T11:16:00+09:00",
+        "checked_at": "2026-12-16T11:29:27+09:00",
         "discount_seen": [
           "100%",
           "특가",
@@ -611,7 +576,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-16T11:15:59+09:00",
+        "checked_at": "2026-12-16T11:29:27+09:00",
         "discount_seen": [
           "증정",
           "5%",
@@ -649,11 +614,11 @@
       "check": {
         "http": 200,
         "final_url": "https://www.skecherskorea.co.kr/category/26WinterSale60",
-        "bytes": 1153161,
+        "bytes": 1153145,
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-16T11:16:01+09:00",
+        "checked_at": "2026-12-16T11:29:29+09:00",
         "discount_seen": [
           "특가",
           "~60%",
@@ -694,7 +659,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-16T11:16:00+09:00",
+        "checked_at": "2026-12-16T11:29:27+09:00",
         "discount_seen": [
           "5%",
           "100%",
@@ -737,7 +702,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-16T11:16:01+09:00",
+        "checked_at": "2026-12-16T11:29:28+09:00",
         "discount_seen": [
           "증정",
           "20% 할인",
@@ -781,7 +746,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-16T11:16:03+09:00",
+        "checked_at": "2026-12-16T11:29:28+09:00",
         "discount_seen": [
           "20%",
           "100%"
@@ -822,7 +787,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-16T11:16:02+09:00",
+        "checked_at": "2026-12-16T11:29:28+09:00",
         "discount_seen": [
           "쿠폰",
           "5%",
@@ -864,7 +829,7 @@
         "verdict": "ok",
         "via": "reader",
         "note": "requests HTTP 403 · curl 403 → 렌더링 텍스트 폴백 200",
-        "checked_at": "2026-12-16T11:16:13+09:00",
+        "checked_at": "2026-12-16T11:29:30+09:00",
         "discount_seen": [
           "2%",
           "99%",
@@ -905,7 +870,7 @@
         "verdict": "ok",
         "via": "reader",
         "note": "requests HTTP 403 · curl 403 → 렌더링 텍스트 폴백 200",
-        "checked_at": "2026-12-16T11:16:11+09:00",
+        "checked_at": "2026-12-16T11:29:30+09:00",
         "discount_seen": [
           "70%",
           "50%",
@@ -947,7 +912,7 @@
         "verdict": "ok",
         "via": "reader",
         "note": "requests HTTP 403 · curl 403 → 렌더링 텍스트 폴백 200",
-        "checked_at": "2026-12-16T11:16:17+09:00",
+        "checked_at": "2026-12-16T11:29:30+09:00",
         "discount_seen": [
           "Up to 40%"
         ]
@@ -986,7 +951,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-16T11:16:05+09:00",
+        "checked_at": "2026-12-16T11:29:29+09:00",
         "discount_seen": [
           "~50%",
           "100%",
@@ -1026,7 +991,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-16T11:16:05+09:00",
+        "checked_at": "2026-12-16T11:29:29+09:00",
         "discount_seen": [
           "100%",
           "5%",
@@ -1068,11 +1033,11 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-16T11:16:06+09:00",
+        "checked_at": "2026-12-16T11:29:30+09:00",
         "discount_seen": [
           "100%",
           "0%",
-          "50%"
+          "20% off"
         ]
       },
       "note": "2026-12-07 확인: BFCM 60% → 'Holiday Glow Up to 50%' 배너로 교체",
@@ -1106,15 +1071,15 @@
       "check": {
         "http": 200,
         "final_url": "https://sungbooneditor.com/",
-        "bytes": 692913,
+        "bytes": 691569,
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-16T11:16:06+09:00",
+        "checked_at": "2026-12-16T11:29:30+09:00",
         "discount_seen": [
           "100%",
           "0%",
-          "50%"
+          "Up to 58%"
         ]
       },
       "note": "2026-12-07 확인: BF 63% → 'holiday promotion ~58% off' 배너",
@@ -1152,7 +1117,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-16T11:16:06+09:00",
+        "checked_at": "2026-12-16T11:29:30+09:00",
         "discount_seen": [
           "100%",
           "150%",
@@ -1190,15 +1155,15 @@
       "check": {
         "http": 200,
         "final_url": "https://sister-ann.com/",
-        "bytes": 10192,
+        "bytes": 29992,
         "verdict": "ok",
         "via": "reader",
         "note": "requests HTTP 403 · curl 403 → 렌더링 텍스트 폴백 200",
-        "checked_at": "2026-12-16T11:16:17+09:00",
+        "checked_at": "2026-12-16T11:29:31+09:00",
         "discount_seen": [
-          "증정",
-          "~71%",
-          "최대 65%"
+          "쿠폰",
+          "97%",
+          "80%"
         ]
       },
       "note": "2026-12-07 확인: 메인 배너 \"씨스터앤 연말 감사제 최대 71% OFF\" (기존 블프 65% 배너는 숨김 상태)",
@@ -1236,7 +1201,7 @@
         "verdict": "ok",
         "via": "reader",
         "note": "requests HTTP 403 · curl 403 → 렌더링 텍스트 폴백 200",
-        "checked_at": "2026-12-16T11:16:25+09:00",
+        "checked_at": "2026-12-16T11:29:32+09:00",
         "discount_seen": [
           "UPTO 76%",
           "0%",
@@ -1279,7 +1244,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-16T11:16:09+09:00",
+        "checked_at": "2026-12-16T11:29:31+09:00",
         "discount_seen": [
           "쿠폰",
           "증정",
@@ -1315,15 +1280,15 @@
       "check": {
         "http": 200,
         "final_url": "https://www.kolonmall.com/View/Outlet",
-        "bytes": 3008825,
+        "bytes": 3008418,
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-16T11:16:11+09:00",
+        "checked_at": "2026-12-16T11:29:31+09:00",
         "discount_seen": [
-          "특가",
           "~65%",
-          "20%"
+          "최대 20%",
+          "쿠폰"
         ]
       },
       "note": "2026-12-07 확인: 슈퍼위크 페이지(/Special/258906)가 메인으로 리다이렉트(종료) → 아울렛으로 교체",
@@ -1358,11 +1323,11 @@
       "check": {
         "http": 200,
         "final_url": "https://www.xexymix.com/m/product_list.html?type=Y&xcode=029",
-        "bytes": 122933,
+        "bytes": 122932,
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-16T11:16:12+09:00",
+        "checked_at": "2026-12-16T11:29:31+09:00",
         "discount_seen": [
           "10%",
           "쿠폰",
@@ -1404,7 +1369,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-16T11:16:12+09:00",
+        "checked_at": "2026-12-16T11:29:31+09:00",
         "discount_seen": [
           "100%",
           "0%",
@@ -1447,7 +1412,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-16T11:16:12+09:00",
+        "checked_at": "2026-12-16T11:29:31+09:00",
         "discount_seen": [
           "쿠폰",
           "특가",
@@ -1488,7 +1453,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-16T11:16:13+09:00",
+        "checked_at": "2026-12-16T11:29:31+09:00",
         "discount_seen": [
           "5%",
           "쿠폰",
@@ -1529,7 +1494,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-16T11:16:14+09:00",
+        "checked_at": "2026-12-16T11:29:33+09:00",
         "discount_seen": [
           "33%",
           "50%",
@@ -1571,7 +1536,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-16T11:16:14+09:00",
+        "checked_at": "2026-12-16T11:29:32+09:00",
         "discount_seen": [
           "쿠폰",
           "25%",
@@ -1610,11 +1575,11 @@
       "check": {
         "http": 200,
         "final_url": "https://www.kolonsport.com/Special/251391",
-        "bytes": 209008,
+        "bytes": 209010,
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-16T11:16:14+09:00",
+        "checked_at": "2026-12-16T11:29:32+09:00",
         "discount_seen": [
           "쿠폰",
           "100%",
@@ -1650,18 +1615,14 @@
       "evidence": "2026-12-05 ceragemmall.co.kr 프로모션 페이지에서 '공식몰 단독 프로모션 · 패밀리 세일 구매 고객 감사제 · 최대 40% 할인 특가 · 기간 2026.12.01 ~ 2027.01.03' 표기 확인. 같은 페이지에 두 대 결합 15%·7-케어 패키지 20% 할인도 표기",
       "note": "연말 특별 프로모션 — 마스터 더블 혜택·구독 선납 할인 등 동시 진행",
       "check": {
-        "http": 200,
+        "http": null,
         "final_url": "https://www.ceragemmall.co.kr/board/promotions.php?bdId=event",
-        "bytes": 220884,
-        "verdict": "ok",
+        "bytes": 0,
         "via": "requests",
-        "note": "",
-        "checked_at": "2026-12-16T11:16:17+09:00",
-        "discount_seen": [
-          "80%",
-          "100%",
-          "88%"
-        ]
+        "verdict": "error",
+        "note": "ReadTimeout: HTTPSConnectionPool(host='www.ceragemmall.co.kr', port=443): Read timed out. (read timeout=12)",
+        "checked_at": "2026-12-16T11:29:44+09:00",
+        "discount_seen": []
       },
       "first_seen": "2026-12-06"
     },
@@ -1694,11 +1655,11 @@
       "check": {
         "http": 200,
         "final_url": "https://www.biteme.co.kr/shop/product/event_product_lists?group_cd=100006934",
-        "bytes": 437140,
+        "bytes": 437136,
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-16T11:16:15+09:00",
+        "checked_at": "2026-12-16T11:29:33+09:00",
         "discount_seen": [
           "~77%",
           "쿠폰",
@@ -1742,7 +1703,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-16T11:16:18+09:00",
+        "checked_at": "2026-12-16T11:29:35+09:00",
         "discount_seen": [
           "최대 60%",
           "73%",
@@ -1784,7 +1745,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-16T11:16:17+09:00",
+        "checked_at": "2026-12-16T11:29:34+09:00",
         "discount_seen": [
           "특가",
           "100%",
@@ -1822,11 +1783,11 @@
       "check": {
         "http": 200,
         "final_url": "https://www.amoremall.com/kr/ko/display/event_detail?planDisplaySn=15274",
-        "bytes": 801878,
+        "bytes": 801898,
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-16T11:16:17+09:00",
+        "checked_at": "2026-12-16T11:29:32+09:00",
         "discount_seen": [
           "쿠폰",
           "60%",
@@ -1864,11 +1825,11 @@
       "check": {
         "http": 200,
         "final_url": "https://www.dorocy.co.kr/m/index.html",
-        "bytes": 280136,
+        "bytes": 280129,
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-16T11:16:19+09:00",
+        "checked_at": "2026-12-16T11:29:34+09:00",
         "discount_seen": [
           "10%",
           "15%",
@@ -1911,7 +1872,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-16T11:16:18+09:00",
+        "checked_at": "2026-12-16T11:29:33+09:00",
         "discount_seen": [
           "100%",
           "쿠폰",
@@ -1953,7 +1914,7 @@
         "verdict": "ok",
         "via": "reader",
         "note": "requests HTTP 403 · curl 403 → 렌더링 텍스트 폴백 200",
-        "checked_at": "2026-12-16T11:16:23+09:00",
+        "checked_at": "2026-12-16T11:29:35+09:00",
         "discount_seen": [
           "up to 70%",
           "8%",
@@ -1995,7 +1956,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-16T11:16:17+09:00",
+        "checked_at": "2026-12-16T11:29:34+09:00",
         "discount_seen": [
           "최대 50%",
           "특가",
@@ -2034,11 +1995,11 @@
       "check": {
         "http": 200,
         "final_url": "https://littledept.co.kr/",
-        "bytes": 17933,
+        "bytes": 17938,
         "verdict": "ok",
         "via": "reader",
         "note": "requests HTTP 403 · curl 403 → 렌더링 텍스트 폴백 200",
-        "checked_at": "2026-12-16T11:16:25+09:00",
+        "checked_at": "2026-12-16T11:29:35+09:00",
         "discount_seen": [
           "쿠폰"
         ]
@@ -2078,7 +2039,7 @@
         "verdict": "ok",
         "via": "reader",
         "note": "requests HTTP 403 · curl 403 → 렌더링 텍스트 폴백 200",
-        "checked_at": "2026-12-16T11:16:26+09:00",
+        "checked_at": "2026-12-16T11:29:36+09:00",
         "discount_seen": [
           "특가",
           "쿠폰",
@@ -2116,11 +2077,11 @@
       "check": {
         "http": 200,
         "final_url": "https://splashabout.co.kr/project/time-sale/133/",
-        "bytes": 5922,
+        "bytes": 6100,
         "verdict": "ok",
         "via": "reader",
         "note": "requests HTTP 403 · curl 403 → 렌더링 텍스트 폴백 200",
-        "checked_at": "2026-12-16T11:16:26+09:00",
+        "checked_at": "2026-12-16T11:29:37+09:00",
         "discount_seen": [
           "82%",
           "4%",
@@ -2161,7 +2122,7 @@
         "verdict": "ok",
         "via": "reader",
         "note": "requests HTTP 403 · curl 403 → 렌더링 텍스트 폴백 200",
-        "checked_at": "2026-12-16T11:16:26+09:00",
+        "checked_at": "2026-12-16T11:29:36+09:00",
         "discount_seen": [
           "30%",
           "0%",
@@ -2203,7 +2164,7 @@
         "verdict": "ok",
         "via": "reader",
         "note": "requests HTTP 403 · curl 403 → 렌더링 텍스트 폴백 200",
-        "checked_at": "2026-12-16T11:16:37+09:00",
+        "checked_at": "2026-12-16T11:29:37+09:00",
         "discount_seen": [
           "최대 54%",
           "쿠폰",
@@ -2241,11 +2202,11 @@
       "check": {
         "http": 200,
         "final_url": "https://m.dermayouth.co.kr/",
-        "bytes": 5391,
+        "bytes": 5438,
         "verdict": "ok",
         "via": "reader",
         "note": "requests HTTP 403 · curl 403 → 렌더링 텍스트 폴백 200",
-        "checked_at": "2026-12-16T11:16:37+09:00",
+        "checked_at": "2026-12-16T11:29:37+09:00",
         "discount_seen": [
           "쿠폰",
           "증정",
@@ -2286,7 +2247,7 @@
         "verdict": "ok",
         "via": "reader",
         "note": "requests HTTP 403 · curl 403 → 렌더링 텍스트 폴백 200",
-        "checked_at": "2026-12-16T11:16:39+09:00",
+        "checked_at": "2026-12-16T11:29:37+09:00",
         "discount_seen": [
           "40% 할인",
           "40%",
@@ -2323,11 +2284,11 @@
       "check": {
         "http": 200,
         "final_url": "https://oqido.kr/",
-        "bytes": 45109,
+        "bytes": 45114,
         "verdict": "ok",
         "via": "reader",
         "note": "requests HTTP 403 · curl 403 → 렌더링 텍스트 폴백 200",
-        "checked_at": "2026-12-16T11:16:38+09:00",
+        "checked_at": "2026-12-16T11:29:38+09:00",
         "discount_seen": [
           "10% 할인",
           "쿠폰",
@@ -2369,7 +2330,7 @@
         "verdict": "ok",
         "via": "reader",
         "note": "requests HTTP 403 · curl 403 → 렌더링 텍스트 폴백 200 · 할인 표기 미확인",
-        "checked_at": "2026-12-16T11:16:31+09:00",
+        "checked_at": "2026-12-16T11:29:41+09:00",
         "discount_seen": []
       },
       "first_seen": "2026-12-09"
@@ -2400,18 +2361,14 @@
       "note": "별도 세일 페이지 없이 첫 화면 배너로만 운영",
       "note_link": "배너가 보이는 공식몰 첫 화면",
       "check": {
-        "http": 200,
+        "http": 403,
         "final_url": "https://sabonamall.co.kr/",
-        "bytes": 47970,
-        "verdict": "ok",
-        "via": "reader",
-        "note": "requests HTTP 403 · curl 403 → 렌더링 텍스트 폴백 200",
-        "checked_at": "2026-12-16T11:16:46+09:00",
-        "discount_seen": [
-          "1%",
-          "6%",
-          "88%"
-        ]
+        "bytes": 2125,
+        "verdict": "blocked",
+        "via": "requests",
+        "note": "봇 차단/접근 제한(HTTP 403) · requests·curl 폴백 모두 차단(HTTP 403) · 렌더링 폴백 실패",
+        "checked_at": "2026-12-16T11:29:39+09:00",
+        "discount_seen": []
       },
       "first_seen": "2026-12-09"
     },
@@ -2446,7 +2403,7 @@
         "verdict": "ok",
         "via": "reader",
         "note": "requests HTTP 403 · curl 403 → 렌더링 텍스트 폴백 200",
-        "checked_at": "2026-12-16T11:16:43+09:00",
+        "checked_at": "2026-12-16T11:29:39+09:00",
         "discount_seen": [
           "43%",
           "9%",
@@ -2480,18 +2437,14 @@
       "note": "종료일 표기 없음 — 기간 미표기로 둔다",
       "note_link": "프로모션 블록이 보이는 공식몰 첫 화면",
       "check": {
-        "http": 200,
+        "http": 403,
         "final_url": "https://ashrolen.com/",
-        "bytes": 53588,
-        "verdict": "ok",
-        "via": "reader",
-        "note": "requests HTTP 403 · curl 403 → 렌더링 텍스트 폴백 200",
-        "checked_at": "2026-12-16T11:16:48+09:00",
-        "discount_seen": [
-          "7%",
-          "5%",
-          "3%"
-        ]
+        "bytes": 2125,
+        "verdict": "blocked",
+        "via": "requests",
+        "note": "봇 차단/접근 제한(HTTP 403) · requests·curl 폴백 모두 차단(HTTP 403) · 렌더링 폴백 실패",
+        "checked_at": "2026-12-16T11:29:39+09:00",
+        "discount_seen": []
       },
       "first_seen": "2026-12-09"
     },
@@ -2520,18 +2473,14 @@
       "note": "기간 표기 없음 — 기간 미표기로 둔다",
       "note_link": "기획전 목록이 보이는 공식몰 첫 화면",
       "check": {
-        "http": 200,
+        "http": 403,
         "final_url": "https://nabita.co.kr/",
-        "bytes": 92688,
-        "verdict": "ok",
-        "via": "reader",
-        "note": "requests HTTP 403 · curl 403 → 렌더링 텍스트 폴백 200",
-        "checked_at": "2026-12-16T11:16:56+09:00",
-        "discount_seen": [
-          "쿠폰",
-          "4%",
-          "2%"
-        ]
+        "bytes": 2125,
+        "verdict": "blocked",
+        "via": "requests",
+        "note": "봇 차단/접근 제한(HTTP 403) · requests·curl 폴백 모두 차단(HTTP 403) · 렌더링 폴백 실패",
+        "checked_at": "2026-12-16T11:29:40+09:00",
+        "discount_seen": []
       },
       "first_seen": "2026-12-09"
     },
@@ -2560,17 +2509,14 @@
       "note": "기간 표기 없음 — 기간 미표기로 둔다",
       "note_link": "배너가 보이는 공식몰 첫 화면",
       "check": {
-        "http": 200,
+        "http": 403,
         "final_url": "https://haesool.co.kr/",
-        "bytes": 18882,
-        "verdict": "ok",
-        "via": "reader",
-        "note": "requests HTTP 403 · curl 403 → 렌더링 텍스트 폴백 200",
-        "checked_at": "2026-12-16T11:16:46+09:00",
-        "discount_seen": [
-          "30%",
-          "15%"
-        ]
+        "bytes": 2125,
+        "verdict": "blocked",
+        "via": "requests",
+        "note": "봇 차단/접근 제한(HTTP 403) · requests·curl 폴백 모두 차단(HTTP 403) · 렌더링 폴백 실패",
+        "checked_at": "2026-12-16T11:29:40+09:00",
+        "discount_seen": []
       },
       "first_seen": "2026-12-09"
     },
@@ -2599,18 +2545,14 @@
       "note": "종료일 표기 없음 — 기간 미표기로 둔다",
       "note_link": "프로모션 안내가 보이는 공식몰 첫 화면",
       "check": {
-        "http": 200,
+        "http": 403,
         "final_url": "https://sharkninja.co.kr/",
-        "bytes": 47047,
-        "verdict": "ok",
-        "via": "reader",
-        "note": "requests HTTP 403 · curl 403 → 렌더링 텍스트 폴백 200",
-        "checked_at": "2026-12-16T11:16:52+09:00",
-        "discount_seen": [
-          "83%",
-          "4%",
-          "81%"
-        ]
+        "bytes": 2125,
+        "verdict": "blocked",
+        "via": "requests",
+        "note": "봇 차단/접근 제한(HTTP 403) · requests·curl 폴백 모두 차단(HTTP 403) · 렌더링 폴백 실패",
+        "checked_at": "2026-12-16T11:29:40+09:00",
+        "discount_seen": []
       },
       "first_seen": "2026-12-09"
     },
@@ -2640,18 +2582,14 @@
       "note": "배너 최대 할인율 우선(내부 품목 최고 36%, AL 트레이 샴페인 골드 S). 팝업 'SPECIAL GIFT … 11.30 – 12.27' 동일 기간",
       "note_link": "배너가 링크하는 기획전 페이지 — 행사명·기간·할인율이 모두 보인다",
       "check": {
-        "http": 200,
+        "http": 403,
         "final_url": "https://atelierquince.co.kr/product/list.html?cate_no=221",
-        "bytes": 28993,
-        "verdict": "ok",
-        "via": "reader",
-        "note": "requests HTTP 403 · curl 403 → 렌더링 텍스트 폴백 200",
-        "checked_at": "2026-12-16T11:16:55+09:00",
-        "discount_seen": [
-          "UP TO 36%",
-          "최대 36%",
-          "~20%"
-        ]
+        "bytes": 2125,
+        "verdict": "blocked",
+        "via": "requests",
+        "note": "봇 차단/접근 제한(HTTP 403) · requests·curl 폴백 모두 차단(HTTP 403) · 렌더링 폴백 실패",
+        "checked_at": "2026-12-16T11:29:41+09:00",
+        "discount_seen": []
       },
       "first_seen": "2026-12-09"
     },
@@ -2687,7 +2625,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-16T11:16:47+09:00",
+        "checked_at": "2026-12-16T11:29:41+09:00",
         "discount_seen": [
           "쿠폰",
           "특가",
@@ -2728,7 +2666,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-16T11:16:48+09:00",
+        "checked_at": "2026-12-16T11:29:43+09:00",
         "discount_seen": [
           "90%",
           "95%",
@@ -2769,7 +2707,7 @@
         "verdict": "ok",
         "via": "reader",
         "note": "requests HTTP 403 · curl 403 → 렌더링 텍스트 폴백 200",
-        "checked_at": "2026-12-16T11:16:51+09:00",
+        "checked_at": "2026-12-16T11:29:42+09:00",
         "discount_seen": [
           "UP TO 37%",
           "쿠폰",
@@ -2804,18 +2742,14 @@
       "note": "기간·행사명은 배너 이미지 안에만 표기되어 있어 모바일 뷰포트로 렌더해 확인. 할인율은 품목별 최대",
       "note_link": "이벤트 페이지 — 배너에 행사명·기간이, 내비게이션에 최대 할인율이 보인다",
       "check": {
-        "http": 200,
+        "http": 403,
         "final_url": "https://m.dominas.co.kr/article/event/8/58/",
-        "bytes": 13852,
-        "verdict": "ok",
-        "via": "reader",
-        "note": "requests HTTP 403 · curl 403 → 렌더링 텍스트 폴백 200",
-        "checked_at": "2026-12-16T11:17:06+09:00",
-        "discount_seen": [
-          "쿠폰",
-          "특가",
-          "0%"
-        ]
+        "bytes": 2125,
+        "verdict": "blocked",
+        "via": "requests",
+        "note": "봇 차단/접근 제한(HTTP 403) · requests·curl 폴백 모두 차단(HTTP 403) · 렌더링 폴백 실패",
+        "checked_at": "2026-12-16T11:29:43+09:00",
+        "discount_seen": []
       },
       "first_seen": "2026-12-10"
     },
@@ -2851,7 +2785,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-16T11:16:49+09:00",
+        "checked_at": "2026-12-16T11:29:41+09:00",
         "discount_seen": [
           "최대 20%",
           "100%",
@@ -2886,18 +2820,14 @@
       "note": "증정은 재고 소진 시까지",
       "note_link": "기획전 페이지에 할인율·기간·증정이 그대로 보인다",
       "check": {
-        "http": 200,
+        "http": 403,
         "final_url": "https://ilooo.co.kr/product/project.html?cate_no=120",
-        "bytes": 12133,
-        "verdict": "ok",
-        "via": "reader",
-        "note": "requests HTTP 403 · curl 403 → 렌더링 텍스트 폴백 200",
-        "checked_at": "2026-12-16T11:16:56+09:00",
-        "discount_seen": [
-          "최대 60%",
-          "60%",
-          "최대 40%"
-        ]
+        "bytes": 2125,
+        "verdict": "blocked",
+        "via": "requests",
+        "note": "봇 차단/접근 제한(HTTP 403) · requests·curl 폴백 모두 차단(HTTP 403) · 렌더링 폴백 실패",
+        "checked_at": "2026-12-16T11:29:42+09:00",
+        "discount_seen": []
       },
       "first_seen": "2026-12-10"
     },
@@ -2934,7 +2864,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-16T11:16:52+09:00",
+        "checked_at": "2026-12-16T11:29:43+09:00",
         "discount_seen": [
           "쿠폰",
           "최대 40%",
@@ -2970,13 +2900,13 @@
       "note": "종료일은 '12월까지만 판매' 문구에서 12/31로 잡음. 브랜드 종료 세일이라 반품 불가 조건 있음",
       "note_link": "클리어런스 상품이 실제로 진열된 세일 카테고리 페이지",
       "check": {
-        "http": 200,
+        "http": 403,
         "final_url": "https://intheraw.co.kr/product/list.html?cate_no=176",
-        "bytes": 882,
-        "verdict": "ok",
-        "via": "reader",
-        "note": "requests HTTP 403 · curl 403 → 렌더링 텍스트 폴백 200 · 할인 표기 미확인",
-        "checked_at": "2026-12-16T11:16:57+09:00",
+        "bytes": 2125,
+        "verdict": "blocked",
+        "via": "requests",
+        "note": "봇 차단/접근 제한(HTTP 403) · requests·curl 폴백 모두 차단(HTTP 403) · 렌더링 폴백 실패",
+        "checked_at": "2026-12-16T11:29:44+09:00",
         "discount_seen": []
       },
       "first_seen": "2026-12-10"
@@ -3007,18 +2937,14 @@
       "note": "배너·세일 페이지에 행사 기간 표기 없음 — 기간 미표기로 둔다. 카드 할인율은 배너 값 80%",
       "note_link": "SEASON OFF 상품이 진열된 세일 카테고리 페이지",
       "check": {
-        "http": 200,
+        "http": 403,
         "final_url": "https://artidofficial.com/product/list.html?cate_no=1455",
-        "bytes": 32335,
-        "verdict": "ok",
-        "via": "reader",
-        "note": "requests HTTP 403 · curl 403 → 렌더링 텍스트 폴백 200",
-        "checked_at": "2026-12-16T11:17:02+09:00",
-        "discount_seen": [
-          "4%",
-          "96%",
-          "88%"
-        ]
+        "bytes": 2125,
+        "verdict": "blocked",
+        "via": "requests",
+        "note": "봇 차단/접근 제한(HTTP 403) · requests·curl 폴백 모두 차단(HTTP 403) · 렌더링 폴백 실패",
+        "checked_at": "2026-12-16T11:29:44+09:00",
+        "discount_seen": []
       },
       "first_seen": "2026-12-10"
     },
@@ -3048,18 +2974,14 @@
       "note": "행사 기간 표기 없음(기간 미표기). 배너·팝업 어디에도 종료일이 없어 end=null",
       "note_link": "연말 창고대방출 배너가 보이는 공식몰 첫 화면(별도 세일 페이지 링크가 이모지 주소라 열리지 않음)",
       "check": {
-        "http": 200,
+        "http": 403,
         "final_url": "https://dottodot.co.kr/",
-        "bytes": 14072,
-        "verdict": "ok",
-        "via": "reader",
-        "note": "requests HTTP 403 · curl 403 → 렌더링 텍스트 폴백 200",
-        "checked_at": "2026-12-16T11:17:05+09:00",
-        "discount_seen": [
-          "최대 90%",
-          "특가",
-          "80%"
-        ]
+        "bytes": 2125,
+        "verdict": "blocked",
+        "via": "requests",
+        "note": "봇 차단/접근 제한(HTTP 403) · requests·curl 폴백 모두 차단(HTTP 403) · 렌더링 폴백 실패",
+        "checked_at": "2026-12-16T11:29:44+09:00",
+        "discount_seen": []
       },
       "first_seen": "2026-12-10"
     },
@@ -3094,7 +3016,7 @@
         "verdict": "ok",
         "via": "reader",
         "note": "requests HTTP 403 · curl 403 → 렌더링 텍스트 폴백 200",
-        "checked_at": "2026-12-16T11:17:14+09:00",
+        "checked_at": "2026-12-16T11:29:44+09:00",
         "discount_seen": [
           "최대 71%",
           "10%할인",
@@ -3129,18 +3051,14 @@
       "note": "배너 표기 기간 12.07~12.21, 시작·종료 모두 오전 10시 기준",
       "note_link": "홀리데이 상품이 진열된 이벤트 페이지",
       "check": {
-        "http": 200,
+        "http": 403,
         "final_url": "https://ohora.kr/event/detail.html?product_no=2663&cate_no=1090",
-        "bytes": 34562,
-        "verdict": "ok",
-        "via": "reader",
-        "note": "requests HTTP 403 · curl 403 → 렌더링 텍스트 폴백 200",
-        "checked_at": "2026-12-16T11:17:09+09:00",
-        "discount_seen": [
-          "~40%",
-          "증정",
-          "8%"
-        ]
+        "bytes": 2125,
+        "verdict": "blocked",
+        "via": "requests",
+        "note": "봇 차단/접근 제한(HTTP 403) · requests·curl 폴백 모두 차단(HTTP 403) · 렌더링 폴백 실패",
+        "checked_at": "2026-12-16T11:29:45+09:00",
+        "discount_seen": []
       },
       "first_seen": "2026-12-10"
     },
@@ -3175,7 +3093,7 @@
         "verdict": "ok",
         "via": "reader",
         "note": "requests HTTP 403 · curl 403 → 렌더링 텍스트 폴백 200",
-        "checked_at": "2026-12-16T11:17:11+09:00",
+        "checked_at": "2026-12-16T11:30:05+09:00",
         "discount_seen": [
           "특가",
           "50%",
@@ -3209,18 +3127,14 @@
       "found_via": "2026-12-11 워치리스트 확장 발굴분 세일 스캔",
       "note_link": "행사 페이지 없이 메인 배너에만 안내",
       "check": {
-        "http": 200,
+        "http": 403,
         "final_url": "https://drbob.co.kr/",
-        "bytes": 25676,
-        "verdict": "ok",
-        "via": "reader",
-        "note": "requests HTTP 403 · curl 403 → 렌더링 텍스트 폴백 200",
-        "checked_at": "2026-12-16T11:17:21+09:00",
-        "discount_seen": [
-          "쿠폰",
-          "3%",
-          "5%"
-        ]
+        "bytes": 2125,
+        "verdict": "blocked",
+        "via": "requests",
+        "note": "봇 차단/접근 제한(HTTP 403) · requests·curl 폴백 모두 차단(HTTP 403) · 렌더링 폴백 실패",
+        "checked_at": "2026-12-16T11:29:49+09:00",
+        "discount_seen": []
       },
       "first_seen": "2026-12-11"
     },
@@ -3249,18 +3163,14 @@
       "found_via": "2026-12-11 워치리스트 확장 발굴분 세일 스캔",
       "note_link": "메인 상단 윈터세일 배너가 행사 안내",
       "check": {
-        "http": 200,
+        "http": 403,
         "final_url": "https://oustaleti.com/",
-        "bytes": 4364,
-        "verdict": "ok",
-        "via": "reader",
-        "note": "requests HTTP 403 · curl 403 → 렌더링 텍스트 폴백 200",
-        "checked_at": "2026-12-16T11:17:23+09:00",
-        "discount_seen": [
-          "88%",
-          "84%",
-          "96%"
-        ]
+        "bytes": 2125,
+        "verdict": "blocked",
+        "via": "requests",
+        "note": "봇 차단/접근 제한(HTTP 403) · requests·curl 폴백 모두 차단(HTTP 403) · 렌더링 폴백 실패",
+        "checked_at": "2026-12-16T11:29:45+09:00",
+        "discount_seen": []
       },
       "first_seen": "2026-12-11"
     },
@@ -3290,18 +3200,14 @@
       "evidence": "2026-12-12 모바일 390px — `12/1~12/31` `크리스마스 세일 페스타` `최대 49% 할인` `3만원 이상 구매 시 전 제품 무료배송`, 목·어깨 마사지기 49%·허리 마사지기 44% 표기",
       "first_seen": "2026-12-12",
       "check": {
-        "http": 200,
+        "http": 403,
         "final_url": "https://drcircle-store.com/christmas.html",
-        "bytes": 3135,
-        "verdict": "ok",
-        "via": "reader",
-        "note": "requests HTTP 403 · curl 403 → 렌더링 텍스트 폴백 200",
-        "checked_at": "2026-12-16T11:17:17+09:00",
-        "discount_seen": [
-          "49%",
-          "특가",
-          "~ 49%"
-        ]
+        "bytes": 2125,
+        "verdict": "blocked",
+        "via": "requests",
+        "note": "봇 차단/접근 제한(HTTP 403) · requests·curl 폴백 모두 차단(HTTP 403) · 렌더링 폴백 실패",
+        "checked_at": "2026-12-16T11:29:46+09:00",
+        "discount_seen": []
       }
     },
     {
@@ -3330,18 +3236,14 @@
       "evidence": "2026-12-12 모바일 390px — `X-MAS 쿠폰할인 이벤트 (12.11 - 12.28 10:00)`, 쿠폰 적용가 219,000→199,000 등 7~11%",
       "first_seen": "2026-12-12",
       "check": {
-        "http": 200,
+        "http": 403,
         "final_url": "https://hellotoy.co.kr/product/project.html?cate_no=83",
-        "bytes": 44507,
-        "verdict": "ok",
-        "via": "reader",
-        "note": "requests HTTP 403 · curl 403 → 렌더링 텍스트 폴백 200",
-        "checked_at": "2026-12-16T11:17:27+09:00",
-        "discount_seen": [
-          "쿠폰",
-          "4%",
-          "3%"
-        ]
+        "bytes": 2125,
+        "verdict": "blocked",
+        "via": "requests",
+        "note": "봇 차단/접근 제한(HTTP 403) · requests·curl 폴백 모두 차단(HTTP 403) · 렌더링 폴백 실패",
+        "checked_at": "2026-12-16T11:29:46+09:00",
+        "discount_seen": []
       }
     },
     {
@@ -3372,11 +3274,11 @@
       "check": {
         "http": 200,
         "final_url": "https://m.glasslockmall.co.kr/event/time_sale.php?sno=9",
-        "bytes": 57359,
+        "bytes": 57379,
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-16T11:17:13+09:00",
+        "checked_at": "2026-12-16T11:29:46+09:00",
         "discount_seen": [
           "100%",
           "45%",
@@ -3410,18 +3312,14 @@
       "evidence": "2026-12-13 모바일 390px 렌더 — 상단 배너 `SEASON OFF ~80%`, `SEASON SALE ~80% 시즌 세일 최대 80%까지 세일 중`, 클리어런스 존 노출",
       "first_seen": "2026-12-13",
       "check": {
-        "http": 200,
+        "http": 403,
         "final_url": "https://avandress.com/",
-        "bytes": 91462,
-        "verdict": "ok",
-        "via": "reader",
-        "note": "requests HTTP 403 · curl 403 → 렌더링 텍스트 폴백 200",
-        "checked_at": "2026-12-16T11:17:24+09:00",
-        "discount_seen": [
-          "~80%",
-          "10%",
-          "20%"
-        ]
+        "bytes": 2125,
+        "verdict": "blocked",
+        "via": "requests",
+        "note": "봇 차단/접근 제한(HTTP 403) · requests·curl 폴백 모두 차단(HTTP 403) · 렌더링 폴백 실패",
+        "checked_at": "2026-12-16T11:29:47+09:00",
+        "discount_seen": []
       }
     },
     {
@@ -3456,7 +3354,7 @@
         "verdict": "ok",
         "via": "reader",
         "note": "requests HTTP 403 · curl 403 → 렌더링 텍스트 폴백 200",
-        "checked_at": "2026-12-16T11:17:32+09:00",
+        "checked_at": "2026-12-16T11:29:47+09:00",
         "discount_seen": [
           "51% 할인",
           "쿠폰",
@@ -3490,18 +3388,14 @@
       "evidence": "2026-12-13 모바일 390px 렌더 — `TIME SALE`, `최대 80% 할인의 기회 + 얼마남지 않은 재고`, `첫 구매 쿠폰 10% 증정 및 추가 적립금 10% 적립`",
       "first_seen": "2026-12-13",
       "check": {
-        "http": 200,
+        "http": 403,
         "final_url": "https://saeang.co.kr/",
-        "bytes": 33125,
-        "verdict": "ok",
-        "via": "reader",
-        "note": "requests HTTP 403 · curl 403 → 렌더링 텍스트 폴백 200",
-        "checked_at": "2026-12-16T11:17:38+09:00",
-        "discount_seen": [
-          "83%",
-          "88%",
-          "8%"
-        ]
+        "bytes": 2125,
+        "verdict": "blocked",
+        "via": "requests",
+        "note": "봇 차단/접근 제한(HTTP 403) · requests·curl 폴백 모두 차단(HTTP 403) · 렌더링 폴백 실패",
+        "checked_at": "2026-12-16T11:29:47+09:00",
+        "discount_seen": []
       }
     },
     {
@@ -3531,18 +3425,14 @@
       "manual_verify": "2026-12-14 브라우저 390px 직접 확인 — 첫 화면에 '[최대 63% 할인] 연말결산 SALE' 배너 노출, 기간 표기 없음.",
       "first_seen": "2026-12-14",
       "check": {
-        "http": 200,
+        "http": 403,
         "final_url": "https://laniju.store/",
-        "bytes": 7938,
-        "verdict": "ok",
-        "via": "reader",
-        "note": "requests HTTP 403 · curl 403 → 렌더링 텍스트 폴백 200",
-        "checked_at": "2026-12-16T11:17:27+09:00",
-        "discount_seen": [
-          "5%",
-          "95%",
-          "0%"
-        ]
+        "bytes": 2125,
+        "verdict": "blocked",
+        "via": "requests",
+        "note": "봇 차단/접근 제한(HTTP 403) · requests·curl 폴백 모두 차단(HTTP 403) · 렌더링 폴백 실패",
+        "checked_at": "2026-12-16T11:29:48+09:00",
+        "discount_seen": []
       }
     },
     {
@@ -3574,27 +3464,153 @@
       "manual_verify": "2026-12-14 브라우저 390px 직접 확인 — '최대 52% 할인', '매장 전시상품 원가 이하 세일', '인기 소파·매트리스 위클리특가' 노출, 기간 표기 없음.",
       "first_seen": "2026-12-14",
       "check": {
-        "http": 200,
+        "http": 403,
         "final_url": "https://sukwangmall.co.kr/",
-        "bytes": 55136,
+        "bytes": 2125,
+        "verdict": "blocked",
+        "via": "requests",
+        "note": "봇 차단/접근 제한(HTTP 403) · requests·curl 폴백 모두 차단(HTTP 403) · 렌더링 폴백 실패",
+        "checked_at": "2026-12-16T11:29:49+09:00",
+        "discount_seen": []
+      }
+    },
+    {
+      "id": "casamia2",
+      "brand": "까사미아",
+      "brand_en": "CASAMIA",
+      "category": "라이프",
+      "types": [
+        "연말",
+        "사은품"
+      ],
+      "title": "오브 베드룸 구매 사은 프로모션",
+      "benefit": "최대 30% + 10% 쿠폰",
+      "benefit_detail": "온라인 단독 · 오브 침대·사이드테이블·벤치 단품 20% OFF · 오브 침대+매트리스 패키지/패키지딜 최대 30% OFF · 오브 베드룸 전용 추가 10% 할인 쿠폰(최대 10만원)",
+      "tags": [
+        "오브 베드룸",
+        "최대 30%",
+        "추가 10% 쿠폰",
+        "온라인 단독"
+      ],
+      "start": "2026-12-14",
+      "end": "2026-12-31",
+      "url": "https://www.casamiamall.com/event/goodsEventDetail?DP_DISPLAY_ID=19296&TYPE=3&SUB_TYPE=4",
+      "link_kind": "sale",
+      "evidence_url": "https://www.casamiamall.com/event/goodsEventDetail?DP_DISPLAY_ID=19296&TYPE=3&SUB_TYPE=4",
+      "note_link": "기획전 상단 배너 'AUBE 오브 베드룸 구매 사은 혜택' + 유의사항 팝업",
+      "note": "행사 기간·할인율은 유의사항 팝업에만 텍스트로 있고 배너 이미지에는 기간 표기 없음",
+      "found_via": "2026-12-16 후보(candidates) → 공식몰 기획전 페이지 직접 확인",
+      "evidence": "2026-12-16 casamiamall.com 기획전(DP_DISPLAY_ID=19296) 유의사항 팝업 — '행사 기간 : 2026년 12월 14일 - 12월 31일', '오브 침대/사이드테이블/벤치 단품 20% OFF', '오브 침대+매트리스 패키지/패키지딜 최대 30% OFF', '오브 베드룸 전용 추가 10% 할인 쿠폰(최대 10만원까지 할인)'",
+      "manual_verify": "2026-12-16 브라우저 직접 확인 — 배너 '온라인 단독 AUBE 오브 베드룸 구매 사은 혜택', 유의사항 팝업에서 기간 2026.12.14~12.31 및 20%/최대 30%/추가 10% 쿠폰 확인. 목록 상품 20~30% 할인가 노출.",
+      "first_seen": "2026-12-16",
+      "check": {
+        "http": 200,
+        "final_url": "https://www.casamiamall.com/event/goodsEventDetail?DP_DISPLAY_ID=19296&TYPE=3&SUB_TYPE=4",
+        "bytes": 183702,
         "verdict": "ok",
-        "via": "reader",
-        "note": "requests HTTP 403 · curl 403 → 렌더링 텍스트 폴백 200",
-        "checked_at": "2026-12-16T11:17:32+09:00",
+        "via": "requests",
+        "note": "",
+        "checked_at": "2026-12-16T11:29:48+09:00",
         "discount_seen": [
           "쿠폰",
-          "8%",
-          "93%"
+          "100%",
+          "40%"
+        ]
+      }
+    },
+    {
+      "id": "grandstage-a-rt-com",
+      "brand": "그랜드스테이지",
+      "brand_en": "GRAND STAGE",
+      "category": "패션",
+      "types": [
+        "연말",
+        "시즌오프"
+      ],
+      "title": "홀리데이 세일 - 아디다스",
+      "benefit": "최대 ~61%",
+      "benefit_detail": "기획전 '홀리데이 세일 - 아디다스' 최대 ~61% 할인 · 연말까지 이어지는 특별 혜택",
+      "tags": [
+        "홀리데이 세일",
+        "아디다스",
+        "~61%"
+      ],
+      "start": "2026-12-11",
+      "end": "2026-12-31",
+      "url": "https://grandstage.a-rt.com/promotion/planning-display/detail?plndpNo=2000007352",
+      "link_kind": "sale",
+      "evidence_url": "https://grandstage.a-rt.com/promotion/planning-display/detail?plndpNo=2000007352",
+      "note_link": "기획전 상단 제목 '홀리데이 세일 - 아디다스 최대 ~61% 할인'",
+      "note": "같은 홀리데이 세일로 푸마(~69%)·반스(~60%)·컨버스(~64%)·키즈(~64%)·어그 기획전도 함께 열려 있음",
+      "found_via": "2026-12-16 후보(candidates) → 그랜드스테이지 기획전 페이지 직접 확인",
+      "evidence": "2026-12-16 grandstage.a-rt.com 기획전(plndpNo=2000007352) — 제목 '홀리데이 세일 - 아디다스 최대 ~61% 할인', 기간 '2026.12.11 ~ 2026.12.31'",
+      "manual_verify": "2026-12-16 브라우저 직접 확인 — 기획전 제목 '홀리데이 세일 - 아디다스 최대 ~61% 할인', 기간 2026.12.11~2026.12.31, 기획전 목록에 홀리데이 세일 7종.",
+      "first_seen": "2026-12-16",
+      "check": {
+        "http": 200,
+        "final_url": "https://m.grandstage.a-rt.com/promotion/planning-display/detail/main?plndpNo=2000007352",
+        "bytes": 614093,
+        "verdict": "ok",
+        "via": "requests",
+        "note": "",
+        "checked_at": "2026-12-16T11:29:52+09:00",
+        "discount_seen": [
+          "~61%",
+          "100%",
+          "128%"
+        ]
+      }
+    },
+    {
+      "id": "tonymoly",
+      "brand": "토니모리",
+      "brand_en": "TONYMOLY",
+      "category": "뷰티",
+      "types": [
+        "특가",
+        "1+1"
+      ],
+      "title": "기초 제품 쟁이기 단,7일 찬스",
+      "benefit": "최대 74% · 1+1 특가",
+      "benefit_detail": "기초 스킨케어 1+1 특가 최대 74% — 기미야 미백세럼 90,000→22,900원(74%), 프리미엄 RX 제비집 에센스 130,000→38,900원(70%), 어성초시카 미스트 세럼 50% 등 · 회원 전용",
+      "tags": [
+        "1+1",
+        "최대 74%",
+        "회원 전용"
+      ],
+      "start": "2026-12-15",
+      "end": "2026-12-21",
+      "url": "https://tonymoly.com/plan/shop_plan_exhb_view.do?planexhb=PEM26121409590306989",
+      "link_kind": "sale",
+      "evidence_url": "https://tonymoly.com/plan/shop_plan_exhb_view.do?planexhb=PEM26121409590306989",
+      "note_link": "기획전 '기초 제품 쟁이기 단,7일 찬스' 상단 기간·상품 목록 할인율",
+      "note": "토니모리 회원에게만 적용(비회원 혜택 미적용)",
+      "found_via": "2026-12-16 후보(candidates) → 토니모리 공식몰 기획전 직접 확인",
+      "evidence": "2026-12-16 tonymoly.com 기획전(planexhb=PEM26121409590306989) — 제목 '기초 제품 쟁이기 단,7일 찬스', 기간 '2026.12.15 ~ 2026.12.21', 상품 74%·70%·59%·47% 할인 1+1 특가, 유의사항 '토니모리 회원에게만 적용됩니다'",
+      "manual_verify": "2026-12-16 브라우저 직접 확인 — 기간 2026.12.15~12.21, (1+1) 기미야 미백세럼 90,000→22,900원(74%), 제비집 에센스 130,000→38,900원(70%).",
+      "first_seen": "2026-12-16",
+      "check": {
+        "http": 200,
+        "final_url": "https://tonymoly.com/plan/shop_plan_exhb_view.do?planexhb=PEM26121409590306989",
+        "bytes": 111981,
+        "verdict": "ok",
+        "via": "requests",
+        "note": "",
+        "checked_at": "2026-12-16T11:29:49+09:00",
+        "discount_seen": [
+          "쿠폰",
+          "할인가",
+          "특가"
         ]
       }
     }
   ],
   "stats": {
-    "events": 87,
+    "events": 89,
     "new_candidates": 850,
-    "discovered_candidates": 6,
-    "archived_today": 5,
-    "checked": 87,
+    "discovered_candidates": 0,
+    "archived_today": 0,
+    "checked": 89,
     "auto_added": 0,
     "chunks": {
       "expected": 18,
