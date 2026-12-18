@@ -1,7 +1,7 @@
 {
-  "as_of": "2026-12-18",
-  "as_of_time": "2026-12-18T11:59:31+09:00",
-  "notice": "각 브랜드 공식몰과 보도자료를 2026-12-18에 점검한 값입니다. 할인율은 품목별 최대치이며, 재고·쿠폰 조건에 따라 달라질 수 있습니다. '기간 미표기'는 공홈에 종료일이 적혀 있지 않았다는 뜻입니다.",
+  "as_of": "2026-12-19",
+  "as_of_time": "2026-12-19T06:15:55+09:00",
+  "notice": "각 브랜드 공식몰과 보도자료를 2026-12-19에 점검한 값입니다. 할인율은 품목별 최대치이며, 재고·쿠폰 조건에 따라 달라질 수 있습니다. '기간 미표기'는 공홈에 종료일이 적혀 있지 않았다는 뜻입니다.",
   "events": [
     {
       "id": "armedes",
@@ -4426,14 +4426,58 @@
           "최대 50%"
         ]
       }
+    },
+    {
+      "id": "altenbach",
+      "first_seen": "2026-12-19",
+      "brand": "알텐바흐",
+      "brand_en": "ALTENBACH",
+      "category": "라이프",
+      "types": [
+        "핫딜"
+      ],
+      "title": "알텐바흐 모음전 — 제이제이 핫딜",
+      "benefit": "41%",
+      "benefit_detail": "알텐바흐 모음전(제이제이 핫딜·스룩페이) · 디펜더스S/디펜더스/딥소테/저압냄비 등 29개 옵션 · 대표 99,000→58,000원(41%) · 옵션가 13,900~229,000원 · 2026-12-16 19:00 ~ 2026-12-26 00:00",
+      "tags": [
+        "제이제이 핫딜",
+        "41%",
+        "~12/25"
+      ],
+      "start": "2026-12-16",
+      "end": "2026-12-25",
+      "url": "https://shop.srookpay.com/jaylim1009/Detail/SJA23317193",
+      "link_kind": "sale",
+      "evidence_url": "https://shop.srookpay.com/jaylim1009/Detail/SJA23317193",
+      "note_link": "제이제이(유튜버) 스룩페이 스토어의 핫딜 상품 페이지 — 2026-12-18 사용자 지시로 편입하는 유튜버 딜 플랫폼 예외 소스",
+      "found_via": "제이제이 핫딜 스토어(shop.srookpay.com/jaylim1009) GetGoodsList API(cateno=57721) → GetGoods 확인",
+      "evidence": "shop.srookpay.com/jaylim1009 핫딜 진행중 상품 — 알텐바흐 모음전 99,000→58,000원(41%), 판매기간 2026-12-16 19:00 ~ 2026-12-26 00:00 (2026-12-19 GetGoodsList API 확인, 판매자 주식회사 세컨드홈)",
+      "note": "유튜버 딜 플랫폼(스룩페이) 소스 — 소문 원칙(공식몰만)의 사용자 지시 예외. 브랜드 공식몰이 아니라 스룩페이 스토어(판매자 주식회사 세컨드홈)가 판매처",
+      "platform": "srookpay-jaylim1009",
+      "goods_code": "SJA23317193",
+      "short_url": "https://srok.kr/ghrgi",
+      "check": {
+        "http": 200,
+        "final_url": "https://shop.srookpay.com/jaylim1009/Detail/SJA23317193",
+        "bytes": 318814,
+        "verdict": "ok",
+        "via": "requests",
+        "note": "",
+        "checked_at": "2026-12-19T06:15:55+09:00",
+        "discount_seen": [
+          "100%",
+          "41%",
+          "3%"
+        ]
+      }
     }
   ],
   "stats": {
-    "events": 107,
+    "events": 108,
     "new_candidates": 4304,
     "discovered_candidates": 0,
     "archived_today": 0,
-    "checked": 107,
+    "checked": 108,
     "auto_added": 0,
     "chunks": {
       "expected": 18,
@@ -4480,7 +4524,9 @@
         "18": 230
       },
       "scanned_sources": 9803
-    }
+    },
+    "platform_synced": 1,
+    "platform_added": 1
   },
   "audit": [
     {
@@ -4527,7 +4573,12 @@
       "at": "2026-12-18T23:10:00+09:00",
       "kind": "플랫폼 정리(2026-12-18)",
       "note": "플랫폼·통합몰 14곳 워치리스트 제외에 따라 코오롱몰 아울렛 윈터 세일 1건 삭제 — 이벤트 108 → 107"
+    },
+    {
+      "at": "2026-12-19T06:15:55+09:00",
+      "kind": "플랫폼 딜 편입(2026-12-19)",
+      "note": "유튜버 딜 플랫폼 예외 소스(스룩페이 제이제이 핫딜 스토어) sync_platform_deals() 편입 — 알텐바흐 모음전 99,000→58,000원(41%, ~12/25) 1건 추가, 이벤트 107 → 108"
     }
   ],
-  "updated": "2026-12-18"
+  "updated": "2026-12-19"
 }
