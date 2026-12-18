@@ -1251,48 +1251,6 @@
       "first_seen": "2026-12-01"
     },
     {
-      "id": "kolonmall",
-      "brand": "코오롱몰",
-      "brand_en": "KOLON MALL",
-      "category": "패션",
-      "types": [
-        "시즌오프"
-      ],
-      "title": "아울렛 윈터 세일",
-      "benefit": "최대 60%",
-      "benefit_detail": "코오롱몰 아울렛 노출 상품 최대 60% (브랜드 기획전 별도)",
-      "tags": [
-        "아울렛",
-        "최대 60%",
-        "기간 미표기"
-      ],
-      "start": null,
-      "end": null,
-      "url": "https://www.kolonmall.com/View/Outlet",
-      "link_kind": "sale",
-      "evidence_url": "https://www.kolonmall.com/",
-      "note_link": "메인 배너 '아울렛 슈퍼위크 아울렛, ~50% OFF+10% 쿠폰' 확인(아울렛 페이지는 스크립트 렌더)",
-      "found_via": "확장 워치리스트(코오롱몰) 메인 배너",
-      "evidence": "kolonmall.com 메인 배너 (2026-11-30 확인)",
-      "check": {
-        "http": 200,
-        "final_url": "https://www.kolonmall.com/View/Outlet",
-        "bytes": 2663880,
-        "verdict": "ok",
-        "via": "requests",
-        "note": "",
-        "checked_at": "2026-12-18T11:58:22+09:00",
-        "discount_seen": [
-          "~65%",
-          "특가",
-          "~60%"
-        ]
-      },
-      "note": "2026-12-07 확인: 슈퍼위크 페이지(/Special/258906)가 메인으로 리다이렉트(종료) → 아울렛으로 교체",
-      "verified_at": "2026-12-07",
-      "first_seen": "2026-12-01"
-    },
-    {
       "id": "xexymix",
       "brand": "젝시믹스",
       "brand_en": "XEXYMIX",
@@ -4471,11 +4429,11 @@
     }
   ],
   "stats": {
-    "events": 108,
+    "events": 107,
     "new_candidates": 4304,
     "discovered_candidates": 0,
     "archived_today": 0,
-    "checked": 108,
+    "checked": 107,
     "auto_added": 0,
     "chunks": {
       "expected": 18,
@@ -4564,6 +4522,11 @@
       "at": "2026-12-18T11:58:00+09:00",
       "kind": "신규 등재(2026-12-18)",
       "note": "공식몰 페이지(모바일 390px 렌더·배너)에서 할인·기간을 확인한 3건 추가 — 멜리코코 2026 YEAR-END SALE 최대 85%, HNF Last Chance Sale 최대 80%, 오디오테크니카 2026 HOLIDAY BIG SALE 최대 50%"
+    },
+    {
+      "at": "2026-12-18T23:10:00+09:00",
+      "kind": "플랫폼 정리(2026-12-18)",
+      "note": "플랫폼·통합몰 14곳 워치리스트 제외에 따라 코오롱몰 아울렛 윈터 세일 1건 삭제 — 이벤트 108 → 107"
     }
   ],
   "updated": "2026-12-18"
