@@ -1,8 +1,9 @@
-/* 소문(SOMUN) service worker — 앱 셸 오프라인 캐시. (v36: PC 반응형·KST D-day·필터 초기화·이벤트 직링크·WOFF2 서브셋)
+/* 소문(SOMUN) service worker — 앱 셸 오프라인 캐시. (v37: 오류 응답은 캐시에 저장하지 않음)
    화면(navigation)은 네트워크 우선, 실패하면 캐시된 index.html.
    데이터(brands.json 등 .json)도 네트워크 우선 — 데일리 갱신이 캐시에 가리지 않게 한다.
+   4xx·5xx 오류 응답은 캐시에 넣지 않고, 캐시가 있으면 그걸 돌려준다.
    https 배포 시에만 등록된다(build.py 의 index.html 참고). */
-const CACHE = "somun-v36";
+const CACHE = "somun-v37";
 const ASSETS = [
   "./",
   "./index.html",
@@ -44,9 +45,12 @@ self.addEventListener("fetch", (event) => {
     event.respondWith(
       fetch(req)
         .then((res) => {
-          const copy = res.clone();
-          caches.open(CACHE).then((cache) => cache.put("./index.html", copy));
-          return res;
+          if (res && res.ok) {
+            const copy = res.clone();
+            caches.open(CACHE).then((cache) => cache.put("./index.html", copy));
+            return res;
+          }
+          return caches.match("./index.html").then((hit) => hit || res);
         })
         .catch(() => caches.match("./index.html"))
     );
@@ -60,9 +64,12 @@ self.addEventListener("fetch", (event) => {
         if (hit && !isJson) return hit;          // 이미지·폰트 등 정적 자산은 캐시 우선
         return fetch(req)
           .then((res) => {
-            const copy = res.clone();
-            caches.open(CACHE).then((cache) => cache.put(req, copy));
-            return res;
+            if (res && res.ok) {
+              const copy = res.clone();
+              caches.open(CACHE).then((cache) => cache.put(req, copy));
+              return res;
+            }
+            return hit || res;                    // 오류 응답이면 캐시가 있으면 그걸 우선
           })
           .catch(() => hit);                     // 오프라인이면 마지막 캐시(brands.json 등)
       })
