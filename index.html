@@ -876,7 +876,7 @@
   <!-- 브랜드 도감 (sources.json 8,626곳) -->
   <section class="brandview" id="brandview" aria-label="브랜드 도감">
     <div class="bhead">
-      <h2 class="btitle">브랜드 도감 <span class="bnum" id="bTotal">15,425곳</span></h2>
+      <h2 class="btitle">브랜드 도감</h2>
       <p class="blead">세일 중이 아닌 브랜드까지, 등록된 공식몰 전체를 찾아볼 수 있어요.</p>
     </div>
     <div class="bsearch">
@@ -1430,8 +1430,7 @@ function brRow(r){
 function brMore(rows){
   const more = rows.length > BR.rows;
   $("bMore").hidden = !more;
-  if (more) $("bMore").textContent =
-    `더 보기 (${BR.rows.toLocaleString("ko-KR")} / ${rows.length.toLocaleString("ko-KR")})`;
+  if (more) $("bMore").textContent = "더 보기";
 }
 
 function brAppend(){
@@ -1467,7 +1466,7 @@ function renderBrands(reset){
     if (reset) $("brandview").scrollTop = 0;
   }
   const rows = brFiltered();
-  $("bStat").innerHTML = `<b>${rows.length.toLocaleString("ko-KR")}</b>곳`;
+  $("bStat").textContent = "";
   if (!rows.length) {
     $("blist").innerHTML = `<p class="bmsg">조건에 맞는 브랜드가 없어요.<br>다른 이름이나 카테고리로 찾아보세요.</p>`;
     $("bMore").hidden = true;
