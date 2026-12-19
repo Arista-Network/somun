@@ -1,8 +1,8 @@
-/* 소문(SOMUN) service worker — 앱 셸 오프라인 캐시. (v35: 음식 카테고리 신설 + 식품·주방 공홈 28곳 추가(음식 968곳))
+/* 소문(SOMUN) service worker — 앱 셸 오프라인 캐시. (v36: PC 반응형·KST D-day·필터 초기화·이벤트 직링크·WOFF2 서브셋)
    화면(navigation)은 네트워크 우선, 실패하면 캐시된 index.html.
    데이터(brands.json 등 .json)도 네트워크 우선 — 데일리 갱신이 캐시에 가리지 않게 한다.
    https 배포 시에만 등록된다(build.py 의 index.html 참고). */
-const CACHE = "somun-v35";
+const CACHE = "somun-v36";
 const ASSETS = [
   "./",
   "./index.html",

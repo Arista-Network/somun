@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://arista-network.github.io/somun/sitemap.xml
+Sitemap: https://somun-kr.pages.dev/sitemap.xml
