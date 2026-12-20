@@ -855,7 +855,7 @@
     <div class="searchwrap">
       <div class="search">
         <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>
-        <input id="q" type="search" inputmode="search" placeholder="브랜드, 이벤트 검색 (초성 가능)" aria-label="브랜드, 이벤트 검색 (초성 검색 가능)" autocomplete="off">
+        <input id="q" type="search" inputmode="search" placeholder="브랜드 검색 (초성 가능)" aria-label="브랜드 검색 (초성 가능)" autocomplete="off">
         <button class="clear" id="qClear" type="button" aria-label="검색어 지우기">✕</button>
       </div>
     </div>
@@ -1210,10 +1210,8 @@ const ddayShort = e => {
   if (e.days === 0) return "오늘 종료";
   return `D-${e.days}`;
 };
-const hay = e => [e.brand, e.brand_en, e.title, e.benefit, e.category,
-  e.types.join(" "), e.tags.join(" ")].join(" ").toLowerCase();
-const jamoHay = e => [e.brand, e.title].join(" ").toLowerCase();
-const matchSale = (e, q, jq) => jq ? toChoseong(jamoHay(e)).includes(jq) : hay(e).includes(q);
+const hay = e => [e.brand, e.brand_en].join(" ").toLowerCase();
+const matchSale = (e, q, jq) => jq ? toChoseong(e.brand).includes(jq) : hay(e).includes(q);
 
 /* ───────── 초성(자음) 검색 ─────────
    검색어가 한글 자음(ㄱ·ㄲ·ㄴ…)으로만 이뤄지면 한글 음절에서 초성을 뽑은 문자열과 부분 일치로 찾는다.
@@ -1353,7 +1351,7 @@ function feedLabel(count){
 }
 
 function emptyText(){
-  if (state.q.trim()) return ["검색 결과가 없어요", "브랜드명이나 이벤트 이름을 다른 말이나 초성으로 찾아보세요."];
+  if (state.q.trim()) return ["검색 결과가 없어요", "다른 브랜드명이나 초성으로 찾아보세요."];
   if (state.favOnly) return ["관심 브랜드의 세일이 없어요", "브랜드 도감에서 관심 브랜드를 등록해 보세요."];
   if (state.tab === "wish") return ["아직 찜한 세일이 없어요", "카드 오른쪽 하트를 누르면 여기에 모여요."];
   if (state.tab === "soon") return ["3일 안에 끝나는 세일이 없어요", "홈에서 전체 세일을 둘러보세요."];
