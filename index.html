@@ -690,39 +690,6 @@
   :root[data-theme="dark"] .fh-go{background:var(--lav-deep); color:#ffffff}
   :root[data-theme="dark"] .fh-pill span{color:var(--lav-ink)}
 
-  /* 찜·관심 브랜드 백업/복원 (찜한 세일 탭) */
-  .favback{margin:0 0 10px}
-  .fbx{
-    background:var(--surface); border:1px solid var(--line); border-radius:14px;
-    box-shadow:0 1px 2px var(--card-shadow); padding:0 12px;
-  }
-  .fbx summary{
-    display:flex; align-items:center; justify-content:space-between; gap:8px;
-    padding:11px 2px; list-style:none; cursor:pointer;
-    font-size:12.5px; font-weight:800; letter-spacing:-.02em; color:var(--ink);
-  }
-  .fbx summary::-webkit-details-marker{display:none}
-  .fbx summary span::before{content:"▸ "; color:var(--lav-deep); font-weight:800}
-  .fbx[open] summary span::before{content:"▾ "}
-  .fbx summary i{font-style:normal; font-size:10.5px; font-weight:600; color:var(--muted); letter-spacing:-.01em; font-feature-settings:"tnum" 1}
-  .fb-desc{margin:0 2px 9px; font-size:11px; font-weight:500; line-height:1.65; color:var(--muted); letter-spacing:-.01em}
-  .fb-code{
-    display:block; width:100%; box-sizing:border-box; margin:0 0 8px; padding:9px 10px;
-    border:1px solid var(--line); border-radius:10px; background:var(--surface-2); color:var(--ink);
-    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:11px; line-height:1.5;
-    resize:vertical; outline:none;
-  }
-  .fb-code:focus{border-color:var(--lav-deep); background:var(--surface)}
-  .fb-code::placeholder{color:var(--faint); font-family:var(--sans); font-size:11px}
-  .fb-acts{display:flex; gap:6px; padding-bottom:11px}
-  .fb-btn{
-    flex:1; appearance:none; height:38px; padding:0 10px; border-radius:11px; cursor:pointer;
-    border:1px solid var(--line); background:var(--surface); color:var(--ink-2);
-    font-size:12px; font-weight:800; letter-spacing:-.02em;
-  }
-  .fb-btn.primary{background:var(--lav-deep); border-color:var(--lav-deep); color:#ffffff}
-  .fb-btn:active{transform:scale(.985)}
-
   /* 홈 통합 검색 — 브랜드 도감에서 찾은 공식몰 결과 */
   .homebrands{margin:18px 0 0; padding-top:14px; border-top:1px solid var(--hair)}
   .hbrand-head{margin:0 4px 8px}
@@ -928,18 +895,6 @@
         <span class="fh-go" id="favHitGo">모아보기</span>
       </button>
       <div class="fh-brands" id="favHitBrands"></div>
-    </div>
-    <!-- 찜·관심 브랜드 백업/복원 (찜한 세일 탭) -->
-    <div class="favback" id="favBack" hidden>
-      <details class="fbx" id="favBackBox">
-        <summary><span>백업 / 복원</span><i id="favBackStat"></i></summary>
-        <p class="fb-desc">기기를 바꾸거나 앱 데이터를 지우면 찜한 세일과 관심 브랜드가 사라져요. 코드를 복사해 두면 새 기기에서 되살릴 수 있어요.</p>
-        <textarea class="fb-code" id="favCode" rows="2" spellcheck="false" autocomplete="off" placeholder="백업 코드가 여기에 표시돼요. 새 기기에서는 백업 코드를 여기에 붙여넣으세요." aria-label="백업·복원 코드"></textarea>
-        <div class="fb-acts">
-          <button class="fb-btn primary" id="favBackCopy" type="button">백업 코드 복사</button>
-          <button class="fb-btn" id="favBackRestore" type="button">붙여넣은 코드 복원</button>
-        </div>
-      </details>
     </div>
     <div class="cards" id="cards"></div>
     <div class="empty" id="empty">
@@ -1255,8 +1210,10 @@ const ddayShort = e => {
   if (e.days === 0) return "오늘 종료";
   return `D-${e.days}`;
 };
-const hay = e => [e.brand, e.brand_en, e.title, e.benefit, e.benefit_detail, e.note, e.category,
+const hay = e => [e.brand, e.brand_en, e.title, e.benefit, e.category,
   e.types.join(" "), e.tags.join(" ")].join(" ").toLowerCase();
+const jamoHay = e => [e.brand, e.title].join(" ").toLowerCase();
+const matchSale = (e, q, jq) => jq ? toChoseong(jamoHay(e)).includes(jq) : hay(e).includes(q);
 
 /* ───────── 초성(자음) 검색 ─────────
    검색어가 한글 자음(ㄱ·ㄲ·ㄴ…)으로만 이뤄지면 한글 음절에서 초성을 뽑은 문자열과 부분 일치로 찾는다.
@@ -1356,7 +1313,7 @@ function baseList(){
   }
   /* 관심 브랜드만 */
   if (state.favOnly) list = list.filter(e => favBrands.has(e.brand));
-  if (q) list = list.filter(e => jq ? toChoseong(hay(e)).includes(jq) : hay(e).includes(q));
+  if (q) list = list.filter(e => matchSale(e, q, jq));
 
   /* 마감 임박 순 = 기간 미표기(상시)는 뒤로, 같으면 브랜드명 */
   const bySoon = (a, b) => {
@@ -1417,7 +1374,6 @@ function renderFeed(resetScroll){
   }
   renderFavBar();
   renderFavHit();
-  renderFavBack();
   renderHomeBrands();
   if (resetScroll) feed.scrollTop = 0;
 }
@@ -1459,46 +1415,6 @@ function renderFavHit(){
     .slice(0, 4);
   $("favHitBrands").innerHTML = brands.map(([b, n]) =>
     `<button class="fh-pill" type="button" data-bsale="${esc(b)}">${esc(b)} <span>${n}</span></button>`).join("");
-}
-
-/* ───────── 찜·관심 브랜드 백업/복원 (찜한 세일 탭) ─────────
-   찜(favs)·관심 브랜드(favBrands)를 JSON 코드로 복사해 두고, 새 기기에서 붙여넣어 복원한다.
-   복원은 기존 목록에 합친다(새 기기에서는 비어 있으므로 그대로 되살아난다). */
-function renderFavBack(){
-  const box = $("favBack");
-  if (!box) return;
-  box.hidden = state.tab !== "wish";
-  if (!box.hidden) $("favBackStat").textContent = `찜한 세일 ${favs.size}개 · 관심 브랜드 ${favBrands.size}곳`;
-}
-function backupCode(){
-  return JSON.stringify({ app: "somun", v: 1, favs: [...favs], favBrands: [...favBrands] });
-}
-async function doBackupCopy(){
-  const code = backupCode();
-  const ta = $("favCode");
-  if (ta) { ta.value = code; try { ta.select(); } catch (err) {} }
-  const ok = await copyText(code);
-  showToast(ok ? "백업 코드를 복사했어요" : "백업 코드를 만들었어요 — 길게 눌러 복사해 주세요");
-}
-function doRestoreBackup(){
-  const ta = $("favCode");
-  const raw = (ta && ta.value || "").trim();
-  if (!raw) { showToast("붙여넣은 백업 코드가 없어요"); return; }
-  let obj = null;
-  try { obj = JSON.parse(raw); } catch (err) { obj = null; }
-  if (!obj || typeof obj !== "object" || (!Array.isArray(obj.favs) && !Array.isArray(obj.favBrands))) {
-    showToast("백업 코드를 읽을 수 없어요. 코드를 그대로 붙여넣어 주세요");
-    return;
-  }
-  const inF = Array.isArray(obj.favs) ? obj.favs.filter(x => typeof x === "string" && x) : [];
-  const inB = Array.isArray(obj.favBrands) ? obj.favBrands.filter(x => typeof x === "string" && x) : [];
-  let addF = 0, addB = 0;
-  inF.forEach(id => { if (!favs.has(id) && EVENTS.some(e => e.id === id)) { favs.add(id); addF++; } });
-  inB.forEach(b => { if (!favBrands.has(b)) { favBrands.add(b); addB++; } });
-  saveFavs(); saveFavBrands();
-  updateBadge();
-  render(true);
-  showToast(`찜한 세일 ${addF}개 · 관심 브랜드 ${addB}곳을 복원했어요`);
 }
 
 /* ───────── 카테고리 화면 ───────── */
@@ -1741,7 +1657,6 @@ function addBrandFav(name){
   syncBrandFav(name, true);
   renderFavBar();
   renderFavHit();
-  renderFavBack();
 }
 
 /* 도감 별 토글 — 해제는 여기서만 한다. 카드 ♡를 풀어도 관심 브랜드는 남긴다
@@ -1753,7 +1668,6 @@ function toggleBrandFav(name){
   syncBrandFav(name, on);
   renderFavBar();
   renderFavHit();
-  renderFavBack();
   if (state.favOnly) renderFeed(false);
   if (state.tab === "brands" && brState.favOnly) renderBrands(true);
 }
@@ -1784,7 +1698,7 @@ function chipCounts(){
     if (e.expired) return;
     if (state.tab === "soon" && !(e.days !== null && e.days >= 0 && e.days <= 3)) return;
     if (state.favOnly && !favBrands.has(e.brand)) return;
-    if (q && !(jq ? toChoseong(hay(e)).includes(jq) : hay(e).includes(q))) return;
+    if (q && !matchSale(e, q, jq)) return;
     const typeOk = !state.type || e.types.includes(state.type);
     const catOk = state.cat === "전체" || e.category === state.cat;
     /* 카테고리 칩 = 유형 필터까지 적용한 수(누르면 그 수만큼 보인다) */
@@ -2297,10 +2211,6 @@ function closeUpdateNotice(){
 }
 if ($("updLater")) $("updLater").addEventListener("click", closeUpdateNotice);
 if ($("updBack")) $("updBack").addEventListener("click", closeUpdateNotice);
-
-/* ───────── 찜·관심 브랜드 백업/복원 버튼 ───────── */
-if ($("favBackCopy")) $("favBackCopy").addEventListener("click", doBackupCopy);
-if ($("favBackRestore")) $("favBackRestore").addEventListener("click", doRestoreBackup);
 
 /* ───────── 브랜드 도감 입력·스크롤 ───────── */
 if ($("bq")) {

@@ -1,9 +1,9 @@
-/* 소문(SOMUN) service worker — 앱 셸 오프라인 캐시. (v38: 홈 통합 검색·관심 브랜드 강조·찜 백업/복원)
+/* 소문(SOMUN) service worker — 앱 셸 오프라인 캐시. (v39: 찜 백업 제거·검색 정확도 개선)
    화면(navigation)은 네트워크 우선, 실패하면 캐시된 index.html.
    데이터(brands.json 등 .json)도 네트워크 우선 — 데일리 갱신이 캐시에 가리지 않게 한다.
    4xx·5xx 오류 응답은 캐시에 넣지 않고, 캐시가 있으면 그걸 돌려준다.
    https 배포 시에만 등록된다(build.py 의 index.html 참고). */
-const CACHE = "somun-v38";
+const CACHE = "somun-v39";
 const ASSETS = [
   "./",
   "./index.html",
