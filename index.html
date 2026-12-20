@@ -708,20 +708,6 @@
   .btitle{margin:0; display:flex; align-items:baseline; gap:7px; font-size:17px; font-weight:800; letter-spacing:-.035em; color:var(--ink)}
   .btitle .bnum{font-size:11px; font-weight:800; color:var(--lav-deep); font-feature-settings:"tnum" 1}
   .blead{margin:4px 0 0; font-size:11px; font-weight:500; color:var(--muted); letter-spacing:-.005em; line-height:1.6}
-  .bsearch{
-    display:flex; align-items:center; gap:9px; height:44px; padding:0 13px; margin:0 0 8px;
-    background:var(--surface-2); border:1px solid transparent; border-radius:12px;
-  }
-  .bsearch:focus-within{border-color:var(--lav-deep); background:var(--surface)}
-  .bsearch svg{width:16px; height:16px; flex:none; fill:none; stroke:var(--muted); stroke-width:2.2; stroke-linecap:round}
-  .bsearch input{flex:1; min-width:0; border:0; background:none; outline:none; font:inherit; font-size:16px; color:var(--ink); letter-spacing:-.012em}
-  .bsearch input::placeholder{color:var(--faint)}
-  .bsearch input::-webkit-search-cancel-button, .bsearch input::-webkit-search-decoration{-webkit-appearance:none; appearance:none; display:none}
-  .bsearch .bclear{
-    flex:none; width:26px; height:26px; border:0; border-radius:50%; background:var(--heart);
-    color:var(--surface); font-size:12px; line-height:1; cursor:pointer; display:none;
-  }
-  .bsearch .bclear.on{display:block}
   .bcatrow{padding:2px 0 0 !important; margin-bottom:8px}
   .bmeta{display:flex; align-items:center; justify-content:space-between; gap:8px; margin:0 4px 8px; font-size:10.5px; color:var(--muted); letter-spacing:-.005em}
   .bmeta b{color:var(--ink); font-weight:800; font-feature-settings:"tnum" 1}
@@ -731,34 +717,39 @@
     font-size:11px; font-weight:700; letter-spacing:-.02em; cursor:pointer;
   }
   .bfavchip[aria-pressed="true"]{background:var(--lav-soft); border-color:transparent; color:var(--lav-deep)}
-  .blist{display:flex; flex-direction:column; gap:6px}
-  .brow{display:flex; align-items:center; gap:8px; padding:9px 10px; background:var(--surface); border:1px solid var(--line); border-radius:14px}
-  .brow .blink{flex:1; min-width:0; display:flex; align-items:center; gap:10px}
+  /* 2안 · 3열 미니 타일 (도감형) — 도감(#blist)·홈 통합 검색(#homeBrandHits) 공용 */
+  .blist{display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:7px}
+  .blist .bmsg{grid-column:1 / -1}
+  .brow{
+    display:flex; flex-direction:column; align-items:center; text-align:center; gap:5px; min-width:0;
+    padding:8px 8px 10px; background:var(--surface); border:1px solid var(--line); border-radius:14px;
+  }
+  .btile-top{display:flex; align-items:center; width:100%; min-height:22px}
+  .brow .blink{width:100%; display:flex; flex-direction:column; align-items:center; gap:4px; min-width:0}
   .bava{
-    flex:none; width:34px; height:34px; border-radius:9px; display:grid; place-items:center;
-    font-size:11px; font-weight:800; letter-spacing:-.04em; line-height:1;
+    flex:none; width:42px; height:42px; border-radius:10px; display:grid; place-items:center;
+    font-size:13px; font-weight:800; letter-spacing:-.04em; line-height:1;
     background:var(--lg-bg,#efecf9); color:var(--lg-fg,#4a4560);
     box-shadow:inset 0 0 0 1px var(--lg-line,#e4e0f4);
     overflow:hidden;
   }
   .bava.hasimg{background:#ffffff; color:transparent; box-shadow:inset 0 0 0 1px rgba(20,18,30,.08)}
   .bava img{width:100%; height:100%; object-fit:contain; display:block}
-  .bava.wide{width:auto; min-width:34px; max-width:72px; padding:0 6px; background:#ffffff; color:transparent;
+  .bava.wide{width:auto; height:38px; max-width:88%; padding:0 6px; background:#ffffff; color:transparent;
     box-shadow:inset 0 0 0 1px rgba(20,18,30,.08)}
-  .bava.wide img{width:auto; height:14px; max-width:100%; object-fit:contain}
-  .btxt{min-width:0}
-  .btxt b{display:block; font-size:14px; font-weight:700; letter-spacing:-.03em; color:var(--ink); line-height:1.35; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
-  .btxt .bcat2{display:block; font-size:10px; font-weight:600; color:var(--muted); letter-spacing:.01em}
+  .bava.wide img{width:auto; height:100%; max-width:100%; object-fit:contain}
+  .blink b{display:block; width:100%; font-size:12px; font-weight:700; letter-spacing:-.03em; color:var(--ink); line-height:1.3; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+  .blink .bcat2{display:block; width:100%; font-size:9.5px; font-weight:600; color:var(--muted); letter-spacing:.01em; line-height:1.3; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
   .bsale{
     flex:none; appearance:none; border:0; cursor:pointer;
-    font-size:9.5px; font-weight:800; letter-spacing:-.01em; color:#ffffff;
-    background:var(--red-deep); padding:4px 7px; border-radius:999px;
+    font-size:8.5px; font-weight:800; letter-spacing:-.01em; color:#ffffff; line-height:1;
+    background:var(--red-deep); padding:4px 6px; border-radius:999px;
   }
   .bsale:active{opacity:.8}
   .bbstar{
-    flex:none; width:32px; height:32px; display:grid; place-items:center;
+    flex:none; margin-left:auto; width:22px; height:22px; display:grid; place-items:center; padding:0;
     border:1px solid var(--line); border-radius:50%; background:var(--surface);
-    color:var(--heart); font-size:15px; line-height:1; cursor:pointer;
+    color:var(--heart); font-size:11px; line-height:1; cursor:pointer;
   }
   .bbstar[aria-pressed="true"]{color:var(--red); border-color:transparent; background:var(--red-soft)}
   .bmore{
@@ -779,7 +770,6 @@
     .wordmark .en{font-size:8px; letter-spacing:.18em}
   }
   @media (max-width:360px){
-    .brow .bsale{display:none}
     .wordmark .ko{font-size:24px}
     .banner .tagline{font-size:12px}
     .brand{font-size:18.5px}
@@ -828,6 +818,7 @@
     /* 카드 2~3열 그리드 */
     .cards{display:grid; grid-template-columns:repeat(auto-fill, minmax(292px, 1fr)); gap:10px; align-items:start}
     .cat-grid{grid-template-columns:repeat(auto-fill, minmax(196px, 1fr))}
+    .blist{grid-template-columns:repeat(auto-fill, minmax(140px, 1fr)); gap:9px}
     .appbar .searchwrap{margin:0 20px}
     .banner{padding:0 20px 14px 22px}
     .sharesheet{max-width:460px; bottom:24px; border-radius:20px}
@@ -937,11 +928,6 @@
     <div class="bhead">
       <h2 class="btitle">브랜드 도감</h2>
       <p class="blead">세일 중이 아닌 브랜드까지, 등록된 공식몰 전체를 찾아볼 수 있어요.</p>
-    </div>
-    <div class="bsearch">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>
-      <input id="bq" type="search" inputmode="search" placeholder="브랜드 이름 검색 (한글·영문·초성)" aria-label="브랜드 이름 검색 (한글·영문·초성)" autocomplete="off">
-      <button class="bclear" id="bqClear" type="button" aria-label="검색어 지우기">✕</button>
     </div>
     <div class="chiprow bcatrow" id="bcatChips" role="group" aria-label="브랜드 카테고리"></div>
     <div class="bmeta">
@@ -1488,30 +1474,33 @@ function brFiltered(){
 }
 
 function brRow(r){
-  const name = r[0], cat = BR.data.cats[r[1]] || "", url = r[2], sale = r[3], en = r[4] || "";
+  const name = r[0], cat = BR.data.cats[r[1]] || "", url = r[2], sale = r[3];
   const logo = r[5];
   const on = favBrands.has(name);
   const ava = name.replace(/[^가-힣A-Za-z]/g, "").slice(0, 2) || name.slice(0, 2) || "?";
-  /* 로고가 있으면 34px 배지에 실제 마크를 얹고, 이미지가 깨지면 타이포 모노그램으로 되돌린다.
+  /* 로고가 있으면 42px 배지에 실제 마크를 얹고, 이미지가 깨지면 타이포 모노그램으로 되돌린다.
      도감은 60개씩만 그리므로 로고도 그때그때 받는다(loading=lazy). */
   const wide = r[6] || 0;
   const badge = logo
     ? (wide
-      ? `<span class="bava hasimg wide lc${hash8(name)}" style="width:${Math.min(72, Math.max(34, Math.round(14 * wide + 14)))}px" data-mono="${esc(ava)}" aria-hidden="true">`
+      ? `<span class="bava hasimg wide lc${hash8(name)}" data-mono="${esc(ava)}" aria-hidden="true">`
         + `<img src="${esc(logo)}" alt="" loading="lazy" decoding="async"`
         + ` onerror="var p=this.parentNode;p.classList.remove('hasimg','wide');p.textContent=p.dataset.mono;"></span>`
       : `<span class="bava hasimg lc${hash8(name)}" data-mono="${esc(ava)}" aria-hidden="true">`
-        + `<img src="${esc(logo)}" alt="" width="34" height="34" loading="lazy" decoding="async"`
+        + `<img src="${esc(logo)}" alt="" width="42" height="42" loading="lazy" decoding="async"`
         + ` onerror="var p=this.parentNode;p.classList.remove('hasimg');p.textContent=p.dataset.mono;"></span>`)
     : `<span class="bava lc${hash8(name)}" aria-hidden="true">${ava}</span>`;
   return `<div class="brow">
+    <div class="btile-top">
+      ${sale ? `<button class="bsale" type="button" data-bsale="${esc(name)}" aria-label="${esc(name)} 세일 보기">세일</button>` : ""}
+      <button class="bbstar" type="button" data-bfav="${esc(name)}" aria-pressed="${on}"
+              aria-label="${esc(name)} 관심 브랜드 ${on ? "해제" : "등록"}">${on ? "★" : "☆"}</button>
+    </div>
     <a class="blink" href="https://${url}" target="_blank" rel="noopener">
       ${badge}
-      <span class="btxt"><b>${esc(name)}</b><span class="bcat2">${cat}${en ? " · " + esc(en) : ""}</span></span>
+      <b>${esc(name)}</b>
+      <span class="bcat2">${esc(cat)}</span>
     </a>
-    ${sale ? `<button class="bsale" type="button" data-bsale="${esc(name)}" aria-label="${esc(name)} 세일 보기">세일 중</button>` : ""}
-    <button class="bbstar" type="button" data-bfav="${esc(name)}" aria-pressed="${on}"
-            aria-label="${esc(name)} 관심 브랜드 ${on ? "해제" : "등록"}">${on ? "★" : "☆"}</button>
   </div>`;
 }
 
@@ -1772,7 +1761,8 @@ function updateBadge(){
 function render(resetScroll){
   const searching = state.q.trim() !== "";
   const showCats = state.tab === "category" && !searching;
-  const showBrands = state.tab === "brands" && !searching;
+  /* 브랜드 탭에서는 상단 검색창(#q) 입력이 도감 목록을 바로 거른다 — 검색 중에도 도감을 유지한다. */
+  const showBrands = state.tab === "brands";
 
   document.querySelectorAll("#tabbar button").forEach(b =>
     b.setAttribute("aria-selected", String(b.dataset.tab === state.tab)));
@@ -1786,18 +1776,18 @@ function render(resetScroll){
   if (showCats) {
     renderCats();
   } else if (showBrands) {
+    brState.q = state.q;
     renderBrands(true);
   } else {
     renderFeed(resetScroll);
   }
 }
 
+/* 탭을 옮겨도 검색어(state.q)는 상단 🔍 하나에 그대로 남긴다 — 홈에서 찾던 말을 브랜드 도감에서 이어 본다. */
 function goTab(tab){
   if (state.tab === tab) { if (tab !== "category") feed.scrollTop = 0; return; }
   state.tab = tab;
-  state.q = "";
-  qInput.value = "";
-  $("qClear").classList.remove("on");
+  brState.q = state.q;
   render(true);
 }
 
@@ -1806,15 +1796,27 @@ function setSearching(open){
   appbar.classList.toggle("searching", open);
   $("searchToggle").setAttribute("aria-expanded", String(open));
   if (open) setTimeout(() => qInput.focus(), 60);
-  else { qInput.blur(); state.q = ""; qInput.value = ""; $("qClear").classList.remove("on"); render(true); }
+  else {
+    qInput.blur(); state.q = ""; qInput.value = ""; brState.q = "";
+    $("qClear").classList.remove("on"); render(true);
+  }
 }
 
 $("searchToggle").addEventListener("click", () => setSearching(!appbar.classList.contains("searching")));
 $("qClear").addEventListener("click", () => {
-  qInput.value = ""; state.q = ""; $("qClear").classList.remove("on"); render(true); qInput.focus();
+  qInput.value = ""; state.q = ""; brState.q = ""; $("qClear").classList.remove("on");
+  if (state.tab === "brands") renderBrands(true); else render(true);
+  qInput.focus();
 });
 qInput.addEventListener("input", ev => {
   state.q = ev.target.value;
+  $("qClear").classList.toggle("on", state.q.length > 0);
+  /* 브랜드 탭에서는 도감 목록을 그 자리에서 거른다(탭을 홈으로 옮기지 않는다). */
+  if (state.tab === "brands") {
+    brState.q = state.q;
+    renderBrands(true);
+    return;
+  }
   if (state.q.trim()) {
     /* 검색어를 치면 전체 범위에서 찾는다 — 남아 있던 카테고리·유형·관심 필터는 풀린다.
        (해제하지 않으면 '카테고리에서 찾아보고 검색했더니 0건'이 되어 헷갈린다.) */
@@ -1823,7 +1825,6 @@ qInput.addEventListener("input", ev => {
     state.type = null;
     state.favOnly = false;
   }
-  $("qClear").classList.toggle("on", state.q.length > 0);
   render(true);
 });
 qInput.addEventListener("keydown", ev => { if (ev.key === "Escape") setSearching(false); });
@@ -2027,17 +2028,12 @@ document.addEventListener("click", ev => {
     return;
   }
 
-  /* 홈 통합 검색의 “브랜드 탭에서 전체 보기” — 검색어를 들고 브랜드 도감으로 넘어간다 */
+  /* 홈 통합 검색의 “브랜드 탭에서 전체 보기” — 검색어는 상단 🔍(#q)에 그대로 둔 채 브랜드 도감으로 넘어간다 */
   if (ev.target.closest("#homeBrandMore")) {
     const q = state.q.trim();
     if (!q) return;
     state.tab = "brands";
-    state.q = "";
-    qInput.value = ""; $("qClear").classList.remove("on");
-    appbar.classList.remove("searching");
-    $("searchToggle").setAttribute("aria-expanded", "false");
-    brState.q = q; brState.cat = "전체"; brState.favOnly = false;
-    $("bq").value = q; $("bqClear").classList.toggle("on", q.length > 0);
+    brState.q = state.q; brState.cat = "전체"; brState.favOnly = false;
     render(true);
     syncBChips();
     return;
@@ -2046,9 +2042,7 @@ document.addEventListener("click", ev => {
   /* 찜한 세일 탭의 관심 브랜드 띠 → 브랜드 도감(관심 브랜드만)으로 넘긴다 */
   if (ev.target.closest("#favBar")) {
     state.tab = "brands";
-    state.q = ""; qInput.value = ""; $("qClear").classList.remove("on");
-    brState.favOnly = true; brState.cat = "전체"; brState.q = "";
-    $("bq").value = ""; $("bqClear").classList.remove("on");
+    brState.favOnly = true; brState.cat = "전체"; brState.q = state.q;
     render(true);
     syncBChips();
     return;
@@ -2063,16 +2057,6 @@ document.addEventListener("click", ev => {
     brState.favOnly = !brState.favOnly;
     syncBChips();
     renderBrands(true);
-    return;
-  }
-
-  if (ev.target.closest("#bqClear")) {
-    const bq = $("bq");
-    bq.value = "";
-    brState.q = "";
-    $("bqClear").classList.remove("on");
-    renderBrands(true);
-    bq.focus();
     return;
   }
 
@@ -2210,27 +2194,20 @@ function closeUpdateNotice(){
 if ($("updLater")) $("updLater").addEventListener("click", closeUpdateNotice);
 if ($("updBack")) $("updBack").addEventListener("click", closeUpdateNotice);
 
-/* ───────── 브랜드 도감 입력·스크롤 ───────── */
-if ($("bq")) {
-  $("bq").addEventListener("input", ev => {
-    brState.q = ev.target.value;
-    $("bqClear").classList.toggle("on", brState.q.length > 0);
-    renderBrands(true);
-  });
-  /* 바닥 근처까지 내리면 다음 60개를 자동으로 붙인다(버튼도 그대로 둔다).
-     400ms 쿨다운 — 레이아웃이 늘어나는 동안 같은 스크롤 이벤트로 연속 호출되지 않게. */
-  let brCooldown = 0;
-  $("brandview").addEventListener("scroll", () => {
-    const v = $("brandview");
-    if (!BR.data || $("bMore").hidden) return;
-    const now = Date.now();
-    if (now - brCooldown < 400) return;
-    if (v.scrollTop + v.clientHeight > v.scrollHeight - 260) {
-      brCooldown = now;
-      brAppend();
-    }
-  }, { passive: true });
-}
+/* ───────── 브랜드 도감 스크롤 ─────────
+   바닥 근처까지 내리면 다음 60개를 자동으로 붙인다(버튼도 그대로 둔다).
+   400ms 쿨다운 — 레이아웃이 늘어나는 동안 같은 스크롤 이벤트로 연속 호출되지 않게. */
+let brCooldown = 0;
+$("brandview").addEventListener("scroll", () => {
+  const v = $("brandview");
+  if (!BR.data || $("bMore").hidden) return;
+  const now = Date.now();
+  if (now - brCooldown < 400) return;
+  if (v.scrollTop + v.clientHeight > v.scrollHeight - 260) {
+    brCooldown = now;
+    brAppend();
+  }
+}, { passive: true });
 
 /* ───────── 시작 ───────── */
 buildChips();
