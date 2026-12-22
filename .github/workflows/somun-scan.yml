@@ -1,0 +1,155 @@
+name: 소문 매트릭스 스캔 (00:00 · 18:00 KST)
+
+# 소문(SOMUN) 워치리스트 15,518곳을 8병렬 잡으로 나눠 sale_page 를 스캔하고,
+# merge 잡이 전체 스냅샷과 직전 스냅샷 대비 diff(신규 후보 · 제거/만료 의심 · 차단 · 실패)를
+# scan-state 브랜치에 커밋한다. 시크릿은 쓰지 않고 GITHUB_TOKEN 만 사용한다(Cloudflare 배포 없음).
+#
+# 이 파일은 GitHub 웹(Arista-Network/somun → Add file → Create new file)에서
+#   .github/workflows/somun-scan.yml
+# 경로로 커밋해야 한다(Pickle GitHub 연결 토큰에 workflows 권한이 없어 git push 불가).
+
+on:
+  schedule:
+    - cron: "0 15 * * *" # 00:00 KST (전날 15:00 UTC)
+    - cron: "0 9 * * *" # 18:00 KST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: somun-scan
+  cancel-in-progress: false
+
+env:
+  CHUNKS: "8"
+
+jobs:
+  gate:
+    name: 시작일 확인 (2026-12-24 00:00 KST 부터)
+    runs-on: ubuntu-latest
+    outputs:
+      run: ${{ steps.check.outputs.run }}
+      date: ${{ steps.check.outputs.date }}
+      slot: ${{ steps.check.outputs.slot }}
+    steps:
+      - name: 정기 실행 시작일 게이트
+        id: check
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import datetime, os
+          kst = datetime.timezone(datetime.timedelta(hours=9))
+          now = datetime.datetime.now(kst)
+          start = datetime.datetime(2026, 12, 24, 0, 0, tzinfo=kst)
+          event = os.environ.get("GITHUB_EVENT_NAME", "")
+          # 수동 실행(workflow_dispatch)은 언제든, 정기 실행(schedule)은 2026-12-24 00:00 KST 부터.
+          run = event == "workflow_dispatch" or now >= start
+          print(f"run={'true' if run else 'false'}")
+          print(f"date={now:%Y-%m-%d}")
+          print(f"slot={now.hour:02d}")
+          PY
+          cat "$GITHUB_OUTPUT" | tail -3
+
+  scan:
+    name: 청크 ${{ matrix.chunk }}/8 스캔
+    needs: gate
+    if: ${{ needs.gate.outputs.run == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        chunk: [1, 2, 3, 4, 5, 6, 7, 8]
+    steps:
+      - name: 저장소 받기
+        uses: actions/checkout@v4
+      - name: 파이썬 설치
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: requests 설치
+        run: python3 -m pip install --quiet requests
+      - name: 청크 스캔
+        working-directory: scan
+        env:
+          CHUNK: ${{ matrix.chunk }}
+        run: |
+          set -euo pipefail
+          cp ../events.json events.json
+          for attempt in 1 2 3; do
+            echo "::group::청크 ${CHUNK}/${CHUNKS} 스캔 (시도 ${attempt})"
+            python3 update_daily.py --scan-chunk "${CHUNK}/${CHUNKS}" --apply --time-budget 1500
+            echo "::endgroup::"
+            if python3 chunk_done.py "${CHUNK}"; then
+              break
+            fi
+            echo "청크 ${CHUNK} 미완료 — 남은 소스부터 다시 스캔 (${attempt}/3)"
+          done
+      - name: 청크 결과 아티팩트 업로드
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: chunk-${{ matrix.chunk }}
+          path: scan/.tmp/chunk-*.json
+          if-no-files-found: warn
+          retention-days: 14
+
+  merge:
+    name: 병합 · diff 생성
+    needs: [gate, scan]
+    if: ${{ always() && needs.gate.outputs.run == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: 저장소 받기 (main)
+        uses: actions/checkout@v4
+      - name: scan-state 브랜치 받기
+        uses: actions/checkout@v4
+        with:
+          ref: scan-state
+          path: scan-state
+          fetch-depth: 1
+        continue-on-error: true
+      - name: 파이썬 설치
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 청크 아티팩트 내려받기
+        uses: actions/download-artifact@v4
+        with:
+          pattern: chunk-*
+          path: ${{ runner.temp }}/chunks
+          merge-multiple: true
+        continue-on-error: true
+      - name: diff · 요약 생성
+        env:
+          SLOT: ${{ needs.gate.outputs.slot }}
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/chunks"
+          if [ ! -d scan-state/.git ] && [ ! -f scan-state/.git ]; then
+            echo "scan-state 브랜치 체크아웃을 받지 못했습니다." >&2
+            exit 1
+          fi
+          python3 scan/merge_scan.py \
+            --chunks-dir "$RUNNER_TEMP/chunks" \
+            --state-dir scan-state \
+            --sources scan/sources.json \
+            --events events.json \
+            --chunks "$CHUNKS" \
+            --slot "$SLOT" \
+            --run-url "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+      - name: scan-state 브랜치에 커밋 · 푸시
+        run: |
+          set -euo pipefail
+          cd scan-state
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "변경 없음 — 커밋 생략"
+            exit 0
+          fi
+          MSG=$(python3 -c "import json; s=json.load(open('summary.json')); c=s['counts']; print(f\"scan {s['date']} {s['slot']}:00 KST — 후보 {s['candidates_total']} · 신규 {s['new']} {s['new_by_score']} · 제거의심 {s['removed']} · 차단 {c['blocked']} · 실패 {c['failed']} · 미스캔 {c['not_scanned']}\")")
+          git commit -q -m "$MSG"
+          git push origin HEAD:refs/heads/scan-state
