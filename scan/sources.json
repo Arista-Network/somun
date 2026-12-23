@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22",
-  "note": "공식몰 워치리스트 15518곳 · 2026-12-22 데일리 확대(+40곳) · 도메인 NXDOMAIN·clientHold 3곳 정리",
+  "updated": "2026-12-23",
+  "note": "공식몰 워치리스트 15555곳 · 2026-12-23 데일리 확대(+40곳) · 도메인 소멸 3곳 정리",
   "sources": [
     {
       "id": "samsung",
@@ -34425,15 +34425,6 @@
       "listing": "html"
     },
     {
-      "id": "homenpapa-co-kr",
-      "brand": "홈앤파파",
-      "category": "키즈·취미",
-      "domain": "homenpapa.co.kr",
-      "sale_page": "https://homenpapa.co.kr/",
-      "home": "https://homenpapa.co.kr/",
-      "listing": "html"
-    },
-    {
       "id": "homethera-com",
       "brand": "홈쎄라",
       "category": "가전·디지털",
@@ -48439,15 +48430,6 @@
       "domain": "siskeli.com",
       "sale_page": "https://siskeli.com/",
       "home": "https://siskeli.com/",
-      "listing": "html"
-    },
-    {
-      "id": "sjana-kr",
-      "brand": "SJANA 스자나",
-      "category": "뷰티",
-      "domain": "sjana.kr",
-      "sale_page": "https://sjana.kr/",
-      "home": "https://sjana.kr/",
       "listing": "html"
     },
     {
@@ -123880,17 +123862,6 @@
       "note": "2026-12-18 일괄 반영 · 라이프·잡화·키즈·취미 미등록 공홈"
     },
     {
-      "id": "kalapatthar-co-kr",
-      "brand": "칼라파타르",
-      "category": "키즈·취미",
-      "domain": "kalapatthar.co.kr",
-      "sale_page": "https://kalapatthar.co.kr/",
-      "home": "https://kalapatthar.co.kr/",
-      "listing": "html",
-      "brand_en": "KALAPATTHAR",
-      "note": "2026-12-18 일괄 반영 · 라이프·잡화·키즈·취미 미등록 공홈"
-    },
-    {
       "id": "contement-co-kr",
       "brand": "컨티먼트",
       "category": "키즈·취미",
@@ -150602,6 +150573,446 @@
       "home": "https://earthborn.kr/",
       "listing": "html",
       "note": "2026-12-22 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "labiora-co-kr",
+      "brand": "라비오라",
+      "brand_en": "LABIORA",
+      "category": "패션",
+      "domain": "labiora.co.kr",
+      "sale_page": "https://labiora.co.kr/",
+      "home": "https://labiora.co.kr/",
+      "listing": "html",
+      "note": "2026-12-23 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "littlebeattie-com",
+      "brand": "리틀비티",
+      "brand_en": "LITTLE BEATTIE",
+      "category": "패션",
+      "domain": "littlebeattie.com",
+      "sale_page": "https://littlebeattie.com/",
+      "home": "https://littlebeattie.com/",
+      "listing": "html",
+      "note": "2026-12-23 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "mutjigun-com",
+      "brand": "멋지군",
+      "brand_en": "MUTJIGUN",
+      "category": "패션",
+      "domain": "mutjigun.com",
+      "sale_page": "https://mutjigun.com/",
+      "home": "https://mutjigun.com/",
+      "listing": "html",
+      "note": "2026-12-23 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "underrow-co-kr",
+      "brand": "언더로우",
+      "brand_en": "UNDERROW",
+      "category": "패션",
+      "domain": "underrow.co.kr",
+      "sale_page": "https://underrow.co.kr/",
+      "home": "https://underrow.co.kr/",
+      "listing": "html",
+      "note": "2026-12-23 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "dandzel-com",
+      "brand": "덴젤",
+      "brand_en": "dandzel",
+      "category": "패션",
+      "domain": "dandzel.com",
+      "sale_page": "https://dandzel.com/",
+      "home": "https://dandzel.com/",
+      "listing": "html",
+      "note": "2026-12-23 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "drschrammek-korea-co-kr",
+      "brand": "닥터슈라멕코리아",
+      "brand_en": "DR.SCHRAMMEK",
+      "category": "뷰티",
+      "domain": "drschrammek-korea.co.kr",
+      "sale_page": "https://drschrammek-korea.co.kr/",
+      "home": "https://drschrammek-korea.co.kr/",
+      "listing": "html",
+      "note": "2026-12-23 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "cellboom-co-kr",
+      "brand": "셀붐",
+      "brand_en": "CELLBOOM",
+      "category": "뷰티",
+      "domain": "cellboom.co.kr",
+      "sale_page": "https://cellboom.co.kr/",
+      "home": "https://cellboom.co.kr/",
+      "listing": "html",
+      "note": "2026-12-23 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "spicule-co-kr",
+      "brand": "스피큘",
+      "brand_en": "SPICULE-X",
+      "category": "뷰티",
+      "domain": "spicule.co.kr",
+      "sale_page": "https://spicule.co.kr/",
+      "home": "https://spicule.co.kr/",
+      "listing": "html",
+      "note": "2026-12-23 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "eopatch-co-kr",
+      "brand": "이오패치",
+      "brand_en": "EOPATCH",
+      "category": "뷰티",
+      "domain": "eopatch.co.kr",
+      "sale_page": "https://eopatch.co.kr/",
+      "home": "https://eopatch.co.kr/",
+      "listing": "html",
+      "note": "2026-12-23 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "ringtap-co-kr",
+      "brand": "링탭",
+      "brand_en": "RINGTAP",
+      "category": "뷰티",
+      "domain": "ringtap.co.kr",
+      "sale_page": "https://ringtap.co.kr/",
+      "home": "https://ringtap.co.kr/",
+      "listing": "html",
+      "note": "2026-12-23 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "yeowooriskin-com",
+      "brand": "여우리",
+      "brand_en": "YEOWOORI",
+      "category": "뷰티",
+      "domain": "yeowooriskin.com",
+      "sale_page": "https://yeowooriskin.com/",
+      "home": "https://yeowooriskin.com/",
+      "listing": "html",
+      "note": "2026-12-23 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "scinic-com",
+      "brand": "싸이닉",
+      "brand_en": "SCINIC",
+      "category": "뷰티",
+      "domain": "scinic.com",
+      "sale_page": "https://scinic.com/",
+      "home": "https://scinic.com/",
+      "listing": "html",
+      "note": "2026-12-23 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "buer-co-kr",
+      "brand": "뷰에르",
+      "brand_en": "buer",
+      "category": "뷰티",
+      "domain": "buer.co.kr",
+      "sale_page": "https://buer.co.kr/",
+      "home": "https://buer.co.kr/",
+      "listing": "html",
+      "note": "2026-12-23 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "belio-co-kr",
+      "brand": "벨리오",
+      "brand_en": "BELIO",
+      "category": "라이프",
+      "domain": "belio.co.kr",
+      "sale_page": "https://belio.co.kr/",
+      "home": "https://belio.co.kr/",
+      "listing": "html",
+      "note": "2026-12-23 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "petrichorswan-com",
+      "brand": "페트리코스완",
+      "brand_en": "PETRICHOR SWAN",
+      "category": "라이프",
+      "domain": "petrichorswan.com",
+      "sale_page": "https://petrichorswan.com/",
+      "home": "https://petrichorswan.com/",
+      "listing": "html",
+      "note": "2026-12-23 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "littlesolace-com",
+      "brand": "리틀솔라스",
+      "brand_en": "LITTLE SOLACE",
+      "category": "라이프",
+      "domain": "littlesolace.com",
+      "sale_page": "https://littlesolace.com/",
+      "home": "https://littlesolace.com/",
+      "listing": "html",
+      "note": "2026-12-23 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "02objet-com",
+      "brand": "영이오브제",
+      "brand_en": "02OBJET",
+      "category": "라이프",
+      "domain": "02objet.com",
+      "sale_page": "https://02objet.com/",
+      "home": "https://02objet.com/",
+      "listing": "html",
+      "note": "2026-12-23 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "faber-castell-kr",
+      "brand": "파버카스텔",
+      "brand_en": "FABER-CASTELL",
+      "category": "라이프",
+      "domain": "faber-castell.kr",
+      "sale_page": "https://faber-castell.kr/",
+      "home": "https://faber-castell.kr/",
+      "listing": "html",
+      "note": "2026-12-23 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "maywood-kr",
+      "brand": "메이우드",
+      "brand_en": "MAYWOOD",
+      "category": "라이프",
+      "domain": "maywood.kr",
+      "sale_page": "https://maywood.kr/",
+      "home": "https://maywood.kr/",
+      "listing": "html",
+      "note": "2026-12-23 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "gordonmiller-co-kr",
+      "brand": "고든밀러",
+      "brand_en": "GORDON MILLER",
+      "category": "라이프",
+      "domain": "gordonmiller.co.kr",
+      "sale_page": "https://gordonmiller.co.kr/",
+      "home": "https://gordonmiller.co.kr/",
+      "listing": "html",
+      "note": "2026-12-23 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "skoko-co-kr",
+      "brand": "스코코",
+      "brand_en": "SKOKO",
+      "category": "가전·디지털",
+      "domain": "skoko.co.kr",
+      "sale_page": "https://skoko.co.kr/",
+      "home": "https://skoko.co.kr/",
+      "listing": "html",
+      "note": "2026-12-23 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "tacs-image-co-kr",
+      "brand": "탁스",
+      "brand_en": "TACS",
+      "category": "가전·디지털",
+      "domain": "tacs-image.co.kr",
+      "sale_page": "https://tacs-image.co.kr/",
+      "home": "https://tacs-image.co.kr/",
+      "listing": "html",
+      "note": "2026-12-23 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "glow-u-co-kr",
+      "brand": "글로우유",
+      "brand_en": "glow-u",
+      "category": "가전·디지털",
+      "domain": "glow-u.co.kr",
+      "sale_page": "https://glow-u.co.kr/",
+      "home": "https://glow-u.co.kr/",
+      "listing": "html",
+      "note": "2026-12-23 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "noa-int-com",
+      "brand": "노아",
+      "brand_en": "NOA",
+      "category": "가전·디지털",
+      "domain": "noa-int.com",
+      "sale_page": "https://noa-int.com/",
+      "home": "https://noa-int.com/",
+      "listing": "html",
+      "note": "2026-12-23 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "holic-cap-com",
+      "brand": "홀릭캡",
+      "brand_en": "HOLIC CAP",
+      "category": "잡화",
+      "domain": "holic-cap.com",
+      "sale_page": "https://holic-cap.com/",
+      "home": "https://holic-cap.com/",
+      "listing": "html",
+      "note": "2026-12-23 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "2peak-co-kr",
+      "brand": "투피크",
+      "brand_en": "2PEAK",
+      "category": "잡화",
+      "domain": "2peak.co.kr",
+      "sale_page": "https://2peak.co.kr/",
+      "home": "https://2peak.co.kr/",
+      "listing": "html",
+      "note": "2026-12-23 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "monjourbrilliant-com",
+      "brand": "몽쥬브리앙",
+      "brand_en": "MONJOUR BRILLIANT",
+      "category": "잡화",
+      "domain": "monjourbrilliant.com",
+      "sale_page": "https://monjourbrilliant.com/",
+      "home": "https://monjourbrilliant.com/",
+      "listing": "html",
+      "note": "2026-12-23 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "casamonta-co-kr",
+      "brand": "까사몬타",
+      "brand_en": "CASA MONTA",
+      "category": "잡화",
+      "domain": "casamonta.co.kr",
+      "sale_page": "https://casamonta.co.kr/",
+      "home": "https://casamonta.co.kr/",
+      "listing": "html",
+      "note": "2026-12-23 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "sognomall-com",
+      "brand": "더소뇨",
+      "brand_en": "THESOGNO",
+      "category": "잡화",
+      "domain": "sognomall.com",
+      "sale_page": "https://sognomall.com/",
+      "home": "https://sognomall.com/",
+      "listing": "html",
+      "note": "2026-12-23 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "babydream-kr",
+      "brand": "베이비드림",
+      "brand_en": "BABY DREAM",
+      "category": "키즈·취미",
+      "domain": "babydream.kr",
+      "sale_page": "https://babydream.kr/",
+      "home": "https://babydream.kr/",
+      "listing": "html",
+      "note": "2026-12-23 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "renopia-co-kr",
+      "brand": "레노피아",
+      "brand_en": "RENOPIA",
+      "category": "키즈·취미",
+      "domain": "renopia.co.kr",
+      "sale_page": "https://renopia.co.kr/",
+      "home": "https://renopia.co.kr/",
+      "listing": "html",
+      "note": "2026-12-23 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "ukesmall-com",
+      "brand": "꿈우쿨렐레",
+      "brand_en": "UKESMALL",
+      "category": "키즈·취미",
+      "domain": "ukesmall.com",
+      "sale_page": "https://ukesmall.com/",
+      "home": "https://ukesmall.com/",
+      "listing": "html",
+      "note": "2026-12-23 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "unicornfactory-co-kr",
+      "brand": "유니콘팩토리",
+      "brand_en": "UNICORN FACTORY",
+      "category": "키즈·취미",
+      "domain": "unicornfactory.co.kr",
+      "sale_page": "https://unicornfactory.co.kr/",
+      "home": "https://unicornfactory.co.kr/",
+      "listing": "html",
+      "note": "2026-12-23 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "shesliving-co-kr",
+      "brand": "쉬즈리빙",
+      "brand_en": "SHE'S LIVING",
+      "category": "키즈·취미",
+      "domain": "shesliving.co.kr",
+      "sale_page": "https://shesliving.co.kr/",
+      "home": "https://shesliving.co.kr/",
+      "listing": "html",
+      "note": "2026-12-23 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "mebaju-com",
+      "brand": "메바쥬",
+      "brand_en": "MEBAJU",
+      "category": "음식",
+      "domain": "mebaju.com",
+      "sale_page": "https://mebaju.com/",
+      "home": "https://mebaju.com/",
+      "listing": "html",
+      "note": "2026-12-23 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "allbarm-kr",
+      "brand": "올바름",
+      "brand_en": "ALLBARM",
+      "category": "음식",
+      "domain": "allbarm.kr",
+      "sale_page": "https://allbarm.kr/",
+      "home": "https://allbarm.kr/",
+      "listing": "html",
+      "note": "2026-12-23 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "anpone-kr",
+      "brand": "앙포네",
+      "brand_en": "ANPONE",
+      "category": "음식",
+      "domain": "anpone.kr",
+      "sale_page": "https://anpone.kr/",
+      "home": "https://anpone.kr/",
+      "listing": "html",
+      "note": "2026-12-23 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "so-geum-com",
+      "brand": "소금꽃 베이커리",
+      "brand_en": "SOGEUM BAKERY",
+      "category": "음식",
+      "domain": "so-geum.com",
+      "sale_page": "https://so-geum.com/",
+      "home": "https://so-geum.com/",
+      "listing": "html",
+      "note": "2026-12-23 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "breadculture-co-kr",
+      "brand": "브레드컬쳐",
+      "brand_en": "BREAD CULTURE",
+      "category": "음식",
+      "domain": "breadculture.co.kr",
+      "sale_page": "https://breadculture.co.kr/",
+      "home": "https://breadculture.co.kr/",
+      "listing": "html",
+      "note": "2026-12-23 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "johncook-co-kr",
+      "brand": "존쿡",
+      "brand_en": "JOHN COOK",
+      "category": "음식",
+      "domain": "johncook.co.kr",
+      "sale_page": "https://johncook.co.kr/",
+      "home": "https://johncook.co.kr/",
+      "listing": "html",
+      "note": "2026-12-23 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
     }
   ],
   "discovery": {

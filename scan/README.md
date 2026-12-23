@@ -1,13 +1,13 @@
 # 소문(SOMUN) GitHub Actions 매트릭스 스캔
 
-워치리스트 15,518곳의 공식몰 세일 페이지(`sources.json`의 `sale_page`)를 **GitHub Actions 8병렬 잡**으로
+워치리스트 15,555곳(2026-12-23 기준)의 공식몰 세일 페이지(`sources.json`의 `sale_page`)를 **GitHub Actions 8병렬 잡**으로
 매일 **00:00 · 18:00 KST** 스캔해, 이전 회차와의 **diff(신규 후보 · 제거/만료 의심 · 차단 · 실패)**만
 `scan-state` 브랜치에 쌓는다. Pickle 크레딧을 쓰지 않고, Pickle 은 diff 를 보고 검증·반영만 하면 된다.
 
 | 파일 | 역할 |
 | --- | --- |
 | `update_daily.py` | `salespot-proto/update_daily.py` 복사본(스캔 로직 동일). `--scan-chunk K/N` 을 쓰고, 소스별 상태(`ok_ids`·`blocked`·`failed`)를 청크 파일에 남긴다. |
-| `sources.json` | 워치리스트 복사본(15,518곳, 2026-12-22 기준). |
+| `sources.json` | 워치리스트 복사본(15,555곳, 2026-12-23 데일리 갱신 반영). |
 | `merge_scan.py` | 청크 아티팩트를 합쳐 `candidates/latest.json` · `candidates/diff-YYYY-MM-DD-HH.json` · `summary.json` 생성. |
 | `chunk_done.py` | 청크 파일이 `complete` 인지 확인(미완료면 같은 청크를 이어서 재실행). |
 | `../.github/workflows/somun-scan.yml` | 워크플로 본체. 스케줄 `0 15 * * *`(00:00 KST)·`0 9 * * *`(18:00 KST) + `workflow_dispatch`. **2026-12-24 00:00 KST 이전 정기 실행은 gate 잡이 건너뛴다(수동 실행은 예외).** |
