@@ -1,16 +1,31 @@
 # 소문(SOMUN) GitHub Actions 매트릭스 스캔
 
 워치리스트 15,555곳(2026-12-23 기준)의 공식몰 세일 페이지(`sources.json`의 `sale_page`)를 **GitHub Actions 8병렬 잡**으로
-매일 **00:00 · 18:00 KST** 스캔해, 이전 회차와의 **diff(신규 후보 · 제거/만료 의심 · 차단 · 실패)**만
+매일 **00:17 · 18:17 KST** 스캔해, 이전 회차와의 **diff(신규 후보 · 제거/만료 의심 · 차단 · 실패)**만
 `scan-state` 브랜치에 쌓는다. Pickle 크레딧을 쓰지 않고, Pickle 은 diff 를 보고 검증·반영만 하면 된다.
 
 | 파일 | 역할 |
 | --- | --- |
 | `update_daily.py` | `salespot-proto/update_daily.py` 복사본(스캔 로직 동일). `--scan-chunk K/N` 을 쓰고, 소스별 상태(`ok_ids`·`blocked`·`failed`)를 청크 파일에 남긴다. |
 | `sources.json` | 워치리스트 복사본(15,555곳, 2026-12-23 데일리 갱신 반영). |
-| `merge_scan.py` | 청크 아티팩트를 합쳐 `candidates/latest.json` · `candidates/diff-YYYY-MM-DD-HH.json` · `summary.json` 생성. |
-| `chunk_done.py` | 청크 파일이 `complete` 인지 확인(미완료면 같은 청크를 이어서 재실행). |
-| `../.github/workflows/somun-scan.yml` | 워크플로 본체. 스케줄 `0 15 * * *`(00:00 KST)·`0 9 * * *`(18:00 KST) + `workflow_dispatch`. **2026-12-24 00:00 KST 이전 정기 실행은 gate 잡이 건너뛴다(수동 실행은 예외).** |
+| `resolve_slot.py` | gate 잡용 — 예정된 cron(`GITHUB_EVENT_SCHEDULE`) 기준으로 회차(`slot` 00/18)·날짜(`date`)를 계산한다. |
+| `merge_scan.py` | 청크 아티팩트를 합쳐 `candidates/latest.json` · `candidates/diff-YYYY-MM-DD-HH.json` · `summary.json` 생성. `--date`·`--slot` 은 gate 가 넘긴 예정 스케줄 기준값. |
+| `chunk_done.py` | 청크 파일이 `complete` 인지 확인(미완료면 같은 청크를 이어서 재실행). 스케줄 날짜를 인자로 받는다. |
+| `../.github/workflows/somun-scan.yml` | 워크플로 본체. 스케줄 `17 15 * * *`(00:17 KST)·`17 9 * * *`(18:17 KST) + `workflow_dispatch`. 정기 실행 시작일 게이트는 `resolve_slot.py` 가 판단한다(2026-12-24 00:00 KST 이전 정기 실행은 스킵, 수동 실행은 예외). |
+
+### 회차(slot) · 날짜 기준 (지연 실행 대응)
+
+GitHub Actions 정기 cron 은 실제 시작이 수십 분(관측 68분)~수 시간(관측 11시간) 지연될 수 있다.
+2026-12-24 00:00 KST 정기 실행이 01:08 KST 에 시작돼 결과가 `diff-2026-12-24-01.json` 으로 저장된 뒤,
+회차를 **실제 시작 시각이 아니라 예정 스케줄 기준**으로 정하도록 바꿨다.
+
+- `schedule` 실행: `GITHUB_EVENT_SCHEDULE` 의 '분 시'(UTC)로 가장 최근 예정 시각을 KST 로 구해
+  `'17 15 * * *'` → `slot 00` · `'17 9 * * *'` → `slot 18`, 날짜도 그 예정 시각의 KST 날짜.
+  자정을 넘겨 지연 실행돼도 원래 예정된 날짜·회차로 저장된다.
+- `workflow_dispatch`(수동): 입력 `slot` 이 `00`/`18` 이면 그 값, `auto`(기본)면 KST 시각상 가까운 회차
+  (동률이면 00), 날짜는 오늘 KST 날짜.
+- gate 가 계산한 `date`·`slot` 을 scan 잡(`--date`)과 merge 잡(`--date`·`--slot`)이 그대로 쓴다.
+
 
 > `update_daily.py`·`sources.json` 은 `salespot-proto/` 원본을 복사해 둔 것이다.
 > 데일리 배치가 브랜드를 추가해 `salespot-proto/sources.json` 이 바뀌면 이 폴더의 `sources.json` 도
@@ -65,4 +80,11 @@ python3 chunk_done.py 1
 ```
 
 merge 만 따로 시험하려면 `python3 scan/merge_scan.py --chunks-dir <청크폴더> --state-dir <스냅샷폴더>
---sources scan/sources.json --events events.json --chunks 8 --slot 00`.
+--sources scan/sources.json --events events.json --chunks 8 --date 2026-12-25 --slot 00`.
+
+회차 계산만 시험하려면(예정 00:17 실행이 01:08 에 시작된 경우 → 2026-12-25 · slot 00):
+
+```bash
+GITHUB_EVENT_NAME=schedule GITHUB_EVENT_SCHEDULE='17 15 * * *' \
+  python3 scan/resolve_slot.py --now 2026-12-25T01:08:00+09:00
+```

@@ -5,7 +5,8 @@
   1) 전체 스냅샷              candidates/latest.json
   2) 직전 스냅샷 대비 diff    candidates/diff-YYYY-MM-DD-HH.json
   3) 실행 요약                summary.json (같은 내용을 history/summary-*.json 에도 보관)
-을 쓴다.
+을 쓴다. 파일명의 날짜·회차(HH)는 실제 시작 시각이 아니라 워크플로 gate 가 예정 스케줄
+(GITHUB_EVENT_SCHEDULE) 기준으로 계산해 넘긴 --date/--slot 을 쓴다(지연 실행 대비).
 
 diff 규칙
 - 신규 후보(new_candidates): 이번 스캔에서 찾은 후보 중 직전 스냅샷(candidates/latest.json)에 없던 URL.
@@ -29,6 +30,8 @@ import json
 import re
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+
+from resolve_slot import nearest_slot
 
 KST = timezone(timedelta(hours=9))
 SCHEMA = 1
@@ -80,7 +83,10 @@ def main() -> int:
     ap.add_argument("--sources", required=True, help="scan/sources.json 경로")
     ap.add_argument("--events", default=None, help="events.json 경로(이미 등재된 카드 표시용)")
     ap.add_argument("--chunks", type=int, default=8, help="기대 청크 수(기본 8)")
-    ap.add_argument("--slot", default=None, help="파일명 슬롯(00/18). 생략하면 현재 KST 시각")
+    ap.add_argument("--slot", default=None,
+                    help="예정 스케줄 기준 회차(00/18). 워크플로 gate 가 넘긴다. 생략하면 KST 시각상 가까운 회차")
+    ap.add_argument("--date", default=None,
+                    help="예정 스케줄 기준 날짜(YYYY-MM-DD). 워크플로 gate 가 넘긴다. 생략하면 현재 KST 날짜")
     ap.add_argument("--run-url", default="", help="워크플로 실행 링크(요약에 기록)")
     ap.add_argument("--now", default=None, help="테스트용 ISO8601 시각")
     ap.add_argument("--keep-diffs", type=int, default=60, help="보관할 diff 파일 수(기본 60)")
@@ -89,8 +95,15 @@ def main() -> int:
     now = datetime.fromisoformat(args.now) if args.now else datetime.now(KST)
     if now.tzinfo is None:
         now = now.replace(tzinfo=KST)
-    date_str = now.strftime("%Y-%m-%d")
-    slot = args.slot if (args.slot and re.fullmatch(r"\d{2}", args.slot)) else f"{now.hour:02d}"
+    # 파일명의 날짜·회차는 실제 시작 시각(now)이 아니라 예정 스케줄 기준(--date/--slot)을 우선한다.
+    # 지연 실행으로 시작 시각이 밀려도 결과가 원래 회차 파일(diff-YYYY-MM-DD-00|18.json)로 남는다.
+    date_str = (args.date or "").strip() or now.strftime("%Y-%m-%d")
+    if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", date_str):
+        ap.error("--date 는 YYYY-MM-DD 형식이어야 합니다")
+    if args.slot and re.fullmatch(r"\d{2}", args.slot):
+        slot = args.slot
+    else:
+        slot = nearest_slot(now)
 
     state_dir = Path(args.state_dir)
     chunks_dir = Path(args.chunks_dir)
