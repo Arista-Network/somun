@@ -91,7 +91,7 @@ jobs:
         with:
           name: chunk-${{ matrix.chunk }}
           path: scan/.tmp/chunk-*.json
-          if-no-files-found: warn
+          include-hidden-files: true
           retention-days: 14
 
   merge:
