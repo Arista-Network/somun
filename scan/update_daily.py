@@ -4,6 +4,8 @@
 하루 1회 실행해서 다음을 한다.
   1) 만료 정리 — end < 오늘(KST) 인 세일과 end(종료일)가 없는 세일을 events.json 에서 archive/ 로
      옮긴다(2026-12-20 사용자 지시: "기간이 없는 경우는 사실 빼는 게 맞는 것 같아" — 기간 미표기·상시 세일 금지).
+     예외(2026-12-23 사용자 지시): 종료일만 표기되지 않은 이벤트성·시즌 한정 할인행사는 end_note
+     (예: "선착순 마감")를 적어 두면 end 가 null 이어도 유지한다. end_note 없는 end-null 레코드는 그대로 내린다.
   1-1) 링크 점검 — 카드 링크(events[].url)는 '그 세일 내용이 실제로 보이는 공식 세일·기획전·이벤트'
      안내 페이지를 쓴다(events[].link_kind = "sale"). 단품 상품 상세 URL 만 금지하고, 그런 페이지가
      없을 때만 공식몰 메인(link_kind = "home")을 쓴다. 상세 URL 이 상품 페이지면 메인으로 되돌리고
@@ -283,11 +285,17 @@ def expire(events: list[dict], today: date) -> tuple[list[dict], list[dict]]:
     2026-12-20 사용자 지시: 명시적 종료일(end)이 확인된 기간 한정 세일만 유지한다.
       - end < 오늘  → archive_reason="end_date_passed"
       - end 없음/형식 오류 → archive_reason="no_end_date" (기간 미표기·상시 세일)
+    2026-12-23 사용자 지시 예외: 공식몰 배너에서 할인은 확인되지만 종료일만 표기되지 않은
+      이벤트성·시즌 한정 할인행사는 end_note(예: "선착순 마감")를 적어 두면 end=null 이어도 유지한다.
+      end_note 가 없는 end-null 레코드는 지금처럼 no_end_date 로 내린다.
     """
     kept, moved = [], []
     for e in events:
         end = e.get("end")
         if not end:
+            if (e.get("end_note") or "").strip():
+                kept.append(e)     # 2026-12-23 예외 — 종료일 대신 end_note 표기(이벤트성 세일)
+                continue
             rec = dict(e)
             rec["_archive_reason"] = "no_end_date"
             moved.append(rec)
@@ -1296,6 +1304,7 @@ def auto_add(events: list[dict], candidates: list[dict], today: date,
                 end_d = parse_period_end(pm.group(0), today)
         if not end_d or end_d < today:
             # 명시적 종료일이 확인되는 기간 한정 세일만 등록한다(기간 미표기 금지, 2026-12-20).
+            # 2026-12-23 end_note 예외(선착순 마감 등)는 수동 검증 등재용이라 자동 등재에서는 허용하지 않는다.
             continue
         src = source_for_url(c["url"], sources)
         home = home_of(src) if src else None
@@ -1526,10 +1535,12 @@ def step_verify(events: list[dict], today: date, args, log: dict) -> tuple[dict,
           + (" — " + ", ".join(x["brand"] for x in no_discount[:8]) if no_discount else ""))
     log["no_discount"] = no_discount
     # 기간 표기 미확인 — 배너·팝업 이미지 안에만 있는 경우가 많아 자동 삭제하지 않고 검토 큐에 남긴다.
+    # end_note 로 종료일 대신 문구를 표기한 이벤트성 세일(2026-12-23)은 종료일이 없는 것이 의도라 뺀다.
     no_period = [{"id": e["id"], "brand": e["brand"], "url": e["url"]}
                  for e in events
                  if (results.get(e["id"]) or {}).get("verdict") in ("ok", "shell")
-                 and not (results.get(e["id"]) or {}).get("period_seen")]
+                 and not (results.get(e["id"]) or {}).get("period_seen")
+                 and not e.get("end_note")]
     print(f"      · 기간 표기 미확인 {len(no_period)}건"
           + (" — " + ", ".join(x["brand"] for x in no_period[:8]) if no_period else ""))
     log["no_period"] = no_period
@@ -1605,7 +1616,8 @@ def write_state(data: dict, events: list[dict], archive: dict, today: date, appl
     data["notice"] = (
         f"각 브랜드 공식몰과 보도자료를 {today.isoformat()}에 점검한 값입니다. "
         "할인율은 품목별 최대치이며, 재고·쿠폰 조건에 따라 달라질 수 있습니다. "
-        "종료일이 공식몰에 명시된 기간 한정 할인 행사만 싣습니다."
+        "종료일이 공식몰에 명시된 기간 한정 할인 행사만 싣습니다"
+        "(종료일이 표기되지 않은 이벤트성 할인 행사는 '선착순 마감' 등으로 표시)."
     )
     data["events"] = events
     stats = {
