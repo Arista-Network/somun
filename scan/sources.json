@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23",
-  "note": "공식몰 워치리스트 15555곳 · 2026-12-23 데일리 확대(+40곳) · 도메인 소멸 3곳 정리",
+  "updated": "2026-12-24",
+  "note": "공식몰 워치리스트 15582곳 · 2026-12-24 데일리 확대(+28곳) · 도메인 만료 1곳 정리",
   "sources": [
     {
       "id": "samsung",
@@ -128207,17 +128207,6 @@
       "note": "2026-12-18 일괄 반영 · 라이프·잡화·키즈·취미 미등록 공홈"
     },
     {
-      "id": "2ndf-co-kr",
-      "brand": "투엔디에프",
-      "category": "잡화",
-      "domain": "2ndf.co.kr",
-      "sale_page": "https://2ndf.co.kr/",
-      "home": "https://2ndf.co.kr/",
-      "listing": "html",
-      "brand_en": "2NDF",
-      "note": "2026-12-18 일괄 반영 · 라이프·잡화·키즈·취미 미등록 공홈"
-    },
-    {
       "id": "pisalon-shop",
       "brand": "파이살론",
       "category": "잡화",
@@ -151013,6 +151002,314 @@
       "home": "https://johncook.co.kr/",
       "listing": "html",
       "note": "2026-12-23 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "danielwellingtonkorea-com",
+      "brand": "다니엘 웰링턴",
+      "brand_en": "DANIEL WELLINGTON",
+      "category": "잡화",
+      "domain": "danielwellingtonkorea.com",
+      "sale_page": "https://danielwellingtonkorea.com/",
+      "home": "https://danielwellingtonkorea.com/",
+      "listing": "html",
+      "note": "2026-12-24 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "goldkingkong-co-kr",
+      "brand": "금킹콩",
+      "brand_en": "GOLD KINGKONG",
+      "category": "잡화",
+      "domain": "goldkingkong.co.kr",
+      "sale_page": "https://goldkingkong.co.kr/",
+      "home": "https://goldkingkong.co.kr/",
+      "listing": "html",
+      "note": "2026-12-24 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "heat2wear-co-kr",
+      "brand": "히트2웨어",
+      "brand_en": "HEAT2WEAR",
+      "category": "가전·디지털",
+      "domain": "heat2wear.co.kr",
+      "sale_page": "https://heat2wear.co.kr/",
+      "home": "https://heat2wear.co.kr/",
+      "listing": "html",
+      "note": "2026-12-24 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "ypgaminggear-com",
+      "brand": "와이피게이밍기어",
+      "brand_en": "YP GAMING GEAR",
+      "category": "가전·디지털",
+      "domain": "ypgaminggear.com",
+      "sale_page": "https://ypgaminggear.com/",
+      "home": "https://ypgaminggear.com/",
+      "listing": "html",
+      "note": "2026-12-24 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "polar-co-kr",
+      "brand": "폴라",
+      "brand_en": "POLAR",
+      "category": "가전·디지털",
+      "domain": "polar.co.kr",
+      "sale_page": "https://polar.co.kr/",
+      "home": "https://polar.co.kr/",
+      "listing": "html",
+      "note": "2026-12-24 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "wellshower-co-kr",
+      "brand": "웰샤워",
+      "brand_en": "WELLSHOWER",
+      "category": "라이프",
+      "domain": "wellshower.co.kr",
+      "sale_page": "https://wellshower.co.kr/",
+      "home": "https://wellshower.co.kr/",
+      "listing": "html",
+      "note": "2026-12-24 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "auroomstore-com",
+      "brand": "아우룸스토어",
+      "brand_en": "AUROOM",
+      "category": "라이프",
+      "domain": "auroomstore.com",
+      "sale_page": "https://auroomstore.com/",
+      "home": "https://auroomstore.com/",
+      "listing": "html",
+      "note": "2026-12-24 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "79tool-com",
+      "brand": "프렌즈툴",
+      "brand_en": "FRIENDS TOOL",
+      "category": "라이프",
+      "domain": "79tool.com",
+      "sale_page": "https://79tool.com/",
+      "home": "https://79tool.com/",
+      "listing": "html",
+      "note": "2026-12-24 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "newkiki-com",
+      "brand": "몰리멜리",
+      "brand_en": "MOLLI MELLIE",
+      "category": "키즈·취미",
+      "domain": "newkiki.com",
+      "sale_page": "https://newkiki.com/",
+      "home": "https://newkiki.com/",
+      "listing": "html",
+      "note": "2026-12-24 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "hlabkr-com",
+      "brand": "한국생활건강연구소",
+      "brand_en": "HLAB",
+      "category": "음식",
+      "domain": "hlabkr.com",
+      "sale_page": "https://hlabkr.com/",
+      "home": "https://hlabkr.com/",
+      "listing": "html",
+      "note": "2026-12-24 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "smallrig-co-kr",
+      "brand": "스몰리그",
+      "brand_en": "SMALLRIG",
+      "category": "가전·디지털",
+      "domain": "smallrig.co.kr",
+      "sale_page": "https://smallrig.co.kr/",
+      "home": "https://smallrig.co.kr/",
+      "listing": "html",
+      "note": "2026-12-24 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "benrokorea-co-kr",
+      "brand": "벤로",
+      "brand_en": "BENRO",
+      "category": "가전·디지털",
+      "domain": "benrokorea.co.kr",
+      "sale_page": "https://benrokorea.co.kr/",
+      "home": "https://benrokorea.co.kr/",
+      "listing": "html",
+      "note": "2026-12-24 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "sjcamkorea-co-kr",
+      "brand": "SJCAM",
+      "brand_en": "SJCAM",
+      "category": "가전·디지털",
+      "domain": "sjcamkorea.co.kr",
+      "sale_page": "https://sjcamkorea.co.kr/",
+      "home": "https://sjcamkorea.co.kr/",
+      "listing": "html",
+      "note": "2026-12-24 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "cougargaming-com",
+      "brand": "쿠거",
+      "brand_en": "COUGAR",
+      "category": "가전·디지털",
+      "domain": "cougargaming.com",
+      "sale_page": "https://cougargaming.com/",
+      "home": "https://cougargaming.com/",
+      "listing": "html",
+      "note": "2026-12-24 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "teucer-net",
+      "brand": "TEUCER",
+      "brand_en": "TEUCER",
+      "category": "가전·디지털",
+      "domain": "teucer.net",
+      "sale_page": "https://teucer.net/",
+      "home": "https://teucer.net/",
+      "listing": "html",
+      "note": "2026-12-24 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "jonsbo-org",
+      "brand": "Jonsbo",
+      "brand_en": "JONSBO",
+      "category": "가전·디지털",
+      "domain": "jonsbo.org",
+      "sale_page": "https://jonsbo.org/",
+      "home": "https://jonsbo.org/",
+      "listing": "html",
+      "note": "2026-12-24 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "zenstore-co-kr",
+      "brand": "젠스토어",
+      "brand_en": "ZENSTORE",
+      "category": "가전·디지털",
+      "domain": "zenstore.co.kr",
+      "sale_page": "https://zenstore.co.kr/",
+      "home": "https://zenstore.co.kr/",
+      "listing": "html",
+      "note": "2026-12-24 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "sunmarine-co-kr",
+      "brand": "태양마린",
+      "brand_en": "SUNMARINE",
+      "category": "키즈·취미",
+      "domain": "sunmarine.co.kr",
+      "sale_page": "https://sunmarine.co.kr/",
+      "home": "https://sunmarine.co.kr/",
+      "listing": "html",
+      "note": "2026-12-24 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "eoutdoors-co-kr",
+      "brand": "이아웃도어",
+      "brand_en": "EOUTDOORS",
+      "category": "키즈·취미",
+      "domain": "eoutdoors.co.kr",
+      "sale_page": "https://eoutdoors.co.kr/",
+      "home": "https://eoutdoors.co.kr/",
+      "listing": "html",
+      "note": "2026-12-24 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "teko-co-kr",
+      "brand": "테코시스템",
+      "brand_en": "TEKO",
+      "category": "키즈·취미",
+      "domain": "teko.co.kr",
+      "sale_page": "https://teko.co.kr/",
+      "home": "https://teko.co.kr/",
+      "listing": "html",
+      "note": "2026-12-24 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "xcopter-com",
+      "brand": "엑스캅터",
+      "brand_en": "XCOPTER",
+      "category": "가전·디지털",
+      "domain": "xcopter.com",
+      "sale_page": "https://xcopter.com/",
+      "home": "https://xcopter.com/",
+      "listing": "html",
+      "note": "2026-12-24 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "plusmusic-co-kr",
+      "brand": "플러스뮤직",
+      "brand_en": "PLUS MUSIC",
+      "category": "키즈·취미",
+      "domain": "plusmusic.co.kr",
+      "sale_page": "https://plusmusic.co.kr/",
+      "home": "https://plusmusic.co.kr/",
+      "listing": "html",
+      "note": "2026-12-24 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "falconshop-co-kr",
+      "brand": "팰콘샵",
+      "brand_en": "FALCON SHOP",
+      "category": "키즈·취미",
+      "domain": "falconshop.co.kr",
+      "sale_page": "https://falconshop.co.kr/",
+      "home": "https://falconshop.co.kr/",
+      "listing": "html",
+      "note": "2026-12-24 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "hangangsa-co-kr",
+      "brand": "한강사",
+      "brand_en": "HAN GANG SA",
+      "category": "키즈·취미",
+      "domain": "hangangsa.co.kr",
+      "sale_page": "https://hangangsa.co.kr/",
+      "home": "https://hangangsa.co.kr/",
+      "listing": "html",
+      "note": "2026-12-24 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "1in-co-kr",
+      "brand": "1인 가리모쿠",
+      "brand_en": "1IN",
+      "category": "라이프",
+      "domain": "1in.co.kr",
+      "sale_page": "https://1in.co.kr/",
+      "home": "https://1in.co.kr/",
+      "listing": "html",
+      "note": "2026-12-24 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "09story-com",
+      "brand": "09이야기",
+      "brand_en": "09STORY",
+      "category": "라이프",
+      "domain": "09story.com",
+      "sale_page": "https://09story.com/",
+      "home": "https://09story.com/",
+      "listing": "html",
+      "note": "2026-12-24 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "luksusbaby-kr",
+      "brand": "룩수스베이비",
+      "brand_en": "LUKSUSBABY",
+      "category": "키즈·취미",
+      "domain": "luksusbaby.kr",
+      "sale_page": "https://luksusbaby.kr/",
+      "home": "https://luksusbaby.kr/",
+      "listing": "html",
+      "note": "2026-12-24 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
+    },
+    {
+      "id": "withwear-co-kr",
+      "brand": "위드웨어",
+      "brand_en": "WITHWEAR",
+      "category": "키즈·취미",
+      "domain": "withwear.co.kr",
+      "sale_page": "https://withwear.co.kr/",
+      "home": "https://withwear.co.kr/",
+      "listing": "html",
+      "note": "2026-12-24 데일리 확대 · 첫 화면 HTTP 200·판매 신호 확인"
     }
   ],
   "discovery": {

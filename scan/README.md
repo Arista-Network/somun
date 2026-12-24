@@ -1,13 +1,13 @@
 # 소문(SOMUN) GitHub Actions 매트릭스 스캔
 
-워치리스트 15,555곳(2026-12-23 기준)의 공식몰 세일 페이지(`sources.json`의 `sale_page`)를 **GitHub Actions 8병렬 잡**으로
+워치리스트 15,582곳(2026-12-24 기준)의 공식몰 세일 페이지(`sources.json`의 `sale_page`)를 **GitHub Actions 8병렬 잡**으로
 매일 **00:17 · 18:17 KST** 스캔해, 이전 회차와의 **diff(신규 후보 · 제거/만료 의심 · 차단 · 실패)**만
 `scan-state` 브랜치에 쌓는다. Pickle 크레딧을 쓰지 않고, Pickle 은 diff 를 보고 검증·반영만 하면 된다.
 
 | 파일 | 역할 |
 | --- | --- |
 | `update_daily.py` | `salespot-proto/update_daily.py` 복사본(스캔 로직 동일). `--scan-chunk K/N` 을 쓰고, 소스별 상태(`ok_ids`·`blocked`·`failed`)를 청크 파일에 남긴다. |
-| `sources.json` | 워치리스트 복사본(15,555곳, 2026-12-23 데일리 갱신 반영). |
+| `sources.json` | 워치리스트 복사본(15,582곳, 2026-12-24 데일리 갱신 반영). |
 | `resolve_slot.py` | gate 잡용 — 예정된 cron(`GITHUB_EVENT_SCHEDULE`) 기준으로 회차(`slot` 00/18)·날짜(`date`)를 계산한다. |
 | `merge_scan.py` | 청크 아티팩트를 합쳐 `candidates/latest.json` · `candidates/diff-YYYY-MM-DD-HH.json` · `summary.json` 생성. `--date`·`--slot` 은 gate 가 넘긴 예정 스케줄 기준값. |
 | `chunk_done.py` | 청크 파일이 `complete` 인지 확인(미완료면 같은 청크를 이어서 재실행). 스케줄 날짜를 인자로 받는다. |
