@@ -1345,6 +1345,18 @@ const PUSH_HUB = "https://push-hub.joowoopyung.workers.dev";
 const PUSH_VAPID = "BB6V9Z7DsZPmKhfW1CUEvcmecF-GL3RLlzj5dG4Zcgkq3n4A_CGgqaSjC0Dua6RCgeFvm-3kkZMUuPZeq7WyIA8";
 const PUSH_APP = "somun";
 const pushState = { mode: "unknown", busy: false };
+/* 앱(안드로이드 WebView · UA 에 ' SomunApp')에서는 웹 푸시 대신 앱이 하루 3번(아침·점심·저녁)
+   events.json 을 확인해 띄우는 로컬 알림을 쓴다. 상태·권한 요청·설정 이동은 MainActivity 의 SomunNotify 브릿지. */
+function appNotifyBridge(){
+  if (!/ SomunApp/.test(navigator.userAgent)) return null;
+  const n = window.SomunNotify;
+  return (n && typeof n.status === "function") ? n : null;
+}
+function appNotifyMode(){
+  let st = "denied";
+  try { st = String(appNotifyBridge().status()); } catch (e) { st = "denied"; }
+  return st === "granted" ? "app_on" : (st === "prompt" ? "app_off" : "app_denied");
+}
 function pushSupported(){
   return !!(window.isSecureContext && "serviceWorker" in navigator && typeof PushManager === "function" && typeof Notification === "function" && typeof Notification.requestPermission === "function");
 }
@@ -1361,12 +1373,15 @@ const PUSH_TEXT = {
   unsupported: "이 브라우저에서는 알림을 지원하지 않아요",
   denied: "알림 권한이 꺼져 있어요. 브라우저·기기 설정에서 허용으로 바꿔 주세요",
   off: "새 세일이 올라오면 알림으로 알려드려요",
-  on: "켜짐 · 새 세일이 올라오면 알려드려요"
+  on: "켜짐 · 새 세일이 올라오면 알려드려요",
+  app_off: "하루 3번(아침·점심·저녁) 새 세일이 있으면 알려드려요",
+  app_on: "켜짐 · 하루 3번(아침·점심·저녁) 새 세일이 있으면 알려드려요",
+  app_denied: "알림이 꺼져 있어요 · 눌러서 기기 설정에서 허용해 주세요"
 };
 function pushCardHTML(){
   const m = pushState.busy ? "busy" : pushState.mode;
-  const on = m === "on";
-  const off = m === "unsupported" || m === "denied";
+  const on = m === "on" || m === "app_on";
+  const off = m === "unsupported" || m === "denied" || m === "app_denied";
   return '<button class="lrow" type="button" data-push-toggle aria-pressed="' + on + '">'
     + '<span class="lico">' + ICON.bell + '</span>'
     + '<span class="ltxt"><b>새 세일 알림 받기</b><span>' + esc(PUSH_TEXT[m] || PUSH_TEXT.off) + '</span></span>'
@@ -1377,6 +1392,10 @@ function renderPushUI(){
   document.querySelectorAll("[data-push-box]").forEach(el => { el.innerHTML = pushCardHTML(); });
 }
 async function refreshPush(){
+  if (appNotifyBridge()){
+    if (!pushState.busy){ pushState.mode = appNotifyMode(); renderPushUI(); }
+    return;
+  }
   if (!pushSupported()){ pushState.mode = "unsupported"; renderPushUI(); return; }
   try {
     if (Notification.permission === "denied"){ if (!pushState.busy){ pushState.mode = "denied"; renderPushUI(); } return; }
@@ -1393,6 +1412,9 @@ async function refreshPush(){
 async function togglePush(){
   if (pushState.busy) return;
   const m = pushState.mode;
+  if (m === "app_on"){ const nb = appNotifyBridge(); if (nb && nb.openSettings) nb.openSettings(); showToast("기기 설정에서 소문 앱 알림을 켜고 끌 수 있어요"); return; }
+  if (m === "app_off"){ const nb = appNotifyBridge(); if (nb && nb.request) nb.request(); return; }
+  if (m === "app_denied"){ const nb = appNotifyBridge(); if (nb && nb.openSettings) nb.openSettings(); return; }
   if (m === "unknown"){ refreshPush(); return; }
   if (m === "unsupported"){ showToast("이 브라우저에서는 알림을 지원하지 않아요"); return; }
   if (m === "denied"){ showToast("알림 권한이 꺼져 있어요. 브라우저 설정에서 허용으로 바꿔 주세요"); return; }
@@ -1463,6 +1485,7 @@ async function disablePush(){
   }
 }
 document.addEventListener("visibilitychange", () => { if (!document.hidden && !pushState.busy) refreshPush(); });
+window.somunNotifyChanged = function(){ if (appNotifyBridge() && !pushState.busy) refreshPush(); };
 
 /* ───────── 알림 (앱 내 알림함) ───────── */
 function alertItems(){
@@ -1493,7 +1516,9 @@ function renderAlerts(){
   renderPushUI();
   if (pushState.mode === "unknown") refreshPush();
   if (!items.length){
-    el.innerHTML = appEmptyHTML("bell", "아직 알림이 없어요", "찜한 할인과 관심 브랜드의 새 소식이 여기에 모여요. 위의 ‘새 세일 알림 받기’를 켜면 새 세일을 브라우저 알림으로도 받을 수 있어요.",
+    el.innerHTML = appEmptyHTML("bell", "아직 알림이 없어요", appNotifyBridge()
+      ? "찜한 할인과 관심 브랜드의 새 소식이 여기에 모여요. 위의 ‘새 세일 알림 받기’를 켜면 하루 3번(아침·점심·저녁) 새 세일을 알림으로 알려드려요."
+      : "찜한 할인과 관심 브랜드의 새 소식이 여기에 모여요. 위의 ‘새 세일 알림 받기’를 켜면 새 세일을 브라우저 알림으로도 받을 수 있어요.",
       '<button class="btn ghost" type="button" data-panel="notify">알림 설정 열기</button>');
     updateBadges();
     return;
@@ -1985,7 +2010,7 @@ function notifyHTML(){
   return pageHead("할인 알림")
     + '<div class="pbody">'
     + '<div data-push-box>' + pushCardHTML() + '</div>'
-    + '<div class="condbox">여기서 켜고 끄는 설정은 <b>앱 내 알림함</b>에 적용돼요. 브라우저 알림(웹 푸시)은 위의 <b>새 세일 알림 받기</b>에서 따로 켭니다.</div>'
+    + '<div class="condbox">여기서 켜고 끄는 설정은 <b>앱 내 알림함</b>에 적용돼요. ' + (appNotifyBridge() ? '앱 알림(하루 3번)은 위의 <b>새 세일 알림 받기</b>에서 따로 켭니다.' : '브라우저 알림(웹 푸시)은 위의 <b>새 세일 알림 받기</b>에서 따로 켭니다.') + '</div>'
     + '<button class="lrow" type="button" data-ntog="brandNew"><span class="lico">' + ICON.heart + '</span><span class="ltxt"><b>관심 브랜드 새 행사</b><span>별표한 브랜드에 새 행사가 올라오면</span></span><span class="sw" role="switch" aria-checked="' + !!notifyPrefs.brandNew + '"><i></i></span></button>'
     + '<button class="lrow" type="button" data-ntog="dayBefore"><span class="lico">' + ICON.clock + '</span><span class="ltxt"><b>마감 하루 전</b><span>찜한 행사가 내일·오늘 끝나면</span></span><span class="sw" role="switch" aria-checked="' + !!notifyPrefs.dayBefore + '"><i></i></span></button>'
     + '<button class="lrow" type="button" data-panel="quiet"><span class="lico">' + ICON.clock + '</span><span class="ltxt"><b>방해 금지 시간</b></span><span class="lval">' + esc(quietLabel()) + '</span>' + ICON.chev + '</button>'
@@ -2008,7 +2033,7 @@ function quietHTML(){
 function permissionHTML(){
   return pageHead("알림을 받을까요")
     + '<div class="pbody">'
-    + '<div class="condbox">관심 브랜드와 찜한 행사 소식은 이 기기의 <b>앱 내 알림함</b>에 모아 드려요. 새 세일을 브라우저 알림(웹 푸시)으로도 받으려면 알림 탭의 <b>새 세일 알림 받기</b>를 켜 주세요.</div>'
+    + '<div class="condbox">관심 브랜드와 찜한 행사 소식은 이 기기의 <b>앱 내 알림함</b>에 모아 드려요. ' + (appNotifyBridge() ? '새 세일을 하루 3번(아침·점심·저녁) 알림으로도 받으려면 알림 탭의 <b>새 세일 알림 받기</b>를 켜 주세요.' : '새 세일을 브라우저 알림(웹 푸시)으로도 받으려면 알림 탭의 <b>새 세일 알림 받기</b>를 켜 주세요.') + '</div>'
     + '<div style="padding:8px 0"><button class="btn" type="button" data-permit-ok>알림함에서 받기</button></div>'
     + '<button class="lrow" type="button" data-permit-later><span class="ltxt"><b>나중에</b></span>' + ICON.chev + '</button>'
     + '</div>';
@@ -2016,10 +2041,14 @@ function permissionHTML(){
 function privacyHTML(){
   return pageHead("개인정보와 권한")
     + '<div class="pbody">'
-    + '<div class="condbox">소문은 회원가입이 없고, 찜·관심 브랜드·설정은 이 기기의 브라우저 저장소에만 남습니다. 서버로 보내지 않아요. 다만 ‘새 세일 알림 받기’를 켜면 브라우저가 만든 푸시 구독 주소 하나만 알림 발송 서버(Cloudflare Workers)에 저장되고, 끄면 지워집니다.</div>'
+    + '<div class="condbox">' + (appNotifyBridge()
+      ? '소문은 회원가입이 없고, 찜·관심 브랜드·설정은 이 기기의 저장소에만 남습니다. 서버로 보내지 않아요. ‘새 세일 알림 받기’를 켜면 하루 3번(아침·점심·저녁) 앱이 새 세일을 확인해 기기 안에서만 알림을 띄우며, 알림 발송 서버로 보내는 정보는 없습니다.'
+      : '소문은 회원가입이 없고, 찜·관심 브랜드·설정은 이 기기의 브라우저 저장소에만 남습니다. 서버로 보내지 않아요. 다만 ‘새 세일 알림 받기’를 켜면 브라우저가 만든 푸시 구독 주소 하나만 알림 발송 서버(Cloudflare Workers)에 저장되고, 끄면 지워집니다.') + '</div>'
     + '<a class="lrow" href="privacy.html" target="_blank" rel="noopener"><span class="lico">' + ICON.doc + '</span><span class="ltxt"><b>개인정보 처리방침</b><span>privacy.html</span></span>' + ICON.chev + '</a>'
     + '<button class="lrow" type="button" data-perm-note><span class="lico">' + ICON.gear + '</span><span class="ltxt"><b>권한 관리</b><span>기기 설정에서 변경</span></span>' + ICON.chev + '</button>'
-    + '<p class="footnote">이 웹 버전은 위치·연락처 권한을 요청하지 않습니다. 알림 권한은 ‘새 세일 알림 받기’를 직접 켤 때만 요청해요. 기기에 저장된 값은 브라우저 설정에서 지울 수 있어요.</p>'
+    + '<p class="footnote">' + (appNotifyBridge()
+      ? '이 앱은 위치·연락처 권한을 요청하지 않습니다. 알림 권한은 ‘새 세일 알림 받기’를 직접 켤 때만 요청해요. 기기에 저장된 값은 기기 설정에서 지울 수 있어요.'
+      : '이 웹 버전은 위치·연락처 권한을 요청하지 않습니다. 알림 권한은 ‘새 세일 알림 받기’를 직접 켤 때만 요청해요. 기기에 저장된 값은 브라우저 설정에서 지울 수 있어요.') + '</p>'
     + '</div>';
 }
 function aboutHTML(){
