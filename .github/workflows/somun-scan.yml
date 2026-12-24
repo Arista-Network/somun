@@ -1,22 +1,20 @@
-name: 소문 매트릭스 스캔 (00:17 · 18:17 KST)
+name: 소문 매트릭스 스캔 (수동 트리거)
 
 # 소문(SOMUN) 워치리스트 15,518곳을 8병렬 잡으로 나눠 sale_page 를 스캔하고,
 # merge 잡이 전체 스냅샷과 직전 스냅샷 대비 diff(신규 후보 · 제거/만료 의심 · 차단 · 실패)를
 # scan-state 브랜치에 커밋한다. 시크릿은 쓰지 않고 GITHUB_TOKEN 만 사용한다(Cloudflare 배포 없음).
 #
-# 정기 cron 은 비정각(00:17 · 18:17 KST)이며 GitHub Actions 지연으로 실제 시작이 수십 분 늦을 수 있다.
-# 그래서 결과 파일명의 회차(slot 00/18)와 날짜(date)는 실제 시작 시각이 아니라 예정된 cron 시각
-# (GITHUB_EVENT_SCHEDULE) 기준으로 gate 잡이 scan/resolve_slot.py 로 계산해 scan·merge 잡에 넘긴다.
-#   '17 15 * * *' → 00:17 KST → slot 00  ·  '17 9 * * *' → 18:17 KST → slot 18
+# 2026-12-24: GitHub Actions 자체 cron(schedule:) 지연 문제로 정기 예약을 제거하고,
+# Pickle 이 매일 00:15 · 18:15 KST 에 workflow_dispatch 로 직접 시작시킨다
+# (scheduled-actions/🚀-소문-actions-스캔-시작-트리거-00-15-18-15).
+# 결과 파일명의 회차(slot 00/18)와 날짜(date)는 gate 잡이 scan/resolve_slot.py 로 계산해
+# scan·merge 잡에 넘긴다. workflow_dispatch + slot 입력(00/18)이면 그 회차, auto 면 KST 시각상 가까운 회차.
 #
 # 이 파일은 GitHub 웹(Arista-Network/somun → Add file → Create new file)에서
 #   .github/workflows/somun-scan.yml
 # 경로로 커밋해야 한다(Pickle GitHub 연결 토큰에 workflows 권한이 없어 git push 불가).
 
 on:
-  schedule:
-    - cron: "17 15 * * *" # 00:17 KST (전날 15:17 UTC)
-    - cron: "17 9 * * *" # 18:17 KST
   workflow_dispatch:
     inputs:
       slot:
@@ -40,7 +38,7 @@ env:
 
 jobs:
   gate:
-    name: 회차 · 날짜 계산 (예정 스케줄 기준, 2026-12-24 부터)
+    name: 회차 · 날짜 계산
     runs-on: ubuntu-latest
     outputs:
       run: ${{ steps.check.outputs.run }}
@@ -49,7 +47,7 @@ jobs:
     steps:
       - name: 저장소 받기
         uses: actions/checkout@v4
-      - name: 정기 실행 시작일 게이트 · 회차(slot) 계산
+      - name: 회차(slot) · 날짜 계산
         id: check
         env:
           SLOT_INPUT: ${{ inputs.slot }}
