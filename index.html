@@ -351,6 +351,8 @@
   .bsearch svg{ width:22px; height:22px; fill:none; stroke:var(--muted); stroke-width:2; stroke-linecap:round; }
   .bsearch input{ flex:1 1 auto; min-width:0; border:0; background:transparent; outline:none; font-size:var(--fs); color:var(--ink); }
   .bsearch input::placeholder{ color:var(--muted); }
+  .bsearch input::-webkit-search-cancel-button,
+  .bsearch input::-webkit-search-decoration{ -webkit-appearance:none; appearance:none; display:none; }
   .bsearch .clear{ width:40px; height:40px; color:var(--muted); font-size:16px; display:grid; place-items:center; }
   .bpills{ display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:12px 0 2px; }
   .bpill{ height:46px; border-radius:23px; border:1px solid var(--line); font-size:var(--fs); font-weight:800; text-align:center; color:var(--ink); background:var(--surface); }
@@ -379,6 +381,7 @@
 
   /* ───────── 찜/알림 상단 두 버튼 ───────── */
   .twobtns{ display:grid; grid-template-columns:1fr 1fr; gap:10px; padding:8px 0 4px; }
+  .twobtns.one{ grid-template-columns:1fr; }
   .obtn{ display:flex; align-items:center; justify-content:center; min-height:52px; padding:6px 8px; border:1px solid var(--line); border-radius:14px; font-size:var(--fs); font-weight:800; text-align:center; background:var(--surface); color:var(--ink); }
   .obtn:active{ background:var(--surface-2); }
 
@@ -644,12 +647,10 @@
       <div class="vwrap">
         <div class="vhead"><h1 class="vtitle">알림</h1></div>
         <div id="pushBox" data-push-box></div>
-        <div class="twobtns">
+        <div class="twobtns one">
           <button class="obtn" type="button" data-panel="notify">알림 설정</button>
-          <button class="obtn" type="button" data-panel="settings">앱 설정</button>
         </div>
         <div id="alertList"></div>
-        <p class="footnote">알림 권한을 허용하면 새 세일이 올라올 때 브라우저 알림(웹 푸시)으로도 알려드려요. 이 목록은 앱 안에서만 보여요.</p>
       </div>
     </section>
   </main>
@@ -1367,13 +1368,13 @@ function pushB64ToU8(s){
 const PUSH_TEXT = {
   unknown: "확인 중…",
   busy: "처리 중…",
-  unsupported: "이 브라우저에서는 알림을 지원하지 않아요",
-  denied: "알림 권한이 꺼져 있어요. 브라우저·기기 설정에서 허용으로 바꿔 주세요",
-  off: "새 세일이 올라오면 알림으로 알려드려요",
-  on: "켜짐 · 새 세일이 올라오면 알려드려요",
-  app_off: "하루 3번(아침·점심·저녁) 새 세일이 있으면 알려드려요",
-  app_on: "켜짐 · 하루 3번(아침·점심·저녁) 새 세일이 있으면 알려드려요",
-  app_denied: "알림이 꺼져 있어요 · 눌러서 기기 설정에서 허용해 주세요"
+  unsupported: "알림을 지원하지 않는 브라우저예요",
+  denied: "알림 권한이 꺼져 있어요",
+  off: "꺼짐",
+  on: "켜짐",
+  app_off: "꺼짐",
+  app_on: "켜짐",
+  app_denied: "알림이 꺼져 있어요"
 };
 function pushCardHTML(){
   const m = pushState.busy ? "busy" : pushState.mode;
@@ -1513,10 +1514,7 @@ function renderAlerts(){
   renderPushUI();
   if (pushState.mode === "unknown") refreshPush();
   if (!items.length){
-    el.innerHTML = appEmptyHTML("bell", "아직 알림이 없어요", appNotifyBridge()
-      ? "찜한 할인과 관심 브랜드의 새 소식이 여기에 모여요. 위의 ‘새 세일 알림 받기’를 켜면 하루 3번(아침·점심·저녁) 새 세일을 알림으로 알려드려요."
-      : "찜한 할인과 관심 브랜드의 새 소식이 여기에 모여요. 위의 ‘새 세일 알림 받기’를 켜면 새 세일을 브라우저 알림으로도 받을 수 있어요.",
-      '<button class="btn ghost" type="button" data-panel="notify">알림 설정 열기</button>');
+    el.innerHTML = appEmptyHTML("bell", "아직 알림이 없어요");
     updateBadges();
     return;
   }
