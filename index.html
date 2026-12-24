@@ -218,6 +218,10 @@
   .sben{ flex:0 0 auto; min-width:0; display:flex; flex-direction:column; align-items:flex-end; gap:0; text-align:right; }
   .sdisc{ font-size:var(--fs); font-weight:800; color:var(--red); letter-spacing:-.02em; white-space:nowrap; line-height:1.35; }
   .sdl{ font-size:calc(var(--fs) - 3px); font-weight:600; color:var(--muted); white-space:nowrap; line-height:1.3; }
+  /* 오늘 종료 — 연한 빨간 알약 배지 (오늘 끝나는 행사만 감싼다 · V4.0.3) */
+  .sdl.urgent, .scdl.urgent{ display:inline-block; background:#FDECEC; color:#D93025; font-weight:700; padding:2px 7px; border-radius:999px; font-size:11px; line-height:1.35; white-space:nowrap; margin-top:2px; }
+  .scbody .scdl.urgent{ align-self:flex-start; }
+  :root[data-theme="dark"] .sdl.urgent, :root[data-theme="dark"] .scdl.urgent{ background:rgba(255,90,95,.18); color:#FF8A8A; }
   /* 종료일 대신 문구(end_note: 선착순 마감·재고 소진 시 조기 종료)는 길어서 줄바꿈을 허용한다 */
   .sben.note{ flex:0 1 auto; max-width:44%; }
   .sben.note .sdl{ white-space:normal; overflow-wrap:anywhere; }
@@ -1065,7 +1069,7 @@ function saleRow(e, opts){
   return '<article class="srow" data-open="' + esc(e.id) + '" role="button" tabindex="0" aria-label="' + esc(e.brand) + ', ' + esc(e.title) + '. ' + esc(benShort(e)) + ', ' + esc(dlText(e)) + '">'
     + logoBox(e)
     + '<span class="sinfo"><b class="sbrand">' + (showNew ? '<i class="snew">새 할인</i>' : "") + '<span class="sbrand-t">' + esc(e.brand) + '</span></b><span class="stitle">' + esc(e.title) + '</span></span>'
-    + '<span class="sben' + (e.days === null ? ' note' : '') + '"><b class="sdisc">' + esc(benShort(e)) + '</b><span class="sdl">' + esc(dlText(e)) + '</span></span>'
+    + '<span class="sben' + (e.days === null ? ' note' : '') + '"><b class="sdisc">' + esc(benShort(e)) + '</b><span class="sdl' + (e.days === 0 ? ' urgent' : '') + '">' + esc(dlText(e)) + '</span></span>'
     + heartBtn(e, "sheart")
     + '</article>';
 }
@@ -1076,7 +1080,7 @@ function saleCard(e){
     + '<i class="mono ' + e.mcls + '">' + esc(e.mono) + '</i>'
     + heartBtn(e, "heart")
     + '</div>'
-    + '<div class="scbody"><b class="scbrand">' + esc(e.brand) + '</b><span class="scdisc">' + esc(benShort(e)) + '</span><span class="scdl">' + esc(dlText(e)) + '</span></div>'
+    + '<div class="scbody"><b class="scbrand">' + esc(e.brand) + '</b><span class="scdisc">' + esc(benShort(e)) + '</span><span class="scdl' + (e.days === 0 ? ' urgent' : '') + '">' + esc(dlText(e)) + '</span></div>'
     + '</article>';
 }
 function emptyHTML(icon, title, body, extra){
