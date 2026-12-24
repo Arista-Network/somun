@@ -1,10 +1,11 @@
-/* 소문(SOMUN) service worker — 앱 셸 오프라인 캐시. (v50: 12-24 오늘 종료 연한 빨간 알약 배지 — 목록·간편형·PC 3열·사진형·찜한 할인 · v49: 12-24 기본 글자 크기 축소 — 본문 17→15px·크게 17.5px·아주 크게 20px, 목록 로고 48px·행 높이 72px 로 밀도 개선 · v48: 12-24 V4.0 A안 개편 라이브 배포 — 로고형 목록·브랜드 도감·알림함·설정 개편 + 마감 날짜 한 줄 표기 수정 · v47: 12-24 데일리 갱신 — 바잘·에포니·라이프펫 세일 3건 + 워치리스트 +28곳·신규 로고 13곳 반영 · v46: 12-23 종료일 없는 이벤트성 세일(end_note 「선착순 마감」) 표기 + 데이(THEY) Holiday Big Sale 등재 · v45: 12-23 데일리 갱신 — 워치리스트 +40곳·신규 로고 14곳·세일 3건 반영 · v44: 헤더 로고·저해상도 보정 로고 776곳 보강 반영 + 100K 정방향 로고 캐시 갱신 · v43: PC 레이아웃 정리 + 로고 WebP 전환 + 브랜드 도감 점진 렌더링)
+/* 소문(SOMUN) service worker — 앱 셸 오프라인 캐시 + 웹 푸시. (v51: 12-24 웹 푸시 — 알림 탭 ‘새 세일 알림 받기’ 구독 UI + push/notificationclick 핸들러(push-hub Worker) · v50: 12-24 오늘 종료 연한 빨간 알약 배지 — 목록·간편형·PC 3열·사진형·찜한 할인 · v49: 12-24 기본 글자 크기 축소 — 본문 17→15px·크게 17.5px·아주 크게 20px, 목록 로고 48px·행 높이 72px 로 밀도 개선 · v48: 12-24 V4.0 A안 개편 라이브 배포 — 로고형 목록·브랜드 도감·알림함·설정 개편 + 마감 날짜 한 줄 표기 수정 · v47: 12-24 데일리 갱신 — 바잘·에포니·라이프펫 세일 3건 + 워치리스트 +28곳·신규 로고 13곳 반영 · v46: 12-23 종료일 없는 이벤트성 세일(end_note 「선착순 마감」) 표기 + 데이(THEY) Holiday Big Sale 등재 · v45: 12-23 데일리 갱신 — 워치리스트 +40곳·신규 로고 14곳·세일 3건 반영 · v44: 헤더 로고·저해상도 보정 로고 776곳 보강 반영 + 100K 정방향 로고 캐시 갱신 · v43: PC 레이아웃 정리 + 로고 WebP 전환 + 브랜드 도감 점진 렌더링)
 
    화면(navigation)은 네트워크 우선, 실패하면 캐시된 index.html.
    데이터(brands.json 등 .json)도 네트워크 우선 — 데일리 갱신이 캐시에 가리지 않게 한다.
    4xx·5xx 오류 응답은 캐시에 넣지 않고, 캐시가 있으면 그걸 돌려준다.
-   https 배포 시에만 등록된다(build.py 의 index.html 참고). */
-const CACHE = "somun-v50";
+   https 배포 시에만 등록된다(build.py 의 index.html 참고).
+   푸시 페이로드: push-hub Worker 가 보낸 {title, body?, url?, tag?} JSON. */
+const CACHE = "somun-v51";
 const ASSETS = [
   "./",
   "./index.html",
@@ -76,4 +77,50 @@ self.addEventListener("fetch", (event) => {
       })
     );
   }
+});
+
+/* ───────── 웹 푸시 ───────── */
+/* 알림 click 시 열 주소. 기본 배포 주소(somun-kr.pages.dev)로 적힌 링크를
+   이 서비스워커의 scope 안 주소로 옮긴다 — arista-network.github.io/somun/ 에서도 ?e=ID 직링크가 그대로 동작한다. */
+function pushTargetUrl(raw){
+  const scope = new URL(self.registration.scope);
+  let u;
+  try { u = new URL(raw || "./", scope.href); } catch (_) { return scope.href; }
+  if (u.origin === scope.origin) return u.href;
+  if ((u.protocol === "https:" || u.protocol === "http:") && (u.pathname === "/" || u.pathname === "/index.html")){
+    return scope.href + (u.search || "") + (u.hash || "");
+  }
+  return u.href;
+}
+
+self.addEventListener("push", (event) => {
+  let d = {};
+  try { d = event.data ? event.data.json() : {}; } catch (_) { try { d = { body: event.data ? event.data.text() : "" }; } catch (__) { d = {}; } }
+  if (!d || typeof d !== "object") d = {};
+  const opts = {
+    body: d.body || "",
+    icon: "./icons/icon-192.png",
+    badge: "./icons/icon-192.png",
+    data: { url: d.url || "./" }
+  };
+  if (d.tag) opts.tag = String(d.tag);
+  event.waitUntil(self.registration.showNotification(d.title || "소문 새 세일", opts));
+});
+
+self.addEventListener("notificationclick", (event) => {
+  event.notification.close();
+  const target = pushTargetUrl(event.notification.data && event.notification.data.url);
+  event.waitUntil((async () => {
+    const scope = self.registration.scope;
+    let all = [];
+    try { all = await clients.matchAll({ type: "window", includeUncontrolled: true }); } catch (_) { all = []; }
+    for (const c of all){
+      if (typeof c.url === "string" && c.url.indexOf(scope) === 0){
+        try { if ("navigate" in c) await c.navigate(target); } catch (_) {}
+        try { await c.focus(); } catch (_) {}
+        return;
+      }
+    }
+    try { await clients.openWindow(target); } catch (_) {}
+  })());
 });

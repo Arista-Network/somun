@@ -643,12 +643,13 @@
     <section class="view" id="view-alerts" aria-label="알림">
       <div class="vwrap">
         <div class="vhead"><h1 class="vtitle">알림</h1></div>
+        <div id="pushBox" data-push-box></div>
         <div class="twobtns">
           <button class="obtn" type="button" data-panel="notify">알림 설정</button>
           <button class="obtn" type="button" data-panel="settings">앱 설정</button>
         </div>
         <div id="alertList"></div>
-        <p class="footnote">앱 내 알림함만 지원합니다. 웹·네이티브 푸시 발송은 미연동 상태예요.</p>
+        <p class="footnote">알림 권한을 허용하면 새 세일이 올라올 때 브라우저 알림(웹 푸시)으로도 알려드려요. 이 목록은 앱 안에서만 보여요.</p>
       </div>
     </section>
   </main>
@@ -1339,6 +1340,130 @@ function renderFav(){
     + (sales.length ? '<div class="slist list">' + sales.map(e => saleRow(e, { showNew: true })).join("") + '</div>' : '<p class="bmsg">관심 브랜드의 진행 중인 행사가 없어요.</p>');
 }
 
+/* ───────── 웹 푸시 (새 세일 알림 받기) ───────── */
+const PUSH_HUB = "https://push-hub.joowoopyung.workers.dev";
+const PUSH_VAPID = "BB6V9Z7DsZPmKhfW1CUEvcmecF-GL3RLlzj5dG4Zcgkq3n4A_CGgqaSjC0Dua6RCgeFvm-3kkZMUuPZeq7WyIA8";
+const PUSH_APP = "somun";
+const pushState = { mode: "unknown", busy: false };
+function pushSupported(){
+  return !!(window.isSecureContext && "serviceWorker" in navigator && typeof PushManager === "function" && typeof Notification === "function" && typeof Notification.requestPermission === "function");
+}
+function pushB64ToU8(s){
+  const pad = "=".repeat((4 - s.length % 4) % 4);
+  const b = atob((s + pad).replace(/-/g, "+").replace(/_/g, "/"));
+  const u = new Uint8Array(b.length);
+  for (let i = 0; i < b.length; i++) u[i] = b.charCodeAt(i);
+  return u;
+}
+const PUSH_TEXT = {
+  unknown: "확인 중…",
+  busy: "처리 중…",
+  unsupported: "이 브라우저에서는 알림을 지원하지 않아요",
+  denied: "알림 권한이 꺼져 있어요. 브라우저·기기 설정에서 허용으로 바꿔 주세요",
+  off: "새 세일이 올라오면 알림으로 알려드려요",
+  on: "켜짐 · 새 세일이 올라오면 알려드려요"
+};
+function pushCardHTML(){
+  const m = pushState.busy ? "busy" : pushState.mode;
+  const on = m === "on";
+  const off = m === "unsupported" || m === "denied";
+  return '<button class="lrow" type="button" data-push-toggle aria-pressed="' + on + '">'
+    + '<span class="lico">' + ICON.bell + '</span>'
+    + '<span class="ltxt"><b>새 세일 알림 받기</b><span>' + esc(PUSH_TEXT[m] || PUSH_TEXT.off) + '</span></span>'
+    + (off ? "" : '<span class="sw" role="switch" aria-checked="' + on + '"><i></i></span>')
+    + '</button>';
+}
+function renderPushUI(){
+  document.querySelectorAll("[data-push-box]").forEach(el => { el.innerHTML = pushCardHTML(); });
+}
+async function refreshPush(){
+  if (!pushSupported()){ pushState.mode = "unsupported"; renderPushUI(); return; }
+  try {
+    if (Notification.permission === "denied"){ if (!pushState.busy){ pushState.mode = "denied"; renderPushUI(); } return; }
+    const reg = await navigator.serviceWorker.ready;
+    const sub = await reg.pushManager.getSubscription();
+    if (pushState.busy) return;
+    pushState.mode = sub ? "on" : "off";
+  } catch (e) {
+    if (pushState.busy) return;
+    pushState.mode = pushSupported() ? "off" : "unsupported";
+  }
+  renderPushUI();
+}
+async function togglePush(){
+  if (pushState.busy) return;
+  const m = pushState.mode;
+  if (m === "unknown"){ refreshPush(); return; }
+  if (m === "unsupported"){ showToast("이 브라우저에서는 알림을 지원하지 않아요"); return; }
+  if (m === "denied"){ showToast("알림 권한이 꺼져 있어요. 브라우저 설정에서 허용으로 바꿔 주세요"); return; }
+  if (m === "on"){ disablePush(); return; }
+  enablePush();
+}
+async function enablePush(){
+  pushState.busy = true; renderPushUI();
+  let sub = null, ok = false;
+  try {
+    const perm = await Notification.requestPermission();
+    if (perm !== "granted"){
+      pushState.busy = false;
+      pushState.mode = perm === "denied" ? "denied" : "off";
+      renderPushUI();
+      if (perm === "denied") showToast("알림 권한이 꺼져 있어요");
+      return;
+    }
+    const reg = await navigator.serviceWorker.ready;
+    const key = pushB64ToU8(PUSH_VAPID);
+    try {
+      sub = await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: key });
+    } catch (e) {
+      const old = await reg.pushManager.getSubscription();
+      if (!old) throw e;
+      try { await old.unsubscribe(); } catch (e2) {}
+      sub = await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: key });
+    }
+    const res = await fetch(PUSH_HUB + "/subscribe", {
+      method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ app: PUSH_APP, subscription: typeof sub.toJSON === "function" ? sub.toJSON() : sub })
+    });
+    if (!res.ok) throw new Error("subscribe " + res.status);
+    ok = true;
+  } catch (e) { ok = false; }
+  pushState.busy = false;
+  if (ok){
+    pushState.mode = "on"; renderPushUI(); showToast("새 세일 알림을 켰어요");
+    return;
+  }
+  if (sub){ try { await sub.unsubscribe(); } catch (e) {} }
+  pushState.mode = !pushSupported() ? "unsupported" : (Notification.permission === "denied" ? "denied" : "off");
+  renderPushUI(); showToast("알림을 켜지 못했어요. 잠시 뒤 다시 시도해 주세요");
+}
+async function disablePush(){
+  pushState.busy = true; renderPushUI();
+  let ok = true;
+  try {
+    const reg = await navigator.serviceWorker.ready;
+    const sub = await reg.pushManager.getSubscription();
+    if (sub){
+      const endpoint = sub.endpoint;
+      try { await sub.unsubscribe(); } catch (e) { ok = false; }
+      try {
+        await fetch(PUSH_HUB + "/unsubscribe", {
+          method: "POST", headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ app: PUSH_APP, endpoint: endpoint })
+        });
+      } catch (e) {}
+    }
+  } catch (e) { ok = false; }
+  pushState.busy = false;
+  if (ok){
+    pushState.mode = (pushSupported() && Notification.permission === "denied") ? "denied" : "off";
+    renderPushUI(); showToast("새 세일 알림을 껐어요");
+  } else {
+    pushState.mode = "off"; renderPushUI(); showToast("알림을 끄지 못했어요. 잠시 뒤 다시 시도해 주세요");
+  }
+}
+document.addEventListener("visibilitychange", () => { if (!document.hidden && !pushState.busy) refreshPush(); });
+
 /* ───────── 알림 (앱 내 알림함) ───────── */
 function alertItems(){
   const items = [];
@@ -1365,8 +1490,10 @@ function inQuietNow(){
 function renderAlerts(){
   const items = alertItems();
   const el = $("alertList");
+  renderPushUI();
+  if (pushState.mode === "unknown") refreshPush();
   if (!items.length){
-    el.innerHTML = appEmptyHTML("bell", "아직 알림이 없어요", "찜한 할인과 관심 브랜드의 새 소식이 여기에 모여요. 푸시 발송은 미연동이라 앱 안에서만 보여드려요.",
+    el.innerHTML = appEmptyHTML("bell", "아직 알림이 없어요", "찜한 할인과 관심 브랜드의 새 소식이 여기에 모여요. 위의 ‘새 세일 알림 받기’를 켜면 새 세일을 브라우저 알림으로도 받을 수 있어요.",
       '<button class="btn ghost" type="button" data-panel="notify">알림 설정 열기</button>');
     updateBadges();
     return;
@@ -1812,7 +1939,7 @@ function offlineHTML(arg){
 }
 function deniedHTML(){
   return statePage("권한이 꺼져 있어요", "bell", "권한이 꺼져 있어요",
-    "알림 권한이 꺼져 있어요. 이 기기 설정에서 권한을 바꿀 수 있어요. (이 웹 버전은 푸시 발송 미연동 · 앱 내 알림함만 지원)",
+    "알림 권한이 꺼져 있어요. 브라우저·기기 설정에서 알림 권한을 허용으로 바꾼 뒤 알림 탭의 ‘새 세일 알림 받기’를 다시 켜 주세요.",
     '<button class="btn ghost" type="button" data-back>닫기</button>');
 }
 
@@ -1857,7 +1984,8 @@ function fontHTML(){
 function notifyHTML(){
   return pageHead("할인 알림")
     + '<div class="pbody">'
-    + '<div class="condbox"><b>푸시 알림 발송은 미연동</b>이에요. 여기서 켜고 끄는 설정은 <b>앱 내 알림함</b>에만 적용됩니다.</div>'
+    + '<div data-push-box>' + pushCardHTML() + '</div>'
+    + '<div class="condbox">여기서 켜고 끄는 설정은 <b>앱 내 알림함</b>에 적용돼요. 브라우저 알림(웹 푸시)은 위의 <b>새 세일 알림 받기</b>에서 따로 켭니다.</div>'
     + '<button class="lrow" type="button" data-ntog="brandNew"><span class="lico">' + ICON.heart + '</span><span class="ltxt"><b>관심 브랜드 새 행사</b><span>별표한 브랜드에 새 행사가 올라오면</span></span><span class="sw" role="switch" aria-checked="' + !!notifyPrefs.brandNew + '"><i></i></span></button>'
     + '<button class="lrow" type="button" data-ntog="dayBefore"><span class="lico">' + ICON.clock + '</span><span class="ltxt"><b>마감 하루 전</b><span>찜한 행사가 내일·오늘 끝나면</span></span><span class="sw" role="switch" aria-checked="' + !!notifyPrefs.dayBefore + '"><i></i></span></button>'
     + '<button class="lrow" type="button" data-panel="quiet"><span class="lico">' + ICON.clock + '</span><span class="ltxt"><b>방해 금지 시간</b></span><span class="lval">' + esc(quietLabel()) + '</span>' + ICON.chev + '</button>'
@@ -1880,7 +2008,7 @@ function quietHTML(){
 function permissionHTML(){
   return pageHead("알림을 받을까요")
     + '<div class="pbody">'
-    + '<div class="condbox">관심 브랜드와 찜한 행사 소식만 알려드려요. 다만 이 앱 버전은 웹·네이티브 푸시가 연결되어 있지 않아 <b>앱 내 알림함만 지원</b>합니다. (기기 푸시 권한 요청은 하지 않아요.)</div>'
+    + '<div class="condbox">관심 브랜드와 찜한 행사 소식은 이 기기의 <b>앱 내 알림함</b>에 모아 드려요. 새 세일을 브라우저 알림(웹 푸시)으로도 받으려면 알림 탭의 <b>새 세일 알림 받기</b>를 켜 주세요.</div>'
     + '<div style="padding:8px 0"><button class="btn" type="button" data-permit-ok>알림함에서 받기</button></div>'
     + '<button class="lrow" type="button" data-permit-later><span class="ltxt"><b>나중에</b></span>' + ICON.chev + '</button>'
     + '</div>';
@@ -1888,10 +2016,10 @@ function permissionHTML(){
 function privacyHTML(){
   return pageHead("개인정보와 권한")
     + '<div class="pbody">'
-    + '<div class="condbox">소문은 회원가입이 없고, 찜·관심 브랜드·설정은 이 기기의 브라우저 저장소에만 남습니다. 서버로 보내지 않아요.</div>'
+    + '<div class="condbox">소문은 회원가입이 없고, 찜·관심 브랜드·설정은 이 기기의 브라우저 저장소에만 남습니다. 서버로 보내지 않아요. 다만 ‘새 세일 알림 받기’를 켜면 브라우저가 만든 푸시 구독 주소 하나만 알림 발송 서버(Cloudflare Workers)에 저장되고, 끄면 지워집니다.</div>'
     + '<a class="lrow" href="privacy.html" target="_blank" rel="noopener"><span class="lico">' + ICON.doc + '</span><span class="ltxt"><b>개인정보 처리방침</b><span>privacy.html</span></span>' + ICON.chev + '</a>'
     + '<button class="lrow" type="button" data-perm-note><span class="lico">' + ICON.gear + '</span><span class="ltxt"><b>권한 관리</b><span>기기 설정에서 변경</span></span>' + ICON.chev + '</button>'
-    + '<p class="footnote">이 웹 버전은 위치·연락처·알림 권한을 요청하지 않습니다. 기기에 저장된 값은 브라우저 설정에서 지울 수 있어요.</p>'
+    + '<p class="footnote">이 웹 버전은 위치·연락처 권한을 요청하지 않습니다. 알림 권한은 ‘새 세일 알림 받기’를 직접 켤 때만 요청해요. 기기에 저장된 값은 브라우저 설정에서 지울 수 있어요.</p>'
     + '</div>';
 }
 function aboutHTML(){
@@ -2127,6 +2255,7 @@ function openPanelByName(name, arg){
   }
   if (name === "search"){ ui.searchQ = ""; ui.focusSearch = true; pushPanel("search"); return; }
   if (name === "permission"){ ui.pendingNotify = "brandNew"; pushPanel("permission"); return; }
+  if (name === "notify"){ refreshPush(); }
   if (SHEET_PANELS[name] || PAGE_PANELS[name]){ pushPanel(name, arg); return; }
 }
 
@@ -2159,6 +2288,9 @@ document.addEventListener("click", ev => {
   /* 5) 브랜드 시트 */
   const br = closest("[data-brand]");
   if (br){ ev.preventDefault(); pushPanel("brand", br.dataset.brand); return; }
+
+  /* 5.5) 웹 푸시 켜기/끄기 */
+  if (closest("[data-push-toggle]")){ ev.preventDefault(); togglePush(); return; }
 
   /* 6) 패널 열기 */
   const pan = closest("[data-panel]");
@@ -2325,7 +2457,7 @@ document.addEventListener("click", ev => {
     while (st.length && st[st.length - 1].name === "permission") st.pop();
     renderPanels(true);
     renderAlerts();
-    showToast("앱 내 알림함에 표시할게요 (푸시 미연동)");
+    showToast("앱 내 알림함에 표시할게요");
     return;
   }
   if (closest("[data-permit-later]")){
@@ -2498,10 +2630,12 @@ window.addEventListener("focus", refreshToday);
 window.addEventListener("online", () => { refreshToday(); });
 window.addEventListener("offline", () => { /* 데이터는 내장 — 목록은 그대로 보인다 */ });
 
-/* ───────── PWA 서비스워커 (기존 그대로) ───────── */
+/* ───────── PWA 서비스워커 ───────── */
 if ("serviceWorker" in navigator && location.protocol.startsWith("http")){
-  window.addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
+  window.addEventListener("load", () => navigator.serviceWorker.register("sw.js").then(() => navigator.serviceWorker.ready).then(() => { refreshPush(); }).catch(() => {}));
 }
+renderPushUI();
+refreshPush();
 
 /* ───────── 뒤로가기 — 시트 → 페이지 → 탭 루트 → 두 번 누르면 종료 ───────── */
 function armBackGuard(){ if (guardArmed) return; try { history.pushState(BACK_GUARD, "", location.href); guardArmed = true; } catch (e) {} }
