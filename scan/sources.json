@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24",
-  "note": "공식몰 워치리스트 15582곳 · 2026-12-24 데일리 확대(+28곳) · 도메인 만료 1곳 정리",
+  "updated": "2026-12-25",
+  "note": "공식몰 워치리스트 15582곳 · 2026-12-24 데일리 확대(+28곳) · 도메인 만료 1곳 정리 · 2026-12-25 카테고리 전수 점검(퍼피즈 수정 + 오분류 재분류) · 2026-12-25 브랜드 아닌 등재 141곳 정리",
   "sources": [
     {
       "id": "samsung",
@@ -6509,7 +6509,7 @@
     {
       "id": "momos",
       "brand": "모모스커피",
-      "category": "라이프",
+      "category": "음식",
       "domain": "momos.co.kr",
       "sale_page": "https://momos.co.kr/",
       "home": "https://momos.co.kr/",
@@ -6518,7 +6518,7 @@
     {
       "id": "bluebottle",
       "brand": "블루보틀",
-      "category": "라이프",
+      "category": "음식",
       "domain": "bluebottlecoffee.com",
       "sale_page": "https://bluebottlecoffee.com/us/eng/black-friday-sale",
       "home": "https://bluebottlecoffee.com/us/eng",
@@ -9855,7 +9855,7 @@
     {
       "id": "samchuly",
       "brand": "삼천리자전거",
-      "category": "라이프",
+      "category": "키즈·취미",
       "domain": "samchuly.co.kr",
       "sale_page": "https://samchuly.co.kr/",
       "home": "https://samchuly.co.kr/",
@@ -10360,7 +10360,7 @@
     {
       "id": "theye",
       "brand": "더예한복",
-      "category": "키즈·취미",
+      "category": "패션",
       "domain": "m.the-ye.com",
       "sale_page": "https://m.the-ye.com/",
       "home": "https://m.the-ye.com/",
@@ -10432,7 +10432,7 @@
     {
       "id": "renomaswim",
       "brand": "레노마수영복",
-      "category": "키즈·취미",
+      "category": "패션",
       "domain": "renomaswim.net",
       "sale_page": "https://renomaswim.net/",
       "home": "https://renomaswim.net/",
@@ -16259,7 +16259,7 @@
     {
       "id": "megacoffee",
       "brand": "메가커피",
-      "category": "라이프",
+      "category": "음식",
       "domain": "megacoffee.co.kr",
       "sale_page": "https://megacoffee.co.kr/",
       "home": "https://megacoffee.co.kr/",
@@ -18032,7 +18032,7 @@
     {
       "id": "brio",
       "brand": "브리오",
-      "category": "라이프",
+      "category": "음식",
       "domain": "briovitamin.com",
       "sale_page": "https://briovitamin.com/",
       "home": "https://briovitamin.com/",
@@ -18221,7 +18221,7 @@
     {
       "id": "brand253",
       "brand": "1킬로커피",
-      "category": "라이프",
+      "category": "음식",
       "domain": "1kgcoffee.co.kr",
       "sale_page": "https://1kgcoffee.co.kr/",
       "home": "https://1kgcoffee.co.kr/",
@@ -18230,7 +18230,7 @@
     {
       "id": "brand254",
       "brand": "위트러스트커피",
-      "category": "라이프",
+      "category": "음식",
       "domain": "wetrust.co.kr",
       "sale_page": "https://wetrust.co.kr/",
       "home": "https://wetrust.co.kr/",
@@ -18239,7 +18239,7 @@
     {
       "id": "brand255",
       "brand": "양지홍삼 본사",
-      "category": "라이프",
+      "category": "음식",
       "domain": "samsamo.net",
       "sale_page": "https://samsamo.net/",
       "home": "https://samsamo.net/",
@@ -18257,7 +18257,7 @@
     {
       "id": "brand257",
       "brand": "김정환홍삼",
-      "category": "라이프",
+      "category": "음식",
       "domain": "goldsammall.com",
       "sale_page": "https://goldsammall.com/",
       "home": "https://goldsammall.com/",
@@ -18266,7 +18266,7 @@
     {
       "id": "brand258",
       "brand": "과일대학",
-      "category": "라이프",
+      "category": "음식",
       "domain": "fruitunivs.com",
       "sale_page": "https://fruitunivs.com/",
       "home": "https://fruitunivs.com/",
@@ -18572,7 +18572,7 @@
     {
       "id": "munguking",
       "brand": "문구대통령",
-      "category": "라이프",
+      "category": "잡화",
       "domain": "munguking.com",
       "sale_page": "https://munguking.com/",
       "home": "https://munguking.com/",
@@ -18617,7 +18617,7 @@
     {
       "id": "cafeus",
       "brand": "커피마켓어스",
-      "category": "라이프",
+      "category": "음식",
       "domain": "cafeus.kr",
       "sale_page": "https://cafeus.kr/",
       "home": "https://cafeus.kr/",
@@ -19310,7 +19310,7 @@
     {
       "id": "coffeebean",
       "brand": "커피빈",
-      "category": "라이프",
+      "category": "음식",
       "domain": "coffeebeankorea.com",
       "sale_page": "https://coffeebeankorea.com/",
       "home": "https://coffeebeankorea.com/",
@@ -19454,7 +19454,7 @@
     {
       "id": "dessertco",
       "brand": "디저트코",
-      "category": "라이프",
+      "category": "음식",
       "domain": "dessertco.co.kr",
       "sale_page": "https://dessertco.co.kr/",
       "home": "https://dessertco.co.kr/",
@@ -19580,7 +19580,7 @@
     {
       "id": "craftshop",
       "brand": "특별한공예샵",
-      "category": "라이프",
+      "category": "키즈·취미",
       "domain": "craftshop.co.kr",
       "sale_page": "https://craftshop.co.kr/",
       "home": "https://craftshop.co.kr/",
@@ -19751,7 +19751,7 @@
     {
       "id": "missul",
       "brand": "미술닷컴",
-      "category": "라이프",
+      "category": "키즈·취미",
       "domain": "missul.com",
       "sale_page": "https://missul.com/",
       "home": "https://missul.com/",
@@ -19922,7 +19922,7 @@
     {
       "id": "fishinggroup",
       "brand": "만어낚시",
-      "category": "패션",
+      "category": "키즈·취미",
       "domain": "fishinggroup.co.kr",
       "sale_page": "https://fishinggroup.co.kr/",
       "home": "https://fishinggroup.co.kr/",
@@ -20039,7 +20039,7 @@
     {
       "id": "dessertgenie",
       "brand": "디저트지니",
-      "category": "라이프",
+      "category": "음식",
       "domain": "dessertgenie.co.kr",
       "sale_page": "https://dessertgenie.co.kr/",
       "home": "https://dessertgenie.co.kr/",
@@ -20102,7 +20102,7 @@
     {
       "id": "awine",
       "brand": "에이와인",
-      "category": "라이프",
+      "category": "음식",
       "domain": "awine.kr",
       "sale_page": "https://awine.kr/",
       "home": "https://awine.kr/",
@@ -20273,7 +20273,7 @@
     {
       "id": "thesaltfarm",
       "brand": "주원염전",
-      "category": "라이프",
+      "category": "음식",
       "domain": "thesaltfarm.co.kr",
       "sale_page": "https://thesaltfarm.co.kr/",
       "home": "https://thesaltfarm.co.kr/",
@@ -20345,7 +20345,7 @@
     {
       "id": "xwine",
       "brand": "엑스와인",
-      "category": "라이프",
+      "category": "음식",
       "domain": "xwine.club",
       "sale_page": "https://xwine.club/",
       "home": "https://xwine.club/",
@@ -20399,7 +20399,7 @@
     {
       "id": "grsmall",
       "brand": "그린스토어",
-      "category": "라이프",
+      "category": "음식",
       "domain": "grsmall.co.kr",
       "sale_page": "https://grsmall.co.kr/",
       "home": "https://grsmall.co.kr/",
@@ -20444,7 +20444,7 @@
     {
       "id": "maesilfarm",
       "brand": "하동매실농장",
-      "category": "라이프",
+      "category": "음식",
       "domain": "maesilfarm.com",
       "sale_page": "https://maesilfarm.com/",
       "home": "https://maesilfarm.com/",
@@ -20750,7 +20750,7 @@
     {
       "id": "aluxdrone-com",
       "brand": "에이럭스",
-      "category": "키즈·취미",
+      "category": "가전·디지털",
       "domain": "aluxdrone.com",
       "sale_page": "https://aluxdrone.com/",
       "home": "https://aluxdrone.com/",
@@ -21191,7 +21191,7 @@
     {
       "id": "fruitnara-co-kr",
       "brand": "과일나라",
-      "category": "라이프",
+      "category": "음식",
       "domain": "fruitnara.co.kr",
       "sale_page": "https://www.fruitnara.co.kr/",
       "home": "https://www.fruitnara.co.kr/",
@@ -21200,7 +21200,7 @@
     {
       "id": "freshmeal-co-kr",
       "brand": "프레시밀",
-      "category": "라이프",
+      "category": "음식",
       "domain": "freshmeal.co.kr",
       "sale_page": "https://m.freshmeal.co.kr/",
       "home": "https://m.freshmeal.co.kr/",
@@ -22127,7 +22127,7 @@
     {
       "id": "seoyei-co-kr",
       "brand": "서예아이",
-      "category": "라이프",
+      "category": "키즈·취미",
       "domain": "seoyei.co.kr",
       "sale_page": "https://m.seoyei.co.kr/",
       "home": "https://m.seoyei.co.kr/",
@@ -22892,7 +22892,7 @@
     {
       "id": "sf-fd-com",
       "brand": "서울식품",
-      "category": "라이프",
+      "category": "음식",
       "domain": "sf-fd.com",
       "sale_page": "https://m.sf-fd.com/",
       "home": "https://m.sf-fd.com/",
@@ -26725,7 +26725,7 @@
     {
       "id": "doongzzang-com",
       "brand": "둥짱양말",
-      "category": "잡화",
+      "category": "패션",
       "domain": "doongzzang.com",
       "sale_page": "https://doongzzang.com/",
       "home": "https://doongzzang.com/",
@@ -27716,7 +27716,7 @@
     {
       "id": "tieknittie-com",
       "brand": "타이니트타이",
-      "category": "잡화",
+      "category": "패션",
       "domain": "tieknittie.com",
       "sale_page": "https://tieknittie.com/",
       "home": "https://tieknittie.com/",
@@ -29851,7 +29851,7 @@
     {
       "id": "banchan365-com",
       "brand": "반찬365",
-      "category": "라이프",
+      "category": "음식",
       "domain": "banchan365.com",
       "sale_page": "https://banchan365.com/",
       "home": "https://banchan365.com/",
@@ -31057,7 +31057,7 @@
     {
       "id": "shakebaby-co-kr",
       "brand": "쉐이크베이비",
-      "category": "라이프",
+      "category": "음식",
       "domain": "shakebaby.co.kr",
       "sale_page": "https://shakebaby.co.kr/",
       "home": "https://shakebaby.co.kr/",
@@ -31138,7 +31138,7 @@
     {
       "id": "ssabongchocolate-com",
       "brand": "샵봉초콜릿",
-      "category": "라이프",
+      "category": "음식",
       "domain": "ssabongchocolate.com",
       "sale_page": "https://ssabongchocolate.com/",
       "home": "https://ssabongchocolate.com/",
@@ -32290,7 +32290,7 @@
     {
       "id": "bbagio-com",
       "brand": "바지오",
-      "category": "뷰티",
+      "category": "음식",
       "domain": "bbagio.com",
       "sale_page": "https://bbagio.com/",
       "home": "https://bbagio.com/",
@@ -35090,15 +35090,6 @@
       "listing": "html"
     },
     {
-      "id": "kmib-co-kr",
-      "brand": "국민일보",
-      "category": "음식",
-      "domain": "kmib.co.kr",
-      "sale_page": "https://kmib.co.kr/",
-      "home": "https://kmib.co.kr/",
-      "listing": "html"
-    },
-    {
       "id": "kmong-com",
       "brand": "크몽",
       "category": "가전·디지털",
@@ -35928,7 +35919,7 @@
     {
       "id": "myungga-com",
       "brand": "커피명가",
-      "category": "라이프",
+      "category": "음식",
       "domain": "myungga.com",
       "sale_page": "https://myungga.com/",
       "home": "https://myungga.com/",
@@ -36696,15 +36687,6 @@
       "domain": "protectlab.shop",
       "sale_page": "https://protectlab.shop/",
       "home": "https://protectlab.shop/",
-      "listing": "html"
-    },
-    {
-      "id": "psdetector-co-kr",
-      "brand": "큰손탐지기",
-      "category": "라이프",
-      "domain": "psdetector.co.kr",
-      "sale_page": "https://psdetector.co.kr/",
-      "home": "https://psdetector.co.kr/",
       "listing": "html"
     },
     {
@@ -39984,15 +39966,6 @@
       "listing": "html"
     },
     {
-      "id": "ddpdesignstore-org",
-      "brand": "DDP디자인스토어",
-      "category": "라이프",
-      "domain": "ddpdesignstore.org",
-      "sale_page": "https://ddpdesignstore.org/",
-      "home": "https://ddpdesignstore.org/",
-      "listing": "html"
-    },
-    {
       "id": "dealpang-com",
       "brand": "딜팡",
       "category": "잡화",
@@ -40720,15 +40693,6 @@
       "domain": "gaonfood.com",
       "sale_page": "https://gaonfood.com/",
       "home": "https://gaonfood.com/",
-      "listing": "html"
-    },
-    {
-      "id": "gaonnaon-kr",
-      "brand": "가온동물병원",
-      "category": "라이프",
-      "domain": "gaonnaon.kr",
-      "sale_page": "https://gaonnaon.kr/",
-      "home": "https://gaonnaon.kr/",
       "listing": "html"
     },
     {
@@ -42102,7 +42066,7 @@
     {
       "id": "lietokorea-com",
       "brand": "리에또베이비",
-      "category": "라이프",
+      "category": "키즈·취미",
       "domain": "lietokorea.com",
       "sale_page": "https://lietokorea.com/",
       "home": "https://lietokorea.com/",
@@ -43564,7 +43528,7 @@
     {
       "id": "passetnail-com",
       "brand": "파셋",
-      "category": "라이프",
+      "category": "뷰티",
       "domain": "passetnail.com",
       "sale_page": "https://passetnail.com/",
       "home": "https://passetnail.com/",
@@ -43853,13 +43817,14 @@
     },
     {
       "id": "ppz-kr",
-      "brand": "PPZ",
-      "category": "음식",
+      "brand": "퍼피즈(PPZ)",
+      "category": "라이프",
       "domain": "ppz.kr",
       "sale_page": "https://ppz.kr/",
       "home": "https://ppz.kr/",
       "listing": "html",
-      "note": "영문 표기 브랜드"
+      "note": "영문 표기 브랜드 · 2026-12-25 브랜드명 PPZ→퍼피즈(PPZ)·카테고리 음식→라이프(반려동물 화식·간식·용품)",
+      "brand_en": "PPZ"
     },
     {
       "id": "preventra-co-kr",
@@ -44923,15 +44888,6 @@
       "listing": "html"
     },
     {
-      "id": "tinfra-com",
-      "brand": "티인프라",
-      "category": "라이프",
-      "domain": "tinfra.com",
-      "sale_page": "https://tinfra.com/",
-      "home": "https://tinfra.com/",
-      "listing": "html"
-    },
-    {
       "id": "tinystep-co-kr",
       "brand": "타이니스텝",
       "category": "키즈·취미",
@@ -44961,7 +44917,7 @@
     {
       "id": "tkfishing-co-kr",
       "brand": "통큰낚시",
-      "category": "라이프",
+      "category": "키즈·취미",
       "domain": "tkfishing.co.kr",
       "sale_page": "https://tkfishing.co.kr/",
       "home": "https://tkfishing.co.kr/",
@@ -45438,7 +45394,7 @@
     {
       "id": "xn-bb0by98bdsa19noon-kr",
       "brand": "해찬골벌꿀농원",
-      "category": "라이프",
+      "category": "음식",
       "domain": "xn--bb0by98bdsa19noon.kr",
       "sale_page": "https://xn--bb0by98bdsa19noon.kr/",
       "home": "https://xn--bb0by98bdsa19noon.kr/",
@@ -47103,15 +47059,6 @@
       "home": "https://ingong.co.kr/",
       "listing": "html",
       "note": "영문 표기 브랜드"
-    },
-    {
-      "id": "inside-ampm-co-kr",
-      "brand": "마케팅 인사이드",
-      "category": "가전·디지털",
-      "domain": "inside.ampm.co.kr",
-      "sale_page": "https://inside.ampm.co.kr/",
-      "home": "https://inside.ampm.co.kr/",
-      "listing": "html"
     },
     {
       "id": "intensebeauty-kr",
@@ -49007,7 +48954,7 @@
     {
       "id": "yellow-kids-com",
       "brand": "옐로우키즈",
-      "category": "잡화",
+      "category": "키즈·취미",
       "domain": "yellow-kids.com",
       "sale_page": "https://yellow-kids.com/",
       "home": "https://yellow-kids.com/",
@@ -49434,7 +49381,7 @@
     {
       "id": "akitz-co-kr",
       "brand": "뷰티 미용용품 아키즈코리아",
-      "category": "가전·디지털",
+      "category": "뷰티",
       "domain": "akitz.co.kr",
       "sale_page": "https://akitz.co.kr/",
       "home": "https://akitz.co.kr/",
@@ -49456,15 +49403,6 @@
       "domain": "aladdinplaza.com",
       "sale_page": "https://aladdinplaza.com/",
       "home": "https://aladdinplaza.com/",
-      "listing": "html"
-    },
-    {
-      "id": "alba-co-kr",
-      "brand": "모든 생애 모든 알바 알바천국",
-      "category": "라이프",
-      "domain": "alba.co.kr",
-      "sale_page": "https://alba.co.kr/",
-      "home": "https://alba.co.kr/",
       "listing": "html"
     },
     {
@@ -49632,16 +49570,6 @@
       "sale_page": "https://anttsienne.com/",
       "home": "https://anttsienne.com/",
       "listing": "html"
-    },
-    {
-      "id": "apkmodev-com",
-      "brand": "APKMODEV",
-      "category": "키즈·취미",
-      "domain": "apkmodev.com",
-      "sale_page": "https://apkmodev.com/",
-      "home": "https://apkmodev.com/",
-      "listing": "html",
-      "note": "영문 표기 브랜드"
     },
     {
       "id": "applb-com",
@@ -49874,7 +49802,7 @@
     {
       "id": "babymommom-co-kr",
       "brand": "베이비맘 아동복",
-      "category": "패션",
+      "category": "키즈·취미",
       "domain": "babymommom.co.kr",
       "sale_page": "https://babymommom.co.kr/",
       "home": "https://babymommom.co.kr/",
@@ -50082,7 +50010,7 @@
     {
       "id": "beautyo-co-kr",
       "brand": "뷰티오 미용재료",
-      "category": "가전·디지털",
+      "category": "뷰티",
       "domain": "beautyo.co.kr",
       "sale_page": "https://beautyo.co.kr/",
       "home": "https://beautyo.co.kr/",
@@ -50215,15 +50143,6 @@
       "domain": "birinnemall.com",
       "sale_page": "https://birinnemall.com/",
       "home": "https://birinnemall.com/",
-      "listing": "html"
-    },
-    {
-      "id": "biz-atalk-co-kr",
-      "brand": "아톡비즈",
-      "category": "라이프",
-      "domain": "biz.atalk.co.kr",
-      "sale_page": "https://biz.atalk.co.kr/",
-      "home": "https://biz.atalk.co.kr/",
       "listing": "html"
     },
     {
@@ -50432,7 +50351,7 @@
     {
       "id": "boondog-co-kr",
       "brand": "분독 온라인",
-      "category": "패션",
+      "category": "라이프",
       "domain": "boondog.co.kr",
       "sale_page": "https://boondog.co.kr/",
       "home": "https://boondog.co.kr/",
@@ -50445,15 +50364,6 @@
       "domain": "boracom.kr",
       "sale_page": "https://boracom.kr/",
       "home": "https://boracom.kr/",
-      "listing": "html"
-    },
-    {
-      "id": "bosscalcul-com",
-      "brand": "자영업자 순이익·수수료 계산기 모음",
-      "category": "패션",
-      "domain": "bosscalcul.com",
-      "sale_page": "https://bosscalcul.com/",
-      "home": "https://bosscalcul.com/",
       "listing": "html"
     },
     {
@@ -50530,15 +50440,6 @@
       "listing": "html"
     },
     {
-      "id": "bro-tjinmoney-com",
-      "brand": "바로가기",
-      "category": "라이프",
-      "domain": "bro.tjinmoney.com",
-      "sale_page": "https://bro.tjinmoney.com/",
-      "home": "https://bro.tjinmoney.com/",
-      "listing": "html"
-    },
-    {
       "id": "brosncompany-co-kr",
       "brand": "brosncompany",
       "category": "라이프",
@@ -50605,7 +50506,7 @@
     {
       "id": "camsemgol-com",
       "brand": "참샘골 호박농원",
-      "category": "잡화",
+      "category": "음식",
       "domain": "camsemgol.com",
       "sale_page": "https://camsemgol.com/",
       "home": "https://camsemgol.com/",
@@ -50618,15 +50519,6 @@
       "domain": "capstonemall.co.kr",
       "sale_page": "https://capstonemall.co.kr/",
       "home": "https://capstonemall.co.kr/",
-      "listing": "html"
-    },
-    {
-      "id": "cardiy-kr",
-      "brand": "카다이",
-      "category": "라이프",
-      "domain": "cardiy.kr",
-      "sale_page": "https://cardiy.kr/",
-      "home": "https://cardiy.kr/",
       "listing": "html"
     },
     {
@@ -50655,15 +50547,6 @@
       "domain": "catchmepatch.com",
       "sale_page": "https://catchmepatch.com/",
       "home": "https://catchmepatch.com/",
-      "listing": "html"
-    },
-    {
-      "id": "cattery-co-kr",
-      "brand": "고양이분양 강아지분양 캐터리",
-      "category": "라이프",
-      "domain": "cattery.co.kr",
-      "sale_page": "https://cattery.co.kr/",
-      "home": "https://cattery.co.kr/",
       "listing": "html"
     },
     {
@@ -51135,15 +51018,6 @@
       "listing": "html"
     },
     {
-      "id": "core-asiae-co-kr",
-      "brand": "아시아경제 CORE",
-      "category": "라이프",
-      "domain": "core.asiae.co.kr",
-      "sale_page": "https://core.asiae.co.kr/",
-      "home": "https://core.asiae.co.kr/",
-      "listing": "html"
-    },
-    {
       "id": "corelec-store",
       "brand": "코어랙",
       "category": "가전·디지털",
@@ -51421,7 +51295,7 @@
     {
       "id": "dangsanmall-com",
       "brand": "당산문구 쇼핑몰에 오신것을 환영합니다",
-      "category": "키즈·취미",
+      "category": "잡화",
       "domain": "dangsanmall.com",
       "sale_page": "https://dangsanmall.com/",
       "home": "https://dangsanmall.com/",
@@ -51778,7 +51652,7 @@
     {
       "id": "dnoir-co-kr",
       "brand": "드노아(DNOIR) 네일",
-      "category": "패션",
+      "category": "뷰티",
       "domain": "dnoir.co.kr",
       "sale_page": "https://dnoir.co.kr/",
       "home": "https://dnoir.co.kr/",
@@ -51810,16 +51684,6 @@
       "sale_page": "https://dogshower.co.kr/",
       "home": "https://dogshower.co.kr/",
       "listing": "html"
-    },
-    {
-      "id": "dol-momsdiary-co-kr",
-      "brand": "dol",
-      "category": "키즈·취미",
-      "domain": "dol.momsdiary.co.kr",
-      "sale_page": "https://dol.momsdiary.co.kr/",
-      "home": "https://dol.momsdiary.co.kr/",
-      "listing": "html",
-      "note": "영문 표기 브랜드"
     },
     {
       "id": "dong2shop-com",
@@ -52307,16 +52171,6 @@
       "listing": "html"
     },
     {
-      "id": "emf-kca-kr",
-      "brand": "emf",
-      "category": "잡화",
-      "domain": "emf.kca.kr",
-      "sale_page": "https://emf.kca.kr/",
-      "home": "https://emf.kca.kr/",
-      "listing": "html",
-      "note": "영문 표기 브랜드"
-    },
-    {
       "id": "encar-com",
       "brand": "내차팔기·내차사기",
       "category": "패션",
@@ -52364,7 +52218,7 @@
     {
       "id": "eqfishing-com",
       "brand": "eqfishing",
-      "category": "잡화",
+      "category": "키즈·취미",
       "domain": "eqfishing.com",
       "sale_page": "https://eqfishing.com/",
       "home": "https://eqfishing.com/",
@@ -52443,15 +52297,6 @@
       "domain": "eveningbell.kr",
       "sale_page": "https://eveningbell.kr/",
       "home": "https://eveningbell.kr/",
-      "listing": "html"
-    },
-    {
-      "id": "event-momsdiary-co-kr",
-      "brand": "맘스다이어리 이벤트 :",
-      "category": "키즈·취미",
-      "domain": "event.momsdiary.co.kr",
-      "sale_page": "https://event.momsdiary.co.kr/",
-      "home": "https://event.momsdiary.co.kr/",
       "listing": "html"
     },
     {
@@ -52546,15 +52391,6 @@
       "note": "영문 표기 브랜드"
     },
     {
-      "id": "fezh-kr",
-      "brand": "FEZH(페즈) 한남동 복합문화공간",
-      "category": "라이프",
-      "domain": "fezh.kr",
-      "sale_page": "https://fezh.kr/",
-      "home": "https://fezh.kr/",
-      "listing": "html"
-    },
-    {
       "id": "fffbakery-com",
       "brand": "프프프베이커리",
       "category": "음식",
@@ -52638,15 +52474,6 @@
       "listing": "html"
     },
     {
-      "id": "flasharch-com",
-      "brand": "플래시 게임 아카이브",
-      "category": "패션",
-      "domain": "flasharch.com",
-      "sale_page": "https://flasharch.com/",
-      "home": "https://flasharch.com/",
-      "listing": "html"
-    },
-    {
       "id": "florawellcare-com",
       "brand": "플로라웰",
       "category": "음식",
@@ -52662,15 +52489,6 @@
       "domain": "flowring.kr",
       "sale_page": "https://flowring.kr/",
       "home": "https://flowring.kr/",
-      "listing": "html"
-    },
-    {
-      "id": "fntoday-co-kr",
-      "brand": "파이낸스투데이",
-      "category": "라이프",
-      "domain": "fntoday.co.kr",
-      "sale_page": "https://fntoday.co.kr/",
-      "home": "https://fntoday.co.kr/",
       "listing": "html"
     },
     {
@@ -52707,15 +52525,6 @@
       "domain": "foody-buddy.com",
       "sale_page": "https://foody-buddy.com/",
       "home": "https://foody-buddy.com/",
-      "listing": "html"
-    },
-    {
-      "id": "forbeskorea-co-kr",
-      "brand": "포브스코리아",
-      "category": "라이프",
-      "domain": "forbeskorea.co.kr",
-      "sale_page": "https://forbeskorea.co.kr/",
-      "home": "https://forbeskorea.co.kr/",
       "listing": "html"
     },
     {
@@ -53078,15 +52887,6 @@
       "note": "영문 표기 브랜드"
     },
     {
-      "id": "gofesta-kr",
-      "brand": "축제갈땐? 고페스타",
-      "category": "라이프",
-      "domain": "gofesta.kr",
-      "sale_page": "https://gofesta.kr/",
-      "home": "https://gofesta.kr/",
-      "listing": "html"
-    },
-    {
       "id": "goldbeauty-co-kr",
       "brand": "금단미인",
       "category": "뷰티",
@@ -53263,16 +53063,6 @@
       "sale_page": "https://guitark.com/",
       "home": "https://guitark.com/",
       "listing": "html"
-    },
-    {
-      "id": "gutentagkorea-com",
-      "brand": "gutentagkorea",
-      "category": "라이프",
-      "domain": "gutentagkorea.com",
-      "sale_page": "https://gutentagkorea.com/",
-      "home": "https://gutentagkorea.com/",
-      "listing": "html",
-      "note": "영문 표기 브랜드"
     },
     {
       "id": "guwolsibil-com",
@@ -53520,15 +53310,6 @@
       "home": "https://hbhmall.co.kr/",
       "listing": "html",
       "note": "영문 표기 브랜드"
-    },
-    {
-      "id": "headlinejeju-co-kr",
-      "brand": "헤드라인제주",
-      "category": "라이프",
-      "domain": "headlinejeju.co.kr",
-      "sale_page": "https://headlinejeju.co.kr/",
-      "home": "https://headlinejeju.co.kr/",
-      "listing": "html"
     },
     {
       "id": "healosophy-co-kr",
@@ -53825,7 +53606,7 @@
     {
       "id": "homilfarm-co-kr",
       "brand": "하눅",
-      "category": "라이프",
+      "category": "음식",
       "domain": "homilfarm.co.kr",
       "sale_page": "https://homilfarm.co.kr/",
       "home": "https://homilfarm.co.kr/",
@@ -54360,7 +54141,7 @@
     {
       "id": "jenju-agapet-co-kr",
       "brand": "제주도감귤농장 뽕순이네",
-      "category": "라이프",
+      "category": "음식",
       "domain": "jenju.agapet.co.kr",
       "sale_page": "https://jenju.agapet.co.kr/",
       "home": "https://jenju.agapet.co.kr/",
@@ -54746,7 +54527,7 @@
     {
       "id": "kivitykids-co-kr",
       "brand": "kivity",
-      "category": "패션",
+      "category": "키즈·취미",
       "domain": "kivitykids.co.kr",
       "sale_page": "https://kivitykids.co.kr/",
       "home": "https://kivitykids.co.kr/",
@@ -54797,15 +54578,6 @@
       "domain": "koreajindodog.co.kr",
       "sale_page": "https://koreajindodog.co.kr/",
       "home": "https://koreajindodog.co.kr/",
-      "listing": "html"
-    },
-    {
-      "id": "korean-visitseoul-net",
-      "brand": "서울관광의 모든 것",
-      "category": "라이프",
-      "domain": "korean.visitseoul.net",
-      "sale_page": "https://korean.visitseoul.net/",
-      "home": "https://korean.visitseoul.net/",
       "listing": "html"
     },
     {
@@ -55059,7 +54831,7 @@
     {
       "id": "lavazzamall-com",
       "brand": "라바짜 원두",
-      "category": "라이프",
+      "category": "음식",
       "domain": "lavazzamall.com",
       "sale_page": "https://lavazzamall.com/",
       "home": "https://lavazzamall.com/",
@@ -55235,7 +55007,7 @@
     {
       "id": "lesnuances-co-kr",
       "brand": "레뉘앙스 퍼퓸",
-      "category": "패션",
+      "category": "뷰티",
       "domain": "lesnuances.co.kr",
       "sale_page": "https://lesnuances.co.kr/",
       "home": "https://lesnuances.co.kr/",
@@ -55425,7 +55197,7 @@
     {
       "id": "lookatmecos-co-kr",
       "brand": "룩앳미 코스메틱",
-      "category": "라이프",
+      "category": "뷰티",
       "domain": "lookatmecos.co.kr",
       "sale_page": "https://lookatmecos.co.kr/",
       "home": "https://lookatmecos.co.kr/",
@@ -55531,16 +55303,6 @@
       "sale_page": "https://lush.co.kr/",
       "home": "https://lush.co.kr/",
       "listing": "html"
-    },
-    {
-      "id": "luvduck-app",
-      "brand": "luvduck",
-      "category": "패션",
-      "domain": "luvduck.app",
-      "sale_page": "https://luvduck.app/",
-      "home": "https://luvduck.app/",
-      "listing": "html",
-      "note": "영문 표기 브랜드"
     },
     {
       "id": "luvhouse-co-kr",
@@ -55674,7 +55436,7 @@
     {
       "id": "makeapottery-com",
       "brand": "make a pottery",
-      "category": "패션",
+      "category": "라이프",
       "domain": "makeapottery.com",
       "sale_page": "https://makeapottery.com/",
       "home": "https://makeapottery.com/",
@@ -55837,15 +55599,6 @@
       "listing": "html"
     },
     {
-      "id": "medicallife-co-kr",
-      "brand": "메디컬라이프",
-      "category": "라이프",
-      "domain": "medicallife.co.kr",
-      "sale_page": "https://medicallife.co.kr/",
-      "home": "https://medicallife.co.kr/",
-      "listing": "html"
-    },
-    {
       "id": "medicore-mall-com",
       "brand": "메디코어",
       "category": "뷰티",
@@ -55903,30 +55656,12 @@
       "note": "영문 표기 브랜드"
     },
     {
-      "id": "melmuco-com",
-      "brand": "멜무코 Melmuco",
-      "category": "라이프",
-      "domain": "melmuco.com",
-      "sale_page": "https://melmuco.com/",
-      "home": "https://melmuco.com/",
-      "listing": "html"
-    },
-    {
       "id": "memilmarket-com",
       "brand": "메밀마켓",
       "category": "음식",
       "domain": "memilmarket.com",
       "sale_page": "https://memilmarket.com/",
       "home": "https://memilmarket.com/",
-      "listing": "html"
-    },
-    {
-      "id": "mental-momsdiary-co-kr",
-      "brand": "맘스 부모자녀 심리검사",
-      "category": "키즈·취미",
-      "domain": "mental.momsdiary.co.kr",
-      "sale_page": "https://mental.momsdiary.co.kr/",
-      "home": "https://mental.momsdiary.co.kr/",
       "listing": "html"
     },
     {
@@ -56055,16 +55790,6 @@
       "sale_page": "https://mini-palette.com/",
       "home": "https://mini-palette.com/",
       "listing": "html"
-    },
-    {
-      "id": "minicatmobile-co-kr",
-      "brand": "minicatmobile",
-      "category": "라이프",
-      "domain": "minicatmobile.co.kr",
-      "sale_page": "https://minicatmobile.co.kr/",
-      "home": "https://minicatmobile.co.kr/",
-      "listing": "html",
-      "note": "영문 표기 브랜드"
     },
     {
       "id": "miras-co-kr",
@@ -56251,16 +55976,6 @@
       "sale_page": "https://mommy-great.com/",
       "home": "https://mommy-great.com/",
       "listing": "html"
-    },
-    {
-      "id": "momsdiary-co-kr",
-      "brand": "momsdiary",
-      "category": "라이프",
-      "domain": "momsdiary.co.kr",
-      "sale_page": "https://momsdiary.co.kr/",
-      "home": "https://momsdiary.co.kr/",
-      "listing": "html",
-      "note": "영문 표기 브랜드"
     },
     {
       "id": "momshin-net",
@@ -56558,15 +56273,6 @@
       "listing": "html"
     },
     {
-      "id": "myhomelab-co-kr",
-      "brand": "마이홈랩",
-      "category": "라이프",
-      "domain": "myhomelab.co.kr",
-      "sale_page": "https://myhomelab.co.kr/",
-      "home": "https://myhomelab.co.kr/",
-      "listing": "html"
-    },
-    {
       "id": "naemall-co-kr",
       "brand": "천연사랑",
       "category": "뷰티",
@@ -56587,7 +56293,7 @@
     {
       "id": "nailbling-co-kr",
       "brand": "초특가 네일재료전문 네일블링",
-      "category": "라이프",
+      "category": "뷰티",
       "domain": "nailbling.co.kr",
       "sale_page": "https://nailbling.co.kr/",
       "home": "https://nailbling.co.kr/",
@@ -56774,15 +56480,6 @@
       "domain": "nigrinmall.com",
       "sale_page": "https://nigrinmall.com/",
       "home": "https://nigrinmall.com/",
-      "listing": "html"
-    },
-    {
-      "id": "njobler-net",
-      "brand": "1억뷰 N잡",
-      "category": "라이프",
-      "domain": "njobler.net",
-      "sale_page": "https://njobler.net/",
-      "home": "https://njobler.net/",
       "listing": "html"
     },
     {
@@ -57014,7 +56711,7 @@
     {
       "id": "nzisaver-com",
       "brand": "뉴질랜드 건강식품 세이버 SAVER",
-      "category": "뷰티",
+      "category": "음식",
       "domain": "nzisaver.com",
       "sale_page": "https://nzisaver.com/",
       "home": "https://nzisaver.com/",
@@ -57042,7 +56739,7 @@
     {
       "id": "obguitar-co-kr",
       "brand": "오봉기타",
-      "category": "라이프",
+      "category": "키즈·취미",
       "domain": "obguitar.co.kr",
       "sale_page": "https://obguitar.co.kr/",
       "home": "https://obguitar.co.kr/",
@@ -57479,15 +57176,6 @@
       "note": "영문 표기 브랜드"
     },
     {
-      "id": "peak-point-kr",
-      "brand": "피크포인트",
-      "category": "패션",
-      "domain": "peak-point.kr",
-      "sale_page": "https://peak-point.kr/",
-      "home": "https://peak-point.kr/",
-      "listing": "html"
-    },
-    {
       "id": "peggynco-co-kr",
       "brand": "패기앤코 :",
       "category": "패션",
@@ -57558,16 +57246,6 @@
       "sale_page": "https://phghomei.com/",
       "home": "https://phghomei.com/",
       "listing": "html"
-    },
-    {
-      "id": "photo-momsdiary-co-kr",
-      "brand": "photo",
-      "category": "키즈·취미",
-      "domain": "photo.momsdiary.co.kr",
-      "sale_page": "https://photo.momsdiary.co.kr/",
-      "home": "https://photo.momsdiary.co.kr/",
-      "listing": "html",
-      "note": "영문 표기 브랜드"
     },
     {
       "id": "phymongshe-co-kr",
@@ -57692,7 +57370,7 @@
     {
       "id": "pluswater-kr",
       "brand": "무타공 언더싱크 정수기",
-      "category": "패션",
+      "category": "가전·디지털",
       "domain": "pluswater.kr",
       "sale_page": "https://pluswater.kr/",
       "home": "https://pluswater.kr/",
@@ -57725,15 +57403,6 @@
       "domain": "poluet.com",
       "sale_page": "https://poluet.com/",
       "home": "https://poluet.com/",
-      "listing": "html"
-    },
-    {
-      "id": "poomgo-com",
-      "brand": "365일 가장 빠른 물류",
-      "category": "패션",
-      "domain": "poomgo.com",
-      "sale_page": "https://poomgo.com/",
-      "home": "https://poomgo.com/",
       "listing": "html"
     },
     {
@@ -58127,7 +57796,7 @@
     {
       "id": "riposonail-com",
       "brand": "리포소네일",
-      "category": "패션",
+      "category": "뷰티",
       "domain": "riposonail.com",
       "sale_page": "https://riposonail.com/",
       "home": "https://riposonail.com/",
@@ -58632,7 +58301,7 @@
     {
       "id": "seoilfarm-com",
       "brand": "서일농원",
-      "category": "잡화",
+      "category": "음식",
       "domain": "seoilfarm.com",
       "sale_page": "https://seoilfarm.com/",
       "home": "https://seoilfarm.com/",
@@ -58788,7 +58457,7 @@
     {
       "id": "shimroshop-co-kr",
       "brand": "심로악기",
-      "category": "가전·디지털",
+      "category": "키즈·취미",
       "domain": "shimroshop.co.kr",
       "sale_page": "https://shimroshop.co.kr/",
       "home": "https://shimroshop.co.kr/",
@@ -59099,16 +58768,6 @@
       "note": "영문 표기 브랜드"
     },
     {
-      "id": "snsnote-com",
-      "brand": "SNSnote",
-      "category": "라이프",
-      "domain": "snsnote.com",
-      "sale_page": "https://snsnote.com/",
-      "home": "https://snsnote.com/",
-      "listing": "html",
-      "note": "영문 표기 브랜드"
-    },
-    {
       "id": "sodastream-kr",
       "brand": "Sodastream Korea d2c",
       "category": "잡화",
@@ -59215,7 +58874,7 @@
     {
       "id": "songwolmall-com",
       "brand": "송월타올 정품 송월",
-      "category": "잡화",
+      "category": "라이프",
       "domain": "songwolmall.com",
       "sale_page": "https://songwolmall.com/",
       "home": "https://songwolmall.com/",
@@ -59473,7 +59132,7 @@
     {
       "id": "tablierkids-com",
       "brand": "따블리에",
-      "category": "패션",
+      "category": "키즈·취미",
       "domain": "tablierkids.com",
       "sale_page": "https://tablierkids.com/",
       "home": "https://tablierkids.com/",
@@ -59491,7 +59150,7 @@
     {
       "id": "taejofood-co-kr",
       "brand": "태조석갈비",
-      "category": "잡화",
+      "category": "음식",
       "domain": "taejofood.co.kr",
       "sale_page": "https://taejofood.co.kr/",
       "home": "https://taejofood.co.kr/",
@@ -59599,7 +59258,7 @@
     {
       "id": "tea-collective-com",
       "brand": "티컬렉티브",
-      "category": "뷰티",
+      "category": "음식",
       "domain": "tea-collective.com",
       "sale_page": "https://tea-collective.com/",
       "home": "https://tea-collective.com/",
@@ -59744,15 +59403,6 @@
       "listing": "html"
     },
     {
-      "id": "thefirstmcn-com",
-      "brand": "더퍼스트제너레이션",
-      "category": "라이프",
-      "domain": "thefirstmcn.com",
-      "sale_page": "https://thefirstmcn.com/",
-      "home": "https://thefirstmcn.com/",
-      "listing": "html"
-    },
-    {
       "id": "thehab-kr",
       "brand": "더햅",
       "category": "뷰티",
@@ -59881,15 +59531,6 @@
       "listing": "html"
     },
     {
-      "id": "thr-law-co-kr",
-      "brand": "법무법인 테헤란",
-      "category": "패션",
-      "domain": "thr-law.co.kr",
-      "sale_page": "https://thr-law.co.kr/",
-      "home": "https://thr-law.co.kr/",
-      "listing": "html"
-    },
-    {
       "id": "thyseoul-com",
       "brand": "THY Seoul",
       "category": "키즈·취미",
@@ -59938,31 +59579,12 @@
       "listing": "html"
     },
     {
-      "id": "tjinmoney-com",
-      "brand": "TJmoney",
-      "category": "라이프",
-      "domain": "tjinmoney.com",
-      "sale_page": "https://tjinmoney.com/",
-      "home": "https://tjinmoney.com/",
-      "listing": "html",
-      "note": "영문 표기 브랜드"
-    },
-    {
       "id": "tmcyou-com",
       "brand": "티엠씨유 tmcyou +행복쇼핑",
       "category": "뷰티",
       "domain": "tmcyou.com",
       "sale_page": "https://tmcyou.com/",
       "home": "https://tmcyou.com/",
-      "listing": "html"
-    },
-    {
-      "id": "today-azoomma-com",
-      "brand": "맘이슈",
-      "category": "라이프",
-      "domain": "today.azoomma.com",
-      "sale_page": "https://today.azoomma.com/",
-      "home": "https://today.azoomma.com/",
       "listing": "html"
     },
     {
@@ -60077,15 +59699,6 @@
       "listing": "html"
     },
     {
-      "id": "treepayments-net",
-      "brand": "트리페이먼츠",
-      "category": "패션",
-      "domain": "treepayments.net",
-      "sale_page": "https://treepayments.net/",
-      "home": "https://treepayments.net/",
-      "listing": "js"
-    },
-    {
       "id": "triplesens-com",
       "brand": "TRIP LE SENS",
       "category": "패션",
@@ -60102,16 +59715,6 @@
       "domain": "tripollar.co.kr",
       "sale_page": "https://tripollar.co.kr/",
       "home": "https://tripollar.co.kr/",
-      "listing": "html",
-      "note": "영문 표기 브랜드"
-    },
-    {
-      "id": "tripstore-kr",
-      "brand": "tripstore",
-      "category": "라이프",
-      "domain": "tripstore.kr",
-      "sale_page": "https://tripstore.kr/",
-      "home": "https://tripstore.kr/",
       "listing": "html",
       "note": "영문 표기 브랜드"
     },
@@ -60609,7 +60212,7 @@
     {
       "id": "welikefashion-co-kr",
       "brand": "위라이크",
-      "category": "라이프",
+      "category": "패션",
       "domain": "welikefashion.co.kr",
       "sale_page": "https://welikefashion.co.kr/",
       "home": "https://welikefashion.co.kr/",
@@ -60662,15 +60265,6 @@
       "home": "https://whye.kr/",
       "listing": "html",
       "note": "영문 표기 브랜드"
-    },
-    {
-      "id": "wikitree-co-kr",
-      "brand": "위키트리",
-      "category": "라이프",
-      "domain": "wikitree.co.kr",
-      "sale_page": "https://wikitree.co.kr/",
-      "home": "https://wikitree.co.kr/",
-      "listing": "html"
     },
     {
       "id": "wimstore-co-kr",
@@ -60765,15 +60359,6 @@
       "listing": "html"
     },
     {
-      "id": "works-whois-co-kr",
-      "brand": "그룹웨어·전자결재시스템",
-      "category": "뷰티",
-      "domain": "works.whois.co.kr",
-      "sale_page": "https://works.whois.co.kr/",
-      "home": "https://works.whois.co.kr/",
-      "listing": "html"
-    },
-    {
       "id": "xn-299ax50cwmf14d-com",
       "brand": "건풍바이오 고투카원",
       "category": "라이프",
@@ -60813,7 +60398,7 @@
     {
       "id": "xn-o70bt5rd1e5qdqa-com",
       "brand": "안녕미술아 I 만들기의 모든 것",
-      "category": "잡화",
+      "category": "키즈·취미",
       "domain": "xn--o70bt5rd1e5qdqa.com",
       "sale_page": "https://xn--o70bt5rd1e5qdqa.com/",
       "home": "https://xn--o70bt5rd1e5qdqa.com/",
@@ -61028,15 +60613,6 @@
       "listing": "html"
     },
     {
-      "id": "zdnet-co-kr",
-      "brand": "지디넷코리아",
-      "category": "라이프",
-      "domain": "zdnet.co.kr",
-      "sale_page": "https://zdnet.co.kr/",
-      "home": "https://zdnet.co.kr/",
-      "listing": "html"
-    },
-    {
       "id": "zenith-it-kr",
       "brand": "제니스 자사몰 브랜드 기획사",
       "category": "라이프",
@@ -61187,15 +60763,6 @@
       "listing": "html"
     },
     {
-      "id": "albamon-com",
-      "brand": "알바몬",
-      "category": "라이프",
-      "domain": "albamon.com",
-      "sale_page": "https://albamon.com/",
-      "home": "https://albamon.com/",
-      "listing": "html"
-    },
-    {
       "id": "allinone-boiler-com",
       "brand": "올인원 보일러",
       "category": "가전·디지털",
@@ -61248,15 +60815,6 @@
       "domain": "annsunny.co.kr",
       "sale_page": "https://annsunny.co.kr/",
       "home": "https://annsunny.co.kr/",
-      "listing": "html"
-    },
-    {
-      "id": "app-aiapp-help",
-      "brand": "AiApp · 말로 짓는 웹사이트",
-      "category": "키즈·취미",
-      "domain": "app.aiapp.help",
-      "sale_page": "https://app.aiapp.help/",
-      "home": "https://app.aiapp.help/",
       "listing": "html"
     },
     {
@@ -61396,16 +60954,6 @@
       "sale_page": "https://brillstone.kr/",
       "home": "https://brillstone.kr/",
       "listing": "html"
-    },
-    {
-      "id": "c-journal-co-kr",
-      "brand": "c-journal",
-      "category": "라이프",
-      "domain": "c-journal.co.kr",
-      "sale_page": "https://c-journal.co.kr/",
-      "home": "https://c-journal.co.kr/",
-      "listing": "html",
-      "note": "영문 표기 브랜드"
     },
     {
       "id": "carepod-co-kr",
@@ -61565,7 +61113,7 @@
     {
       "id": "dalcom-silver-com",
       "brand": "달콤실버-쥬얼리 악세사리",
-      "category": "라이프",
+      "category": "잡화",
       "domain": "dalcom-silver.com",
       "sale_page": "https://dalcom-silver.com/",
       "home": "https://dalcom-silver.com/",
@@ -61727,18 +61275,9 @@
       "listing": "html"
     },
     {
-      "id": "epnc-co-kr",
-      "brand": "테크월드",
-      "category": "패션",
-      "domain": "epnc.co.kr",
-      "sale_page": "https://epnc.co.kr/",
-      "home": "https://epnc.co.kr/",
-      "listing": "html"
-    },
-    {
       "id": "fishingbank-co-kr",
       "brand": "fishingbank",
-      "category": "패션",
+      "category": "키즈·취미",
       "domain": "fishingbank.co.kr",
       "sale_page": "https://fishingbank.co.kr/",
       "home": "https://fishingbank.co.kr/",
@@ -61764,15 +61303,6 @@
       "listing": "html"
     },
     {
-      "id": "freefont100-com",
-      "brand": "무료 한글폰트 다운로드",
-      "category": "뷰티",
-      "domain": "freefont100.com",
-      "sale_page": "https://freefont100.com/",
-      "home": "https://freefont100.com/",
-      "listing": "html"
-    },
-    {
       "id": "fri-official-kr",
       "brand": "프리 아뜰리에 Fri Atelier",
       "category": "잡화",
@@ -61788,15 +61318,6 @@
       "domain": "fsmall.kr",
       "sale_page": "https://fsmall.kr/",
       "home": "https://fsmall.kr/",
-      "listing": "html"
-    },
-    {
-      "id": "funding4u-co-kr",
-      "brand": "크라우드펀딩",
-      "category": "라이프",
-      "domain": "funding4u.co.kr",
-      "sale_page": "https://funding4u.co.kr/",
-      "home": "https://funding4u.co.kr/",
       "listing": "html"
     },
     {
@@ -61992,15 +61513,6 @@
       "note": "영문 표기 브랜드"
     },
     {
-      "id": "infotips24-com",
-      "brand": "인포팁스24",
-      "category": "가전·디지털",
-      "domain": "infotips24.com",
-      "sale_page": "https://infotips24.com/",
-      "home": "https://infotips24.com/",
-      "listing": "html"
-    },
-    {
       "id": "inkdanawa-co-kr",
       "brand": "inkdanawa",
       "category": "가전·디지털",
@@ -62114,7 +61626,7 @@
     {
       "id": "kidult-hobby-co-kr",
       "brand": "타미야몰 TAMIYA 미니카",
-      "category": "가전·디지털",
+      "category": "키즈·취미",
       "domain": "kidult-hobby.co.kr",
       "sale_page": "https://kidult-hobby.co.kr/",
       "home": "https://kidult-hobby.co.kr/",
@@ -62178,24 +61690,6 @@
       "note": "영문 표기 브랜드"
     },
     {
-      "id": "koreahealthlog-com",
-      "brand": "코리아헬스로그",
-      "category": "라이프",
-      "domain": "koreahealthlog.com",
-      "sale_page": "https://koreahealthlog.com/",
-      "home": "https://koreahealthlog.com/",
-      "listing": "html"
-    },
-    {
-      "id": "korean-at",
-      "brand": "오스트리아 한인연합회",
-      "category": "키즈·취미",
-      "domain": "korean.at",
-      "sale_page": "https://korean.at/",
-      "home": "https://korean.at/",
-      "listing": "html"
-    },
-    {
       "id": "koriinj-com",
       "brand": "노버블 유아 청결제",
       "category": "뷰티",
@@ -62220,15 +61714,6 @@
       "domain": "lasselemall.com",
       "sale_page": "https://lasselemall.com/",
       "home": "https://lasselemall.com/",
-      "listing": "html"
-    },
-    {
-      "id": "launchdesk-co-kr",
-      "brand": "런치데스크",
-      "category": "패션",
-      "domain": "launchdesk.co.kr",
-      "sale_page": "https://launchdesk.co.kr/",
-      "home": "https://launchdesk.co.kr/",
       "listing": "html"
     },
     {
@@ -62444,16 +61929,6 @@
       "note": "영문 표기 브랜드"
     },
     {
-      "id": "noplanstore-com",
-      "brand": "noplanstore",
-      "category": "패션",
-      "domain": "noplanstore.com",
-      "sale_page": "https://noplanstore.com/",
-      "home": "https://noplanstore.com/",
-      "listing": "html",
-      "note": "영문 표기 브랜드"
-    },
-    {
       "id": "nosearch-com",
       "brand": "노써치",
       "category": "가전·디지털",
@@ -62494,7 +61969,7 @@
     {
       "id": "ok1717-com",
       "brand": "가자낚시",
-      "category": "패션",
+      "category": "키즈·취미",
       "domain": "ok1717.com",
       "sale_page": "https://ok1717.com/",
       "home": "https://ok1717.com/",
@@ -62555,16 +62030,6 @@
       "sale_page": "https://ourlereve.com/",
       "home": "https://ourlereve.com/",
       "listing": "html"
-    },
-    {
-      "id": "pcmac-download",
-      "brand": "Pcmac.download",
-      "category": "가전·디지털",
-      "domain": "pcmac.download",
-      "sale_page": "https://pcmac.download/",
-      "home": "https://pcmac.download/",
-      "listing": "html",
-      "note": "영문 표기 브랜드"
     },
     {
       "id": "pianomoa-com",
@@ -62722,30 +62187,12 @@
       "listing": "html"
     },
     {
-      "id": "savvythought-com",
-      "brand": "해박한 사색",
-      "category": "가전·디지털",
-      "domain": "savvythought.com",
-      "sale_page": "https://savvythought.com/",
-      "home": "https://savvythought.com/",
-      "listing": "html"
-    },
-    {
       "id": "schezade-co-kr",
       "brand": "셰에라자드",
       "category": "가전·디지털",
       "domain": "schezade.co.kr",
       "sale_page": "https://schezade.co.kr/",
       "home": "https://schezade.co.kr/",
-      "listing": "html"
-    },
-    {
-      "id": "sentv-co-kr",
-      "brand": "서울경제TV",
-      "category": "뷰티",
-      "domain": "sentv.co.kr",
-      "sale_page": "https://sentv.co.kr/",
-      "home": "https://sentv.co.kr/",
       "listing": "html"
     },
     {
@@ -62775,15 +62222,6 @@
       "home": "https://sinabroad.com/",
       "listing": "html",
       "note": "영문 표기 브랜드"
-    },
-    {
-      "id": "siteprice-co-kr",
-      "brand": "사이트프라이스",
-      "category": "라이프",
-      "domain": "siteprice.co.kr",
-      "sale_page": "https://siteprice.co.kr/",
-      "home": "https://siteprice.co.kr/",
-      "listing": "html"
     },
     {
       "id": "sixkin-co-kr",
@@ -62916,15 +62354,6 @@
       "listing": "html"
     },
     {
-      "id": "tax103-com",
-      "brand": "가산디지털단지 세무사",
-      "category": "패션",
-      "domain": "tax103.com",
-      "sale_page": "https://tax103.com/",
-      "home": "https://tax103.com/",
-      "listing": "html"
-    },
-    {
       "id": "tessmall-co-kr",
       "brand": "테스",
       "category": "가전·디지털",
@@ -62952,15 +62381,6 @@
       "listing": "html"
     },
     {
-      "id": "thecore-media",
-      "brand": "The Core(더코어)",
-      "category": "키즈·취미",
-      "domain": "thecore.media",
-      "sale_page": "https://thecore.media/",
-      "home": "https://thecore.media/",
-      "listing": "html"
-    },
-    {
       "id": "theergo-co-kr",
       "brand": "대한민국 1위",
       "category": "패션",
@@ -62979,30 +62399,12 @@
       "listing": "html"
     },
     {
-      "id": "thr-pat-co-kr",
-      "brand": "특허법인 테헤란",
-      "category": "패션",
-      "domain": "thr-pat.co.kr",
-      "sale_page": "https://thr-pat.co.kr/",
-      "home": "https://thr-pat.co.kr/",
-      "listing": "html"
-    },
-    {
       "id": "tongbella-com",
       "brand": "TongBella 통벨라",
       "category": "키즈·취미",
       "domain": "tongbella.com",
       "sale_page": "https://tongbella.com/",
       "home": "https://tongbella.com/",
-      "listing": "html"
-    },
-    {
-      "id": "tradia-me",
-      "brand": "트레디아 디아블로2",
-      "category": "라이프",
-      "domain": "tradia.me",
-      "sale_page": "https://tradia.me/",
-      "home": "https://tradia.me/",
       "listing": "html"
     },
     {
@@ -63178,15 +62580,6 @@
       "domain": "ycmall.kr",
       "sale_page": "https://ycmall.kr/",
       "home": "https://ycmall.kr/",
-      "listing": "html"
-    },
-    {
-      "id": "yellowit-co-kr",
-      "brand": "노랗IT월드",
-      "category": "뷰티",
-      "domain": "yellowit.co.kr",
-      "sale_page": "https://yellowit.co.kr/",
-      "home": "https://yellowit.co.kr/",
       "listing": "html"
     },
     {
@@ -63574,15 +62967,6 @@
       "listing": "html"
     },
     {
-      "id": "acamstudio-creatorlink-net",
-      "brand": "에이캠스튜디오",
-      "category": "키즈·취미",
-      "domain": "acamstudio.creatorlink.net",
-      "sale_page": "https://acamstudio.creatorlink.net/",
-      "home": "https://acamstudio.creatorlink.net/",
-      "listing": "html"
-    },
-    {
       "id": "aconcept-kr",
       "brand": "에이컨셉 뷰티",
       "category": "뷰티",
@@ -63637,15 +63021,6 @@
       "listing": "html"
     },
     {
-      "id": "allsnsrank-com",
-      "brand": "올SNS랭크",
-      "category": "패션",
-      "domain": "allsnsrank.com",
-      "sale_page": "https://allsnsrank.com/",
-      "home": "https://allsnsrank.com/",
-      "listing": "html"
-    },
-    {
       "id": "allsum-co-kr",
       "brand": "올썸 ALLSUM",
       "category": "패션",
@@ -63657,7 +63032,7 @@
     {
       "id": "altobenefood-com",
       "brand": "알토베네",
-      "category": "가전·디지털",
+      "category": "음식",
       "domain": "altobenefood.com",
       "sale_page": "https://altobenefood.com/",
       "home": "https://altobenefood.com/",
@@ -64021,16 +63396,6 @@
       "sale_page": "https://blishedawn.com/",
       "home": "https://blishedawn.com/",
       "listing": "html"
-    },
-    {
-      "id": "blog-remited-ai",
-      "brand": "blog",
-      "category": "라이프",
-      "domain": "blog.remited.ai",
-      "sale_page": "https://blog.remited.ai/",
-      "home": "https://blog.remited.ai/",
-      "listing": "html",
-      "note": "영문 표기 브랜드"
     },
     {
       "id": "bnd-kr",
@@ -64989,7 +64354,7 @@
     {
       "id": "gagopahealingfood-co-kr",
       "brand": "힐링앤팜 가고파힐링푸드",
-      "category": "라이프",
+      "category": "음식",
       "domain": "gagopahealingfood.co.kr",
       "sale_page": "https://gagopahealingfood.co.kr/",
       "home": "https://gagopahealingfood.co.kr/",
@@ -65131,16 +64496,6 @@
       "sale_page": "https://gustongue.com/",
       "home": "https://gustongue.com/",
       "listing": "html"
-    },
-    {
-      "id": "guungri-creatorlink-net",
-      "brand": "guungri",
-      "category": "라이프",
-      "domain": "guungri.creatorlink.net",
-      "sale_page": "https://guungri.creatorlink.net/",
-      "home": "https://guungri.creatorlink.net/",
-      "listing": "html",
-      "note": "영문 표기 브랜드"
     },
     {
       "id": "gwhwacheon-mall-com",
@@ -65518,7 +64873,7 @@
     {
       "id": "innofoodkorea-net",
       "brand": "이노푸드코리아",
-      "category": "라이프",
+      "category": "음식",
       "domain": "innofoodkorea.net",
       "sale_page": "https://innofoodkorea.net/",
       "home": "https://innofoodkorea.net/",
@@ -65617,7 +64972,7 @@
     {
       "id": "jammer-co-kr",
       "brand": "JAMMER 잼머 린넨",
-      "category": "가전·디지털",
+      "category": "패션",
       "domain": "jammer.co.kr",
       "sale_page": "https://jammer.co.kr/",
       "home": "https://jammer.co.kr/",
@@ -65870,15 +65225,6 @@
       "domain": "lapislazuli.co.kr",
       "sale_page": "https://lapislazuli.co.kr/",
       "home": "https://lapislazuli.co.kr/",
-      "listing": "html"
-    },
-    {
-      "id": "lawyerljw-creatorlink-net",
-      "brand": "변호사 이종우 법률사무소",
-      "category": "라이프",
-      "domain": "lawyerljw.creatorlink.net",
-      "sale_page": "https://lawyerljw.creatorlink.net/",
-      "home": "https://lawyerljw.creatorlink.net/",
       "listing": "html"
     },
     {
@@ -66232,7 +65578,7 @@
     {
       "id": "mgfood-net",
       "brand": "곶감명가",
-      "category": "라이프",
+      "category": "음식",
       "domain": "mgfood.net",
       "sale_page": "https://mgfood.net/",
       "home": "https://mgfood.net/",
@@ -66303,15 +65649,6 @@
       "listing": "html"
     },
     {
-      "id": "mmcashop-co-kr",
-      "brand": "국립현대미술관 온라인숍 미술가게",
-      "category": "라이프",
-      "domain": "mmcashop.co.kr",
-      "sale_page": "https://mmcashop.co.kr/",
-      "home": "https://mmcashop.co.kr/",
-      "listing": "html"
-    },
-    {
       "id": "moguchonmall-com",
       "brand": "목우촌",
       "category": "라이프",
@@ -66377,7 +65714,7 @@
     {
       "id": "mooicoffee-com",
       "brand": "무이커피랩",
-      "category": "라이프",
+      "category": "음식",
       "domain": "mooicoffee.com",
       "sale_page": "https://mooicoffee.com/",
       "home": "https://mooicoffee.com/",
@@ -66458,7 +65795,7 @@
     {
       "id": "myblingnail-com",
       "brand": "마이블링네일",
-      "category": "가전·디지털",
+      "category": "뷰티",
       "domain": "myblingnail.com",
       "sale_page": "https://myblingnail.com/",
       "home": "https://myblingnail.com/",
@@ -66562,7 +65899,7 @@
     {
       "id": "newbytea-co-kr",
       "brand": "뉴비티 한국",
-      "category": "라이프",
+      "category": "음식",
       "domain": "newbytea.co.kr",
       "sale_page": "https://newbytea.co.kr/",
       "home": "https://newbytea.co.kr/",
@@ -67578,15 +66915,6 @@
       "listing": "html"
     },
     {
-      "id": "stebipost-com",
-      "brand": "스테비포스트 (stebipost)",
-      "category": "가전·디지털",
-      "domain": "stebipost.com",
-      "sale_page": "https://stebipost.com/",
-      "home": "https://stebipost.com/",
-      "listing": "html"
-    },
-    {
       "id": "stepearth-store",
       "brand": "스텝어스",
       "category": "잡화",
@@ -67938,16 +67266,6 @@
       "listing": "html"
     },
     {
-      "id": "unta-creatorlink-net",
-      "brand": "UNTA Portfolio",
-      "category": "라이프",
-      "domain": "unta.creatorlink.net",
-      "sale_page": "https://unta.creatorlink.net/",
-      "home": "https://unta.creatorlink.net/",
-      "listing": "html",
-      "note": "영문 표기 브랜드"
-    },
-    {
       "id": "untouchable-co-kr",
       "brand": "UNTOUCHABLE 언터처블",
       "category": "패션",
@@ -68040,18 +67358,9 @@
       "listing": "html"
     },
     {
-      "id": "vmspace-com",
-      "brand": "월간 SPACE (공간)",
-      "category": "라이프",
-      "domain": "vmspace.com",
-      "sale_page": "https://vmspace.com/",
-      "home": "https://vmspace.com/",
-      "listing": "html"
-    },
-    {
       "id": "waggersmall-co-kr",
       "brand": "웨거스 프리미엄 펫브랜드",
-      "category": "뷰티",
+      "category": "라이프",
       "domain": "waggersmall.co.kr",
       "sale_page": "https://waggersmall.co.kr/",
       "home": "https://waggersmall.co.kr/",
@@ -68227,15 +67536,6 @@
       "note": "영문 표기 브랜드"
     },
     {
-      "id": "yoda-wiki",
-      "brand": "메인 페이지",
-      "category": "키즈·취미",
-      "domain": "yoda.wiki",
-      "sale_page": "https://yoda.wiki/",
-      "home": "https://yoda.wiki/",
-      "listing": "html"
-    },
-    {
       "id": "yoosun-co-kr",
       "brand": "유순(YOOSUN)",
       "category": "뷰티",
@@ -68271,15 +67571,6 @@
       "domain": "yourmornight.com",
       "sale_page": "https://yourmornight.com/",
       "home": "https://yourmornight.com/",
-      "listing": "html"
-    },
-    {
-      "id": "youseong-com",
-      "brand": "노벨 저널",
-      "category": "라이프",
-      "domain": "youseong.com",
-      "sale_page": "https://youseong.com/",
-      "home": "https://youseong.com/",
       "listing": "html"
     },
     {
@@ -68506,7 +67797,7 @@
     {
       "id": "babywatch-co-kr",
       "brand": "베이비와치코리아",
-      "category": "잡화",
+      "category": "키즈·취미",
       "domain": "babywatch.co.kr",
       "sale_page": "https://babywatch.co.kr/",
       "home": "https://babywatch.co.kr/",
@@ -68542,7 +67833,7 @@
     {
       "id": "bellie-co-kr",
       "brand": "BellieFood",
-      "category": "라이프",
+      "category": "음식",
       "domain": "bellie.co.kr",
       "sale_page": "https://bellie.co.kr/",
       "home": "https://bellie.co.kr/",
@@ -68907,7 +68198,7 @@
     {
       "id": "drumgarage-co-kr",
       "brand": "드럼창고",
-      "category": "가전·디지털",
+      "category": "키즈·취미",
       "domain": "drumgarage.co.kr",
       "sale_page": "https://drumgarage.co.kr/",
       "home": "https://drumgarage.co.kr/",
@@ -68988,7 +68279,7 @@
     {
       "id": "flimeal-com",
       "brand": "풀라이트",
-      "category": "라이프",
+      "category": "음식",
       "domain": "flimeal.com",
       "sale_page": "https://flimeal.com/",
       "home": "https://flimeal.com/",
@@ -69246,7 +68537,7 @@
     {
       "id": "hobbystore-co-kr",
       "brand": "매일매일 특가할인",
-      "category": "가전·디지털",
+      "category": "키즈·취미",
       "domain": "hobbystore.co.kr",
       "sale_page": "https://hobbystore.co.kr/",
       "home": "https://hobbystore.co.kr/",
@@ -69273,7 +68564,7 @@
     {
       "id": "hoshdog-com",
       "brand": "hosh",
-      "category": "패션",
+      "category": "라이프",
       "domain": "hoshdog.com",
       "sale_page": "https://hoshdog.com/",
       "home": "https://hoshdog.com/",
@@ -69337,15 +68628,6 @@
       "note": "영문 표기 브랜드"
     },
     {
-      "id": "ifit-ai-kr",
-      "brand": "아이핏AI",
-      "category": "패션",
-      "domain": "ifit.ai.kr",
-      "sale_page": "https://ifit.ai.kr/",
-      "home": "https://ifit.ai.kr/",
-      "listing": "html"
-    },
-    {
       "id": "ihb-kr",
       "brand": "해밀한복",
       "category": "패션",
@@ -69366,7 +68648,7 @@
     {
       "id": "innakmall-kr",
       "brand": "인터넷바다낚시",
-      "category": "패션",
+      "category": "키즈·취미",
       "domain": "innakmall.kr",
       "sale_page": "https://innakmall.kr/",
       "home": "https://innakmall.kr/",
@@ -69457,7 +68739,7 @@
     {
       "id": "jota-co-kr",
       "brand": "보누맘 동물원 유아동내의 브랜드 직영",
-      "category": "패션",
+      "category": "키즈·취미",
       "domain": "jota.co.kr",
       "sale_page": "https://jota.co.kr/",
       "home": "https://jota.co.kr/",
@@ -69648,15 +68930,6 @@
       "domain": "lkemall.com",
       "sale_page": "https://lkemall.com/",
       "home": "https://lkemall.com/",
-      "listing": "html"
-    },
-    {
-      "id": "lkmn-to",
-      "brand": "해온 HAEON",
-      "category": "잡화",
-      "domain": "lkmn.to",
-      "sale_page": "https://lkmn.to/",
-      "home": "https://lkmn.to/",
       "listing": "html"
     },
     {
@@ -69927,15 +69200,6 @@
       "listing": "html"
     },
     {
-      "id": "one-yoosol-com",
-      "brand": "&#9889;팩트 폭격&#9889;",
-      "category": "뷰티",
-      "domain": "one.yoosol.com",
-      "sale_page": "https://one.yoosol.com/",
-      "home": "https://one.yoosol.com/",
-      "listing": "html"
-    },
-    {
       "id": "one8-co-kr",
       "brand": "one8",
       "category": "패션",
@@ -70052,7 +69316,7 @@
     {
       "id": "petgoround-co-kr",
       "brand": "펫고라운드",
-      "category": "패션",
+      "category": "라이프",
       "domain": "petgoround.co.kr",
       "sale_page": "https://petgoround.co.kr/",
       "home": "https://petgoround.co.kr/",
@@ -70397,7 +69661,7 @@
     {
       "id": "stylemungmung-co-kr",
       "brand": "강아지옷은 스타일멍멍",
-      "category": "패션",
+      "category": "라이프",
       "domain": "stylemungmung.co.kr",
       "sale_page": "https://stylemungmung.co.kr/",
       "home": "https://stylemungmung.co.kr/",
@@ -70693,16 +69957,6 @@
       "listing": "html"
     },
     {
-      "id": "wqjl-lowpick-xyz",
-      "brand": "lowpick.xyz",
-      "category": "라이프",
-      "domain": "wqjl.lowpick.xyz",
-      "sale_page": "https://wqjl.lowpick.xyz/",
-      "home": "https://wqjl.lowpick.xyz/",
-      "listing": "html",
-      "note": "영문 표기 브랜드"
-    },
-    {
       "id": "wspanel-kr",
       "brand": "wspanel",
       "category": "라이프",
@@ -70858,16 +70112,6 @@
       "listing": "html"
     },
     {
-      "id": "agentic30-app",
-      "brand": "Agentic30",
-      "category": "가전·디지털",
-      "domain": "agentic30.app",
-      "sale_page": "https://agentic30.app/",
-      "home": "https://agentic30.app/",
-      "listing": "html",
-      "note": "영문 표기 브랜드"
-    },
-    {
       "id": "agricultural-xn-i89aoo87p4ydrrj63obmd-kr",
       "brand": "농업용 드론",
       "category": "라이프",
@@ -70962,15 +70206,6 @@
       "listing": "html"
     },
     {
-      "id": "alpha-apps-kr",
-      "brand": "알파앱스 자료실",
-      "category": "가전·디지털",
-      "domain": "alpha-apps.kr",
-      "sale_page": "https://alpha-apps.kr/",
-      "home": "https://alpha-apps.kr/",
-      "listing": "html"
-    },
-    {
       "id": "amondz-com",
       "brand": "주얼리",
       "category": "잡화",
@@ -71009,7 +70244,7 @@
     {
       "id": "artguru-co-kr",
       "brand": "미술용품 쇼핑몰 아트구루",
-      "category": "라이프",
+      "category": "키즈·취미",
       "domain": "artguru.co.kr",
       "sale_page": "https://artguru.co.kr/",
       "home": "https://artguru.co.kr/",
@@ -71145,16 +70380,6 @@
       "listing": "html"
     },
     {
-      "id": "besuccess-com",
-      "brand": "beSUCCESS",
-      "category": "라이프",
-      "domain": "besuccess.com",
-      "sale_page": "https://besuccess.com/",
-      "home": "https://besuccess.com/",
-      "listing": "html",
-      "note": "영문 표기 브랜드"
-    },
-    {
       "id": "bhs1996-com",
       "brand": "BHS SHOP",
       "category": "키즈·취미",
@@ -71240,25 +70465,6 @@
       "listing": "html"
     },
     {
-      "id": "business-livemarket-pro",
-      "brand": "라이브마켓",
-      "category": "가전·디지털",
-      "domain": "business.livemarket.pro",
-      "sale_page": "https://business.livemarket.pro/",
-      "home": "https://business.livemarket.pro/",
-      "listing": "html"
-    },
-    {
-      "id": "businesskorea-co-kr",
-      "brand": "Businesskorea",
-      "category": "패션",
-      "domain": "businesskorea.co.kr",
-      "sale_page": "https://businesskorea.co.kr/",
-      "home": "https://businesskorea.co.kr/",
-      "listing": "html",
-      "note": "영문 표기 브랜드"
-    },
-    {
       "id": "bynterol-com",
       "brand": "bynterol",
       "category": "가전·디지털",
@@ -71334,15 +70540,6 @@
       "listing": "html"
     },
     {
-      "id": "classicjoy-games",
-      "brand": "레트로 게임",
-      "category": "키즈·취미",
-      "domain": "classicjoy.games",
-      "sale_page": "https://classicjoy.games/",
-      "home": "https://classicjoy.games/",
-      "listing": "html"
-    },
-    {
       "id": "clayshop-asia",
       "brand": "Clay Shop 클레이",
       "category": "키즈·취미",
@@ -71391,7 +70588,7 @@
     {
       "id": "coffeecg-com",
       "brand": "coffeecg",
-      "category": "라이프",
+      "category": "음식",
       "domain": "coffeecg.com",
       "sale_page": "https://coffeecg.com/",
       "home": "https://coffeecg.com/",
@@ -71419,7 +70616,7 @@
     {
       "id": "cosmosmusicmall-com",
       "brand": "코스모스악기 프리미엄 쇼핑",
-      "category": "가전·디지털",
+      "category": "키즈·취미",
       "domain": "cosmosmusicmall.com",
       "sale_page": "https://cosmosmusicmall.com/",
       "home": "https://cosmosmusicmall.com/",
@@ -71456,7 +70653,7 @@
     {
       "id": "cscamera-co-kr",
       "brand": "디지탈창신 사진조명",
-      "category": "라이프",
+      "category": "가전·디지털",
       "domain": "cscamera.co.kr",
       "sale_page": "https://cscamera.co.kr/",
       "home": "https://cscamera.co.kr/",
@@ -71567,7 +70764,7 @@
     {
       "id": "drone-box-co-kr",
       "brand": "드론박스",
-      "category": "키즈·취미",
+      "category": "가전·디지털",
       "domain": "drone-box.co.kr",
       "sale_page": "https://drone-box.co.kr/",
       "home": "https://drone-box.co.kr/",
@@ -71739,15 +70936,6 @@
       "domain": "estore.wacom.kr",
       "sale_page": "https://estore.wacom.kr/",
       "home": "https://estore.wacom.kr/",
-      "listing": "html"
-    },
-    {
-      "id": "everylog-co-kr",
-      "brand": "에브리로그",
-      "category": "키즈·취미",
-      "domain": "everylog.co.kr",
-      "sale_page": "https://everylog.co.kr/",
-      "home": "https://everylog.co.kr/",
       "listing": "html"
     },
     {
@@ -71968,16 +71156,6 @@
       "domain": "global3949.com",
       "sale_page": "https://global3949.com/",
       "home": "https://global3949.com/",
-      "listing": "html",
-      "note": "영문 표기 브랜드"
-    },
-    {
-      "id": "globalresearch-kr",
-      "brand": "globalresearch",
-      "category": "라이프",
-      "domain": "globalresearch.kr",
-      "sale_page": "https://globalresearch.kr/",
-      "home": "https://globalresearch.kr/",
       "listing": "html",
       "note": "영문 표기 브랜드"
     },
@@ -72419,24 +71597,6 @@
       "listing": "html"
     },
     {
-      "id": "k-esg-org",
-      "brand": "한국생산성본부",
-      "category": "라이프",
-      "domain": "k-esg.org",
-      "sale_page": "https://k-esg.org/",
-      "home": "https://k-esg.org/",
-      "listing": "html"
-    },
-    {
-      "id": "k-health-com",
-      "brand": "헬스경향",
-      "category": "패션",
-      "domain": "k-health.com",
-      "sale_page": "https://k-health.com/",
-      "home": "https://k-health.com/",
-      "listing": "html"
-    },
-    {
       "id": "kadenceshop-com",
       "brand": "TIMBER SKATE SHOP",
       "category": "키즈·취미",
@@ -72453,15 +71613,6 @@
       "domain": "kanucapsule.com",
       "sale_page": "https://kanucapsule.com/",
       "home": "https://kanucapsule.com/",
-      "listing": "html"
-    },
-    {
-      "id": "kayak-co-kr",
-      "brand": "카약에서 항공권",
-      "category": "키즈·취미",
-      "domain": "kayak.co.kr",
-      "sale_page": "https://kayak.co.kr/",
-      "home": "https://kayak.co.kr/",
       "listing": "html"
     },
     {
@@ -72605,15 +71756,6 @@
       "listing": "html"
     },
     {
-      "id": "koabiz-co-kr",
-      "brand": "오늘 일일 방문 한도에 도달했습니다",
-      "category": "잡화",
-      "domain": "koabiz.co.kr",
-      "sale_page": "https://koabiz.co.kr/",
-      "home": "https://koabiz.co.kr/",
-      "listing": "html"
-    },
-    {
       "id": "kodak-newcolumbus-co-kr",
       "brand": "코닥 캐리어",
       "category": "잡화",
@@ -72747,15 +71889,6 @@
       "note": "영문 표기 브랜드"
     },
     {
-      "id": "lefttable-com",
-      "brand": "좌표",
-      "category": "키즈·취미",
-      "domain": "lefttable.com",
-      "sale_page": "https://lefttable.com/",
-      "home": "https://lefttable.com/",
-      "listing": "html"
-    },
-    {
       "id": "lifekeep-kr",
       "brand": "어디로",
       "category": "잡화",
@@ -72780,15 +71913,6 @@
       "domain": "logitech-gamingstore.com",
       "sale_page": "https://logitech-gamingstore.com/",
       "home": "https://logitech-gamingstore.com/",
-      "listing": "html"
-    },
-    {
-      "id": "luck-d-com",
-      "brand": "럭키드로우",
-      "category": "가전·디지털",
-      "domain": "luck-d.com",
-      "sale_page": "https://luck-d.com/",
-      "home": "https://luck-d.com/",
       "listing": "html"
     },
     {
@@ -72822,7 +71946,7 @@
     {
       "id": "mall-sesaliving-com",
       "brand": "정해인이 선택한 이불 세사리빙!",
-      "category": "키즈·취미",
+      "category": "라이프",
       "domain": "mall.sesaliving.com",
       "sale_page": "https://mall.sesaliving.com/",
       "home": "https://mall.sesaliving.com/",
@@ -72886,7 +72010,7 @@
     {
       "id": "mgstory-co-kr",
       "brand": "문구이야기",
-      "category": "라이프",
+      "category": "잡화",
       "domain": "mgstory.co.kr",
       "sale_page": "https://mgstory.co.kr/",
       "home": "https://mgstory.co.kr/",
@@ -72895,7 +72019,7 @@
     {
       "id": "minecraft-net",
       "brand": "minecraft",
-      "category": "뷰티",
+      "category": "키즈·취미",
       "domain": "minecraft.net",
       "sale_page": "https://minecraft.net/",
       "home": "https://minecraft.net/",
@@ -72987,15 +72111,6 @@
       "listing": "html"
     },
     {
-      "id": "moduhiking-kr",
-      "brand": "모두의등산",
-      "category": "패션",
-      "domain": "moduhiking.kr",
-      "sale_page": "https://moduhiking.kr/",
-      "home": "https://moduhiking.kr/",
-      "listing": "html"
-    },
-    {
       "id": "mokryunstore-co-kr",
       "brand": "mokryunstore",
       "category": "라이프",
@@ -73064,7 +72179,7 @@
     {
       "id": "mungukorea-net",
       "brand": "문구코리아",
-      "category": "라이프",
+      "category": "잡화",
       "domain": "mungukorea.net",
       "sale_page": "https://mungukorea.net/",
       "home": "https://mungukorea.net/",
@@ -73073,7 +72188,7 @@
     {
       "id": "musicin-co-kr",
       "brand": "종합악기쇼핑몰 뮤직인 입니다!",
-      "category": "가전·디지털",
+      "category": "키즈·취미",
       "domain": "musicin.co.kr",
       "sale_page": "https://musicin.co.kr/",
       "home": "https://musicin.co.kr/",
@@ -73165,15 +72280,6 @@
       "listing": "html"
     },
     {
-      "id": "nasmedia-co-kr",
-      "brand": "케이티 나스미디어",
-      "category": "뷰티",
-      "domain": "nasmedia.co.kr",
-      "sale_page": "https://nasmedia.co.kr/",
-      "home": "https://nasmedia.co.kr/",
-      "listing": "html"
-    },
-    {
       "id": "navimro-com",
       "brand": "나비엠알오",
       "category": "가전·디지털",
@@ -73194,7 +72300,7 @@
     {
       "id": "neodrone-co-kr",
       "brand": "DJI 드론 전문업체",
-      "category": "키즈·취미",
+      "category": "가전·디지털",
       "domain": "neodrone.co.kr",
       "sale_page": "https://neodrone.co.kr/",
       "home": "https://neodrone.co.kr/",
@@ -73213,7 +72319,7 @@
     {
       "id": "nerlighting-com",
       "brand": "nerlighting",
-      "category": "키즈·취미",
+      "category": "라이프",
       "domain": "nerlighting.com",
       "sale_page": "https://nerlighting.com/",
       "home": "https://nerlighting.com/",
@@ -73325,7 +72431,7 @@
     {
       "id": "penstore-co-kr",
       "brand": "문구필기구",
-      "category": "키즈·취미",
+      "category": "잡화",
       "domain": "penstore.co.kr",
       "sale_page": "https://penstore.co.kr/",
       "home": "https://penstore.co.kr/",
@@ -73395,24 +72501,6 @@
       "home": "https://posterstore.kr/",
       "listing": "html",
       "note": "영문 표기 브랜드"
-    },
-    {
-      "id": "proteify-kr",
-      "brand": "마프대란 언제? 오늘 할인코드 37%",
-      "category": "라이프",
-      "domain": "proteify.kr",
-      "sale_page": "https://proteify.kr/",
-      "home": "https://proteify.kr/",
-      "listing": "html"
-    },
-    {
-      "id": "pullbbang-com",
-      "brand": "풀빵닷컴",
-      "category": "라이프",
-      "domain": "pullbbang.com",
-      "sale_page": "https://pullbbang.com/",
-      "home": "https://pullbbang.com/",
-      "listing": "html"
     },
     {
       "id": "pulsar-mall-co-kr",
@@ -73521,15 +72609,6 @@
       "domain": "refrees.kr",
       "sale_page": "https://refrees.kr/",
       "home": "https://refrees.kr/",
-      "listing": "html"
-    },
-    {
-      "id": "retous-net",
-      "brand": "리토스",
-      "category": "키즈·취미",
-      "domain": "retous.net",
-      "sale_page": "https://retous.net/",
-      "home": "https://retous.net/",
       "listing": "html"
     },
     {
@@ -73790,15 +72869,6 @@
       "listing": "html"
     },
     {
-      "id": "sodiary-co-kr",
-      "brand": "소개팅다이어리",
-      "category": "라이프",
-      "domain": "sodiary.co.kr",
-      "sale_page": "https://sodiary.co.kr/",
-      "home": "https://sodiary.co.kr/",
-      "listing": "html"
-    },
-    {
       "id": "soosemi-com",
       "brand": "수세미",
       "category": "라이프",
@@ -73946,7 +73016,7 @@
     {
       "id": "swbasketball-co-kr",
       "brand": "농구유니폼 제작 SW바스켓볼",
-      "category": "키즈·취미",
+      "category": "패션",
       "domain": "swbasketball.co.kr",
       "sale_page": "https://swbasketball.co.kr/",
       "home": "https://swbasketball.co.kr/",
@@ -74119,16 +73189,6 @@
       "listing": "html"
     },
     {
-      "id": "toolgear-co-kr",
-      "brand": "ToolGear",
-      "category": "가전·디지털",
-      "domain": "toolgear.co.kr",
-      "sale_page": "https://toolgear.co.kr/",
-      "home": "https://toolgear.co.kr/",
-      "listing": "html",
-      "note": "영문 표기 브랜드"
-    },
-    {
       "id": "toulletoulle-store",
       "brand": "툴레툴레 toullé toullé",
       "category": "키즈·취미",
@@ -74209,16 +73269,6 @@
       "sale_page": "https://vavelis.kr/",
       "home": "https://vavelis.kr/",
       "listing": "html"
-    },
-    {
-      "id": "vcoder-kr",
-      "brand": "Vibe Coder Network",
-      "category": "라이프",
-      "domain": "vcoder.kr",
-      "sale_page": "https://vcoder.kr/",
-      "home": "https://vcoder.kr/",
-      "listing": "html",
-      "note": "영문 표기 브랜드"
     },
     {
       "id": "vela-velagold-kr",
@@ -74459,7 +73509,7 @@
     {
       "id": "youtookorea-com",
       "brand": "유투조명",
-      "category": "키즈·취미",
+      "category": "라이프",
       "domain": "youtookorea.com",
       "sale_page": "https://youtookorea.com/",
       "home": "https://youtookorea.com/",
@@ -74541,7 +73591,7 @@
     {
       "id": "aranghanbok-com",
       "brand": "청춘한복아랑",
-      "category": "잡화",
+      "category": "패션",
       "domain": "aranghanbok.com",
       "sale_page": "https://aranghanbok.com/",
       "home": "https://aranghanbok.com/",
@@ -74585,16 +73635,6 @@
       "listing": "html"
     },
     {
-      "id": "buykorea-org",
-      "brand": "buyKOREA",
-      "category": "잡화",
-      "domain": "buykorea.org",
-      "sale_page": "https://buykorea.org/",
-      "home": "https://buykorea.org/",
-      "listing": "html",
-      "note": "영문 표기 브랜드"
-    },
-    {
       "id": "cheongdambojagi-com",
       "brand": "청담보자기",
       "category": "패션",
@@ -74615,7 +73655,7 @@
     {
       "id": "clayer-co-kr",
       "brand": "도예재료 쇼핑몰 클레이어",
-      "category": "라이프",
+      "category": "키즈·취미",
       "domain": "clayer.co.kr",
       "sale_page": "https://clayer.co.kr/",
       "home": "https://clayer.co.kr/",
@@ -74771,7 +73811,7 @@
     {
       "id": "fishingtem-com",
       "brand": "피싱템",
-      "category": "라이프",
+      "category": "키즈·취미",
       "domain": "fishingtem.com",
       "sale_page": "https://fishingtem.com/",
       "home": "https://fishingtem.com/",
@@ -74816,7 +73856,7 @@
     {
       "id": "haeeum-kr",
       "brand": "해음국악기",
-      "category": "잡화",
+      "category": "키즈·취미",
       "domain": "haeeum.kr",
       "sale_page": "https://haeeum.kr/",
       "home": "https://haeeum.kr/",
@@ -74843,7 +73883,7 @@
     {
       "id": "hanullimmusic-com",
       "brand": "한울림국악기 :",
-      "category": "잡화",
+      "category": "키즈·취미",
       "domain": "hanullimmusic.com",
       "sale_page": "https://hanullimmusic.com/",
       "home": "https://hanullimmusic.com/",
@@ -74907,7 +73947,7 @@
     {
       "id": "kingsleather-co-kr",
       "brand": "가죽공예 전문기업 성안상사",
-      "category": "잡화",
+      "category": "키즈·취미",
       "domain": "kingsleather.co.kr",
       "sale_page": "https://kingsleather.co.kr/",
       "home": "https://kingsleather.co.kr/",
@@ -74952,7 +73992,7 @@
     {
       "id": "kukagyoulim-com",
       "brand": "국악기 전문 제조회사 유림입니다",
-      "category": "패션",
+      "category": "키즈·취미",
       "domain": "kukagyoulim.com",
       "sale_page": "https://kukagyoulim.com/",
       "home": "https://kukagyoulim.com/",
@@ -75035,7 +74075,7 @@
     {
       "id": "miigong-com",
       "brand": "미술공장",
-      "category": "라이프",
+      "category": "키즈·취미",
       "domain": "miigong.com",
       "sale_page": "https://miigong.com/",
       "home": "https://miigong.com/",
@@ -75071,7 +74111,7 @@
     {
       "id": "mypottery-kr",
       "brand": "MYPOTTERY",
-      "category": "라이프",
+      "category": "키즈·취미",
       "domain": "mypottery.kr",
       "sale_page": "https://mypottery.kr/",
       "home": "https://mypottery.kr/",
@@ -75145,7 +74185,7 @@
     {
       "id": "pendepot-co-kr",
       "brand": "문구사이트",
-      "category": "라이프",
+      "category": "잡화",
       "domain": "pendepot.co.kr",
       "sale_page": "https://pendepot.co.kr/",
       "home": "https://pendepot.co.kr/",
@@ -75266,7 +74306,7 @@
     {
       "id": "soohanbok-co-kr",
       "brand": "수한복",
-      "category": "잡화",
+      "category": "패션",
       "domain": "soohanbok.co.kr",
       "sale_page": "https://soohanbok.co.kr/",
       "home": "https://soohanbok.co.kr/",
@@ -75640,15 +74680,6 @@
       "listing": "html"
     },
     {
-      "id": "globalresearch-co-kr",
-      "brand": "에이치앤아이글로벌리서치",
-      "category": "라이프",
-      "domain": "globalresearch.co.kr",
-      "sale_page": "https://globalresearch.co.kr/",
-      "home": "https://globalresearch.co.kr/",
-      "listing": "html"
-    },
-    {
       "id": "gloverall-com",
       "brand": "British Duffle Coats",
       "category": "패션",
@@ -75945,7 +74976,7 @@
     {
       "id": "sj0110ms-com",
       "brand": "인기만점 양말 ! 행사중",
-      "category": "키즈·취미",
+      "category": "패션",
       "domain": "sj0110ms.com",
       "sale_page": "https://sj0110ms.com/",
       "home": "https://sj0110ms.com/",
@@ -76056,21 +75087,11 @@
     {
       "id": "zzangs-com",
       "brand": "짱짱양말",
-      "category": "키즈·취미",
+      "category": "패션",
       "domain": "zzangs.com",
       "sale_page": "https://zzangs.com/",
       "home": "https://zzangs.com/",
       "listing": "html"
-    },
-    {
-      "id": "100plus-kr",
-      "brand": "100plus",
-      "category": "라이프",
-      "domain": "100plus.kr",
-      "sale_page": "https://100plus.kr/",
-      "home": "https://100plus.kr/",
-      "listing": "html",
-      "note": "영문 표기 브랜드"
     },
     {
       "id": "13-bom-com",
@@ -76166,7 +75187,7 @@
     {
       "id": "balasana-world",
       "brand": "키즈 요가복 키즈 액티브웨어",
-      "category": "패션",
+      "category": "키즈·취미",
       "domain": "balasana.world",
       "sale_page": "https://balasana.world/",
       "home": "https://balasana.world/",
@@ -76211,7 +75232,7 @@
     {
       "id": "bongbongfarm-com",
       "brand": "봉봉감귤체험농장",
-      "category": "라이프",
+      "category": "음식",
       "domain": "bongbongfarm.com",
       "sale_page": "https://bongbongfarm.com/",
       "home": "https://bongbongfarm.com/",
@@ -76239,7 +75260,7 @@
     {
       "id": "canadahealthshops-com",
       "brand": "캐나다 건강식품",
-      "category": "라이프",
+      "category": "음식",
       "domain": "canadahealthshops.com",
       "sale_page": "https://canadahealthshops.com/",
       "home": "https://canadahealthshops.com/",
@@ -76264,15 +75285,6 @@
       "listing": "html"
     },
     {
-      "id": "cookpick-kr",
-      "brand": "요리픽",
-      "category": "음식",
-      "domain": "cookpick.kr",
-      "sale_page": "https://cookpick.kr/",
-      "home": "https://cookpick.kr/",
-      "listing": "html"
-    },
-    {
       "id": "d-hwangtae-com",
       "brand": "대관령 눈마을 황태",
       "category": "라이프",
@@ -76289,16 +75301,6 @@
       "sale_page": "https://dashimachonbok.co.kr/",
       "home": "https://dashimachonbok.co.kr/",
       "listing": "html"
-    },
-    {
-      "id": "digestlab-org",
-      "brand": "DigestLab",
-      "category": "라이프",
-      "domain": "digestlab.org",
-      "sale_page": "https://digestlab.org/",
-      "home": "https://digestlab.org/",
-      "listing": "html",
-      "note": "영문 표기 브랜드"
     },
     {
       "id": "dolsoegulbi-com",
@@ -76340,7 +75342,7 @@
     {
       "id": "elimco-kr",
       "brand": "엘림유니폼",
-      "category": "라이프",
+      "category": "패션",
       "domain": "elimco.kr",
       "sale_page": "https://elimco.kr/",
       "home": "https://elimco.kr/",
@@ -76444,15 +75446,6 @@
       "domain": "goodmorningjindo.com",
       "sale_page": "https://goodmorningjindo.com/",
       "home": "https://goodmorningjindo.com/",
-      "listing": "html"
-    },
-    {
-      "id": "gotgam-center",
-      "brand": "지리산 산청곶감축제",
-      "category": "라이프",
-      "domain": "gotgam.center",
-      "sale_page": "https://gotgam.center/",
-      "home": "https://gotgam.center/",
       "listing": "html"
     },
     {
@@ -76594,7 +75587,7 @@
     {
       "id": "kimchi2-co-kr",
       "brand": "평창꽃순이",
-      "category": "라이프",
+      "category": "음식",
       "domain": "kimchi2.co.kr",
       "sale_page": "https://kimchi2.co.kr/",
       "home": "https://kimchi2.co.kr/",
@@ -76645,15 +75638,6 @@
       "domain": "komush.com",
       "sale_page": "https://komush.com/",
       "home": "https://komush.com/",
-      "listing": "html"
-    },
-    {
-      "id": "korea-fencing-club-jeju-aqua-loon-7139-chatgpt-site",
-      "brand": "제주 코리아펜싱클럽",
-      "category": "키즈·취미",
-      "domain": "korea-fencing-club-jeju.aqua-loon-7139.chatgpt.site",
-      "sale_page": "https://korea-fencing-club-jeju.aqua-loon-7139.chatgpt.site/",
-      "home": "https://korea-fencing-club-jeju.aqua-loon-7139.chatgpt.site/",
       "listing": "html"
     },
     {
@@ -76768,7 +75752,7 @@
     {
       "id": "mokhwa-thefishing-kr",
       "brand": "목포목화갈치낚시",
-      "category": "라이프",
+      "category": "키즈·취미",
       "domain": "mokhwa.thefishing.kr",
       "sale_page": "https://mokhwa.thefishing.kr/",
       "home": "https://mokhwa.thefishing.kr/",
@@ -76953,7 +75937,7 @@
     {
       "id": "roamlibaby-com",
       "brand": "roamlibaby",
-      "category": "패션",
+      "category": "키즈·취미",
       "domain": "roamlibaby.com",
       "sale_page": "https://roamlibaby.com/",
       "home": "https://roamlibaby.com/",
@@ -77056,7 +76040,7 @@
     {
       "id": "songsongkimchi-com",
       "brand": "자연담은송송김치",
-      "category": "라이프",
+      "category": "음식",
       "domain": "songsongkimchi.com",
       "sale_page": "https://songsongkimchi.com/",
       "home": "https://songsongkimchi.com/",
@@ -77165,15 +76149,6 @@
       "listing": "html"
     },
     {
-      "id": "velycoupon-com",
-      "brand": "에이블리 쿠폰",
-      "category": "라이프",
-      "domain": "velycoupon.com",
-      "sale_page": "https://velycoupon.com/",
-      "home": "https://velycoupon.com/",
-      "listing": "html"
-    },
-    {
       "id": "wachonfood-co-kr",
       "brand": "초피액젓 만드는 와촌식품 입니다",
       "category": "음식",
@@ -77230,7 +76205,7 @@
     {
       "id": "yesrekimchi-com",
       "brand": "예스레김치",
-      "category": "라이프",
+      "category": "음식",
       "domain": "yesrekimchi.com",
       "sale_page": "https://yesrekimchi.com/",
       "home": "https://yesrekimchi.com/",
@@ -77239,7 +76214,7 @@
     {
       "id": "yhsoft-kr",
       "brand": "갯마을 달무리 수산",
-      "category": "라이프",
+      "category": "음식",
       "domain": "yhsoft.kr",
       "sale_page": "https://yhsoft.kr/",
       "home": "https://yhsoft.kr/",
@@ -77609,7 +76584,7 @@
     {
       "id": "groomingdog-co-kr",
       "brand": "그루밍독",
-      "category": "키즈·취미",
+      "category": "라이프",
       "domain": "groomingdog.co.kr",
       "sale_page": "https://groomingdog.co.kr/",
       "home": "https://groomingdog.co.kr/",
@@ -77966,15 +76941,6 @@
       "domain": "acttomall.com",
       "sale_page": "https://acttomall.com/",
       "home": "https://acttomall.com/",
-      "listing": "html"
-    },
-    {
-      "id": "ad-lib-co-kr",
-      "brand": "애드리브 인사이트",
-      "category": "라이프",
-      "domain": "ad-lib.co.kr",
-      "sale_page": "https://ad-lib.co.kr/",
-      "home": "https://ad-lib.co.kr/",
       "listing": "html"
     },
     {
@@ -78923,7 +77889,7 @@
     {
       "id": "beauty-hi-com",
       "brand": "HIMAX 하이맥스",
-      "category": "라이프",
+      "category": "뷰티",
       "domain": "beauty-hi.com",
       "sale_page": "https://beauty-hi.com/",
       "home": "https://beauty-hi.com/",
@@ -79040,7 +78006,7 @@
     {
       "id": "berryfarm-kr",
       "brand": "고창복분자 베리팜",
-      "category": "라이프",
+      "category": "음식",
       "domain": "berryfarm.kr",
       "sale_page": "https://berryfarm.kr/",
       "home": "https://berryfarm.kr/",
@@ -79216,15 +78182,6 @@
       "domain": "blancnature.co.kr",
       "sale_page": "https://blancnature.co.kr/",
       "home": "https://blancnature.co.kr/",
-      "listing": "html"
-    },
-    {
-      "id": "blog-maesil-net",
-      "brand": "매실K",
-      "category": "가전·디지털",
-      "domain": "blog.maesil.net",
-      "sale_page": "https://blog.maesil.net/",
-      "home": "https://blog.maesil.net/",
       "listing": "html"
     },
     {
@@ -80024,7 +78981,7 @@
     {
       "id": "cmlandco-kr",
       "brand": "카멜커피",
-      "category": "라이프",
+      "category": "음식",
       "domain": "cmlandco.kr",
       "sale_page": "https://cmlandco.kr/",
       "home": "https://cmlandco.kr/",
@@ -80418,7 +79375,7 @@
     {
       "id": "daekangshop-co-kr",
       "brand": "대강수산",
-      "category": "라이프",
+      "category": "음식",
       "domain": "daekangshop.co.kr",
       "sale_page": "https://daekangshop.co.kr/",
       "home": "https://daekangshop.co.kr/",
@@ -80445,7 +79402,7 @@
     {
       "id": "dagagu-co-kr",
       "brand": "다가구",
-      "category": "가전·디지털",
+      "category": "라이프",
       "domain": "dagagu.co.kr",
       "sale_page": "https://dagagu.co.kr/",
       "home": "https://dagagu.co.kr/",
@@ -80641,15 +79598,6 @@
       "listing": "html"
     },
     {
-      "id": "dealbada-com",
-      "brand": "딜바다닷컴",
-      "category": "가전·디지털",
-      "domain": "dealbada.com",
-      "sale_page": "https://dealbada.com/",
-      "home": "https://dealbada.com/",
-      "listing": "html"
-    },
-    {
       "id": "dearcouple-kr",
       "brand": "디어커플",
       "category": "패션",
@@ -80804,15 +79752,6 @@
       "listing": "html"
     },
     {
-      "id": "digiday-jp",
-      "brand": "TOP�����쇈��",
-      "category": "가전·디지털",
-      "domain": "digiday.jp",
-      "sale_page": "https://digiday.jp/",
-      "home": "https://digiday.jp/",
-      "listing": "html"
-    },
-    {
       "id": "digiwood-co-kr",
       "brand": "목공 DIY 키트·목공 체험 재료",
       "category": "라이프",
@@ -80842,7 +79781,7 @@
     {
       "id": "disongbeni-com",
       "brand": "디송베니 핸드메이드 애견의류",
-      "category": "패션",
+      "category": "라이프",
       "domain": "disongbeni.com",
       "sale_page": "https://disongbeni.com/",
       "home": "https://disongbeni.com/",
@@ -81059,7 +79998,7 @@
     {
       "id": "durduk-co-kr",
       "brand": "횡성더덕농장",
-      "category": "라이프",
+      "category": "음식",
       "domain": "durduk.co.kr",
       "sale_page": "https://durduk.co.kr/",
       "home": "https://durduk.co.kr/",
@@ -81279,7 +80218,7 @@
     {
       "id": "elephbaby-kr",
       "brand": "엘리프",
-      "category": "잡화",
+      "category": "키즈·취미",
       "domain": "elephbaby.kr",
       "sale_page": "https://elephbaby.kr/",
       "home": "https://elephbaby.kr/",
@@ -81464,15 +80403,6 @@
       "domain": "eurohair.co.kr",
       "sale_page": "https://eurohair.co.kr/",
       "home": "https://eurohair.co.kr/",
-      "listing": "html"
-    },
-    {
-      "id": "evape-kr",
-      "brand": "이베이프",
-      "category": "라이프",
-      "domain": "evape.kr",
-      "sale_page": "https://evape.kr/",
-      "home": "https://evape.kr/",
       "listing": "html"
     },
     {
@@ -81743,7 +80673,7 @@
     {
       "id": "foodshop-co-kr",
       "brand": "푸드",
-      "category": "라이프",
+      "category": "음식",
       "domain": "foodshop.co.kr",
       "sale_page": "https://foodshop.co.kr/",
       "home": "https://foodshop.co.kr/",
@@ -81871,7 +80801,7 @@
     {
       "id": "fuglencoffee-kr",
       "brand": "fuglencoffee",
-      "category": "라이프",
+      "category": "음식",
       "domain": "fuglencoffee.kr",
       "sale_page": "https://fuglencoffee.kr/",
       "home": "https://fuglencoffee.kr/",
@@ -81984,7 +80914,7 @@
     {
       "id": "garamfarms-com",
       "brand": "가람농장",
-      "category": "라이프",
+      "category": "음식",
       "domain": "garamfarms.com",
       "sale_page": "https://garamfarms.com/",
       "home": "https://garamfarms.com/",
@@ -82043,25 +80973,6 @@
       "domain": "gentice.co.kr",
       "sale_page": "https://gentice.co.kr/",
       "home": "https://gentice.co.kr/",
-      "listing": "html"
-    },
-    {
-      "id": "geocare-ai",
-      "brand": "geocare",
-      "category": "가전·디지털",
-      "domain": "geocare.ai",
-      "sale_page": "https://geocare.ai/",
-      "home": "https://geocare.ai/",
-      "listing": "html",
-      "note": "영문 표기 브랜드"
-    },
-    {
-      "id": "gestel-studio",
-      "brand": "게스텔",
-      "category": "잡화",
-      "domain": "gestel.studio",
-      "sale_page": "https://gestel.studio/",
-      "home": "https://gestel.studio/",
       "listing": "html"
     },
     {
@@ -82176,7 +81087,7 @@
     {
       "id": "gochangfarm-com",
       "brand": "고창농장",
-      "category": "라이프",
+      "category": "음식",
       "domain": "gochangfarm.com",
       "sale_page": "https://gochangfarm.com/",
       "home": "https://gochangfarm.com/",
@@ -82203,7 +81114,7 @@
     {
       "id": "goesanfarm-com",
       "brand": "괴산농장에 오신것을 환영합니다!",
-      "category": "라이프",
+      "category": "음식",
       "domain": "goesanfarm.com",
       "sale_page": "https://goesanfarm.com/",
       "home": "https://goesanfarm.com/",
@@ -82337,30 +81248,12 @@
       "listing": "html"
     },
     {
-      "id": "gowithpet-kr",
-      "brand": "가치가개",
-      "category": "잡화",
-      "domain": "gowithpet.kr",
-      "sale_page": "https://gowithpet.kr/",
-      "home": "https://gowithpet.kr/",
-      "listing": "html"
-    },
-    {
       "id": "gpjat-net",
       "brand": "가평명지산잣",
       "category": "라이프",
       "domain": "gpjat.net",
       "sale_page": "https://gpjat.net/",
       "home": "https://gpjat.net/",
-      "listing": "html"
-    },
-    {
-      "id": "gpkorea-com",
-      "brand": "지피코리아",
-      "category": "패션",
-      "domain": "gpkorea.com",
-      "sale_page": "https://gpkorea.com/",
-      "home": "https://gpkorea.com/",
       "listing": "html"
     },
     {
@@ -82595,7 +81488,7 @@
     {
       "id": "haenamgol-com",
       "brand": "해남골농장",
-      "category": "라이프",
+      "category": "음식",
       "domain": "haenamgol.com",
       "sale_page": "https://haenamgol.com/",
       "home": "https://haenamgol.com/",
@@ -82604,7 +81497,7 @@
     {
       "id": "haenamhyowon-co-kr",
       "brand": "해남효원농장",
-      "category": "라이프",
+      "category": "음식",
       "domain": "haenamhyowon.co.kr",
       "sale_page": "https://haenamhyowon.co.kr/",
       "home": "https://haenamhyowon.co.kr/",
@@ -82712,7 +81605,7 @@
     {
       "id": "hangaram-kr",
       "brand": "한가람문구",
-      "category": "키즈·취미",
+      "category": "잡화",
       "domain": "hangaram.kr",
       "sale_page": "https://hangaram.kr/",
       "home": "https://hangaram.kr/",
@@ -82727,15 +81620,6 @@
       "home": "https://hangle.kr/",
       "listing": "html",
       "note": "영문 표기 브랜드"
-    },
-    {
-      "id": "hanjimuseum-co-kr",
-      "brand": "전주한지박물관",
-      "category": "라이프",
-      "domain": "hanjimuseum.co.kr",
-      "sale_page": "https://hanjimuseum.co.kr/",
-      "home": "https://hanjimuseum.co.kr/",
-      "listing": "html"
     },
     {
       "id": "hanokmaeulhangwa-com",
@@ -82776,7 +81660,7 @@
     {
       "id": "happyfarm277-com",
       "brand": "행복담은농장",
-      "category": "라이프",
+      "category": "음식",
       "domain": "happyfarm277.com",
       "sale_page": "https://happyfarm277.com/",
       "home": "https://happyfarm277.com/",
@@ -83157,7 +82041,7 @@
     {
       "id": "hongdofd-co-kr",
       "brand": "홍도식품",
-      "category": "라이프",
+      "category": "음식",
       "domain": "hongdofd.co.kr",
       "sale_page": "https://hongdofd.co.kr/",
       "home": "https://hongdofd.co.kr/",
@@ -83507,15 +82391,6 @@
       "listing": "html"
     },
     {
-      "id": "ilyosisa-co-kr",
-      "brand": "일요시사",
-      "category": "가전·디지털",
-      "domain": "ilyosisa.co.kr",
-      "sale_page": "https://ilyosisa.co.kr/",
-      "home": "https://ilyosisa.co.kr/",
-      "listing": "html"
-    },
-    {
       "id": "imbeauty-kr",
       "brand": "아이엠뷰티코스메틱",
       "category": "뷰티",
@@ -83559,16 +82434,6 @@
       "sale_page": "https://inartshop.com/",
       "home": "https://inartshop.com/",
       "listing": "html"
-    },
-    {
-      "id": "inaturalist-org",
-      "brand": "inaturalist",
-      "category": "잡화",
-      "domain": "inaturalist.org",
-      "sale_page": "https://inaturalist.org/",
-      "home": "https://inaturalist.org/",
-      "listing": "html",
-      "note": "영문 표기 브랜드"
     },
     {
       "id": "incenseworld-kr",
@@ -84020,7 +82885,7 @@
     {
       "id": "junbrothers-com",
       "brand": "나무 꿈을 꾸는 브라더스가구 입니다",
-      "category": "패션",
+      "category": "라이프",
       "domain": "junbrothers.com",
       "sale_page": "https://junbrothers.com/",
       "home": "https://junbrothers.com/",
@@ -84084,7 +82949,7 @@
     {
       "id": "k-makgeolli-com",
       "brand": "오복막걸리",
-      "category": "라이프",
+      "category": "음식",
       "domain": "k-makgeolli.com",
       "sale_page": "https://k-makgeolli.com/",
       "home": "https://k-makgeolli.com/",
@@ -84149,7 +83014,7 @@
     {
       "id": "kcdfarm-com",
       "brand": "강원청정더덕",
-      "category": "라이프",
+      "category": "음식",
       "domain": "kcdfarm.com",
       "sale_page": "https://kcdfarm.com/",
       "home": "https://kcdfarm.com/",
@@ -85312,15 +84177,6 @@
       "note": "영문 표기 브랜드"
     },
     {
-      "id": "maisonkorea-com",
-      "brand": "메종 코리아",
-      "category": "라이프",
-      "domain": "maisonkorea.com",
-      "sale_page": "https://maisonkorea.com/",
-      "home": "https://maisonkorea.com/",
-      "listing": "html"
-    },
-    {
       "id": "maisonrepere-com",
       "brand": "레페르 REPÈRE",
       "category": "패션",
@@ -85383,16 +84239,6 @@
       "sale_page": "https://manigogo.com/",
       "home": "https://manigogo.com/",
       "listing": "html"
-    },
-    {
-      "id": "manytool-net",
-      "brand": "ManyTool",
-      "category": "라이프",
-      "domain": "manytool.net",
-      "sale_page": "https://manytool.net/",
-      "home": "https://manytool.net/",
-      "listing": "html",
-      "note": "영문 표기 브랜드"
     },
     {
       "id": "marant-j-com",
@@ -86159,15 +85005,6 @@
       "listing": "html"
     },
     {
-      "id": "motorgraph-com",
-      "brand": "모터그래프",
-      "category": "키즈·취미",
-      "domain": "motorgraph.com",
-      "sale_page": "https://motorgraph.com/",
-      "home": "https://motorgraph.com/",
-      "listing": "html"
-    },
-    {
       "id": "mountaingift-co-kr",
       "brand": "산의선물",
       "category": "라이프",
@@ -86226,7 +85063,7 @@
     {
       "id": "munguland-com",
       "brand": "문구랜드",
-      "category": "라이프",
+      "category": "잡화",
       "domain": "munguland.com",
       "sale_page": "https://munguland.com/",
       "home": "https://munguland.com/",
@@ -86614,16 +85451,6 @@
       "listing": "html"
     },
     {
-      "id": "netshop-impress-co-jp",
-      "brand": "netshop",
-      "category": "키즈·취미",
-      "domain": "netshop.impress.co.jp",
-      "sale_page": "https://netshop.impress.co.jp/",
-      "home": "https://netshop.impress.co.jp/",
-      "listing": "html",
-      "note": "영문 표기 브랜드"
-    },
-    {
       "id": "newaube-kr",
       "brand": "뉴오브",
       "category": "라이프",
@@ -86639,15 +85466,6 @@
       "domain": "newbioshop.co.kr",
       "sale_page": "https://newbioshop.co.kr/",
       "home": "https://newbioshop.co.kr/",
-      "listing": "html"
-    },
-    {
-      "id": "news-heraldcorp-com",
-      "brand": "헤럴드경제",
-      "category": "라이프",
-      "domain": "news.heraldcorp.com",
-      "sale_page": "https://news.heraldcorp.com/",
-      "home": "https://news.heraldcorp.com/",
       "listing": "html"
     },
     {
@@ -87363,15 +86181,6 @@
       "listing": "html"
     },
     {
-      "id": "ovenlink-kr",
-      "brand": "오븐링크",
-      "category": "음식",
-      "domain": "ovenlink.kr",
-      "sale_page": "https://ovenlink.kr/",
-      "home": "https://ovenlink.kr/",
-      "listing": "html"
-    },
-    {
       "id": "owl-look-com",
       "brand": "오울",
       "category": "패션",
@@ -87509,7 +86318,7 @@
     {
       "id": "pennshop-net",
       "brand": "문구쇼핑몰·사무용품",
-      "category": "라이프",
+      "category": "잡화",
       "domain": "pennshop.net",
       "sale_page": "https://pennshop.net/",
       "home": "https://pennshop.net/",
@@ -88279,7 +87088,7 @@
     {
       "id": "realfoods-co-kr",
       "brand": "리얼푸드 REALFOODS",
-      "category": "라이프",
+      "category": "음식",
       "domain": "realfoods.co.kr",
       "sale_page": "https://realfoods.co.kr/",
       "home": "https://realfoods.co.kr/",
@@ -88297,7 +87106,7 @@
     {
       "id": "redpet-co-kr",
       "brand": "REDPET 레드펫",
-      "category": "키즈·취미",
+      "category": "라이프",
       "domain": "redpet.co.kr",
       "sale_page": "https://redpet.co.kr/",
       "home": "https://redpet.co.kr/",
@@ -88708,7 +87517,7 @@
     {
       "id": "saebyeokfarm-com",
       "brand": "새벽팜",
-      "category": "라이프",
+      "category": "음식",
       "domain": "saebyeokfarm.com",
       "sale_page": "https://saebyeokfarm.com/",
       "home": "https://saebyeokfarm.com/",
@@ -89008,7 +87817,7 @@
     {
       "id": "seorincomputer-co-kr",
       "brand": "서린컴퓨터 조립PC",
-      "category": "뷰티",
+      "category": "가전·디지털",
       "domain": "seorincomputer.co.kr",
       "sale_page": "https://seorincomputer.co.kr/",
       "home": "https://seorincomputer.co.kr/",
@@ -89224,15 +88033,6 @@
       "listing": "html"
     },
     {
-      "id": "shotonline-co-kr",
-      "brand": "집에서 즐기는 온라인 골프게임",
-      "category": "잡화",
-      "domain": "shotonline.co.kr",
-      "sale_page": "https://shotonline.co.kr/",
-      "home": "https://shotonline.co.kr/",
-      "listing": "html"
-    },
-    {
       "id": "shumare-co-kr",
       "brand": "슈마레",
       "category": "패션",
@@ -89414,15 +88214,6 @@
       "domain": "sisterbiki.com",
       "sale_page": "https://sisterbiki.com/",
       "home": "https://sisterbiki.com/",
-      "listing": "html"
-    },
-    {
-      "id": "site-weadd-co-kr",
-      "brand": "네이버사이트등록",
-      "category": "라이프",
-      "domain": "site.weadd.co.kr",
-      "sale_page": "https://site.weadd.co.kr/",
-      "home": "https://site.weadd.co.kr/",
       "listing": "html"
     },
     {
@@ -89668,7 +88459,7 @@
     {
       "id": "songunsa-co-kr",
       "brand": "송운사 문구브랜드 펠리즈",
-      "category": "라이프",
+      "category": "잡화",
       "domain": "songunsa.co.kr",
       "sale_page": "https://songunsa.co.kr/",
       "home": "https://songunsa.co.kr/",
@@ -89909,16 +88700,6 @@
       "sale_page": "https://sshine.kr/",
       "home": "https://sshine.kr/",
       "listing": "html"
-    },
-    {
-      "id": "startpage-co-kr",
-      "brand": "startpage",
-      "category": "가전·디지털",
-      "domain": "startpage.co.kr",
-      "sale_page": "https://startpage.co.kr/",
-      "home": "https://startpage.co.kr/",
-      "listing": "html",
-      "note": "영문 표기 브랜드"
     },
     {
       "id": "steampot-kr",
@@ -90243,7 +89024,7 @@
     {
       "id": "tedstea-com",
       "brand": "우리꽃 블랜딩차 테드티",
-      "category": "라이프",
+      "category": "음식",
       "domain": "tedstea.com",
       "sale_page": "https://tedstea.com/",
       "home": "https://tedstea.com/",
@@ -91126,7 +89907,7 @@
     {
       "id": "viphalla-com",
       "brand": "제주 VIP한라봉농장",
-      "category": "라이프",
+      "category": "음식",
       "domain": "viphalla.com",
       "sale_page": "https://viphalla.com/",
       "home": "https://viphalla.com/",
@@ -91843,15 +90624,6 @@
       "listing": "html"
     },
     {
-      "id": "yeoncheon-grandculture-net",
-      "brand": "디지털연천문화대전",
-      "category": "라이프",
-      "domain": "yeoncheon.grandculture.net",
-      "sale_page": "https://yeoncheon.grandculture.net/",
-      "home": "https://yeoncheon.grandculture.net/",
-      "listing": "html"
-    },
-    {
       "id": "yeongwol-mall-com",
       "brand": "영월",
       "category": "음식",
@@ -91926,7 +90698,7 @@
     {
       "id": "yogurtnail-co-kr",
       "brand": "요거트젤",
-      "category": "라이프",
+      "category": "뷰티",
       "domain": "yogurtnail.co.kr",
       "sale_page": "https://yogurtnail.co.kr/",
       "home": "https://yogurtnail.co.kr/",
@@ -92254,7 +91026,7 @@
     {
       "id": "kids3900-kr",
       "brand": "입소문아동복",
-      "category": "패션",
+      "category": "키즈·취미",
       "domain": "kids3900.kr",
       "sale_page": "https://kids3900.kr/",
       "home": "https://kids3900.kr/",
@@ -92348,15 +91120,6 @@
       "domain": "ownbag.kr",
       "sale_page": "https://ownbag.kr/",
       "home": "https://ownbag.kr/",
-      "listing": "html"
-    },
-    {
-      "id": "snumall-com",
-      "brand": "서울대학교 기념품몰",
-      "category": "잡화",
-      "domain": "snumall.com",
-      "sale_page": "https://snumall.com/",
-      "home": "https://snumall.com/",
       "listing": "html"
     },
     {
@@ -92506,7 +91269,7 @@
     {
       "id": "1004kimchi-com",
       "brand": "1004kimchi",
-      "category": "라이프",
+      "category": "음식",
       "domain": "1004kimchi.com",
       "sale_page": "https://1004kimchi.com/",
       "home": "https://1004kimchi.com/",
@@ -92725,7 +91488,7 @@
     {
       "id": "allfoodmall-co-kr",
       "brand": "올푸드",
-      "category": "라이프",
+      "category": "음식",
       "domain": "allfoodmall.co.kr",
       "sale_page": "https://allfoodmall.co.kr/",
       "home": "https://allfoodmall.co.kr/",
@@ -93069,7 +91832,7 @@
     {
       "id": "bettermeal-co-kr",
       "brand": "베러밀 BETTERMEAL",
-      "category": "뷰티",
+      "category": "음식",
       "domain": "bettermeal.co.kr",
       "sale_page": "https://bettermeal.co.kr/",
       "home": "https://bettermeal.co.kr/",
@@ -93130,15 +91893,6 @@
       "listing": "html"
     },
     {
-      "id": "blog7-more-merrier-co-kr",
-      "brand": "생생인포데스크g1bs7",
-      "category": "라이프",
-      "domain": "blog7.more-merrier.co.kr",
-      "sale_page": "https://blog7.more-merrier.co.kr/",
-      "home": "https://blog7.more-merrier.co.kr/",
-      "listing": "html"
-    },
-    {
       "id": "bodamcosmetic-co-kr",
       "brand": "샴푸와 비누 전문 뷰티케어",
       "category": "뷰티",
@@ -93159,7 +91913,7 @@
     {
       "id": "bongfarms-co-kr",
       "brand": "봉농원",
-      "category": "라이프",
+      "category": "음식",
       "domain": "bongfarms.co.kr",
       "sale_page": "https://bongfarms.co.kr/",
       "home": "https://bongfarms.co.kr/",
@@ -93459,7 +92213,7 @@
     {
       "id": "chachatea-co-kr",
       "brand": "차차티",
-      "category": "라이프",
+      "category": "음식",
       "domain": "chachatea.co.kr",
       "sale_page": "https://chachatea.co.kr/",
       "home": "https://chachatea.co.kr/",
@@ -93837,15 +92591,6 @@
       "listing": "html"
     },
     {
-      "id": "dinak-co-kr",
-      "brand": "디낚",
-      "category": "라이프",
-      "domain": "dinak.co.kr",
-      "sale_page": "https://dinak.co.kr/",
-      "home": "https://dinak.co.kr/",
-      "listing": "html"
-    },
-    {
       "id": "djpack-co-kr",
       "brand": "디제이팩",
       "category": "라이프",
@@ -93875,7 +92620,7 @@
     {
       "id": "dnfood-kr",
       "brand": "동트는농가",
-      "category": "라이프",
+      "category": "음식",
       "domain": "dnfood.kr",
       "sale_page": "https://dnfood.kr/",
       "home": "https://dnfood.kr/",
@@ -93958,7 +92703,7 @@
     {
       "id": "dreamtea-co-kr",
       "brand": "소리가있는동네",
-      "category": "라이프",
+      "category": "음식",
       "domain": "dreamtea.co.kr",
       "sale_page": "https://dreamtea.co.kr/",
       "home": "https://dreamtea.co.kr/",
@@ -94049,7 +92794,7 @@
     {
       "id": "e-ytcraft-com",
       "brand": "YT공예",
-      "category": "라이프",
+      "category": "키즈·취미",
       "domain": "e-ytcraft.com",
       "sale_page": "https://e-ytcraft.com/",
       "home": "https://e-ytcraft.com/",
@@ -94502,15 +93247,6 @@
       "note": "영문 표기 브랜드"
     },
     {
-      "id": "ggumbit-com",
-      "brand": "예산꿈빛학교 학교기업",
-      "category": "라이프",
-      "domain": "ggumbit.com",
-      "sale_page": "https://ggumbit.com/",
-      "home": "https://ggumbit.com/",
-      "listing": "html"
-    },
-    {
       "id": "ggumsa-com",
       "brand": "꿈꾸는사람들",
       "category": "라이프",
@@ -94748,7 +93484,7 @@
     {
       "id": "hangeulkwaja-com",
       "brand": "한글과자",
-      "category": "라이프",
+      "category": "음식",
       "domain": "hangeulkwaja.com",
       "sale_page": "https://hangeulkwaja.com/",
       "home": "https://hangeulkwaja.com/",
@@ -94867,7 +93603,7 @@
     {
       "id": "herbalfarm-co-kr",
       "brand": "허벌팜 HERBALFARM",
-      "category": "라이프",
+      "category": "음식",
       "domain": "herbalfarm.co.kr",
       "sale_page": "https://herbalfarm.co.kr/",
       "home": "https://herbalfarm.co.kr/",
@@ -94995,7 +93731,7 @@
     {
       "id": "honghwa-co-kr",
       "brand": "칠곡홍화농장",
-      "category": "라이프",
+      "category": "음식",
       "domain": "honghwa.co.kr",
       "sale_page": "https://honghwa.co.kr/",
       "home": "https://honghwa.co.kr/",
@@ -95270,7 +94006,7 @@
     {
       "id": "itsdog-com",
       "brand": "이츠독",
-      "category": "뷰티",
+      "category": "라이프",
       "domain": "itsdog.com",
       "sale_page": "https://itsdog.com/",
       "home": "https://itsdog.com/",
@@ -96088,7 +94824,7 @@
     {
       "id": "mfoods-co-kr",
       "brand": "mfoods",
-      "category": "라이프",
+      "category": "음식",
       "domain": "mfoods.co.kr",
       "sale_page": "https://mfoods.co.kr/",
       "home": "https://mfoods.co.kr/",
@@ -96179,7 +94915,7 @@
     {
       "id": "minhanbok-com",
       "brand": "민한복 생활 혼주 결혼 아동 한복",
-      "category": "키즈·취미",
+      "category": "패션",
       "domain": "minhanbok.com",
       "sale_page": "https://minhanbok.com/",
       "home": "https://minhanbok.com/",
@@ -96898,7 +95634,7 @@
     {
       "id": "passioncat-co-kr",
       "brand": "패션캣",
-      "category": "패션",
+      "category": "뷰티",
       "domain": "passioncat.co.kr",
       "sale_page": "https://passioncat.co.kr/",
       "home": "https://passioncat.co.kr/",
@@ -97889,7 +96625,7 @@
     {
       "id": "stylefishing-co-kr",
       "brand": "스타일낚시",
-      "category": "라이프",
+      "category": "키즈·취미",
       "domain": "stylefishing.co.kr",
       "sale_page": "https://stylefishing.co.kr/",
       "home": "https://stylefishing.co.kr/",
@@ -97989,7 +96725,7 @@
     {
       "id": "t-farm-kr",
       "brand": "태안농산",
-      "category": "라이프",
+      "category": "음식",
       "domain": "t-farm.kr",
       "sale_page": "https://t-farm.kr/",
       "home": "https://t-farm.kr/",
@@ -98016,7 +96752,7 @@
     {
       "id": "taebaekfood-com",
       "brand": "태백하늘김치",
-      "category": "라이프",
+      "category": "음식",
       "domain": "taebaekfood.com",
       "sale_page": "https://taebaekfood.com/",
       "home": "https://taebaekfood.com/",
@@ -98025,7 +96761,7 @@
     {
       "id": "taebaekgol-co-kr",
       "brand": "내가 믿고 먹을 수 있는 태백골 김치",
-      "category": "라이프",
+      "category": "음식",
       "domain": "taebaekgol.co.kr",
       "sale_page": "https://taebaekgol.co.kr/",
       "home": "https://taebaekgol.co.kr/",
@@ -98140,15 +96876,6 @@
       "listing": "html"
     },
     {
-      "id": "theguru-co-kr",
-      "brand": "더구루",
-      "category": "라이프",
-      "domain": "theguru.co.kr",
-      "sale_page": "https://theguru.co.kr/",
-      "home": "https://theguru.co.kr/",
-      "listing": "html"
-    },
-    {
       "id": "themonogallery-co-kr",
       "brand": "모노갤러리",
       "category": "뷰티",
@@ -98257,15 +96984,6 @@
       "listing": "html"
     },
     {
-      "id": "today-news-365-co-kr",
-      "brand": "Today 일상",
-      "category": "라이프",
-      "domain": "today.news-365.co.kr",
-      "sale_page": "https://today.news-365.co.kr/",
-      "home": "https://today.news-365.co.kr/",
-      "listing": "html"
-    },
-    {
       "id": "tohealme-com",
       "brand": "투힐미",
       "category": "뷰티",
@@ -98277,7 +96995,7 @@
     {
       "id": "tonerzzang-com",
       "brand": "토너짱 잉크 토너 문구 사무 생활용품",
-      "category": "뷰티",
+      "category": "잡화",
       "domain": "tonerzzang.com",
       "sale_page": "https://tonerzzang.com/",
       "home": "https://tonerzzang.com/",
@@ -98368,7 +97086,7 @@
     {
       "id": "tumama-kids-co-kr",
       "brand": "tumama-kids korea",
-      "category": "라이프",
+      "category": "키즈·취미",
       "domain": "tumama-kids.co.kr",
       "sale_page": "https://tumama-kids.co.kr/",
       "home": "https://tumama-kids.co.kr/",
@@ -98387,7 +97105,7 @@
     {
       "id": "twgkorea-co-kr",
       "brand": "TWG Tea 한국",
-      "category": "라이프",
+      "category": "음식",
       "domain": "twgkorea.co.kr",
       "sale_page": "https://twgkorea.co.kr/",
       "home": "https://twgkorea.co.kr/",
@@ -98509,15 +97227,6 @@
       "domain": "wayoojae.co.kr",
       "sale_page": "https://wayoojae.co.kr/",
       "home": "https://wayoojae.co.kr/",
-      "listing": "html"
-    },
-    {
-      "id": "wegive-co-kr",
-      "brand": "고향사랑기부제 위기브",
-      "category": "라이프",
-      "domain": "wegive.co.kr",
-      "sale_page": "https://wegive.co.kr/",
-      "home": "https://wegive.co.kr/",
       "listing": "html"
     },
     {
@@ -98681,15 +97390,6 @@
       "domain": "woonong.co.kr",
       "sale_page": "https://woonong.co.kr/",
       "home": "https://woonong.co.kr/",
-      "listing": "html"
-    },
-    {
-      "id": "worlm-co-kr",
-      "brand": "세계술박물관",
-      "category": "라이프",
-      "domain": "worlm.co.kr",
-      "sale_page": "https://worlm.co.kr/",
-      "home": "https://worlm.co.kr/",
       "listing": "html"
     },
     {
@@ -98966,7 +97666,7 @@
     {
       "id": "yumtea-co-kr",
       "brand": "얌티",
-      "category": "라이프",
+      "category": "음식",
       "domain": "yumtea.co.kr",
       "sale_page": "https://yumtea.co.kr/",
       "home": "https://yumtea.co.kr/",
@@ -99934,7 +98634,7 @@
     {
       "id": "slic-co-kr",
       "brand": "로얄포터리 슬릭",
-      "category": "라이프",
+      "category": "키즈·취미",
       "domain": "slic.co.kr",
       "sale_page": "https://slic.co.kr/",
       "home": "https://slic.co.kr/",
@@ -104845,7 +103545,7 @@
     {
       "id": "barneys-beauty-co-kr",
       "brand": "바니스뉴욕",
-      "category": "패션",
+      "category": "뷰티",
       "domain": "barneys-beauty.co.kr",
       "sale_page": "https://barneys-beauty.co.kr/",
       "home": "https://barneys-beauty.co.kr/",
@@ -112688,7 +111388,7 @@
     {
       "id": "riuwoodcraft-com",
       "brand": "리우목공",
-      "category": "라이프",
+      "category": "키즈·취미",
       "domain": "riuwoodcraft.com",
       "sale_page": "https://riuwoodcraft.com/",
       "home": "https://riuwoodcraft.com/",
@@ -114173,7 +112873,7 @@
     {
       "id": "eonclock-co-kr",
       "brand": "이언시계",
-      "category": "라이프",
+      "category": "잡화",
       "domain": "eonclock.co.kr",
       "sale_page": "https://eonclock.co.kr/",
       "home": "https://eonclock.co.kr/",
@@ -114712,7 +113412,7 @@
     {
       "id": "goyoupottery-com",
       "brand": "고유포터리",
-      "category": "라이프",
+      "category": "키즈·취미",
       "domain": "goyoupottery.com",
       "sale_page": "https://goyoupottery.com/",
       "home": "https://goyoupottery.com/",
@@ -115966,7 +114666,7 @@
     {
       "id": "bluntumbrellas-co-kr",
       "brand": "블런트",
-      "category": "라이프",
+      "category": "잡화",
       "domain": "bluntumbrellas.co.kr",
       "sale_page": "https://bluntumbrellas.co.kr/",
       "home": "https://bluntumbrellas.co.kr/",
@@ -117561,7 +116261,7 @@
     {
       "id": "blackhobby-co-kr",
       "brand": "블랙하비",
-      "category": "라이프",
+      "category": "뷰티",
       "domain": "blackhobby.co.kr",
       "sale_page": "https://blackhobby.co.kr/",
       "home": "https://blackhobby.co.kr/",
@@ -117781,7 +116481,7 @@
     {
       "id": "sosomoongoo-com",
       "brand": "소소문구",
-      "category": "라이프",
+      "category": "잡화",
       "domain": "sosomoongoo.com",
       "sale_page": "https://sosomoongoo.com/",
       "home": "https://sosomoongoo.com/",
@@ -119299,7 +117999,7 @@
     {
       "id": "hexguitars-com",
       "brand": "헥스기타",
-      "category": "라이프",
+      "category": "키즈·취미",
       "domain": "hexguitars.com",
       "sale_page": "https://hexguitars.com/",
       "home": "https://hexguitars.com/",
@@ -120520,7 +119220,7 @@
     {
       "id": "limelightapparel-co-kr",
       "brand": "라임라잇 어패럴",
-      "category": "키즈·취미",
+      "category": "패션",
       "domain": "limelightapparel.co.kr",
       "sale_page": "https://limelightapparel.co.kr/",
       "home": "https://limelightapparel.co.kr/",
@@ -120707,7 +119407,7 @@
     {
       "id": "pyrenex-fashion-kr",
       "brand": "피레넥스",
-      "category": "키즈·취미",
+      "category": "패션",
       "domain": "pyrenex-fashion.kr",
       "sale_page": "https://www.pyrenex-fashion.kr/",
       "home": "https://www.pyrenex-fashion.kr/",
@@ -121598,7 +120298,7 @@
     {
       "id": "dollouterwear-co-kr",
       "brand": "돌아우터웨어",
-      "category": "키즈·취미",
+      "category": "패션",
       "domain": "dollouterwear.co.kr",
       "sale_page": "https://dollouterwear.co.kr/",
       "home": "https://dollouterwear.co.kr/",
@@ -123149,7 +121849,7 @@
     {
       "id": "apparelarchive-co-kr",
       "brand": "어패럴아카이브",
-      "category": "키즈·취미",
+      "category": "패션",
       "domain": "apparelarchive.co.kr",
       "sale_page": "https://apparelarchive.co.kr/",
       "home": "https://apparelarchive.co.kr/",
@@ -123369,7 +122069,7 @@
     {
       "id": "odeoueknit-com",
       "brand": "오디오니트",
-      "category": "키즈·취미",
+      "category": "패션",
       "domain": "odeoueknit.com",
       "sale_page": "https://odeoueknit.com/",
       "home": "https://odeoueknit.com/",
@@ -124524,7 +123224,7 @@
     {
       "id": "plaknit-co-kr",
       "brand": "플래니트",
-      "category": "키즈·취미",
+      "category": "패션",
       "domain": "plaknit.co.kr",
       "sale_page": "https://plaknit.co.kr/",
       "home": "https://plaknit.co.kr/",
@@ -124777,7 +123477,7 @@
     {
       "id": "hidcote-co-kr",
       "brand": "히드코트",
-      "category": "키즈·취미",
+      "category": "패션",
       "domain": "hidcote.co.kr",
       "sale_page": "https://hidcote.co.kr/",
       "home": "https://hidcote.co.kr/",
@@ -126042,7 +124742,7 @@
     {
       "id": "nodoknits-co-kr",
       "brand": "노도니트",
-      "category": "잡화",
+      "category": "패션",
       "domain": "nodoknits.co.kr",
       "sale_page": "https://nodoknits.co.kr/",
       "home": "https://nodoknits.co.kr/",
@@ -133478,7 +132178,7 @@
     {
       "id": "shirtmylips-co-kr",
       "brand": "셔츠마이립스",
-      "category": "잡화",
+      "category": "패션",
       "domain": "shirtmylips.co.kr",
       "sale_page": "https://shirtmylips.co.kr/",
       "home": "https://shirtmylips.co.kr/",
@@ -135755,7 +134455,7 @@
     {
       "id": "chanceclothing-co-kr",
       "brand": "찬스클로딩",
-      "category": "잡화",
+      "category": "패션",
       "domain": "chanceclothing.co.kr",
       "sale_page": "https://chanceclothing.co.kr/",
       "home": "https://chanceclothing.co.kr/",
@@ -136305,7 +135005,7 @@
     {
       "id": "kleesierbeauty-com",
       "brand": "클리시어 뷰티",
-      "category": "잡화",
+      "category": "뷰티",
       "domain": "kleesierbeauty.com",
       "sale_page": "https://kleesierbeauty.com/",
       "home": "https://kleesierbeauty.com/",
@@ -145663,7 +144363,7 @@
     {
       "id": "kr-bluebottlecoffee-com",
       "brand": "블루보틀커피",
-      "category": "라이프",
+      "category": "음식",
       "domain": "kr.bluebottlecoffee.com",
       "sale_page": "https://kr.bluebottlecoffee.com",
       "home": "https://kr.bluebottlecoffee.com",
@@ -147721,7 +146421,7 @@
     {
       "id": "babyan-co-kr",
       "brand": "베이비앙",
-      "category": "패션",
+      "category": "키즈·취미",
       "domain": "babyan.co.kr",
       "sale_page": "https://babyan.co.kr/",
       "home": "https://babyan.co.kr/",
