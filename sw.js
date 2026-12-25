@@ -5,7 +5,7 @@
    4xx·5xx 오류 응답은 캐시에 넣지 않고, 캐시가 있으면 그걸 돌려준다.
    https 배포 시에만 등록된다(build.py 의 index.html 참고).
    푸시 페이로드: push-hub Worker 가 보낸 {title, body?, url?, tag?} JSON. */
-const CACHE = "somun-v58";
+const CACHE = "somun-v59";
 const ASSETS = [
   "./",
   "./index.html",
