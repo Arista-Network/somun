@@ -285,7 +285,10 @@
 
   .morebtn{ display:flex; align-items:center; justify-content:center; gap:4px; width:100%; min-height:56px; color:var(--accent); font-weight:800; font-size:var(--fs); }
   .morebtn svg{ width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:2.2; stroke-linecap:round; stroke-linejoin:round; }
-  .tailbox{ text-align:center; padding:16px 0 4px; color:var(--muted); font-size:calc(var(--fs) - 3px); }
+  .tailend{ padding-top:6px; }
+  .tailend .condbox{ margin:8px 0 6px; }
+  .tailend .btn{ margin-top:12px; }
+  .tailend .footnote{ margin-top:12px; }
   .footnote{ margin:14px 0 6px; color:var(--muted); font-size:calc(var(--fs) - 4px); line-height:1.6; }
   .footnote a{ text-decoration:underline; }
 
@@ -590,20 +593,21 @@
         </div>
         <div class="slist list" id="homeList"></div>
         <button class="morebtn" id="moreBtn" type="button" hidden>더 보기 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
-        <div class="tailbox" id="tailBox" hidden>마지막 공고예요</div>
         <div class="empty" id="homeEmpty">
           <div class="eico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20.6 12.6l-7.7-7.7A1.5 1.5 0 0 0 11.8 4.5H5.5A1.5 1.5 0 0 0 4 6v6.3c0 .4.2.8.4 1.1l7.7 7.7a1.5 1.5 0 0 0 2.1 0l6.4-6.4a1.5 1.5 0 0 0 0-2.1z"/><circle cx="8.2" cy="8.2" r="1.2"/></svg></div>
           <b id="homeEmptyTitle">조건에 맞는 할인이 없어요</b>
           <p id="homeEmptyBody">필터를 바꾸거나 초기화해 보세요.</p>
           <button class="btn ghost" id="homeEmptyReset" type="button">조건 초기화</button>
         </div>
-        <a class="entry-cta" href="https://docs.google.com/forms/d/e/1FAIpQLSfBHMEJ21eRv8Vp6TmHoqAflSHmBLrn9WBpUlHpkHB82moiXw/viewform" target="_blank" rel="noopener">
-          <span class="ec-txt"><b>브랜드 공식몰 입점 신청</b><span class="ec-sub">공식몰을 직접 운영하는 브랜드라면 등록을 요청하세요</span></span>
-          <span class="ec-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></span>
-        </a>
-        <p class="footnote">데이터 기준일 2026.12.24 · 브랜드 공식몰 직링크 · 중간 수수료 0원<br>
-        할인율·재고·쿠폰 조건은 브랜드 사정에 따라 바뀔 수 있으니 구매 전 공식몰에서 확인하세요.<br>
-        <a href="privacy.html">개인정보처리방침</a></p>
+        <div class="tailend" id="tailEnd" hidden>
+          <div class="condbox">모든 공고를 확인했어요. 할인율은 대상 품목의 최대치입니다.</div>
+          <button class="lrow" type="button" data-panel="partner"><span class="lico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20.6 12.6l-7.7-7.7A1.5 1.5 0 0 0 11.8 4.5H5.5A1.5 1.5 0 0 0 4 6v6.3c0 .4.2.8.4 1.1l7.7 7.7a1.5 1.5 0 0 0 2.1 0l6.4-6.4a1.5 1.5 0 0 0 0-2.1z"/><circle cx="8.2" cy="8.2" r="1.2"/></svg></span><span class="ltxt"><b>브랜드 공식몰 입점 신청</b></span><svg class="lchev" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+          <button class="lrow" type="button" data-panel="about"><span class="lico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 3.5h7l4 4V20a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V4.5a1 1 0 0 1 1-1z"/><path d="M14 3.5V8h4M9.5 12.5h5M9.5 16h5"/></svg></span><span class="ltxt"><b>정보 기준과 안내</b></span><svg class="lchev" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+          <button class="btn" type="button" id="topBtn">맨 위로</button>
+          <p class="footnote">데이터 기준일 2026.12.24 · 브랜드 공식몰 직링크 · 중간 수수료 0원<br>
+          할인율·재고·쿠폰 조건은 브랜드 사정에 따라 바뀔 수 있으니 구매 전 공식몰에서 확인하세요.<br>
+          <a href="privacy.html">개인정보처리방침</a></p>
+        </div>
       </div>
     </section>
 
@@ -622,6 +626,7 @@
           <button class="bpill" type="button" data-bseg="initial" aria-pressed="false">초성</button>
         </div>
         <div class="initbox" id="initBox" hidden></div>
+        <button class="lrow" id="initAll" type="button" hidden><span class="lico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20.6 12.6l-7.7-7.7A1.5 1.5 0 0 0 11.8 4.5H5.5A1.5 1.5 0 0 0 4 6v6.3c0 .4.2.8.4 1.1l7.7 7.7a1.5 1.5 0 0 0 2.1 0l6.4-6.4a1.5 1.5 0 0 0 0-2.1z"/><circle cx="8.2" cy="8.2" r="1.2"/></svg></span><span class="ltxt"><b>전체 브랜드</b></span><svg class="lchev" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
         <div class="bgrid" id="bgrid"></div>
         <div id="bSentinel" style="height:1px" aria-hidden="true"></div>
         <p class="bmeta" id="bMeta"></p>
@@ -790,9 +795,16 @@ let vibrateOn = lsGet(K.VIB, "") === "1";
 let notifyPrefs = Object.assign({ brandNew: true, dayBefore: true, quietOn: false, quietStart: 21, quietEnd: 8 }, jget(K.NOTIFY, {}));
 let prevVisitAt = null;
 (function trackVisit(){
+  /* 개발서 §데이터와 피드 — 지난 방문 기준은 세션 시작 시 확정한 previousVisitAt을 유지한다.
+     같은 탭 세션 안의 새로고침·포그라운드 복귀에서는 다시 덮어쓰지 않고, 새 세션(새 탭·새 실행) 시작에서만 갱신한다. */
+  const SS = "somun.visit.session.v1";
+  let sess = null, canSession = true;
+  try { sess = JSON.parse(sessionStorage.getItem(SS) || "null"); } catch (e) { sess = null; canSession = false; }
+  if (sess && (typeof sess.prev === "number" || sess.prev === null)){ prevVisitAt = sess.prev; return; }
   const v = jget(K.VISIT, null);
   if (v && typeof v.last === "number") prevVisitAt = v.last;
   jset(K.VISIT, { last: Date.now(), prev: prevVisitAt });
+  if (canSession){ try { sessionStorage.setItem(SS, JSON.stringify({ prev: prevVisitAt, at: Date.now() })); } catch (e) {} }
 })();
 let recentQ = jget(K.RECENT, []);
 if (!Array.isArray(recentQ)) recentQ = [];
@@ -971,7 +983,7 @@ function loadFilters(){
   const f = Object.assign(emptyFilters(), jget(K.FILTERS, {}));
   if (!Array.isArray(f.kinds)) f.kinds = [];
   f.kinds = f.kinds.filter(k => KIND_DEFS.includes(k));
-  if (!["today", "soon3"].includes(f.date)) f.date = null;
+  if (!["today", "soon3", "expired"].includes(f.date)) f.date = null;
   if (f.cat !== "ALL" && !CATS.includes(f.cat)) f.cat = "ALL";
   return cloneFilters(f);
 }
@@ -990,7 +1002,7 @@ const state = {
   bq: "",
   newSeg: "fresh",
 };
-const ui = { stack: [], draft: null, fsub: null, quietDraft: null, pendingNotify: null, searchQ: "", focusSearch: false, share: null };
+const ui = { stack: [], draft: null, fsub: null, quietDraft: null, pendingNotify: null, searchQ: "", focusSearch: false, share: null, clicked: null, pendingFocus: false, confirmDiscard: false, fromSearchFilter: false };
 
 /* ───────── 테마 ───────── */
 const themeColorMeta = $("themeColor");
@@ -1029,7 +1041,8 @@ function sortList(list, sort){
 }
 function filterList(cat, f, sort){
   const list = EVENTS.filter(e => {
-    if (e.expired) return false;
+    if (f.date === "expired"){ if (!e.expired) return false; }
+    else if (e.expired) return false;
     if (cat && cat !== "ALL" && e.category !== cat) return false;
     if (f.kinds && f.kinds.length && !f.kinds.some(k => e.kinds.includes(k))) return false;
     if (f.date === "today" && e.days !== 0) return false;
@@ -1122,7 +1135,7 @@ function renderHome(){
   $("newLink").hidden = !(prevVisitAt !== null && nn > 0);
   $("newCount").textContent = nn;
   $("moreBtn").hidden = !(vis.length < list.length);
-  $("tailBox").hidden = !(list.length > 0 && vis.length >= list.length);
+  $("tailEnd").hidden = !(list.length > 0 && vis.length >= list.length);
   const empty = list.length === 0;
   $("homeEmpty").classList.toggle("on", empty);
   if (empty){
@@ -1132,6 +1145,7 @@ function renderHome(){
   const fc = filterCount(), fEl = $("filterCount");
   fEl.hidden = fc === 0; fEl.textContent = fc;
   updateBadges();
+  syncNav();
 }
 function switchView(v){
   if (!["list", "grid", "compact"].includes(v) || v === state.view) return;
@@ -1264,6 +1278,7 @@ function brAppend(){
 function renderBrands(reset){
   document.querySelectorAll("[data-bseg]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.bseg === state.bseg)));
   $("initBox").hidden = state.bseg !== "initial";
+  $("initAll").hidden = state.bseg !== "initial";
   if (state.bseg === "initial"){
     $("initBox").innerHTML = INITIALS.map(v => '<button class="ibtn" type="button" data-init="' + v + '" aria-pressed="' + (state.bInit === v) + '">' + v + '</button>').join("");
   }
@@ -1333,9 +1348,9 @@ function renderFav(){
   }).join("");
   const sales = sortList(EVENTS.filter(e => favBrands.has(e.brand) && !e.expired), "soon");
   pane.innerHTML = '<div class="slist list" style="border-bottom:1px solid var(--hair)">' + brandRows + '</div>'
-    + '<button class="lrow" type="button" data-go-brandtab><span class="lico">' + ICON.tag + '</span><span class="ltxt"><b>브랜드 추가</b><span>브랜드 도감에서 별표로 추가해요</span></span>' + ICON.chev + '</button>'
-    + '<h3 class="subhead">관심 브랜드 진행 중인 행사 <span>' + sales.length + '건</span></h3>'
-    + (sales.length ? '<div class="slist list">' + sales.map(e => saleRow(e, { showNew: true })).join("") + '</div>' : '<p class="bmsg">관심 브랜드의 진행 중인 행사가 없어요.</p>');
+    + '<h3 class="subhead">진행 중인 할인 <span>' + sales.length + '건</span></h3>'
+    + (sales.length ? '<div class="slist list">' + sales.map(e => saleRow(e, { showNew: true })).join("") + '</div>' : '<p class="bmsg">관심 브랜드의 진행 중인 할인이 없어요.</p>')
+    + '<button class="lrow" type="button" data-go-brandtab><span class="lico">' + ICON.tag + '</span><span class="ltxt"><b>브랜드 추가</b><span>브랜드 도감에서 별표로 추가해요</span></span>' + ICON.chev + '</button>';
 }
 
 /* ───────── 웹 푸시 (새 세일 알림 받기) ───────── */
@@ -1592,19 +1607,43 @@ function showToast(msg, actionLabel, actionFn){
 }
 
 /* ───────── 패널(시트·페이지) ───────── */
-const SHEET_PANELS = { detail: 1, terms: 1, share: 1, external: 1, externalFail: 1, brand: 1, filter: 1, sort: 1, view: 1, category: 1, partner: 1, mark: 1 };
-const PAGE_PANELS = { settings: 1, theme: 1, font: 1, notify: 1, quiet: 1, permission: 1, privacy: 1, about: 1, help: 1, search: 1, new: 1, read: 1, enddetail: 1, broken: 1, offline: 1, denied: 1 };
+const SHEET_PANELS = { detail: 1, terms: 1, share: 1, external: 1, externalFail: 1, brand: 1, filter: 1, sort: 1, view: 1, category: 1, mark: 1 };
+const PAGE_PANELS = { settings: 1, theme: 1, font: 1, notify: 1, quiet: 1, permission: 1, privacy: 1, about: 1, help: 1, search: 1, new: 1, read: 1, enddetail: 1, broken: 1, offline: 1, denied: 1, partner: 1 };
 
+function focusEl(el){ if (!el || !document.contains(el)) return; try { el.focus({ preventScroll: true }); } catch (e) { try { el.focus(); } catch (e2) {} } }
 function pushPanel(name, arg){
   const kind = SHEET_PANELS[name] ? "sheet" : "page";
-  ui.stack.push({ kind: kind, name: name, arg: arg });
+  ui.stack.push({ kind: kind, name: name, arg: arg, opener: ui.clicked || null });
+  ui.pendingFocus = true;
   renderPanels();
 }
-function popPanel(){ if (!ui.stack.length) return false; ui.stack.pop(); renderPanels(); return true; }
+function popPanel(){
+  if (!ui.stack.length) return false;
+  const p = ui.stack.pop();
+  ui.confirmDiscard = false;
+  renderPanels();
+  if (p && p.opener) focusEl(p.opener);
+  return true;
+}
+function filtersEqual(a, b){
+  return (a.cat || "ALL") === (b.cat || "ALL") && (a.date || null) === (b.date || null)
+    && (a.kinds || []).slice().sort().join("|") === (b.kinds || []).slice().sort().join("|")
+    && !!a.following === !!b.following && !!a.high === !!b.high && !!a.shipping === !!b.shipping
+    && !!a.fresh === !!b.fresh && !!a.unread === !!b.unread;
+}
+function filterDirty(){
+  if (!ui.draft) return false;
+  return !filtersEqual(ui.draft, cloneFilters(Object.assign({ cat: state.cat }, state.filters)));
+}
 function closeTop(){
+  if (ui.confirmDiscard){ ui.confirmDiscard = false; renderPanels(); return true; }
   if (ui.stack.length){
     const top = ui.stack[ui.stack.length - 1];
-    if (top.name === "filter"){ ui.draft = null; ui.fsub = null; }
+    if (top.name === "filter"){
+      /* 개발서 §공통 UI 계약 — 변경 초안이 있으면 폐기 확인 */
+      if (filterDirty()){ ui.confirmDiscard = true; renderPanels(); return true; }
+      ui.draft = null; ui.fsub = null; ui.fromSearchFilter = false;
+    }
     if (top.name === "quiet") ui.quietDraft = null;
     popPanel();
     return true;
@@ -1644,6 +1683,20 @@ function renderPanels(keepScroll){
     if (bodies[prevIdx]) bodies[prevIdx].scrollTop = prevTop;
   }
   afterPanels();
+  if (ui.confirmDiscard && ui.stack.length && ui.stack[ui.stack.length - 1].name === "filter"){
+    const cbd = document.createElement("div"); cbd.className = "backdrop"; cbd.dataset.discardCancel = "1"; cbd.style.zIndex = "900";
+    root.appendChild(cbd);
+    const cbox = document.createElement("section"); cbox.className = "sheet"; cbox.setAttribute("role", "alertdialog"); cbox.setAttribute("aria-label", "변경한 조건을 버릴까요?"); cbox.style.zIndex = "901";
+    cbox.innerHTML = GRIP + '<div class="sbody"><h3 class="dtitle" style="margin-top:4px">변경한 조건을 버릴까요?</h3><p class="dmeta">적용하지 않은 필터 변경 내용이 있어요.</p>'
+      + '<div style="padding:14px 0 4px"><button class="btn" type="button" data-discard-cancel>계속 편집하기</button></div>'
+      + '<button class="lrow" type="button" data-discard-ok><span class="ltxt"><b>버리고 닫기</b></span>' + ICON.chev + '</button></div>';
+    root.appendChild(cbox);
+  }
+  if (ui.pendingFocus && !ui.confirmDiscard){
+    ui.pendingFocus = false;
+    const head = root.querySelector(".sheet .shead h2, .page .phead h2");
+    if (head){ head.setAttribute("tabindex", "-1"); focusEl(head); }
+  }
 }
 function panelHTML(p){
   switch (p.name){
@@ -1834,12 +1887,13 @@ function filterHTML(){
     + '<button class="lrow" type="button" data-fsub="cat"><span class="lico">' + ICON.layers + '</span><span class="ltxt"><b>카테고리</b></span><span class="lval">' + esc(d.cat === "ALL" ? "전체" : catLabel(d.cat)) + '</span>' + ICON.chev + '</button>'
     + (sub === "cat" ? '<div class="fsec">' + ["ALL"].concat(CATS).map(c => '<button class="fchip" type="button" data-fset-cat="' + esc(c) + '" aria-pressed="' + (d.cat === c) + '">' + esc(catLabel(c)) + '</button>').join("") + '</div>' : "")
     + '<button class="lrow" type="button" data-fsub="kind"><span class="lico">' + ICON.calendar + '</span><span class="ltxt"><b>행사 유형</b></span><span class="lval">' + esc(d.kinds.length ? d.kinds.join(", ") : "전체") + '</span>' + ICON.chev + '</button>'
-    + (sub === "kind" ? '<div class="fsec">' + KIND_DEFS.map(k => '<button class="fchip" type="button" data-fkind="' + esc(k) + '" aria-pressed="' + d.kinds.includes(k) + '">' + esc(k) + '</button>').join("") + '</div>' : "")
-    + '<button class="lrow" type="button" data-fsub="date"><span class="lico">' + ICON.clock + '</span><span class="ltxt"><b>기간 선택</b></span><span class="lval">' + esc(d.date === "today" ? "오늘 종료" : d.date === "soon3" ? "3일 이내" : "진행 중") + '</span>' + ICON.chev + '</button>'
+    + (sub === "kind" ? '<div class="fsec">' + '<button class="fchip" type="button" data-fkind="__all" aria-pressed="' + (!d.kinds.length) + '">전체</button>' + KIND_DEFS.map(k => '<button class="fchip" type="button" data-fkind="' + esc(k) + '" aria-pressed="' + d.kinds.includes(k) + '">' + esc(k) + '</button>').join("") + '</div>' : "")
+    + '<button class="lrow" type="button" data-fsub="date"><span class="lico">' + ICON.clock + '</span><span class="ltxt"><b>기간 선택</b></span><span class="lval">' + esc(d.date === "today" ? "오늘 종료" : d.date === "soon3" ? "3일 이내 종료" : d.date === "expired" ? "종료된 할인" : "진행 중") + '</span>' + ICON.chev + '</button>'
     + (sub === "date" ? '<div class="fsec">'
       + '<button class="fchip" type="button" data-fdate="" aria-pressed="' + (!d.date) + '">진행 중</button>'
       + '<button class="fchip" type="button" data-fdate="today" aria-pressed="' + (d.date === "today") + '">오늘 종료</button>'
-      + '<button class="fchip" type="button" data-fdate="soon3" aria-pressed="' + (d.date === "soon3") + '">3일 이내</button></div>' : "")
+      + '<button class="fchip" type="button" data-fdate="soon3" aria-pressed="' + (d.date === "soon3") + '">3일 이내 종료</button>'
+      + '<button class="fchip" type="button" data-fdate="expired" aria-pressed="' + (d.date === "expired") + '">종료된 할인</button></div>' : "")
     + '<button class="lrow" type="button" data-ftog="following"><span class="lico">' + ICON.heart + '</span><span class="ltxt"><b>관심 브랜드만</b></span><span class="sw" role="switch" aria-checked="' + !!d.following + '"><i></i></span></button>'
     + '<button class="lrow" type="button" data-ftog="high"><span class="lico">' + ICON.tag + '</span><span class="ltxt"><b>50% 이상</b></span><span class="sw" role="switch" aria-checked="' + !!d.high + '"><i></i></span></button>'
     + '<button class="lrow" type="button" data-ftog="shipping"><span class="lico">' + ICON.tag + '</span><span class="ltxt"><b>무료배송</b></span><span class="sw" role="switch" aria-checked="' + !!d.shipping + '"><i></i></span></button>'
@@ -1897,6 +1951,7 @@ function newHTML(){
   const title = seg === "fresh" ? "새로운 할인" : seg === "unread" ? "안 본 할인" : "전체 할인";
   return '<div class="phead"><button class="pback" type="button" data-back aria-label="뒤로">' + ICON.back + '</button><h2>' + title + '</h2>' + HEAD_ACTIONS + '</div>'
     + '<div class="pbody">'
+    + '<div class="condbox">지난 방문 이후 등록된 행사입니다.</div>'
     + '<div class="seg" role="tablist">'
     + '<button class="segbtn" type="button" data-new-seg="fresh" role="tab" aria-selected="' + (seg === "fresh") + '">신규</button>'
     + '<button class="segbtn" type="button" data-new-seg="unread" role="tab" aria-selected="' + (seg === "unread") + '">안 본 할인</button>'
@@ -1906,8 +1961,8 @@ function newHTML(){
       ? '<div class="slist list">' + list.map(e => saleRow(e, { showNew: seg !== "fresh" })).join("") + '</div>'
       : appEmptyHTML("tag", seg === "fresh" ? "새로 등록된 할인이 없어요" : seg === "unread" ? "안 본 할인이 없어요" : "표시할 할인이 없어요",
           seg === "fresh" ? "지난 방문 뒤에 새로 올라온 할인만 모아요." : "상세를 열어 본 행사는 읽음으로 빠져요.", ""))
-    + '</div>'
-    + '<div class="pfoot"><button class="btn" type="button" data-panel="mark"' + (list.length ? "" : " disabled") + '>모두 읽음으로</button></div>';
+    + '<button class="lrow" type="button" data-panel="mark"' + (list.length ? "" : ' disabled aria-disabled="true"') + '><span class="lico">' + ICON.tag + '</span><span class="ltxt"><b>모두 읽음으로</b>' + (list.length ? '<span>지금 목록 ' + list.length + '건</span>' : '') + '</span>' + ICON.chev + '</button>'
+    + '</div>';
 }
 function markHTML(){
   const list = newList(state.newSeg);
@@ -1918,15 +1973,15 @@ function markHTML(){
     + '<button class="lrow" type="button" data-back><span class="ltxt"><b>취소</b></span>' + ICON.chev + '</button>'
     + '</div>';
 }
-function readHTML(ids){
-  ids = Array.isArray(ids) ? ids : [];
+function readHTML(arg){
+  const ids = Array.isArray(arg) ? arg : (arg && Array.isArray(arg.ids) ? arg.ids : []);
   const list = ids.map(id => EVENT_BY_ID[id]).filter(Boolean);
   return '<div class="phead"><button class="pback" type="button" data-back aria-label="뒤로">' + ICON.back + '</button><h2>확인한 할인</h2>' + HEAD_ACTIONS + '</div>'
     + '<div class="pbody">'
-    + '<div class="condbox">' + list.length + '건을 확인한 할인으로 표시했어요. 목록에 보인 것만으로는 읽음 처리되지 않고, 상세를 연 행사만 읽음이 돼요.</div>'
+    + '<div class="condbox">읽은 행사도 전체 목록에서 다시 볼 수 있어요.</div>'
     + '<div class="slist list">' + list.map(e => saleRow(e)).join("") + '</div>'
-    + '</div>'
-    + '<div class="pfoot"><button class="btn ghost" type="button" data-read-undo>실행 취소</button></div>';
+    + '<button class="lrow" type="button" data-read-undo><span class="lico">' + ICON.tag + '</span><span class="ltxt"><b>실행 취소</b><span>이번에 바꾼 ' + list.length + '건만 되돌려요</span></span>' + ICON.chev + '</button>'
+    + '</div>';
 }
 
 /* ───────── 상태 페이지 (종료·없음·오프라인·거절) ───────── */
@@ -1965,7 +2020,9 @@ function deniedHTML(){
 
 /* ───────── 설정 계열 페이지 ───────── */
 function settingsHTML(){
-  return pageHead("설정")
+  return '<div class="phead"><button class="pback" type="button" data-back aria-label="뒤로">' + ICON.back + '</button><h2>설정</h2>'
+    + '<button class="icon-btn" type="button" data-panel="search" aria-label="검색">' + ICON.search + '</button>'
+    + '<button class="stext" type="button" data-go-home>홈</button></div>'
     + '<div class="pbody">'
     + '<button class="lrow" type="button" data-panel="font"><span class="lico" style="font-weight:800;font-size:14px">Aa</span><span class="ltxt"><b>글자 크기</b></span><span class="lval">' + FONT_LABEL[fontPref] + '</span>' + ICON.chev + '</button>'
     + '<button class="lrow" type="button" data-panel="theme"><span class="lico">' + ICON.gear + '</span><span class="ltxt"><b>화면 테마</b></span><span class="lval">' + themeLabel() + '</span>' + ICON.chev + '</button>'
@@ -1976,7 +2033,6 @@ function settingsHTML(){
     + '<button class="lrow" type="button" data-panel="view"><span class="lico">' + ICON.grid + '</span><span class="ltxt"><b>보기 방식</b></span><span class="lval">' + VIEW_LABEL[state.view] + '</span>' + ICON.chev + '</button>'
     + '<button class="lrow" type="button" data-panel="notify"><span class="lico">' + ICON.bell + '</span><span class="ltxt"><b>할인 알림</b></span><span class="lval">' + (notifyPrefs.brandNew || notifyPrefs.dayBefore ? "앱 내 알림함" : "꺼짐") + '</span>' + ICON.chev + '</button>'
     + '<button class="lrow" type="button" data-toggle-hideexp><span class="lico">' + ICON.doc + '</span><span class="ltxt"><b>종료 공고 숨기기</b><span>찜한 할인의 종료 탭에서 숨겨요</span></span><span class="sw" role="switch" aria-checked="' + hideExpired + '"><i></i></span></button>'
-    + '<button class="lrow" type="button" data-panel="external" data-arg="form"><span class="lico">' + ICON.tag + '</span><span class="ltxt"><b>공식몰 입점 신청</b></span>' + ICON.chev + '</button>'
     + '</div>';
 }
 function themeHTML(){
@@ -2029,7 +2085,7 @@ function permissionHTML(){
   return pageHead("알림을 받을까요")
     + '<div class="pbody">'
     + '<div class="condbox">관심 브랜드와 찜한 행사 소식은 이 기기의 <b>앱 내 알림함</b>에 모아 드려요. ' + (appNotifyBridge() ? '새 세일을 하루 3번(아침·점심·저녁) 알림으로도 받으려면 알림 탭의 <b>새 세일 알림 받기</b>를 켜 주세요.' : '새 세일을 브라우저 알림(웹 푸시)으로도 받으려면 알림 탭의 <b>새 세일 알림 받기</b>를 켜 주세요.') + '</div>'
-    + '<div style="padding:8px 0"><button class="btn" type="button" data-permit-ok>알림함에서 받기</button></div>'
+    + '<div style="padding:8px 0"><button class="btn" type="button" data-permit-ok>허용 요청</button></div>'
     + '<button class="lrow" type="button" data-permit-later><span class="ltxt"><b>나중에</b></span>' + ICON.chev + '</button>'
     + '</div>';
 }
@@ -2054,7 +2110,7 @@ function aboutHTML(){
     + '<div class="condbox">브랜드 공식몰에서 진행 중인 할인과 대량의 브랜드 도감을 한곳에 모았습니다. 중간 수수료 0원 · 공식몰 직링크.</div>'
     + '<button class="lrow" type="button" data-panel="help"><span class="lico">' + ICON.doc + '</span><span class="ltxt"><b>이용 도움말</b></span>' + ICON.chev + '</button>'
     + '<button class="lrow" type="button" data-panel="privacy"><span class="lico">' + ICON.doc + '</span><span class="ltxt"><b>개인정보 처리방침</b></span>' + ICON.chev + '</button>'
-    + '<button class="lrow" type="button" data-panel="external" data-arg="form"><span class="lico">' + ICON.tag + '</span><span class="ltxt"><b>공식몰 입점 신청</b></span>' + ICON.chev + '</button>'
+    + '<button class="lrow" type="button" data-panel="partner"><span class="lico">' + ICON.tag + '</span><span class="ltxt"><b>공식몰 입점 신청</b></span>' + ICON.chev + '</button>'
     + '<p class="footnote">할인율·재고·쿠폰 조건은 브랜드 사정에 따라 바뀔 수 있으니 구매 전 공식몰에서 확인하세요.</p>'
     + '</div>';
 }
@@ -2065,10 +2121,17 @@ function helpHTML(){
     + '<button class="lrow" type="button" data-panel="view"><span class="lico">' + ICON.grid + '</span><span class="ltxt"><b>보기 방식</b><span>목록형 · 사진형 · 간편형</span></span>' + ICON.chev + '</button>'
     + '<button class="lrow" type="button" data-panel="new"><span class="lico">' + ICON.tag + '</span><span class="ltxt"><b>공고 읽음 관리</b><span>새로운 할인 · 안 본 할인</span></span>' + ICON.chev + '</button>'
     + '<button class="lrow" type="button" data-help-urgent><span class="lico">' + ICON.clock + '</span><span class="ltxt"><b>마감 임박</b><span>3일 안에 끝나는 할인만 보기</span></span>' + ICON.chev + '</button>'
-    + '<button class="lrow" type="button" data-panel="external" data-arg="form"><span class="lico">' + ICON.tag + '</span><span class="ltxt"><b>입점 신청</b></span>' + ICON.chev + '</button>'
+    + '<button class="lrow" type="button" data-panel="partner"><span class="lico">' + ICON.tag + '</span><span class="ltxt"><b>입점 신청</b></span>' + ICON.chev + '</button>'
     + '</div>';
 }
-function partnerHTML(){ return externalHTML("form"); }
+function partnerHTML(){
+  return pageHead("공식몰 입점 신청")
+    + '<div class="pbody">'
+    + '<div class="condbox">브랜드 공식 운영사만 신청할 수 있습니다. 검토 후 등록됩니다.</div>'
+    + '<div style="padding:8px 0"><button class="btn" type="button" data-panel="external" data-arg="form">신청 페이지 열기</button></div>'
+    + '<button class="lrow" type="button" data-panel="about"><span class="lico">' + ICON.tag + '</span><span class="ltxt"><b>입점 안내</b></span>' + ICON.chev + '</button>'
+    + '</div>';
+}
 
 /* ───────── 검색 페이지 ───────── */
 let searchSeq = 0, searchTimer = 0;
@@ -2121,6 +2184,11 @@ function searchResultsHTML(qRaw){
       '<button class="btn ghost" type="button" data-search-clear>검색 초기화</button>');
     return html;
   }
+  if (bHits.length){
+    const tb = bHits[0];
+    const tbn = EVENTS.filter(e => e.brand === tb[0] && !e.expired).length;
+    html += '<button class="lrow" type="button" data-brand="' + esc(tb[0]) + '"><span class="lico">' + ICON.tag + '</span><span class="ltxt"><b>' + esc(tb[0]) + ' 브랜드 보기</b><span>' + esc(catLabel(BR.data.cats[tb[1]] || "")) + ' · 행사 ' + tbn + '건</span></span>' + ICON.chev + '</button>';
+  }
   html += '<div class="srgroup">할인 ' + hits.length + '건</div>';
   html += hits.length
     ? '<div class="slist list">' + hits.slice(0, 30).map(e => saleRow(e, { showNew: true })).join("") + '</div>'
@@ -2138,6 +2206,7 @@ function searchResultsHTML(qRaw){
   } else {
     html += '<p class="bmsg">맞는 브랜드가 없어요.</p>';
   }
+  html += '<button class="lrow" type="button" data-search-filter><span class="lico">' + ICON.sliders + '</span><span class="ltxt"><b>필터 변경</b></span>' + ICON.chev + '</button>';
   return html;
 }
 function commitRecent(q){
@@ -2221,7 +2290,8 @@ function openDetailById(id, opts){
   if (opts.direct && navigator.onLine === false){ ui.stack = [{ kind: "page", name: "offline", arg: { id: id } }]; renderPanels(); return; }
   if (!e){ ui.stack = [{ kind: "page", name: "broken", arg: { id: id } }]; renderPanels(); return; }
   if (e.expired){ ui.stack = [{ kind: "page", name: "enddetail", arg: { id: id } }]; renderPanels(); return; }
-  ui.stack.push({ kind: "sheet", name: "detail", arg: id });
+  ui.stack.push({ kind: "sheet", name: "detail", arg: id, opener: ui.clicked || null });
+  ui.pendingFocus = true;
   renderPanels();
   /* 상세가 실제로 그려진 뒤에만 읽음 기록 */
   const ok = !!document.querySelector('#panelRoot .sheet[data-pname="detail"]');
@@ -2269,7 +2339,7 @@ function tryExternal(go){
 function openPanelByName(name, arg){
   if (name === "filter"){
     ui.draft = cloneFilters(Object.assign({ cat: state.cat }, state.filters));
-    ui.fsub = null;
+    ui.fsub = null; ui.confirmDiscard = false;
     pushPanel("filter"); return;
   }
   if (name === "share"){ openShare(arg); return; }
@@ -2286,10 +2356,14 @@ function openPanelByName(name, arg){
 document.addEventListener("click", ev => {
   const t = ev.target;
   const closest = sel => t.closest ? t.closest(sel) : null;
+  ui.clicked = t.closest ? t.closest("button, a, [role=button], [data-open]") : null;
 
   /* 1) 닫기/뒤로 */
   const back = closest("[data-back]");
   if (back){ ev.preventDefault(); if (back.classList.contains("backdrop")) closeTop(); else closeTop(); return; }
+  /* 1.5) 필터 초안 폐기 확인 */
+  if (closest("[data-discard-cancel]")){ ev.preventDefault(); ui.confirmDiscard = false; renderPanels(); return; }
+  if (closest("[data-discard-ok]")){ ev.preventDefault(); ui.confirmDiscard = false; ui.draft = null; ui.fsub = null; ui.fromSearchFilter = false; popPanel(); return; }
 
   /* 2) 하트(찜) — 행 클릭으로 전파되지 않게 먼저 처리 */
   const fav = closest("[data-fav]");
@@ -2371,10 +2445,12 @@ document.addEventListener("click", ev => {
   if (closest("#secTitle")){ openPanelByName("category"); return; }
   if (closest("#moreBtn")){ state.limit += 24; renderHome(); return; }
   if (closest("#homeEmptyReset")){ resetFilters(); return; }
+  if (closest("#topBtn")){ const m = $("main"); if (m.scrollTo) m.scrollTo({ top: 0, behavior: "smooth" }); else m.scrollTop = 0; return; }
 
   /* 10) 브랜드 탭 */
   const bseg = closest("[data-bseg]");
   if (bseg){ state.bseg = bseg.dataset.bseg; renderBrands(true); return; }
+  if (closest("#initAll")){ state.bseg = "all"; state.bInit = null; renderBrands(true); return; }
   const init = closest("[data-init]");
   if (init){ state.bInit = state.bInit === init.dataset.init ? null : init.dataset.init; renderBrands(true); return; }
   if (closest("#bqClear")){ state.bq = ""; $("bq").value = ""; renderBrands(true); return; }
@@ -2415,7 +2491,8 @@ document.addEventListener("click", ev => {
   const fk = closest("[data-fkind]");
   if (fk && ui.draft){
     const k = fk.dataset.fkind;
-    ui.draft.kinds = ui.draft.kinds.includes(k) ? ui.draft.kinds.filter(x => x !== k) : ui.draft.kinds.concat([k]);
+    if (k === "__all") ui.draft.kinds = [];
+    else ui.draft.kinds = ui.draft.kinds.includes(k) ? ui.draft.kinds.filter(x => x !== k) : ui.draft.kinds.concat([k]);
     renderPanels(true); return;
   }
   const fd = closest("[data-fdate]");
@@ -2427,7 +2504,13 @@ document.addEventListener("click", ev => {
     state.filters = cloneFilters(ui.draft);
     state.cat = state.filters.cat;
     jset(K.FILTERS, state.filters);
-    ui.draft = null; ui.fsub = null;
+    ui.draft = null; ui.fsub = null; ui.confirmDiscard = false;
+    if (ui.fromSearchFilter){
+      ui.fromSearchFilter = false; ui.stack = []; renderPanels();
+      state.tab = "home"; state.limit = 24; renderAll(); $("main").scrollTop = 0;
+      showToast("조건을 적용했어요 (" + homeList().length + "개)");
+      return;
+    }
     popPanel();
     state.limit = 24;
     renderHome();
@@ -2442,17 +2525,21 @@ document.addEventListener("click", ev => {
   if (closest("[data-mark-ok]")){
     const ids = newList(state.newSeg).map(e => e.id);
     const now = Date.now();
-    ids.forEach(id => { readMap[id] = now; });
+    /* 이전값 스냅샷 — 이미 읽었던 항목은 그 값을 그대로 보관해 실행 취소 때 되살린다 */
+    const prev = {};
+    ids.forEach(id => { if (Object.prototype.hasOwnProperty.call(readMap, id)) prev[id] = readMap[id]; readMap[id] = now; });
     jset(K.READ, readMap);
     popPanel();
-    pushPanel("read", ids);
+    pushPanel("read", { ids: ids, prev: prev });
     showToast("읽음으로 표시했어요");
     return;
   }
   if (closest("[data-read-undo]")){
     const top = ui.stack[ui.stack.length - 1];
-    const ids = top && top.name === "read" && Array.isArray(top.arg) ? top.arg : [];
-    ids.forEach(id => { delete readMap[id]; });
+    const arg = top && top.name === "read" ? top.arg : null;
+    const ids = Array.isArray(arg) ? arg : (arg && Array.isArray(arg.ids) ? arg.ids : []);
+    const prev = arg && !Array.isArray(arg) && arg.prev ? arg.prev : {};
+    ids.forEach(id => { if (Object.prototype.hasOwnProperty.call(prev, id)) readMap[id] = prev[id]; else delete readMap[id]; });
     jset(K.READ, readMap);
     popPanel();
     renderAll();
@@ -2555,6 +2642,7 @@ document.addEventListener("click", ev => {
     ui.stack = []; renderPanels(); renderAll(); $("main").scrollTop = 0;
     return;
   }
+  if (closest("[data-search-filter]")){ ui.fromSearchFilter = true; openPanelByName("filter"); return; }
 
   /* 19) 도움말·기타 */
   if (closest("[data-help-urgent]")){
@@ -2600,6 +2688,38 @@ document.addEventListener("keydown", ev => {
     }
   }
 });
+
+/* 시트 아래로 쓸어 내려 닫기 — 시트 손잡이(grip)·머리에서 시작한 터치만 */
+let sheetDrag = null;
+document.addEventListener("touchstart", ev => {
+  const t = ev.target;
+  const grip = t && t.closest ? t.closest(".sheet .grip, .sheet .shead") : null;
+  if (!grip || !ui.stack.length) return;
+  const sheet = grip.closest(".sheet");
+  if (!sheet || !ev.touches || !ev.touches[0]) return;
+  sheetDrag = { sheet: sheet, y: ev.touches[0].clientY, dy: 0 };
+}, { passive: true });
+document.addEventListener("touchmove", ev => {
+  if (!sheetDrag || !ev.touches || !ev.touches[0]) return;
+  const dy = ev.touches[0].clientY - sheetDrag.y;
+  if (dy <= 0) return;
+  sheetDrag.dy = dy;
+  sheetDrag.sheet.style.transition = "none";
+  sheetDrag.sheet.style.transform = "translateY(" + dy + "px)";
+}, { passive: true });
+document.addEventListener("touchend", () => {
+  if (!sheetDrag) return;
+  const d = sheetDrag; sheetDrag = null;
+  d.sheet.style.transition = "";
+  d.sheet.style.transform = "";
+  if (d.dy > 90) closeTop();
+}, { passive: true });
+document.addEventListener("touchcancel", () => {
+  if (!sheetDrag) return;
+  sheetDrag.sheet.style.transition = "";
+  sheetDrag.sheet.style.transform = "";
+  sheetDrag = null;
+}, { passive: true });
 
 /* select(방해 금지 시간) */
 document.addEventListener("change", ev => {
