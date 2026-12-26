@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-26",
-  "as_of_time": "2026-12-26T11:01:22+09:00",
+  "as_of_time": "2026-12-26T11:08:50+09:00",
   "notice": "각 브랜드 공식몰과 보도자료를 2026-12-26에 점검한 값입니다. 할인율은 품목별 최대치이며, 재고·쿠폰 조건에 따라 달라질 수 있습니다. 종료일이 공식몰에 명시된 기간 한정 할인 행사만 싣습니다(종료일이 표기되지 않은 이벤트성 할인 행사는 '선착순 마감' 등으로 표시).",
   "events": [
     {
@@ -37,7 +37,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-26T11:00:07+09:00",
+        "checked_at": "2026-12-26T11:07:35+09:00",
         "discount_seen": [
           "50%",
           "100%",
@@ -79,7 +79,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-26T11:00:07+09:00",
+        "checked_at": "2026-12-26T11:07:35+09:00",
         "discount_seen": [
           "100%",
           "10%",
@@ -128,7 +128,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-26T11:00:08+09:00",
+        "checked_at": "2026-12-26T11:07:35+09:00",
         "discount_seen": [
           "50%",
           "100%",
@@ -176,7 +176,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-26T11:00:09+09:00",
+        "checked_at": "2026-12-26T11:07:36+09:00",
         "discount_seen": [
           "80%",
           "100%",
@@ -222,11 +222,11 @@
       "check": {
         "http": 200,
         "final_url": "https://www.biteme.co.kr/shop/product/event_product_lists?group_cd=100006982",
-        "bytes": 467531,
+        "bytes": 467555,
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-26T11:00:07+09:00",
+        "checked_at": "2026-12-26T11:07:35+09:00",
         "discount_seen": [
           "45%",
           "50%",
@@ -271,7 +271,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-26T11:00:07+09:00",
+        "checked_at": "2026-12-26T11:07:34+09:00",
         "discount_seen": [
           "특가",
           "100%",
@@ -318,7 +318,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-26T11:00:09+09:00",
+        "checked_at": "2026-12-26T11:07:36+09:00",
         "discount_seen": [
           "30% 할인",
           "25% 할인"
@@ -364,7 +364,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-26T11:00:08+09:00",
+        "checked_at": "2026-12-26T11:07:36+09:00",
         "discount_seen": [
           "97%",
           "98%",
@@ -409,7 +409,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-26T11:00:09+09:00",
+        "checked_at": "2026-12-26T11:07:36+09:00",
         "discount_seen": [
           "쿠폰",
           "UP TO 70%",
@@ -455,7 +455,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-26T11:00:09+09:00",
+        "checked_at": "2026-12-26T11:07:37+09:00",
         "discount_seen": [
           "10% 할인",
           "쿠폰",
@@ -501,7 +501,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-26T11:00:09+09:00",
+        "checked_at": "2026-12-26T11:07:37+09:00",
         "discount_seen": [
           "100%",
           "50%",
@@ -547,7 +547,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-26T11:00:11+09:00",
+        "checked_at": "2026-12-26T11:07:38+09:00",
         "discount_seen": [
           "90%",
           "95%",
@@ -593,7 +593,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-26T11:00:10+09:00",
+        "checked_at": "2026-12-26T11:07:37+09:00",
         "discount_seen": [
           "100%",
           "UP TO 37%",
@@ -639,7 +639,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-26T11:00:11+09:00",
+        "checked_at": "2026-12-26T11:07:38+09:00",
         "discount_seen": [
           "최대 60%",
           "쿠폰",
@@ -686,7 +686,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "기간 표기 미확인",
-        "checked_at": "2026-12-26T11:00:10+09:00",
+        "checked_at": "2026-12-26T11:07:38+09:00",
         "discount_seen": [
           "쿠폰",
           "최대 40%",
@@ -727,7 +727,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-26T11:00:10+09:00",
+        "checked_at": "2026-12-26T11:07:39+09:00",
         "discount_seen": [
           "최대 71%",
           "최대 36%",
@@ -772,7 +772,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-26T11:00:10+09:00",
+        "checked_at": "2026-12-26T11:07:38+09:00",
         "discount_seen": [
           "100%",
           "50%",
@@ -816,7 +816,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-26T11:00:11+09:00",
+        "checked_at": "2026-12-26T11:07:38+09:00",
         "discount_seen": [
           "100%",
           "50%",
@@ -861,7 +861,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-26T11:00:11+09:00",
+        "checked_at": "2026-12-26T11:07:39+09:00",
         "discount_seen": [
           "쿠폰",
           "100%"
@@ -908,7 +908,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-26T11:00:11+09:00",
+        "checked_at": "2026-12-26T11:07:39+09:00",
         "discount_seen": [
           "쿠폰",
           "100%",
@@ -956,7 +956,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-26T11:00:15+09:00",
+        "checked_at": "2026-12-26T11:07:42+09:00",
         "discount_seen": [
           "~61%",
           "100%",
@@ -1003,7 +1003,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-26T11:00:13+09:00",
+        "checked_at": "2026-12-26T11:07:39+09:00",
         "discount_seen": [
           "100%",
           "쿠폰",
@@ -1050,7 +1050,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-26T11:00:12+09:00",
+        "checked_at": "2026-12-26T11:07:39+09:00",
         "discount_seen": [
           "15%",
           "쿠폰",
@@ -1097,7 +1097,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-26T11:00:13+09:00",
+        "checked_at": "2026-12-26T11:07:40+09:00",
         "discount_seen": [
           "~85%",
           "30% OFF",
@@ -1141,7 +1141,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-26T11:00:13+09:00",
+        "checked_at": "2026-12-26T11:07:41+09:00",
         "discount_seen": [
           "100%",
           "000%",
@@ -1187,7 +1187,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "기간 표기 미확인",
-        "checked_at": "2026-12-26T11:00:12+09:00",
+        "checked_at": "2026-12-26T11:07:40+09:00",
         "discount_seen": [
           "100%",
           "50%",
@@ -1229,7 +1229,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-26T11:00:13+09:00",
+        "checked_at": "2026-12-26T11:07:40+09:00",
         "discount_seen": [
           "최대 45%",
           "최대 35%",
@@ -1271,11 +1271,11 @@
       "check": {
         "http": 200,
         "final_url": "https://m.running-high.co.kr/product/list.html?cate_no=213",
-        "bytes": 156402,
+        "bytes": 156400,
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-26T11:00:15+09:00",
+        "checked_at": "2026-12-26T11:07:42+09:00",
         "discount_seen": [
           "100%",
           "28%",
@@ -1322,7 +1322,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-26T11:00:14+09:00",
+        "checked_at": "2026-12-26T11:07:41+09:00",
         "discount_seen": [
           "증정",
           "쿠폰",
@@ -1369,7 +1369,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-26T11:00:17+09:00",
+        "checked_at": "2026-12-26T11:07:44+09:00",
         "discount_seen": [
           "특가",
           "~40%",
@@ -1418,7 +1418,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-26T11:00:14+09:00",
+        "checked_at": "2026-12-26T11:07:42+09:00",
         "discount_seen": [
           "10%",
           "쿠폰",
@@ -1467,7 +1467,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-26T11:00:15+09:00",
+        "checked_at": "2026-12-26T11:07:42+09:00",
         "discount_seen": [
           "최대 90%",
           "100%",
@@ -1516,7 +1516,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-26T11:00:15+09:00",
+        "checked_at": "2026-12-26T11:07:42+09:00",
         "discount_seen": [
           "100%",
           "5%",
@@ -1565,7 +1565,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-26T11:00:16+09:00",
+        "checked_at": "2026-12-26T11:07:43+09:00",
         "discount_seen": [
           "180%",
           "92%",
@@ -1615,7 +1615,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "기간 표기 미확인",
-        "checked_at": "2026-12-26T11:00:16+09:00",
+        "checked_at": "2026-12-26T11:07:43+09:00",
         "discount_seen": [
           "100%",
           "10% 할인",
@@ -1660,7 +1660,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-26T11:00:18+09:00",
+        "checked_at": "2026-12-26T11:07:45+09:00",
         "discount_seen": [
           "UP TO 73%",
           "100%",
@@ -1704,11 +1704,11 @@
       "check": {
         "http": 200,
         "final_url": "https://flareup.co.kr/product/list.html?cate_no=166",
-        "bytes": 184355,
+        "bytes": 184356,
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-26T11:00:16+09:00",
+        "checked_at": "2026-12-26T11:07:43+09:00",
         "discount_seen": [
           "UP TO 80%",
           "100%",
@@ -1751,11 +1751,11 @@
       "check": {
         "http": 200,
         "final_url": "https://mellin.kr/product/list.html?cate_no=157",
-        "bytes": 1150955,
+        "bytes": 1150956,
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-26T11:00:18+09:00",
+        "checked_at": "2026-12-26T11:07:45+09:00",
         "discount_seen": [
           "100%",
           "333%",
@@ -1799,11 +1799,11 @@
       "check": {
         "http": 200,
         "final_url": "https://varzar.com/article/%EC%9D%B4%EB%B2%A4%ED%8A%B8/13/114834/",
-        "bytes": 210564,
+        "bytes": 210553,
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-26T11:00:16+09:00",
+        "checked_at": "2026-12-26T11:07:44+09:00",
         "discount_seen": [
           "최대 30%",
           "100%",
@@ -1846,11 +1846,11 @@
       "check": {
         "http": 200,
         "final_url": "https://epony.co.kr/article/event/1/1646/",
-        "bytes": 143202,
+        "bytes": 143223,
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-26T11:00:17+09:00",
+        "checked_at": "2026-12-26T11:07:45+09:00",
         "discount_seen": [
           "50%",
           "100%",
@@ -1894,11 +1894,11 @@
       "check": {
         "http": 200,
         "final_url": "https://m.lifepet.co.kr/article/event/8/4106/",
-        "bytes": 116097,
+        "bytes": 116069,
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-26T11:00:17+09:00",
+        "checked_at": "2026-12-26T11:07:45+09:00",
         "discount_seen": [
           "97% 할인",
           "50%",
@@ -1946,7 +1946,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-26T11:00:18+09:00",
+        "checked_at": "2026-12-26T11:07:45+09:00",
         "discount_seen": [
           "up to 61%",
           "쿠폰"
@@ -1992,7 +1992,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "할인 표기 미확인",
-        "checked_at": "2026-12-26T11:00:18+09:00",
+        "checked_at": "2026-12-26T11:07:46+09:00",
         "discount_seen": [],
         "period_seen": [
           "2028-12-26",
@@ -2032,11 +2032,11 @@
       "check": {
         "http": 200,
         "final_url": "https://selsop.kr/product/list.html?cate_no=105",
-        "bytes": 183015,
+        "bytes": 183017,
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2026-12-26T11:00:19+09:00",
+        "checked_at": "2026-12-26T11:07:46+09:00",
         "discount_seen": [
           "쿠폰",
           "20%",
@@ -2047,17 +2047,163 @@
           "~12/31"
         ]
       }
+    },
+    {
+      "id": "egojin",
+      "brand": "이고진",
+      "brand_en": "EGOJIN",
+      "category": "라이프",
+      "types": [
+        "연말",
+        "시즌오프"
+      ],
+      "title": "연말 빅세일 · 최대 80% 할인",
+      "benefit": "최대 80%",
+      "benefit_detail": "연말 빅세일 2026.12.14(월) ~ 12.31(목) · 한정 수량 · 최대 80% 할인(할인율은 상품·옵션에 따라 다름)",
+      "tags": [
+        "최대 80%",
+        "~12.31",
+        "연말 빅세일"
+      ],
+      "start": "2026-12-14",
+      "end": "2026-12-31",
+      "url": "https://egojin.com/egojin/event/yearend_2026/yearend_2026.html",
+      "link_kind": "sale",
+      "evidence_url": "https://egojin.com/egojin/event/yearend_2026/yearend_2026.html",
+      "note_link": "후보(candidates-2026-12-26)의 이벤트 페이지 — '연말 빅세일 12.14~12.31 · 최대 80% 할인'",
+      "found_via": "2026-12-26 후보(candidates-2026-12-26) → 공식몰 연말 빅세일 이벤트 페이지 모바일 390px 렌더·배너 확인",
+      "evidence": "2026-12-26 egojin.com 이벤트 페이지 — 상단 띠 '연말 빅세일 12.14~12.31 · 최대 80% 할인', 메인 배너 '연말 빅세일 12.14(월) ~ 12.31(목) · 한정 수량 UP TO 80%', 안내 '행사 기간 : 2026.12.14(월) ~ 12.31(목)', 카운트다운 '12.31(목) 자정에 끝나요' (모바일 390px 렌더 확인)",
+      "note": "최대 할인율은 상단 띠·메인 배너 '최대 80%' 기준",
+      "first_seen": "2026-12-26",
+      "verified_at": "2026-12-26",
+      "manual_verify": "2026-12-26 모바일 390px 렌더 — 상단 띠 '연말 빅세일 12.14~12.31 · 최대 80% 할인', 배너 '12.14(월) ~ 12.31(목) 한정 수량 UP TO 80%', 행사 기간 2026.12.14 ~ 12.31",
+      "check": {
+        "http": 200,
+        "final_url": "https://egojin.com/egojin/event/yearend_2026/yearend_2026.html",
+        "bytes": 639437,
+        "verdict": "ok",
+        "via": "requests",
+        "note": "",
+        "checked_at": "2026-12-26T11:07:47+09:00",
+        "discount_seen": [
+          "최대 80%",
+          "특가",
+          "18%"
+        ],
+        "period_seen": [
+          "2028-12-26",
+          "12.14~12.31",
+          "2026-12-14"
+        ]
+      }
+    },
+    {
+      "id": "laperi",
+      "brand": "라페리",
+      "brand_en": "LAPERI",
+      "category": "뷰티",
+      "types": [
+        "연말",
+        "자사몰 단독"
+      ],
+      "title": "2026 라페리 어워즈 · 최대 50% 연말 결산 특가",
+      "benefit": "최대 50%",
+      "benefit_detail": "2026 라페리 연말 어워즈 12.01 11:00 ~ 12.31 11:00 · 올해 마지막! 최대 50% 연말 결산 특가",
+      "tags": [
+        "최대 50%",
+        "~12.31",
+        "연말결산"
+      ],
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "url": "https://laperi.co.kr/article/event/8/3364/",
+      "link_kind": "sale",
+      "evidence_url": "https://laperi.co.kr/article/event/8/3364/",
+      "note_link": "후보(candidates-2026-12-26)의 이벤트 — '2026 라페리 어워즈' (최대 50% 연말 결산 특가)",
+      "found_via": "2026-12-26 후보(candidates-2026-12-26) → 공식몰 이벤트 페이지 모바일 390px 렌더·포스터 이미지 확인",
+      "evidence": "2026-12-26 laperi.co.kr 이벤트 '2026 라페리 어워즈' (2026-11-25 게시) — 포스터 이미지 '2026 라페리 연말 어워즈 AWARDS · 올해 마지막! 최대 50% 연말 결산 특가 · 12.01 11:00 — 12.31 11:00' (모바일 390px 렌더·포스터 확인)",
+      "note": "최대 할인율·기간은 이벤트 포스터 이미지 표기 기준 · 종료 12.31 11:00",
+      "first_seen": "2026-12-26",
+      "verified_at": "2026-12-26",
+      "manual_verify": "2026-12-26 모바일 390px 렌더 — 이벤트 포스터 '2026 라페리 연말 어워즈 AWARDS · 올해 마지막! 최대 50% 연말 결산 특가 · 12.01 11:00 — 12.31 11:00'",
+      "check": {
+        "http": 200,
+        "final_url": "https://laperi.co.kr/article/event/8/3364/",
+        "bytes": 266877,
+        "verdict": "ok",
+        "via": "requests",
+        "note": "",
+        "checked_at": "2026-12-26T11:07:46+09:00",
+        "discount_seen": [
+          "100%",
+          "40%"
+        ],
+        "period_seen": [
+          "2026-12-24",
+          "2028-12-26",
+          "2026-11-25"
+        ]
+      }
+    },
+    {
+      "id": "osulloc",
+      "brand": "오설록",
+      "brand_en": "OSULLOC",
+      "category": "음식",
+      "types": [
+        "연말",
+        "자사몰 단독"
+      ],
+      "title": "홀리데이 선물상점 · 최대 35% 할인",
+      "benefit": "최대 35%",
+      "benefit_detail": "홀리데이 선물상점 2026.12.01 ~ 12.27 · 월/수 특가 UP TO 35% · 장바구니 쿠폰팩 UP TO 25% · 홀리데이 한정 머그 & 사은품 · 직영몰 한정 포장 & 기프트 박스",
+      "tags": [
+        "최대 35%",
+        "~12.27",
+        "홀리데이"
+      ],
+      "start": "2026-12-01",
+      "end": "2026-12-27",
+      "url": "https://www.osulloc.com/kr/ko/life/event/view/12440",
+      "link_kind": "sale",
+      "evidence_url": "https://www.osulloc.com/kr/ko/life/event/view/12440",
+      "note_link": "후보(candidates-2026-12-26)에 없는 403 차단 소스 — 메인 배너 '홀리데이엔 오설록 선물상점으로 오세요! ~35% 26.12.01 ~ 26.12.27' 링크",
+      "found_via": "2026-12-26 오설록 공식몰 메인(스캔 403·브라우저 390px 렌더) 배너 → 이벤트 페이지 확인",
+      "evidence": "2026-12-26 osulloc.com 메인 배너 '홀리데이엔 오설록 선물상점으로 오세요! ~35% 26.12.01 ~ 26.12.27 (D-1)' → 이벤트 페이지 'A Season Full of Toasty Scents' 혜택 총정리 '01 장바구니 쿠폰팩 ~25% · 02 홀리데이 한정 머그 & 사은품 · 03 월/수 특가 ~35% · 04 직영몰 한정 포장 & 기프트 박스' (모바일 390px 렌더·배너 확인)",
+      "note": "최대 할인율은 메인 배너 '~35%'·이벤트 페이지 '월/수 특가 ~35%' 기준 · 스캔 403 차단 소스지만 브라우저에서 공식몰 정상 확인",
+      "first_seen": "2026-12-26",
+      "verified_at": "2026-12-26",
+      "manual_verify": "2026-12-26 모바일 390px 렌더 — 메인 배너 '홀리데이엔 오설록 선물상점으로 오세요! ~35% 26.12.01 ~ 26.12.27', 이벤트 페이지 '월/수 특가 ~35%'·'장바구니 쿠폰팩 ~25%'",
+      "check": {
+        "http": 200,
+        "final_url": "https://www.osulloc.com/kr/ko/life/event/view/12440",
+        "bytes": 247101,
+        "verdict": "ok",
+        "via": "requests",
+        "note": "",
+        "checked_at": "2026-12-26T11:07:45+09:00",
+        "discount_seen": [
+          "~35%",
+          "100%",
+          "10%"
+        ],
+        "period_seen": [
+          "2026.12.08",
+          "2026.08.10",
+          "2026.12.07"
+        ]
+      }
     }
   ],
   "stats": {
-    "events": 44,
+    "events": 47,
     "new_candidates": 4505,
-    "discovered_candidates": 2,
+    "discovered_candidates": 0,
     "archived_today": 0,
-    "checked": 44,
+    "checked": 47,
     "auto_added": 0,
     "chunks": {
-      "expected": 18,
+      "expected": null,
       "found": [
         1,
         2,
