@@ -133,6 +133,46 @@ def check_one(item):
                     "prev_http": item.get("http"),
                     "prev_candidates": item.get("prev_candidates", 0),
                 }
+        except urllib.error.SSLError as e:
+            # 중간 인증서 누락(AIA 미제공) 한국 몰이 많아 SSL 검증 실패 시 1회 공개 HTML 폴백
+            last_err = f"SSLError: {str(e)[:120]}"
+            try:
+                insecure_ctx = ssl._create_unverified_context()
+                with urllib.request.urlopen(req, timeout=TIMEOUT, context=insecure_ctx) as resp:
+                    code = resp.getcode()
+                    body_bytes = resp.read(160_000)
+                    text = body_bytes.decode("utf-8", errors="replace")
+                    m = TITLE_RE.search(text)
+                    title = re.sub(r"\s+", " ", m.group(1)).strip()[:120] if m else ""
+                    hits = len(SALE_RE.findall(text))
+                    return {
+                        "id": entry_id,
+                        "brand": brand,
+                        "domain": domain,
+                        "status": "ok",
+                        "http": code,
+                        "ssl_fallback": True,
+                        "final_url": resp.geturl(),
+                        "title": title,
+                        "sale_hits": hits,
+                        "prev_http": item.get("http"),
+                        "prev_candidates": item.get("prev_candidates", 0),
+                    }
+            except urllib.error.HTTPError as e2:
+                if e2.code in (401, 403, 406, 429, 451, 503):
+                    return {
+                        "id": entry_id,
+                        "brand": brand,
+                        "domain": domain,
+                        "status": "blocked",
+                        "http": e2.code,
+                        "ssl_fallback": True,
+                        "prev_http": item.get("http"),
+                        "prev_candidates": item.get("prev_candidates", 0),
+                    }
+                last_err = f"SSL+HTTPError {e2.code}"
+            except Exception as e2:
+                last_err = f"SSL+{type(e2).__name__}: {str(e2)[:100]}"
         except urllib.error.HTTPError as e:
             if e.code in (401, 403, 406, 429, 451, 503):
                 return {
@@ -146,7 +186,34 @@ def check_one(item):
                 }
             last_err = f"HTTPError {e.code}"
         except Exception as e:
-            last_err = f"{type(e).__name__}: {str(e)[:120]}"
+            err_s = str(e)
+            if "CERTIFICATE_VERIFY_FAILED" in err_s or "SSL" in type(e).__name__:
+                try:
+                    insecure_ctx = ssl._create_unverified_context()
+                    with urllib.request.urlopen(req, timeout=TIMEOUT, context=insecure_ctx) as resp:
+                        code = resp.getcode()
+                        body_bytes = resp.read(160_000)
+                        text = body_bytes.decode("utf-8", errors="replace")
+                        m = TITLE_RE.search(text)
+                        title = re.sub(r"\s+", " ", m.group(1)).strip()[:120] if m else ""
+                        hits = len(SALE_RE.findall(text))
+                        return {
+                            "id": entry_id,
+                            "brand": brand,
+                            "domain": domain,
+                            "status": "ok",
+                            "http": code,
+                            "ssl_fallback": True,
+                            "final_url": resp.geturl(),
+                            "title": title,
+                            "sale_hits": hits,
+                            "prev_http": item.get("http"),
+                            "prev_candidates": item.get("prev_candidates", 0),
+                        }
+                except Exception as e2:
+                    last_err = f"SSL+{type(e2).__name__}: {str(e2)[:100]}"
+                    continue
+            last_err = f"{type(e).__name__}: {err_s[:120]}"
 
     return {
         "id": entry_id,
