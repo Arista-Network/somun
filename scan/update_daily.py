@@ -225,7 +225,7 @@ def home_for_event(event: dict, homes: dict[str, str]) -> str | None:
 
 # 단품 상품 상세로 보는 경로. cafe24 의 project.html(기획전)·list.html(카테고리)은 제외한다.
 PRODUCT_PATTERNS = (
-    re.compile(r"/product/(?!list\.html|project\.html)[^/?]+\.html", re.I),
+    re.compile(r"/product/(?!list\.html|project\.html|project[^/?]*_event[^/?]*\.html)[^/?]+\.html", re.I),
     re.compile(r"/product/detail\.html", re.I),
     re.compile(r"/goods/goods_view\.php", re.I),
     re.compile(r"/shop/item\.php", re.I),
