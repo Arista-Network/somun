@@ -11,6 +11,9 @@ pkg update -y >/dev/null 2>&1 || true
 pkg install -y python cronie >/dev/null 2>&1 || true
 termux-wake-lock || true
 
+echo "curl_cffi 설치 시도 (차단 우회용, 실패 시 urllib 폴백)..."
+python3 -m pip install --upgrade curl_cffi >/dev/null 2>&1 || echo "  → curl_cffi 설치 생략 (urllib + SSL 폴백으로 정상 동작)"
+
 mkdir -p "$HOME/somun"
 curl -fsSL "https://raw.githubusercontent.com/Arista-Network/somun/main/scan/kr_rescan.py" -o "$HOME/somun/kr_rescan.py"
 chmod +x "$HOME/somun/kr_rescan.py"

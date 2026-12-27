@@ -3,7 +3,8 @@
 공기계(Termux, 한국 가정용 IP)용 소문 2차 재스캔 스크립트.
 - GitHub Actions가 scan-state 브랜치에 올려 둔 최신 diff의 blocked + failed만
   한국 IP로 다시 조회해 candidates/kr-rescan-YYYY-MM-DD-XX.json 으로 업로드한다.
-- 외부 패키지 없이 Python 표준 라이브러리만 사용한다.
+- sale_page 우선 조회 + curl_cffi 브라우저 TLS 프로파일 순환(설치된 경우) +
+  중간 인증서 누락(SSL) 폴백을 지원한다.
 """
 import base64
 import concurrent.futures
@@ -16,23 +17,42 @@ import sys
 import urllib.error
 import urllib.request
 
+try:
+    from curl_cffi import requests as cffi_requests
+    HAS_CFFI = True
+except Exception:
+    cffi_requests = None
+    HAS_CFFI = False
+
 REPO = "Arista-Network/somun"
 BRANCH = "scan-state"
+MAIN_BRANCH = "main"
 TOKEN_PATH = os.path.expanduser("~/.somun_token")
-MAX_WORKERS = 12
-TIMEOUT = 10
+MAX_WORKERS = 10
+TIMEOUT = 12
 KST = dt.timezone(dt.timedelta(hours=9))
+
+CFFI_PROFILES = ("chrome", "chrome131_android", "chrome124", "safari180")
+BLOCK_STATUSES = {401, 403, 406, 429, 451, 503}
 
 UA = (
     "Mozilla/5.0 (Linux; Android 14; SM-S928N) "
     "AppleWebKit/537.36 (KHTML, like Gecko) "
     "Chrome/131.0.0.0 Mobile Safari/537.36"
 )
+BASE_HEADERS = {
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "Accept-Language": "ko-KR,ko;q=0.9,en-US;q=0.6,en;q=0.4",
+}
 SALE_RE = re.compile(
     r"(세일|할인|특가|프로모션|기획전|이벤트|타임딜|클리어런스|시즌오프|\bsale\b|\boff\b|%\s*(?:할인|off))",
     re.I,
 )
 TITLE_RE = re.compile(r"<title[^>]*>(.*?)</title>", re.I | re.S)
+CHALLENGE_RE = re.compile(
+    r"(Just a moment\.\.\.|Attention Required! \| Cloudflare|Access Denied.*Akamai|captcha-delivery\.com)",
+    re.I,
+)
 
 
 def load_token():
@@ -50,7 +70,7 @@ def gh_api(method, path, token, payload=None):
     headers = {
         "Authorization": f"Bearer {token}",
         "Accept": "application/vnd.github+json",
-        "User-Agent": "somun-kr-rescan/1.0",
+        "User-Agent": "somun-kr-rescan/2.0",
     }
     data = None
     if payload is not None:
@@ -61,13 +81,13 @@ def gh_api(method, path, token, payload=None):
         return json.loads(resp.read().decode("utf-8"))
 
 
-def gh_get_raw_json(rel_path, token):
-    meta = gh_api("GET", f"contents/{rel_path}?ref={BRANCH}", token)
+def gh_get_raw_json(rel_path, token, ref=BRANCH):
+    meta = gh_api("GET", f"contents/{rel_path}?ref={ref}", token)
     content = meta.get("content", "")
     if not content and meta.get("download_url"):
         req = urllib.request.Request(
             meta["download_url"],
-            headers={"Authorization": f"Bearer {token}", "User-Agent": "somun-kr-rescan/1.0"},
+            headers={"Authorization": f"Bearer {token}", "User-Agent": "somun-kr-rescan/2.0"},
         )
         with urllib.request.urlopen(req, timeout=60) as r:
             return json.loads(r.read().decode("utf-8"))
@@ -94,127 +114,183 @@ def gh_put_json(rel_path, obj, message, token):
     return gh_api("PUT", f"contents/{rel_path}", token, payload)
 
 
-def check_one(item):
-    domain = (item.get("domain") or "").strip().lower()
-    entry_id = item.get("id") or domain
-    brand = item.get("brand") or domain
-    if not domain:
-        return {"id": entry_id, "brand": brand, "domain": domain, "status": "failed", "http": None, "error": "empty_domain"}
+def load_sale_page_map(token):
+    try:
+        data = gh_get_raw_json("scan/sources.json", token, ref=MAIN_BRANCH)
+        mapping = {}
+        for s in data.get("sources") or []:
+            d = (s.get("domain") or "").strip().lower()
+            sp = (s.get("sale_page") or "").strip()
+            if d and sp.startswith(("http://", "https://")):
+                mapping[d] = sp
+        return mapping
+    except Exception as e:
+        print(f"경고: scan/sources.json sale_page 로드 실패({type(e).__name__}) - 홈 URL만 사용")
+        return {}
 
-    ctx = ssl.create_default_context()
-    last_err = None
+
+def parse_html_summary(text):
+    m = TITLE_RE.search(text)
+    title = re.sub(r"\s+", " ", m.group(1)).strip()[:120] if m else ""
+    hits = len(SALE_RE.findall(text))
+    is_challenge = bool(CHALLENGE_RE.search(text[:8000])) and len(text) < 40000
+    return title, hits, is_challenge
+
+
+def build_candidates(domain, item, sale_page_map):
+    urls = []
+    seen = set()
+    sp = (item.get("sale_page") or sale_page_map.get(domain) or "").strip()
+    if sp.startswith(("http://", "https://")):
+        urls.append(("sale_page", sp))
+        seen.add(sp)
     for scheme in ("https", "http"):
-        url = f"{scheme}://{domain}/"
-        req = urllib.request.Request(
-            url,
-            headers={
-                "User-Agent": UA,
-                "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
-                "Accept-Language": "ko-KR,ko;q=0.9,en;q=0.5",
-            },
-        )
+        u = f"{scheme}://{domain}/"
+        if u not in seen:
+            urls.append(("home", u))
+            seen.add(u)
+    return urls
+
+
+def try_cffi(url_kind, url, item, entry_id, brand, domain):
+    last_blocked_code = None
+    last_err = None
+    for profile in CFFI_PROFILES:
+        for verify_ssl in (True, False):
+            try:
+                resp = cffi_requests.get(
+                    url,
+                    impersonate=profile,
+                    headers=BASE_HEADERS,
+                    timeout=TIMEOUT,
+                    allow_redirects=True,
+                    verify=verify_ssl,
+                )
+                code = resp.status_code
+                if code in BLOCK_STATUSES:
+                    last_blocked_code = code
+                    # SSL 비검증 재시도는 SSL 에러일 때만 의미 있음
+                    break
+                if 200 <= code < 400:
+                    text = resp.text[:160_000]
+                    title, hits, is_challenge = parse_html_summary(text)
+                    if is_challenge:
+                        last_blocked_code = code
+                        break
+                    out = {
+                        "id": entry_id,
+                        "brand": brand,
+                        "domain": domain,
+                        "status": "ok",
+                        "http": code,
+                        "url_kind": url_kind,
+                        "method": f"curl_cffi:{profile}",
+                        "final_url": str(resp.url),
+                        "title": title,
+                        "sale_hits": hits,
+                        "prev_http": item.get("http"),
+                        "prev_candidates": item.get("prev_candidates", 0),
+                    }
+                    if not verify_ssl:
+                        out["ssl_fallback"] = True
+                    return out, None, None
+                last_err = f"HTTPError {code}"
+                break
+            except Exception as e:
+                err_s = str(e)
+                is_ssl = ("SSL" in type(e).__name__) or ("certificate" in err_s.lower()) or ("ssl" in err_s.lower())
+                last_err = f"cffi:{profile}:{type(e).__name__}: {err_s[:100]}"
+                if is_ssl and verify_ssl:
+                    continue
+                break
+    return None, last_blocked_code, last_err
+
+
+def try_urllib(url_kind, url, item, entry_id, brand, domain):
+    req = urllib.request.Request(
+        url,
+        headers={**BASE_HEADERS, "User-Agent": UA},
+    )
+    ctx = ssl.create_default_context()
+    for verify_ssl in (True, False):
+        use_ctx = ctx if verify_ssl else ssl._create_unverified_context()
         try:
-            with urllib.request.urlopen(req, timeout=TIMEOUT, context=ctx) as resp:
+            with urllib.request.urlopen(req, timeout=TIMEOUT, context=use_ctx) as resp:
                 code = resp.getcode()
-                body_bytes = resp.read(160_000)
-                text = body_bytes.decode("utf-8", errors="replace")
-                m = TITLE_RE.search(text)
-                title = re.sub(r"\s+", " ", m.group(1)).strip()[:120] if m else ""
-                hits = len(SALE_RE.findall(text))
-                return {
+                text = resp.read(160_000).decode("utf-8", errors="replace")
+                title, hits, is_challenge = parse_html_summary(text)
+                if is_challenge:
+                    return None, code, None
+                out = {
                     "id": entry_id,
                     "brand": brand,
                     "domain": domain,
                     "status": "ok",
                     "http": code,
+                    "url_kind": url_kind,
+                    "method": "urllib",
                     "final_url": resp.geturl(),
                     "title": title,
                     "sale_hits": hits,
                     "prev_http": item.get("http"),
                     "prev_candidates": item.get("prev_candidates", 0),
                 }
-        except urllib.error.SSLError as e:
-            # 중간 인증서 누락(AIA 미제공) 한국 몰이 많아 SSL 검증 실패 시 1회 공개 HTML 폴백
-            last_err = f"SSLError: {str(e)[:120]}"
-            try:
-                insecure_ctx = ssl._create_unverified_context()
-                with urllib.request.urlopen(req, timeout=TIMEOUT, context=insecure_ctx) as resp:
-                    code = resp.getcode()
-                    body_bytes = resp.read(160_000)
-                    text = body_bytes.decode("utf-8", errors="replace")
-                    m = TITLE_RE.search(text)
-                    title = re.sub(r"\s+", " ", m.group(1)).strip()[:120] if m else ""
-                    hits = len(SALE_RE.findall(text))
-                    return {
-                        "id": entry_id,
-                        "brand": brand,
-                        "domain": domain,
-                        "status": "ok",
-                        "http": code,
-                        "ssl_fallback": True,
-                        "final_url": resp.geturl(),
-                        "title": title,
-                        "sale_hits": hits,
-                        "prev_http": item.get("http"),
-                        "prev_candidates": item.get("prev_candidates", 0),
-                    }
-            except urllib.error.HTTPError as e2:
-                if e2.code in (401, 403, 406, 429, 451, 503):
-                    return {
-                        "id": entry_id,
-                        "brand": brand,
-                        "domain": domain,
-                        "status": "blocked",
-                        "http": e2.code,
-                        "ssl_fallback": True,
-                        "prev_http": item.get("http"),
-                        "prev_candidates": item.get("prev_candidates", 0),
-                    }
-                last_err = f"SSL+HTTPError {e2.code}"
-            except Exception as e2:
-                last_err = f"SSL+{type(e2).__name__}: {str(e2)[:100]}"
+                if not verify_ssl:
+                    out["ssl_fallback"] = True
+                return out, None, None
         except urllib.error.HTTPError as e:
-            if e.code in (401, 403, 406, 429, 451, 503):
-                return {
-                    "id": entry_id,
-                    "brand": brand,
-                    "domain": domain,
-                    "status": "blocked",
-                    "http": e.code,
-                    "prev_http": item.get("http"),
-                    "prev_candidates": item.get("prev_candidates", 0),
-                }
-            last_err = f"HTTPError {e.code}"
+            if e.code in BLOCK_STATUSES:
+                return None, e.code, None
+            return None, None, f"HTTPError {e.code}"
         except Exception as e:
             err_s = str(e)
-            if "CERTIFICATE_VERIFY_FAILED" in err_s or "SSL" in type(e).__name__:
-                try:
-                    insecure_ctx = ssl._create_unverified_context()
-                    with urllib.request.urlopen(req, timeout=TIMEOUT, context=insecure_ctx) as resp:
-                        code = resp.getcode()
-                        body_bytes = resp.read(160_000)
-                        text = body_bytes.decode("utf-8", errors="replace")
-                        m = TITLE_RE.search(text)
-                        title = re.sub(r"\s+", " ", m.group(1)).strip()[:120] if m else ""
-                        hits = len(SALE_RE.findall(text))
-                        return {
-                            "id": entry_id,
-                            "brand": brand,
-                            "domain": domain,
-                            "status": "ok",
-                            "http": code,
-                            "ssl_fallback": True,
-                            "final_url": resp.geturl(),
-                            "title": title,
-                            "sale_hits": hits,
-                            "prev_http": item.get("http"),
-                            "prev_candidates": item.get("prev_candidates", 0),
-                        }
-                except Exception as e2:
-                    last_err = f"SSL+{type(e2).__name__}: {str(e2)[:100]}"
-                    continue
-            last_err = f"{type(e).__name__}: {err_s[:120]}"
+            is_ssl = ("CERTIFICATE_VERIFY_FAILED" in err_s) or ("SSL" in type(e).__name__)
+            if is_ssl and verify_ssl:
+                continue
+            return None, None, f"{type(e).__name__}: {err_s[:120]}"
+    return None, None, "unknown"
 
+
+def check_one(args):
+    item, sale_page_map = args
+    domain = (item.get("domain") or "").strip().lower()
+    entry_id = item.get("id") or domain
+    brand = item.get("brand") or domain
+    if not domain:
+        return {"id": entry_id, "brand": brand, "domain": domain, "status": "failed", "http": None, "error": "empty_domain"}
+
+    candidates = build_candidates(domain, item, sale_page_map)
+    last_blocked = None
+    last_err = None
+
+    for url_kind, url in candidates:
+        if HAS_CFFI:
+            ok_res, b_code, err = try_cffi(url_kind, url, item, entry_id, brand, domain)
+            if ok_res:
+                return ok_res
+            if b_code is not None:
+                last_blocked = b_code
+            if err:
+                last_err = err
+        else:
+            ok_res, b_code, err = try_urllib(url_kind, url, item, entry_id, brand, domain)
+            if ok_res:
+                return ok_res
+            if b_code is not None:
+                last_blocked = b_code
+            if err:
+                last_err = err
+
+    if last_blocked is not None:
+        return {
+            "id": entry_id,
+            "brand": brand,
+            "domain": domain,
+            "status": "blocked",
+            "http": last_blocked,
+            "prev_http": item.get("http"),
+            "prev_candidates": item.get("prev_candidates", 0),
+        }
     return {
         "id": entry_id,
         "brand": brand,
@@ -237,8 +313,11 @@ def main():
     if not diff_path:
         sys.exit("ERROR: summary.json 에 diff_file 이 없습니다.")
 
-    print(f"[{now_kst.strftime('%Y-%m-%d %H:%M:%S KST')}] 대상: {diff_path}")
+    engine = f"curl_cffi({len(CFFI_PROFILES)} profiles)" if HAS_CFFI else "urllib"
+    print(f"[{now_kst.strftime('%Y-%m-%d %H:%M:%S KST')}] 대상: {diff_path} / 엔진: {engine}")
     diff = gh_get_raw_json(diff_path, token)
+    sale_page_map = load_sale_page_map(token)
+    print(f"sale_page 맵 로드: {len(sale_page_map)}곳")
 
     targets = {}
     for bucket in ("blocked", "failed"):
@@ -246,7 +325,7 @@ def main():
             d = (it.get("domain") or "").strip().lower()
             if d and d not in targets:
                 targets[d] = it
-    target_list = list(targets.values())
+    target_list = [(it, sale_page_map) for it in targets.values()]
     print(f"재스캔 대상: {len(target_list)}곳 (동시 {MAX_WORKERS})")
 
     results = []
@@ -260,7 +339,8 @@ def main():
 
     out_path = f"candidates/kr-rescan-{date_str}-{slot}.json"
     out_obj = {
-        "schema": 1,
+        "schema": 2,
+        "engine": engine,
         "generated_at": dt.datetime.now(KST).isoformat(timespec="seconds"),
         "source_diff": diff_path,
         "date": date_str,
@@ -272,7 +352,7 @@ def main():
         ],
         "results": results,
     }
-    gh_put_json(out_path, out_obj, f"kr-rescan {date_str}-{slot}: ok={counts['ok']} blocked={counts['blocked']} failed={counts['failed']}", token)
+    gh_put_json(out_path, out_obj, f"kr-rescan {date_str}-{slot}: ok={counts['ok']} blocked={counts['blocked']} failed={counts['failed']} ({engine})", token)
     print(f"업로드 완료: {out_path} (ok={counts['ok']} blocked={counts['blocked']} failed={counts['failed']})")
 
 
