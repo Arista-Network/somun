@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26",
-  "note": "공식몰 워치리스트 15582곳 · 2026-12-24 데일리 확대(+28곳) · 도메인 만료 1곳 정리 · 2026-12-25 카테고리 전수 점검(퍼피즈 수정 + 오분류 재분류) · 2026-12-25 브랜드 아닌 등재 141곳 정리 · 2026-12-25 브랜드 기준 재적용(판매 페이지 아니면 삭제·판매 페이지 복원) · 2026-12-25 데일리 확대(+38곳) · 2026-12-25 접속 불가(해외 차단·타임아웃) 173곳·중복 1곳 정리 · 2026-12-26 데일리 확대(+37곳) · 2026-12-26 rivend.co.kr 도메인 만료(redemption period, 2026-12-24) 정리 1곳",
+  "updated": "2026-12-27",
+  "note": "공식몰 워치리스트 15582곳 · 2026-12-24 데일리 확대(+28곳) · 도메인 만료 1곳 정리 · 2026-12-25 카테고리 전수 점검(퍼피즈 수정 + 오분류 재분류) · 2026-12-25 브랜드 아닌 등재 141곳 정리 · 2026-12-25 브랜드 기준 재적용(판매 페이지 아니면 삭제·판매 페이지 복원) · 2026-12-25 데일리 확대(+38곳) · 2026-12-25 접속 불가(해외 차단·타임아웃) 173곳·중복 1곳 정리 · 2026-12-26 데일리 확대(+37곳) · 2026-12-26 rivend.co.kr 도메인 만료(redemption period, 2026-12-24) 정리 1곳 · 2026-12-27 폐쇄·만료 13곳·오매핑/비판매 3곳 정리(15,341→15,325곳) · 도메인 교체 7곳(단디·위니아·스빈또·CUBE·DJECO·에블린·문스타)·브랜드명 교정 1곳(스마트학생복)",
   "sources": [
     {
       "id": "samsung",
@@ -3195,10 +3195,11 @@
       "id": "winia",
       "brand": "위니아",
       "category": "가전·디지털",
-      "domain": "winia.com",
-      "sale_page": "https://www.winia.com/brand/event/eventInfo?SELECT_DIV=1",
-      "home": "https://www.winia.com/main",
-      "listing": "html"
+      "domain": "winiadimchae.com",
+      "sale_page": "https://www.winiadimchae.com/",
+      "home": "https://www.winiadimchae.com/",
+      "listing": "html",
+      "note": "2026-12-27 도메인 교체(winia.com → winiadimchae.com)"
     },
     {
       "id": "carrier",
@@ -3235,16 +3236,6 @@
       "sale_page": "https://www.abko.co.kr/",
       "home": "https://www.abko.co.kr/",
       "listing": "home"
-    },
-    {
-      "id": "hansung",
-      "brand": "한성컴퓨터",
-      "category": "가전·디지털",
-      "domain": "hansung.co.kr",
-      "sale_page": "https://www.hansung.co.kr/",
-      "home": "https://www.hansung.co.kr/",
-      "listing": "home",
-      "note": "봇 차단 — 후보 수집 제한"
     },
     {
       "id": "asus",
@@ -4745,11 +4736,11 @@
       "id": "eblin",
       "brand": "에블린(EBLIN)",
       "category": "패션",
-      "domain": "eblin.co.kr",
-      "sale_page": "https://eblin.co.kr/",
-      "home": "https://eblin.co.kr/",
-      "listing": "js",
-      "note": "봇 차단 — 후보 수집 제한"
+      "domain": "eblin.elandmall.co.kr",
+      "sale_page": "https://eblin.elandmall.co.kr/",
+      "home": "https://eblin.elandmall.co.kr/",
+      "listing": "html",
+      "note": "2026-12-27 도메인 이전(eblin.co.kr → eblin.elandmall.co.kr) · 이랜드몰 공식 브랜드 사이트"
     },
     {
       "id": "tyr",
@@ -7396,16 +7387,6 @@
       "note": "해외 공식몰"
     },
     {
-      "id": "kitchenaid",
-      "brand": "키친에이드",
-      "category": "라이프",
-      "domain": "kitchenaid.kr",
-      "sale_page": "https://www.kitchenaid.kr/",
-      "home": "https://www.kitchenaid.kr/",
-      "listing": "js",
-      "note": "봇 차단 — 후보 수집 제한"
-    },
-    {
       "id": "vitamix",
       "brand": "비타믹스",
       "category": "라이프",
@@ -7565,11 +7546,11 @@
       "id": "djeco",
       "brand": "디에코(DJECO)",
       "category": "키즈·취미",
-      "domain": "djeco.com",
-      "sale_page": "https://djeco.com/",
-      "home": "https://djeco.com/",
-      "listing": "home",
-      "note": "해외 공식몰"
+      "domain": "foretforet.com",
+      "sale_page": "https://www.foretforet.com/shop/shopbrand.html?type=Y&xcode=027",
+      "home": "https://www.foretforet.com/shop/shopbrand.html?type=Y&xcode=027",
+      "listing": "html",
+      "note": "2026-12-27 한국 공식 수입원 포레포레 브랜드관으로 교체(구 djeco.com 프랑스 본사)"
     },
     {
       "id": "hape",
@@ -12145,16 +12126,6 @@
       "home": "https://dermam.co.kr/",
       "listing": "html",
       "brand_en": "Derma M Cosmetic"
-    },
-    {
-      "id": "dermaresearch",
-      "brand": "더마리서치",
-      "category": "뷰티",
-      "domain": "derma-research.com",
-      "sale_page": "https://derma-research.com/event/list.html?cate_no=47",
-      "home": "https://derma-research.com/",
-      "listing": "html",
-      "brand_en": "Derma Research"
     },
     {
       "id": "dermablock",
@@ -36464,15 +36435,6 @@
       "note": "영문 표기 브랜드"
     },
     {
-      "id": "roselee-store",
-      "brand": "로즈앤리",
-      "category": "패션",
-      "domain": "roselee.store",
-      "sale_page": "https://roselee.store/",
-      "home": "https://roselee.store/",
-      "listing": "html"
-    },
-    {
       "id": "rosettisoap-co-kr",
       "brand": "로제티네이처",
       "category": "라이프",
@@ -36831,15 +36793,6 @@
       "domain": "sonicsleep.co.kr",
       "sale_page": "https://sonicsleep.co.kr/",
       "home": "https://sonicsleep.co.kr/",
-      "listing": "html"
-    },
-    {
-      "id": "soonbiotech-com",
-      "brand": "순바이오텍",
-      "category": "라이프",
-      "domain": "soonbiotech.com",
-      "sale_page": "https://soonbiotech.com/",
-      "home": "https://soonbiotech.com/",
       "listing": "html"
     },
     {
@@ -47919,12 +47872,13 @@
     },
     {
       "id": "smartzzang-com",
-      "brand": "브랜드파워 1위",
+      "brand": "스마트학생복",
       "category": "패션",
       "domain": "smartzzang.com",
       "sale_page": "https://smartzzang.com/",
       "home": "https://smartzzang.com/",
-      "listing": "html"
+      "listing": "html",
+      "note": "2026-12-27 브랜드명 교정(브랜드파워 1위 → 스마트학생복)"
     },
     {
       "id": "socks-house-com",
@@ -49865,15 +49819,6 @@
       "domain": "brainnamall.com",
       "sale_page": "https://brainnamall.com/",
       "home": "https://brainnamall.com/",
-      "listing": "html"
-    },
-    {
-      "id": "brandassemble-com",
-      "brand": "브랜드어셈블",
-      "category": "라이프",
-      "domain": "brandassemble.com",
-      "sale_page": "https://brandassemble.com/",
-      "home": "https://brandassemble.com/",
       "listing": "html"
     },
     {
@@ -54935,15 +54880,6 @@
       "listing": "html"
     },
     {
-      "id": "marketby13-com",
-      "brand": "마켓바이13",
-      "category": "뷰티",
-      "domain": "marketby13.com",
-      "sale_page": "https://marketby13.com/",
-      "home": "https://marketby13.com/",
-      "listing": "html"
-    },
-    {
       "id": "marketonj-co-kr",
       "brand": "삼진제약",
       "category": "음식",
@@ -57934,16 +57870,6 @@
       "sale_page": "https://shoepro.co.kr/",
       "home": "https://shoepro.co.kr/",
       "listing": "html"
-    },
-    {
-      "id": "shoescare-co-kr",
-      "brand": "shoescare",
-      "category": "패션",
-      "domain": "shoescare.co.kr",
-      "sale_page": "https://shoescare.co.kr/",
-      "home": "https://shoescare.co.kr/",
-      "listing": "html",
-      "note": "영문 표기 브랜드"
     },
     {
       "id": "shop-otreefoods-com",
@@ -61281,15 +61207,6 @@
       "note": "영문 표기 브랜드"
     },
     {
-      "id": "naengmyon-net",
-      "brand": "냉면",
-      "category": "패션",
-      "domain": "naengmyon.net",
-      "sale_page": "https://naengmyon.net/",
-      "home": "https://naengmyon.net/",
-      "listing": "html"
-    },
-    {
       "id": "naknak-shop",
       "brand": "낚낚 라이프",
       "category": "패션",
@@ -61905,15 +61822,6 @@
       "domain": "wishstone.kr",
       "sale_page": "https://wishstone.kr/",
       "home": "https://wishstone.kr/",
-      "listing": "html"
-    },
-    {
-      "id": "wongashop-kr",
-      "brand": "원가",
-      "category": "뷰티",
-      "domain": "wongashop.kr",
-      "sale_page": "https://wongashop.kr/",
-      "home": "https://wongashop.kr/",
       "listing": "html"
     },
     {
@@ -65734,16 +65642,6 @@
       "sale_page": "https://purrfect.co.kr/",
       "home": "https://purrfect.co.kr/",
       "listing": "html"
-    },
-    {
-      "id": "purrpet-co-kr",
-      "brand": "purrpet",
-      "category": "라이프",
-      "domain": "purrpet.co.kr",
-      "sale_page": "https://purrpet.co.kr/",
-      "home": "https://purrpet.co.kr/",
-      "listing": "html",
-      "note": "영문 표기 브랜드"
     },
     {
       "id": "pvcs-co-kr",
@@ -69996,10 +69894,10 @@
       "id": "cubeent-co-kr",
       "brand": "CUBE Entertainment",
       "category": "키즈·취미",
-      "domain": "cubeent.co.kr",
-      "sale_page": "https://cubeent.co.kr/",
-      "home": "https://cubeent.co.kr/",
-      "listing": "html",
+      "domain": "cubee.co.kr",
+      "sale_page": "https://cubee.co.kr/",
+      "home": "https://cubee.co.kr/",
+      "listing": "js",
       "note": "영문 표기 브랜드"
     },
     {
@@ -72061,16 +71959,6 @@
       "domain": "shoptop.shop",
       "sale_page": "https://shoptop.shop/",
       "home": "https://shoptop.shop/",
-      "listing": "html",
-      "note": "영문 표기 브랜드"
-    },
-    {
-      "id": "shower486-store",
-      "brand": "shower486.store",
-      "category": "패션",
-      "domain": "shower486.store",
-      "sale_page": "https://shower486.store/",
-      "home": "https://shower486.store/",
       "listing": "html",
       "note": "영문 표기 브랜드"
     },
@@ -75109,16 +74997,6 @@
       "domain": "orthomed.kr",
       "sale_page": "https://orthomed.kr/",
       "home": "https://orthomed.kr/",
-      "listing": "html",
-      "note": "영문 표기 브랜드"
-    },
-    {
-      "id": "paradiso-co-kr",
-      "brand": "PARADISO COFFEE",
-      "category": "음식",
-      "domain": "paradiso.co.kr",
-      "sale_page": "https://paradiso.co.kr/",
-      "home": "https://paradiso.co.kr/",
       "listing": "html",
       "note": "영문 표기 브랜드"
     },
@@ -91435,15 +91313,6 @@
       "listing": "html"
     },
     {
-      "id": "dahamhanbok-co-kr",
-      "brand": "다함한복",
-      "category": "패션",
-      "domain": "dahamhanbok.co.kr",
-      "sale_page": "https://dahamhanbok.co.kr/",
-      "home": "https://dahamhanbok.co.kr/",
-      "listing": "html"
-    },
-    {
       "id": "dahas-co-kr",
       "brand": "장수돌침대 다하스",
       "category": "라이프",
@@ -91492,10 +91361,11 @@
       "id": "dandimall-com",
       "brand": "단디",
       "category": "음식",
-      "domain": "dandimall.com",
-      "sale_page": "https://dandimall.com/",
-      "home": "https://dandimall.com/",
-      "listing": "html"
+      "domain": "i-dandi.co.kr",
+      "sale_page": "https://i-dandi.co.kr/",
+      "home": "https://i-dandi.co.kr/",
+      "listing": "html",
+      "note": "2026-12-27 도메인 교체(dandimall.com → i-dandi.co.kr)"
     },
     {
       "id": "danongbio-co-kr",
@@ -106417,12 +106287,12 @@
       "id": "store-moonstar-co-jp",
       "brand": "문스타",
       "category": "잡화",
-      "domain": "store.moonstar.co.jp",
-      "sale_page": "https://store.moonstar.co.jp/",
-      "home": "https://store.moonstar.co.jp/",
+      "domain": "www.moonstar.co.jp",
+      "sale_page": "https://www.moonstar.co.jp/",
+      "home": "https://www.moonstar.co.jp/",
       "listing": "html",
       "brand_en": "MOONSTAR",
-      "note": "2026-12-18 일괄 반영 · 패션·뷰티 더블체크(신뢰도 A/B)"
+      "note": "2026-12-27 도메인 이전(store.moonstar.co.jp 점검 503 → www.moonstar.co.jp) · 상품 목록은 이전 점검 중"
     },
     {
       "id": "moonwalk-kr",
@@ -109821,17 +109691,6 @@
       "home": "https://schim.co.kr/",
       "listing": "html",
       "brand_en": "SCHIM",
-      "note": "2026-12-18 일괄 반영 · 라이프·잡화·키즈·취미 미등록 공홈"
-    },
-    {
-      "id": "horang-shop",
-      "brand": "호랑",
-      "category": "라이프",
-      "domain": "horang.shop",
-      "sale_page": "https://horang.shop/",
-      "home": "https://horang.shop/",
-      "listing": "html",
-      "brand_en": "HORANG",
       "note": "2026-12-18 일괄 반영 · 라이프·잡화·키즈·취미 미등록 공홈"
     },
     {
@@ -113270,12 +113129,12 @@
       "id": "svinto-co-kr",
       "brand": "스빈또",
       "category": "라이프",
-      "domain": "svinto.co.kr",
-      "sale_page": "https://svinto.co.kr/",
-      "home": "https://svinto.co.kr/",
+      "domain": "magicwrap.co.kr",
+      "sale_page": "https://www.magicwrap.co.kr/brand/svinto",
+      "home": "https://www.magicwrap.co.kr/brand/svinto/",
       "listing": "html",
       "brand_en": "SVINTO",
-      "note": "2026-12-18 일괄 반영 · 라이프·잡화·키즈·취미 미등록 공홈"
+      "note": "2026-12-27 도메인 교체(svinto.co.kr 인증서 오류 → magicwrap.co.kr/brand/svinto)"
     },
     {
       "id": "tutto-kr",
@@ -129181,17 +129040,6 @@
       "home": "https://lestudio.co.kr/",
       "listing": "html",
       "brand_en": "LE STUDIO",
-      "note": "2026-12-18 일괄 반영 · 라이프·잡화·키즈·취미 미등록 공홈"
-    },
-    {
-      "id": "lecordonnier-co-kr",
-      "brand": "르꼬르도니에",
-      "category": "잡화",
-      "domain": "lecordonnier.co.kr",
-      "sale_page": "https://lecordonnier.co.kr/",
-      "home": "https://lecordonnier.co.kr/",
-      "listing": "html",
-      "brand_en": "LE CORDONNIER",
       "note": "2026-12-18 일괄 반영 · 라이프·잡화·키즈·취미 미등록 공홈"
     },
     {
