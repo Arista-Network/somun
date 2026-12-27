@@ -12,9 +12,11 @@ import datetime as dt
 import json
 import os
 import re
+import socket
 import ssl
 import sys
 import urllib.error
+import urllib.parse
 import urllib.request
 
 try:
@@ -32,7 +34,10 @@ MAX_WORKERS = 10
 TIMEOUT = 12
 KST = dt.timezone(dt.timedelta(hours=9))
 
-CFFI_PROFILES = ("chrome", "chrome131_android", "chrome124", "safari180")
+CFFI_PROFILES = ("chrome", "chrome131_android", "chrome124", "safari180", "chrome150")
+# Cloudflare가 chrome150 지문을 간헐적으로 통과시키는 곳(wrangler.com 등)이 있어
+# 차단된 경우 chrome150을 조금 더 시도한다.
+CFFI_RETRY_PROFILES = ("chrome150",) * 5
 BLOCK_STATUSES = {401, 403, 406, 429, 451, 503}
 
 UA = (
@@ -50,7 +55,8 @@ SALE_RE = re.compile(
 )
 TITLE_RE = re.compile(r"<title[^>]*>(.*?)</title>", re.I | re.S)
 CHALLENGE_RE = re.compile(
-    r"(Just a moment\.\.\.|Attention Required! \| Cloudflare|Access Denied.*Akamai|captcha-delivery\.com)",
+    r"(Just a moment\.\.\.|Attention Required! \| Cloudflare|Access Denied.*Akamai|"
+    r"captcha-delivery\.com|Powered and protected by Privacy)",
     re.I,
 )
 
@@ -144,28 +150,70 @@ def build_candidates(domain, item, sale_page_map):
     if sp.startswith(("http://", "https://")):
         urls.append(("sale_page", sp))
         seen.add(sp)
+    hosts = [domain]
+    # apex 도메인이 NXDOMAIN이고 www.만 응답하는 곳(예: bbcearthapparel.com) 폴백.
+    # DNS가 풀리는 도메인에는 후보를 늘리지 않는다(실패 소스의 재시도 시간을 줄이기 위해).
+    if not domain.startswith("www.") and domain.count(".") <= 2:
+        try:
+            socket.getaddrinfo(domain, 443, type=socket.SOCK_STREAM)
+        except OSError:
+            hosts.append(f"www.{domain}")
     for scheme in ("https", "http"):
-        u = f"{scheme}://{domain}/"
-        if u not in seen:
-            urls.append(("home", u))
-            seen.add(u)
+        for host in hosts:
+            u = f"{scheme}://{host}/"
+            if u not in seen:
+                urls.append(("home_www" if host != domain else "home", u))
+                seen.add(u)
     return urls
+
+
+def cffi_follow_manual(url, profile, verify_ssl):
+    """curl_cffi가 상대/비정규 Location을 못 풀 때("No host present") 직접 리다이렉트를 따라간다."""
+    cur = url
+    for _ in range(5):
+        resp = cffi_requests.get(
+            cur,
+            impersonate=profile,
+            headers=BASE_HEADERS,
+            timeout=TIMEOUT,
+            allow_redirects=False,
+            verify=verify_ssl,
+        )
+        code = resp.status_code
+        loc = (resp.headers.get("location") or "").strip()
+        if 300 <= code < 400 and loc:
+            nxt = urllib.parse.urljoin(cur, loc)
+            if not urllib.parse.urlparse(nxt).netloc:
+                raise ValueError(f"redirect without host: {loc[:80]}")
+            cur = nxt
+            continue
+        return resp, cur
+    raise ValueError("too many redirects")
 
 
 def try_cffi(url_kind, url, item, entry_id, brand, domain):
     last_blocked_code = None
     last_err = None
-    for profile in CFFI_PROFILES:
+    for profile in CFFI_PROFILES + CFFI_RETRY_PROFILES:
         for verify_ssl in (True, False):
             try:
-                resp = cffi_requests.get(
-                    url,
-                    impersonate=profile,
-                    headers=BASE_HEADERS,
-                    timeout=TIMEOUT,
-                    allow_redirects=True,
-                    verify=verify_ssl,
-                )
+                try:
+                    resp = cffi_requests.get(
+                        url,
+                        impersonate=profile,
+                        headers=BASE_HEADERS,
+                        timeout=TIMEOUT,
+                        allow_redirects=True,
+                        verify=verify_ssl,
+                    )
+                except Exception as e0:
+                    err0 = str(e0)
+                    if ("redirect target URL could not be parsed" in err0
+                            or "No host present" in err0
+                            or type(e0).__name__ == "InvalidURL"):
+                        resp, _final = cffi_follow_manual(url, profile, verify_ssl)
+                    else:
+                        raise
                 code = resp.status_code
                 if code in BLOCK_STATUSES:
                     last_blocked_code = code
@@ -185,7 +233,7 @@ def try_cffi(url_kind, url, item, entry_id, brand, domain):
                         "http": code,
                         "url_kind": url_kind,
                         "method": f"curl_cffi:{profile}",
-                        "final_url": str(resp.url),
+                        "final_url": str(getattr(resp, "url", url)),
                         "title": title,
                         "sale_hits": hits,
                         "prev_http": item.get("http"),
