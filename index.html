@@ -594,6 +594,35 @@
   .updgo{ display:flex; align-items:center; justify-content:center; min-height:52px; border-radius:14px; background:var(--btn-bg); color:#fff; font-weight:800; font-size:15px; }
   .updlater{ display:flex; align-items:center; justify-content:center; width:100%; min-height:48px; color:var(--muted); font-weight:600; }
 
+  /* ───────── 첫 진입 알림 프리프롬프트 (브라우저 전용 · V5.0 카드) ───────── */
+  .pnback{ position:absolute; inset:0; z-index:420; display:flex; align-items:center; justify-content:center; padding:24px 20px calc(24px + var(--safe-bottom)); background:rgba(12,16,26,.46); opacity:0; transition:opacity .22s ease; }
+  .pnback.on{ opacity:1; }
+  :root[data-theme="dark"] .pnback{ background:rgba(4,6,12,.64); }
+  .pnbox{ width:100%; max-width:348px; max-height:100%; overflow-y:auto; padding:26px 22px 14px; border-radius:24px; background:var(--surface); text-align:center; box-shadow:0 28px 64px -18px rgba(19,23,34,.42), 0 2px 10px rgba(19,23,34,.08); transform:translateY(18px) scale(.97); transition:transform .24s cubic-bezier(.2,.8,.2,1); }
+  .pnbox:focus{ outline:none; }
+  .pnback.on .pnbox{ transform:none; }
+  :root[data-theme="dark"] .pnbox{ box-shadow:0 28px 64px -18px rgba(0,0,0,.75), 0 0 0 1px var(--line); }
+  .pnbrand{ margin:0 0 12px; display:flex; justify-content:center; }
+  .pnbrand .ko{ position:relative; display:inline-block; font-family:var(--cute); font-weight:400; font-size:19px; line-height:1; letter-spacing:-.02em; color:var(--ink); }
+  .pnbrand .ko .dot{ position:absolute; top:-2px; right:-8px; width:6px; height:6px; border-radius:50%; background:#ef4444; }
+  .pnbadge{ position:relative; width:86px; height:86px; margin:0 auto 14px; border-radius:50%; display:grid; place-items:center; color:var(--accent); background:linear-gradient(155deg, #F7F2FF 0%, #E7D9FD 100%); box-shadow:inset 0 0 0 1px rgba(113,32,223,.08), 0 16px 30px -18px rgba(113,32,223,.6); }
+  .pnbadge::before{ content:""; position:absolute; inset:-7px; border-radius:50%; border:1.5px solid var(--accent-soft); }
+  .pnbadge svg{ width:52px; height:52px; }
+  .pnbadge svg path{ fill:none; stroke:currentColor; stroke-width:2.4; stroke-linecap:round; stroke-linejoin:round; }
+  .pnbadge svg .pnring{ opacity:.55; stroke-width:2.2; }
+  :root[data-theme="dark"] .pnbadge{ background:linear-gradient(155deg, #3B3164 0%, #2D2745 100%); box-shadow:inset 0 0 0 1px rgba(164,122,255,.2), 0 16px 30px -18px rgba(0,0,0,.8); }
+  .pnbox h2{ margin:0 0 8px; font-size:22px; line-height:1.28; font-weight:800; letter-spacing:-.035em; color:var(--ink); text-wrap:balance; }
+  .pndesc{ margin:0 auto; max-width:19em; font-size:var(--fs); line-height:1.55; color:var(--muted); text-wrap:balance; }
+  .pnlist{ list-style:none; margin:18px 0 18px; padding:12px 14px; display:flex; flex-direction:column; gap:10px; border-radius:16px; background:var(--accent-tint); text-align:left; }
+  .pnlist li{ display:flex; align-items:center; gap:10px; font-size:var(--fs); line-height:1.35; font-weight:700; color:var(--ink); letter-spacing:-.02em; }
+  .pnlico{ flex:none; width:30px; height:30px; border-radius:10px; display:grid; place-items:center; background:var(--surface); color:var(--accent); box-shadow:0 1px 2px rgba(19,23,34,.06); }
+  .pnlico svg{ width:18px; height:18px; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; }
+  .pnactions{ display:flex; flex-direction:column; gap:2px; }
+  .pnprimary{ display:flex; align-items:center; justify-content:center; width:100%; min-height:54px; border-radius:16px; background:var(--btn-bg); color:var(--btn-ink); font-size:calc(var(--fs) + 1px); font-weight:800; letter-spacing:-.02em; box-shadow:0 12px 24px -12px rgba(113,32,223,.75); transition:background .12s, transform .08s; }
+  .pnprimary:active{ background:var(--accent-deep); transform:scale(.985); }
+  .pnsecondary{ display:flex; align-items:center; justify-content:center; width:100%; min-height:48px; color:var(--muted); font-size:var(--fs); font-weight:600; }
+  .pnsecondary:active{ color:var(--ink-2); }
+
   /* ───────── PC (≥1000px) — 가로 탐색 · 세일 3열 · 브랜드 7열 ───────── */
   @media (min-width:1000px){
     .app{ max-width:1240px; }
@@ -801,6 +830,33 @@
     <a class="updgo" id="updGo" href="https://play.google.com/store/apps/details?id=com.aristanetwork.somun" target="_blank" rel="noopener">플레이 스토어에서 업데이트</a>
     <button class="updlater" id="updLater" type="button">나중에</button>
   </div>
+
+  <!-- 첫 진입 알림 프리프롬프트 — 브라우저(웹/PWA) 첫 방문 + 알림 권한 미결정(default)일 때 한 번만.
+       앱(WebView · SomunApp)에서는 네이티브 안내(MainActivity)가 있으므로 띄우지 않는다. -->
+  <div class="pnback" id="pnBack" hidden>
+    <div class="pnbox" id="pnBox" tabindex="-1" role="dialog" aria-modal="true" aria-labelledby="pnTitle" aria-describedby="pnDesc">
+      <p class="pnbrand" aria-hidden="true"><span class="ko">소문<i class="dot"></i></span></p>
+      <div class="pnbadge" aria-hidden="true">
+        <svg viewBox="0 0 48 48">
+          <path class="pnring" d="M10.8 13.4a10.2 10.2 0 0 1 3.1-3.1M37.2 13.4a10.2 10.2 0 0 0-3.1-3.1"/>
+          <path d="M21.6 13.6a2.4 2.4 0 0 1 4.8 0"/>
+          <path d="M15.8 31c1.8-2.1 2.6-4.6 2.6-7.7 0-3.8 2.5-6.6 5.6-6.6s5.6 2.8 5.6 6.6c0 3.1.8 5.6 2.6 7.7z"/>
+          <path d="M20.7 32.8a3.3 3.3 0 0 0 6.6 0"/>
+        </svg>
+      </div>
+      <h2 id="pnTitle">놓치기 아까운 세일만 콕</h2>
+      <p class="pndesc" id="pnDesc">공식몰 신규 세일과 오늘 마감 특가를<br>하루 3번 알려드려요.</p>
+      <ul class="pnlist">
+        <li><span class="pnlico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 7.6V12l3 1.8"/></svg></span><span>오늘 마감 임박 특가</span></li>
+        <li><span class="pnlico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20.6 12.6l-7.7-7.7A1.5 1.5 0 0 0 11.8 4.5H5.5A1.5 1.5 0 0 0 4 6v6.3c0 .4.2.8.4 1.1l7.7 7.7a1.5 1.5 0 0 0 2.1 0l6.4-6.4a1.5 1.5 0 0 0 0-2.1z"/><circle cx="8.2" cy="8.2" r="1.2"/></svg></span><span>인기 공식몰 신규 세일</span></li>
+        <li><span class="pnlico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M18 16H6c1.2-1.5 1.9-3.2 1.9-5.3a4.1 4.1 0 0 1 8.2 0c0 2.1.7 3.8 1.9 5.3z"/><path d="M10 19.2a2 2 0 0 0 4 0"/><path d="M12 4.4V6"/></svg></span><span>광고 없이 하루 3번만 · 언제든 끄기</span></li>
+      </ul>
+      <div class="pnactions">
+        <button class="pnprimary" id="pnGo" type="button">알림 받기</button>
+        <button class="pnsecondary" id="pnLater" type="button">나중에 할게요</button>
+      </div>
+    </div>
+  </div>
 </div>
 
 <script>
@@ -891,6 +947,7 @@ const K = {
   HOMEPREF: "somun.homepref.v1",  // 신규 — 홈 기본 카테고리·순서
   NOTIFBRAND: "somun.notifbrand.v1", // 신규 — 브랜드별 수신·기준
   FOLD: "somun.fold.v1",          // 신규 — 카테고리 접힘(세션 UI)
+  PUSHASK: "somun.pushask.v1",    // 신규 — 첫 진입 알림 프리프롬프트를 한 번 보고 닫음("1")
 };
 
 /* ───────── 사용자 상태 (기존 저장값 불러오기) ───────── */
@@ -1939,6 +1996,47 @@ async function disablePush(){
 }
 document.addEventListener("visibilitychange", () => { if (!document.hidden && !pushState.busy) refreshPush(); });
 window.somunNotifyChanged = function(){ if (appNotifyBridge() && !pushState.busy) refreshPush(); };
+
+/* ───────── 첫 진입 알림 프리프롬프트 (브라우저 전용 · 한 번만) ─────────
+   브라우저(웹·PWA)로 들어왔을 때 알림 권한이 아직 결정되지 않았으면(Notification.permission === "default")
+   V5.0 모달로 먼저 안내하고, ‘알림 받기’에서 기존 enablePush()(권한 요청 → 웹 푸시 구독)를 그대로 탄다.
+   앱(WebView · SomunApp)에서는 네이티브 안내(MainActivity.showNotifyPrompt)가 따로 있어 띄우지 않는다.
+   ‘알림 받기’ · ‘나중에 할게요’ · 바깥 탭 · Esc 어느 쪽이든 한 번 닫으면 다시 묻지 않는다(somun.pushask.v1). */
+function notifyPromptOpen(){ const b = $("pnBack"); return !!(b && !b.hidden); }
+function canShowNotifyPrompt(){
+  if (IN_APP || appNotifyBridge()) return false;
+  if (lsGet(K.PUSHASK, "") === "1") return false;
+  if (!pushSupported() || Notification.permission !== "default") return false;
+  if (ui.stack && ui.stack.length) return false;
+  try { if (new URLSearchParams(location.search).get("e")) return false; } catch (e) {}
+  return true;
+}
+function showNotifyPrompt(){
+  const back = $("pnBack");
+  if (!back || notifyPromptOpen() || !canShowNotifyPrompt()) return;
+  back.hidden = false;
+  requestAnimationFrame(() => { back.classList.add("on"); const box = $("pnBox"); if (box) focusEl(box); });
+}
+function closeNotifyPrompt(markAsked){
+  const back = $("pnBack");
+  if (!back || back.hidden) return;
+  if (markAsked) lsSet(K.PUSHASK, "1");
+  back.classList.remove("on");
+  setTimeout(() => { back.hidden = true; }, 240);
+}
+if ($("pnGo")) $("pnGo").addEventListener("click", () => { closeNotifyPrompt(true); enablePush(); });
+if ($("pnLater")) $("pnLater").addEventListener("click", () => closeNotifyPrompt(true));
+if ($("pnBack")) $("pnBack").addEventListener("click", ev => { if (ev.target === $("pnBack")) closeNotifyPrompt(true); });
+document.addEventListener("keydown", ev => {
+  if (!notifyPromptOpen()) return;
+  if (ev.key === "Escape"){ ev.preventDefault(); ev.stopImmediatePropagation(); closeNotifyPrompt(true); return; }
+  if (ev.key === "Tab"){
+    const f = [$("pnGo"), $("pnLater")].filter(Boolean);
+    const i = f.indexOf(document.activeElement);
+    if (ev.shiftKey && i <= 0){ ev.preventDefault(); f[f.length - 1].focus(); }
+    else if (!ev.shiftKey && (i === -1 || i === f.length - 1)){ ev.preventDefault(); f[0].focus(); }
+  }
+});
 
 /* ───────── 알림 (앱 내 알림함) ───────── */
 function brandNotifyOn(name){ const r = notifBrand[name]; return !(r && r.on === false); }
@@ -3522,6 +3620,7 @@ renderAll();
   if (id) setTimeout(() => openDetailById(id, { direct: true }), 80);
 })();
 setTimeout(maybeShowUpdateNotice, 700);
+setTimeout(showNotifyPrompt, 1400);
 </script>
 </body>
 </html>
