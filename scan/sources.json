@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-27",
-  "note": "공식몰 워치리스트 15582곳 · 2026-12-24 데일리 확대(+28곳) · 도메인 만료 1곳 정리 · 2026-12-25 카테고리 전수 점검(퍼피즈 수정 + 오분류 재분류) · 2026-12-25 브랜드 아닌 등재 141곳 정리 · 2026-12-25 브랜드 기준 재적용(판매 페이지 아니면 삭제·판매 페이지 복원) · 2026-12-25 데일리 확대(+38곳) · 2026-12-25 접속 불가(해외 차단·타임아웃) 173곳·중복 1곳 정리 · 2026-12-26 데일리 확대(+37곳) · 2026-12-26 rivend.co.kr 도메인 만료(redemption period, 2026-12-24) 정리 1곳 · 2026-12-27 폐쇄·만료 13곳·오매핑/비판매 3곳 정리(15,341→15,325곳) · 도메인 교체 7곳(단디·위니아·스빈또·CUBE·DJECO·에블린·문스타)·브랜드명 교정 1곳(스마트학생복)",
+  "note": "공식몰 워치리스트 15582곳 · 2026-12-24 데일리 확대(+28곳) · 도메인 만료 1곳 정리 · 2026-12-25 카테고리 전수 점검(퍼피즈 수정 + 오분류 재분류) · 2026-12-25 브랜드 아닌 등재 141곳 정리 · 2026-12-25 브랜드 기준 재적용(판매 페이지 아니면 삭제·판매 페이지 복원) · 2026-12-25 데일리 확대(+38곳) · 2026-12-25 접속 불가(해외 차단·타임아웃) 173곳·중복 1곳 정리 · 2026-12-26 데일리 확대(+37곳) · 2026-12-26 rivend.co.kr 도메인 만료(redemption period, 2026-12-24) 정리 1곳 · 2026-12-27 폐쇄·만료 13곳·오매핑/비판매 3곳 정리(15,341→15,325곳) · 도메인 교체 7곳(단디·위니아·스빈또·CUBE·DJECO·에블린·문스타)·브랜드명 교정 1곳(스마트학생복) · 2026-12-27 접속 불가 2곳 임시 보류(미스나미 missnami.com·HL만도플라자 hlmandoplaza.com → archive/hold_sources.json, 15,325→15,323곳)",
   "sources": [
     {
       "id": "samsung",
@@ -19049,15 +19049,6 @@
       "domain": "stembell.com",
       "sale_page": "https://stembell.com/",
       "home": "https://stembell.com/",
-      "listing": "html"
-    },
-    {
-      "id": "missnami",
-      "brand": "미스나미",
-      "category": "라이프",
-      "domain": "missnami.com",
-      "sale_page": "https://missnami.com/",
-      "home": "https://missnami.com/",
       "listing": "html"
     },
     {
@@ -52926,15 +52917,6 @@
       "domain": "hleshop.com",
       "sale_page": "https://hleshop.com/",
       "home": "https://hleshop.com/",
-      "listing": "html"
-    },
-    {
-      "id": "hlmandoplaza-com",
-      "brand": "HL만도플라자",
-      "category": "뷰티",
-      "domain": "hlmandoplaza.com",
-      "sale_page": "https://hlmandoplaza.com/",
-      "home": "https://hlmandoplaza.com/",
       "listing": "html"
     },
     {
