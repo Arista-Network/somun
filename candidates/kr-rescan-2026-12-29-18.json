@@ -1,14 +1,14 @@
 {
   "schema": 2,
   "engine": "curl_cffi(4 profiles)",
-  "generated_at": "2026-12-29T18:42:05+09:00",
+  "generated_at": "2026-12-30T00:42:30+09:00",
   "source_diff": "candidates/diff-2026-12-29-18.json",
   "date": "2026-12-29",
   "slot": "18",
   "total": 331,
   "counts": {
-    "ok": 313,
-    "blocked": 8,
+    "ok": 311,
+    "blocked": 10,
     "failed": 10
   },
   "recovered_with_sales": [
@@ -50,7 +50,7 @@
       "method": "curl_cffi:chrome",
       "final_url": "https://www.stories.com/kr_krw",
       "title": "&amp; Other Stories 앤아더스토리즈 공식 온라인스토어",
-      "sale_hits": 113,
+      "sale_hits": 112,
       "prev_http": 403,
       "prev_candidates": 0
     },
@@ -330,7 +330,7 @@
       "method": "curl_cffi:chrome",
       "final_url": "https://www.cuckoo.co.kr/",
       "title": "CUCKOO",
-      "sale_hits": 80,
+      "sale_hits": 82,
       "prev_http": 403,
       "prev_candidates": 0
     },
@@ -359,20 +359,6 @@
       "final_url": "https://dewsuee.shop.blogpay.co.kr/",
       "title": "SOOPPLE SHOP",
       "sale_hits": 1,
-      "prev_http": 403,
-      "prev_candidates": 0
-    },
-    {
-      "id": "dolcegusto",
-      "brand": "돌체구스토",
-      "domain": "dolce-gusto.co.kr",
-      "status": "ok",
-      "http": 200,
-      "url_kind": "sale_page",
-      "method": "curl_cffi:chrome",
-      "final_url": "https://www.dolce-gusto.co.kr/",
-      "title": "홈페이지 | 네스카페 돌체구스토 - NESCAFÉ® Dolce Gusto®",
-      "sale_hits": 5,
       "prev_http": 403,
       "prev_candidates": 0
     },
@@ -442,7 +428,7 @@
       "method": "curl_cffi:chrome",
       "final_url": "https://www.freepeople.com/",
       "title": "Free People - Women’s Boho Clothing + Elevated Fashion",
-      "sale_hits": 21,
+      "sale_hits": 26,
       "prev_http": 403,
       "prev_candidates": 0
     },
@@ -960,7 +946,7 @@
       "method": "curl_cffi:chrome",
       "final_url": "https://www.rankingdak.com:443/",
       "title": "랭킹닭컴",
-      "sale_hits": 87,
+      "sale_hits": 85,
       "prev_http": 403,
       "prev_candidates": 0
     },
@@ -1002,6 +988,20 @@
       "method": "curl_cffi:chrome",
       "final_url": "https://steemit.com/",
       "title": "Steemit",
+      "sale_hits": 1,
+      "prev_http": 403,
+      "prev_candidates": 0
+    },
+    {
+      "id": "stoneisland",
+      "brand": "스톤아일랜드",
+      "domain": "stoneisland.com",
+      "status": "ok",
+      "http": 200,
+      "url_kind": "sale_page",
+      "method": "curl_cffi:chrome",
+      "final_url": "https://www.stoneisland.com/ko-kr/",
+      "title": "Stone Island: 남성용 의류, 아우터웨어와 액세서리",
       "sale_hits": 1,
       "prev_http": 403,
       "prev_candidates": 0
@@ -1198,7 +1198,7 @@
       "method": "curl_cffi:chrome131_android",
       "final_url": "https://www.warbyparker.com/",
       "title": "Eyewear Online | Glasses, Sunglasses &amp; Contacts | Warby Parker",
-      "sale_hits": 14,
+      "sale_hits": 15,
       "prev_http": 403,
       "prev_candidates": 0
     },
@@ -1402,7 +1402,7 @@
       "method": "curl_cffi:chrome",
       "final_url": "https://www.bodyfriend.co.kr/",
       "title": "홈 | 바디프랜드",
-      "sale_hits": 24,
+      "sale_hits": 23,
       "prev_http": null,
       "prev_candidates": 1
     },
@@ -1699,7 +1699,7 @@
       "method": "curl_cffi:chrome",
       "final_url": "https://www.catpang.com/",
       "title": "고양이용품 전문 쇼핑몰 | 캣팡",
-      "sale_hits": 22,
+      "sale_hits": 23,
       "prev_http": null,
       "prev_candidates": 0
     },
@@ -1799,7 +1799,7 @@
       "method": "curl_cffi:chrome",
       "final_url": "https://chicfox.co.kr/",
       "title": "시크폭스",
-      "sale_hits": 72,
+      "sale_hits": 71,
       "prev_http": null,
       "prev_candidates": 6
     },
@@ -2198,7 +2198,7 @@
       "method": "curl_cffi:chrome",
       "final_url": "https://ebonia.co.kr/",
       "title": "에보니아 쇼핑몰 | 사랑을 담은가구 에보니아",
-      "sale_hits": 27,
+      "sale_hits": 25,
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true
@@ -2432,7 +2432,7 @@
       "method": "curl_cffi:chrome",
       "final_url": "https://www.iamgreen.co.kr/",
       "title": "내가그린 라이프 스타일",
-      "sale_hits": 14,
+      "sale_hits": 10,
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true
@@ -2642,6 +2642,20 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true
+    },
+    {
+      "id": "mj1614-com",
+      "brand": "무주반딧불사이버장터",
+      "domain": "mj1614.com",
+      "status": "ok",
+      "http": 200,
+      "url_kind": "sale_page",
+      "method": "curl_cffi:chrome",
+      "final_url": "https://www.mj1614.com/",
+      "title": "| 무주반딧불사이버장터",
+      "sale_hits": 7,
+      "prev_http": null,
+      "prev_candidates": 0
     },
     {
       "id": "monsterstudio-co-kr",
@@ -3276,7 +3290,7 @@
       "method": "curl_cffi:chrome",
       "final_url": "https://www.stories.com/kr_krw",
       "title": "&amp; Other Stories 앤아더스토리즈 공식 온라인스토어",
-      "sale_hits": 113,
+      "sale_hits": 112,
       "prev_http": 403,
       "prev_candidates": 0
     },
@@ -3550,13 +3564,8 @@
       "id": "chanel",
       "brand": "샤넬",
       "domain": "chanel.com",
-      "status": "ok",
-      "http": 200,
-      "url_kind": "sale_page",
-      "method": "curl_cffi:chrome131_android",
-      "final_url": "https://www.chanel.com/us/",
-      "title": "CHANEL Official Website: Fashion, Fragrance, Beauty, Watches, Fine Jewelry | CHANEL",
-      "sale_hits": 0,
+      "status": "blocked",
+      "http": 403,
       "prev_http": 403,
       "prev_candidates": 0
     },
@@ -3668,7 +3677,7 @@
       "method": "curl_cffi:chrome",
       "final_url": "https://www.cuckoo.co.kr/",
       "title": "CUCKOO",
-      "sale_hits": 80,
+      "sale_hits": 82,
       "prev_http": 403,
       "prev_candidates": 0
     },
@@ -3723,8 +3732,8 @@
       "url_kind": "sale_page",
       "method": "curl_cffi:chrome",
       "final_url": "https://www.dolce-gusto.co.kr/",
-      "title": "홈페이지 | 네스카페 돌체구스토 - NESCAFÉ® Dolce Gusto®",
-      "sale_hits": 5,
+      "title": "",
+      "sale_hits": 0,
       "prev_http": 403,
       "prev_candidates": 0
     },
@@ -3874,7 +3883,7 @@
       "method": "curl_cffi:chrome",
       "final_url": "https://www.freepeople.com/",
       "title": "Free People - Women’s Boho Clothing + Elevated Fashion",
-      "sale_hits": 21,
+      "sale_hits": 26,
       "prev_http": 403,
       "prev_candidates": 0
     },
@@ -3966,13 +3975,8 @@
       "id": "gshock",
       "brand": "지샥(G-SHOCK)",
       "domain": "gshock.casio.com",
-      "status": "ok",
-      "http": 200,
-      "url_kind": "sale_page",
-      "method": "curl_cffi:chrome131_android",
-      "final_url": "https://gshock.casio.com/us/",
-      "title": "",
-      "sale_hits": 0,
+      "status": "blocked",
+      "http": 403,
       "prev_http": 403,
       "prev_candidates": 0
     },
@@ -4662,7 +4666,7 @@
       "method": "curl_cffi:chrome",
       "final_url": "https://www.rankingdak.com:443/",
       "title": "랭킹닭컴",
-      "sale_hits": 87,
+      "sale_hits": 85,
       "prev_http": 403,
       "prev_candidates": 0
     },
@@ -4745,8 +4749,8 @@
       "url_kind": "sale_page",
       "method": "curl_cffi:chrome",
       "final_url": "https://www.stoneisland.com/ko-kr/",
-      "title": "",
-      "sale_hits": 0,
+      "title": "Stone Island: 남성용 의류, 아우터웨어와 액세서리",
+      "sale_hits": 1,
       "prev_http": 403,
       "prev_candidates": 0
     },
@@ -5039,7 +5043,7 @@
       "method": "curl_cffi:chrome131_android",
       "final_url": "https://www.warbyparker.com/",
       "title": "Eyewear Online | Glasses, Sunglasses &amp; Contacts | Warby Parker",
-      "sale_hits": 14,
+      "sale_hits": 15,
       "prev_http": 403,
       "prev_candidates": 0
     },
@@ -5324,7 +5328,7 @@
       "method": "curl_cffi:chrome",
       "final_url": "https://www.bodyfriend.co.kr/",
       "title": "홈 | 바디프랜드",
-      "sale_hits": 24,
+      "sale_hits": 23,
       "prev_http": null,
       "prev_candidates": 1
     },
@@ -5678,7 +5682,7 @@
       "method": "curl_cffi:chrome",
       "final_url": "https://www.catpang.com/",
       "title": "고양이용품 전문 쇼핑몰 | 캣팡",
-      "sale_hits": 22,
+      "sale_hits": 23,
       "prev_http": null,
       "prev_candidates": 0
     },
@@ -5806,7 +5810,7 @@
       "method": "curl_cffi:chrome",
       "final_url": "https://chicfox.co.kr/",
       "title": "시크폭스",
-      "sale_hits": 72,
+      "sale_hits": 71,
       "prev_http": null,
       "prev_candidates": 6
     },
@@ -6376,7 +6380,7 @@
       "method": "curl_cffi:chrome",
       "final_url": "https://ebonia.co.kr/",
       "title": "에보니아 쇼핑몰 | 사랑을 담은가구 에보니아",
-      "sale_hits": 27,
+      "sale_hits": 25,
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true
@@ -6751,7 +6755,7 @@
       "method": "curl_cffi:chrome",
       "final_url": "https://www.iamgreen.co.kr/",
       "title": "내가그린 라이프 스타일",
-      "sale_hits": 14,
+      "sale_hits": 10,
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true
@@ -6996,13 +7000,9 @@
       "id": "mcnultykorea-com",
       "brand": "맥널티",
       "domain": "mcnultykorea.com",
-      "status": "ok",
-      "http": 200,
-      "url_kind": "home",
-      "method": "curl_cffi:chrome",
-      "final_url": "http://mcnultykorea.com/kor/html/main/",
-      "title": "한국맥널티(주)",
-      "sale_hits": 0,
+      "status": "failed",
+      "http": null,
+      "error": "cffi:safari180:DNSError: Failed to perform, curl: (6) Could not resolve host: mcnultykorea.com. See https://curl.se/libcurl/c",
       "prev_http": null,
       "prev_candidates": 0
     },
@@ -7095,9 +7095,13 @@
       "id": "mj1614-com",
       "brand": "무주반딧불사이버장터",
       "domain": "mj1614.com",
-      "status": "failed",
-      "http": null,
-      "error": "cffi:safari180:Timeout: Failed to perform, curl: (28) Operation timed out after 12002 milliseconds with 0 bytes received. Se",
+      "status": "ok",
+      "http": 200,
+      "url_kind": "sale_page",
+      "method": "curl_cffi:chrome",
+      "final_url": "https://www.mj1614.com/",
+      "title": "| 무주반딧불사이버장터",
+      "sale_hits": 7,
       "prev_http": null,
       "prev_candidates": 0
     },
