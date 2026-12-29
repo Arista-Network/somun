@@ -2,7 +2,7 @@
 # 소문 공기계(Termux, 한국 IP) 국내IP 재스캔 원클릭 래퍼 (kr_rescan.py v3)
 #   1) main 브랜치의 최신 kr_rescan.py 로 자동 갱신(curl)
 #   2) kr_rescan.py --auto 실행 (인자는 그대로 전달)
-# 예) bash ~/somun/run_kr_rescan.sh            # 기본(--auto, 최대 500곳, 30분 상한)
+# 예) bash ~/somun/run_kr_rescan.sh            # 기본(--auto --all, 시간 상한 30분)
 #     bash ~/somun/run_kr_rescan.sh --max-items 50 --dry-run --no-push
 set -u
 DIR="$(cd "$(dirname "$0")" && pwd)"
@@ -18,7 +18,12 @@ else
 fi
 
 termux-wake-lock 2>/dev/null || true
-python3 "$DIR/kr_rescan.py" --auto "$@"
+# 인자가 없으면 --all: 이번 회차 전체를 시간 상한(--time-budget, 기본 30분) 안에서 끝까지 돌린다
+if [ "$#" -eq 0 ]; then
+  python3 "$DIR/kr_rescan.py" --auto --all
+else
+  python3 "$DIR/kr_rescan.py" --auto "$@"
+fi
 RC=$?
 termux-wake-unlock 2>/dev/null || true
 exit $RC

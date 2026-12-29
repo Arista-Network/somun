@@ -241,6 +241,10 @@ def load_sale_page_map(token):
         return {}
 
 
+def is_event_domain(domain, event_domains):
+    return domain in event_domains or _root_domain(domain) in event_domains
+
+
 def collect_targets(diff, event_domains, only_important=False):
     """diff 의 blocked + failed 를 도메인 기준으로 합치고 우선순위 순으로 정렬한다."""
     targets = {}
@@ -254,14 +258,11 @@ def collect_targets(diff, event_domains, only_important=False):
             rec["bucket"] = bucket
             targets[d] = rec
 
-    def is_event(d):
-        return d in event_domains or _root_domain(d) in event_domains
-
     def sort_key(it):
         d = it["domain"]
         prev = int(it.get("prev_candidates") or 0)
         return (
-            0 if is_event(d) else 1,
+            0 if is_event_domain(d, event_domains) else 1,
             0 if prev > 0 else 1,
             0 if it["bucket"] == "blocked" else 1,
             -prev,
@@ -270,12 +271,15 @@ def collect_targets(diff, event_domains, only_important=False):
 
     ordered = sorted(targets.values(), key=sort_key)
     if only_important:
-        ordered = [it for it in ordered if is_event(it["domain"]) or int(it.get("prev_candidates") or 0) > 0]
+        ordered = [
+            it for it in ordered
+            if is_event_domain(it["domain"], event_domains) or int(it.get("prev_candidates") or 0) > 0
+        ]
 
     tiers = {"events": 0, "prev>0": 0, "blocked": 0, "failed": 0}
     for it in ordered:
         d = it["domain"]
-        if is_event(d):
+        if is_event_domain(d, event_domains):
             tiers["events"] += 1
         elif int(it.get("prev_candidates") or 0) > 0:
             tiers["prev>0"] += 1
@@ -678,15 +682,18 @@ def main(argv=None):
         date_str, slot = str(cur_date), cur_slot
         diff = fetch_json(diff_path, BRANCH, token)
 
+    # 로컬 파일 경로(--diff-file)로 시험할 때도 scan-state 기록과 같은 모양이 되도록 라벨 정규화
+    diff_label = os.path.basename(diff_path) if os.path.isabs(diff_path) else diff_path
+
     # 같은 회차의 이전 국내IP 재스캔 결과(이어하기용) — 없으면 새 회차
     prev_state = None
-    if not args.diff_file:
-        try:
-            prev_state = fetch_json_opt("kr-rescan/latest.json", BRANCH, token)
-        except Exception as e:
-            print(f"경고: kr-rescan/latest.json 읽기 실패({type(e).__name__}) - 새로 시작")
+    try:
+        prev_state = fetch_json_opt("kr-rescan/latest.json", BRANCH, token)
+    except Exception as e:
+        print(f"경고: kr-rescan/latest.json 읽기 실패({type(e).__name__}) - 새로 시작")
     same_round = bool(
-        prev_state and prev_state.get("schema") == 3 and prev_state.get("source_diff") == diff_path
+        prev_state and prev_state.get("schema") == 3 and prev_state.get("source_diff")
+        and os.path.basename(str(prev_state.get("source_diff"))) == os.path.basename(diff_label)
     )
     prev_results = (prev_state.get("results") or []) if same_round else []
 
@@ -700,10 +707,33 @@ def main(argv=None):
 
     event_domains = load_event_domains(token)
     all_targets, tiers = collect_targets(diff, event_domains, only_important=args.only_important)
+
+    # 이전 회차가 미완료(pending_remaining>0)였다면, 그 회차 결과 중 이번 대상에 해당하는 것을 씨앗으로 이어받는다.
+    # → 같은 상위 도메인만 반복하지 않고 다음 순위부터 계속하며, latest.json 결과에는 이어서 함께 남는다.
+    carried_from = None
+    carried_count = 0
+    if (
+        not same_round and prev_state and prev_state.get("schema") == 3
+        and int(prev_state.get("pending_remaining") or 0) > 0
+    ):
+        target_doms = {it["domain"] for it in all_targets}
+        seed = []
+        for r in prev_state.get("results") or []:
+            if r.get("status") == "failed" and args.retry_failed:
+                continue
+            d = (r.get("domain") or "").strip().lower()
+            if d and d in target_doms and d not in done_domains:
+                seed.append(r)
+                done_domains.add(d)
+        if seed:
+            prev_results = seed
+            carried_from = prev_state.get("source_diff")
+            carried_count = len(seed)
+
     pending = [it for it in all_targets if it["domain"] not in done_domains]
 
     engine = f"curl_cffi({len(CFFI_PROFILES)} profiles)" if HAS_CFFI else "urllib"
-    print(f"[{now_kst.strftime('%Y-%m-%d %H:%M:%S KST')}] kr_rescan v{VERSION} · 회차: {diff_path} ({date_str} {slot}) · 엔진: {engine}")
+    print(f"[{now_kst.strftime('%Y-%m-%d %H:%M:%S KST')}] kr_rescan v{VERSION} · 회차: {diff_label} ({date_str} {slot}) · 엔진: {engine}")
     if summary:
         print(f"  summary generated_at={summary.get('generated_at')} · run={summary.get('run_url')}")
     dcounts = diff.get("counts") or {}
@@ -711,7 +741,13 @@ def main(argv=None):
         f"  diff counts: ok={dcounts.get('ok')} blocked={dcounts.get('blocked')} failed={dcounts.get('failed')} "
         f"→ 대상 {len(all_targets)}곳 (이벤트 {tiers['events']} · prev>0 {tiers['prev>0']} · blocked {tiers['blocked']} · failed {tiers['failed']})"
     )
-    print(f"  같은 회차에 이미 처리된 도메인: {len(done_domains)}곳" + ("" if same_round else " (이전 결과 없음 - 새 회차)"))
+    if same_round:
+        note_s = " (같은 회차 이어하기)"
+    elif carried_count:
+        note_s = f" (이전 미완료 회차 {carried_from} 에서 이어받음)"
+    else:
+        note_s = " (새 회차)"
+    print(f"  이미 처리된 도메인: {len(done_domains)}곳" + note_s)
     print(f"  남은 대상: {len(pending)}곳")
 
     if not pending:
@@ -727,7 +763,7 @@ def main(argv=None):
 
     new_results, budget_hit = run_checks(batch, sale_page_map, args.workers, args.time_budget)
     for r in new_results:
-        r["source_diff"] = diff_path
+        r["source_diff"] = diff_label
 
     merged = {}
     for r in prev_results:
@@ -738,8 +774,12 @@ def main(argv=None):
         merged[(r.get("domain") or "").strip().lower()] = r
     merged_list = list(merged.values())
 
+    done_after = set(done_domains) | {(r.get("domain") or "").strip().lower() for r in new_results}
+    remaining = sum(
+        1 for it in pending if (it.get("domain") or "").strip().lower() not in done_after
+    )
+
     counts = count_status(merged_list)
-    remaining = max(0, len(pending) - len(new_results))
     run_counts = count_status(new_results)
     recovered_sales = [
         r.get("domain") for r in merged_list
@@ -753,13 +793,15 @@ def main(argv=None):
         "engine": engine,
         "generated_at": now_iso,
         "first_run_at": (prev_state.get("first_run_at") if same_round and prev_state.get("first_run_at") else now_iso),
-        "source_diff": diff_path,
+        "source_diff": diff_label,
         "source_diff_generated_at": summary.get("generated_at"),
         "summary_run_url": summary.get("run_url"),
         "date": date_str,
         "slot": slot,
         "targets_total": len(all_targets),
         "targets_filter": "only_important" if args.only_important else "all",
+        "carried_from": carried_from,
+        "carried_count": carried_count,
         "attempted": len(merged_list),
         "attempted_this_run": len(new_results),
         "pending_remaining": remaining,
@@ -808,7 +850,7 @@ def main(argv=None):
     for r in new_results:
         daily_map[(r.get("domain") or "").strip().lower()] = r
     daily_list = list(daily_map.values())
-    daily_diffs = sorted(set(((daily_prev or {}).get("source_diffs") or []) + [diff_path]))
+    daily_diffs = sorted(set(((daily_prev or {}).get("source_diffs") or []) + [diff_label]))
     daily_obj = {
         "schema": 3,
         "version": VERSION,

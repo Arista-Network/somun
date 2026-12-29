@@ -109,7 +109,9 @@ GITHUB_EVENT_NAME=schedule GITHUB_EVENT_SCHEDULE='17 15 * * *' \
   `--only-important` 로 이벤트·`prev_candidates>0` 만 골라 스캔할 수 있다.
 - **대량 차단 안전장치**: `--max-items`(기본 500, `--all`/`0` = 무제한) · `--time-budget`(기본 1800초, `0` = 무제한).
   같은 회차에서 다시 실행하면 이미 처리된 도메인은 건너뛰고 **남은 대상부터 이어서** 처리한다(`--retry-failed` 로 이전 `failed` 재시도).
-  회당 500곳 기준 대량 차단(예: 2,283곳)도 5회 안팎으로 나눠 끝난다.
+  시간 상한으로 중단하거나 `--max-items` 로 끊어 `pending_remaining > 0` 으로 끝나면, **다음 회차(새 diff)에서도 그 회차 결과 중 이번 대상에 해당하는 것을 씨앗으로 이어받아** 다음 순위부터 계속 처리한다(같은 상위 도메인을 반복하지 않음).
+  `run_kr_rescan.sh` 는 인자가 없으면 `--all`(회차 전체, 시간 상한 30분)로 돌린다. 대량 차단 2,283곳도 국내 IP 기준 보통 수 분 내에 끝난다.
+  `--time-budget` 으로 중단해도 결과는 바로 업로드하므로, 다시 실행하면 이어서 처리한다.
 - **업로드 경로**(`scan-state` 브랜치):
   - `kr-rescan/latest.json` — 이번 회차 **누적** 결과. `source_diff`(어느 diff 기준인지) · `counts` · `pending_remaining` · `partial` ·
     `recovered_with_sales`(도메인 문자열 목록) · `results`(도메인별 `ok`/`blocked`/`failed`, `http`, `url_kind`, `sale_hits`, `method`, `title`, `final_url`).
