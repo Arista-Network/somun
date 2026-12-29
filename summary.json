@@ -1,152 +1,152 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-29T00:34:32+09:00",
+  "generated_at": "2026-12-29T18:34:10+09:00",
   "date": "2026-12-29",
-  "slot": "00",
-  "diff_file": "candidates/diff-2026-12-29-00.json",
+  "slot": "18",
+  "diff_file": "candidates/diff-2026-12-29-18.json",
   "latest_file": "candidates/latest.json",
-  "run_url": "https://github.com/Arista-Network/somun/actions/runs/52323982386",
+  "run_url": "https://github.com/Arista-Network/somun/actions/runs/52489292956",
   "chunks": 8,
   "missing_chunks": [],
   "incomplete_chunks": [],
-  "max_chunk_elapsed_s": 1027.1,
+  "max_chunk_elapsed_s": 1013.8,
   "chunk_results": [
     {
       "chunk": 1,
-      "chunk_sources": 1975,
-      "scanned_sources": 1975,
+      "chunk_sources": 2117,
+      "scanned_sources": 2117,
       "complete": true,
-      "elapsed_s": 726.5,
-      "candidates": 2667,
+      "elapsed_s": 766.6,
+      "candidates": 2793,
       "status": {
-        "ok": 1942,
-        "blocked": 18,
-        "failed": 15
+        "ok": 2091,
+        "blocked": 13,
+        "failed": 13
       },
       "remaining": 0,
-      "scanned_at": "2026-12-29T00:29:06+09:00"
+      "scanned_at": "2026-12-29T18:29:27+09:00"
     },
     {
       "chunk": 2,
-      "chunk_sources": 1975,
-      "scanned_sources": 1975,
+      "chunk_sources": 2117,
+      "scanned_sources": 2117,
       "complete": true,
-      "elapsed_s": 778.4,
-      "candidates": 2750,
+      "elapsed_s": 1013.8,
+      "candidates": 2817,
       "status": {
-        "ok": 1937,
-        "blocked": 21,
-        "failed": 17
+        "ok": 2023,
+        "blocked": 23,
+        "failed": 71
       },
       "remaining": 0,
-      "scanned_at": "2026-12-29T00:29:56+09:00"
+      "scanned_at": "2026-12-29T18:33:52+09:00"
     },
     {
       "chunk": 3,
-      "chunk_sources": 1975,
-      "scanned_sources": 1975,
+      "chunk_sources": 2117,
+      "scanned_sources": 2117,
       "complete": true,
-      "elapsed_s": 806.2,
-      "candidates": 2641,
+      "elapsed_s": 708.4,
+      "candidates": 2826,
       "status": {
-        "ok": 1935,
-        "blocked": 18,
-        "failed": 22
+        "ok": 2076,
+        "blocked": 20,
+        "failed": 21
       },
       "remaining": 0,
-      "scanned_at": "2026-12-29T00:30:24+09:00"
+      "scanned_at": "2026-12-29T18:28:29+09:00"
     },
     {
       "chunk": 4,
-      "chunk_sources": 1974,
-      "scanned_sources": 1974,
+      "chunk_sources": 2117,
+      "scanned_sources": 2117,
       "complete": true,
-      "elapsed_s": 776.7,
-      "candidates": 2559,
+      "elapsed_s": 878.7,
+      "candidates": 2677,
       "status": {
-        "ok": 1936,
-        "blocked": 20,
-        "failed": 18
-      },
-      "remaining": 0,
-      "scanned_at": "2026-12-29T00:29:54+09:00"
-    },
-    {
-      "chunk": 5,
-      "chunk_sources": 1974,
-      "scanned_sources": 1974,
-      "complete": true,
-      "elapsed_s": 690.9,
-      "candidates": 2693,
-      "status": {
-        "ok": 1936,
-        "blocked": 21,
-        "failed": 17
-      },
-      "remaining": 0,
-      "scanned_at": "2026-12-29T00:28:31+09:00"
-    },
-    {
-      "chunk": 6,
-      "chunk_sources": 1974,
-      "scanned_sources": 1974,
-      "complete": true,
-      "elapsed_s": 783.4,
-      "candidates": 2536,
-      "status": {
-        "ok": 1954,
-        "blocked": 11,
-        "failed": 9
-      },
-      "remaining": 0,
-      "scanned_at": "2026-12-29T00:30:01+09:00"
-    },
-    {
-      "chunk": 7,
-      "chunk_sources": 1974,
-      "scanned_sources": 1974,
-      "complete": true,
-      "elapsed_s": 813.6,
-      "candidates": 2513,
-      "status": {
-        "ok": 1944,
-        "blocked": 8,
+        "ok": 2078,
+        "blocked": 17,
         "failed": 22
       },
       "remaining": 0,
-      "scanned_at": "2026-12-29T00:30:37+09:00"
+      "scanned_at": "2026-12-29T18:31:16+09:00"
+    },
+    {
+      "chunk": 5,
+      "chunk_sources": 2116,
+      "scanned_sources": 2116,
+      "complete": true,
+      "elapsed_s": 784.8,
+      "candidates": 2911,
+      "status": {
+        "ok": 2075,
+        "blocked": 22,
+        "failed": 19
+      },
+      "remaining": 0,
+      "scanned_at": "2026-12-29T18:29:43+09:00"
+    },
+    {
+      "chunk": 6,
+      "chunk_sources": 2116,
+      "scanned_sources": 2116,
+      "complete": true,
+      "elapsed_s": 782.8,
+      "candidates": 2729,
+      "status": {
+        "ok": 2094,
+        "blocked": 12,
+        "failed": 10
+      },
+      "remaining": 0,
+      "scanned_at": "2026-12-29T18:29:40+09:00"
+    },
+    {
+      "chunk": 7,
+      "chunk_sources": 2116,
+      "scanned_sources": 2116,
+      "complete": true,
+      "elapsed_s": 775.5,
+      "candidates": 2751,
+      "status": {
+        "ok": 2088,
+        "blocked": 9,
+        "failed": 19
+      },
+      "remaining": 0,
+      "scanned_at": "2026-12-29T18:29:33+09:00"
     },
     {
       "chunk": 8,
-      "chunk_sources": 1974,
-      "scanned_sources": 1974,
+      "chunk_sources": 2116,
+      "scanned_sources": 2116,
       "complete": true,
-      "elapsed_s": 1027.1,
-      "candidates": 2413,
+      "elapsed_s": 776.7,
+      "candidates": 2640,
       "status": {
-        "ok": 1899,
-        "blocked": 29,
-        "failed": 46
+        "ok": 2076,
+        "blocked": 22,
+        "failed": 18
       },
       "remaining": 0,
-      "scanned_at": "2026-12-29T00:34:19+09:00"
+      "scanned_at": "2026-12-29T18:29:34+09:00"
     }
   ],
-  "sources_total": 15795,
+  "sources_total": 16932,
   "counts": {
-    "sources_total": 15795,
-    "ok": 15483,
-    "blocked": 146,
-    "failed": 166,
+    "sources_total": 16932,
+    "ok": 16601,
+    "blocked": 138,
+    "failed": 193,
     "not_scanned": 0
   },
-  "candidates_total": 20769,
-  "new": 1078,
+  "candidates_total": 22141,
+  "new": 1908,
   "new_by_score": {
-    "4": 6,
-    "3": 319,
-    "2": 753
+    "4": 2,
+    "3": 425,
+    "2": 1481
   },
-  "removed": 193,
-  "blocked_with_prev_candidates": 13
+  "removed": 414,
+  "blocked_with_prev_candidates": 6
 }
