@@ -3,16 +3,17 @@
   "version": "3.0",
   "engine": "curl_cffi(5 profiles)",
   "date": "2026-12-30",
-  "updated_at": "2026-12-30T01:23:30+09:00",
+  "updated_at": "2026-12-30T18:59:41+09:00",
   "source_diffs": [
-    "candidates/diff-2026-12-30-00.json"
+    "candidates/diff-2026-12-30-00.json",
+    "candidates/diff-2026-12-30-18.json"
   ],
   "counts": {
-    "ok": 2264,
+    "ok": 2288,
     "blocked": 10,
-    "failed": 9
+    "failed": 11
   },
-  "total": 2283,
+  "total": 2309,
   "results": [
     {
       "id": "abcmart",
@@ -6142,7 +6143,7 @@
       "http": 403,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "dainworld-co-kr",
@@ -11691,8 +11692,8 @@
       "title": "LYLON",
       "sale_hits": 2,
       "prev_http": null,
-      "prev_candidates": 6,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "prev_candidates": 0,
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "maatila-co-kr",
@@ -11706,8 +11707,8 @@
       "title": "maatila living design_마틸라",
       "sale_hits": 16,
       "prev_http": null,
-      "prev_candidates": 6,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "prev_candidates": 0,
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "dangku-co-kr",
@@ -11751,8 +11752,8 @@
       "title": "미소바이크",
       "sale_hits": 28,
       "prev_http": null,
-      "prev_candidates": 6,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "prev_candidates": 0,
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "brand256",
@@ -11781,8 +11782,8 @@
       "title": "모심위그",
       "sale_hits": 27,
       "prev_http": null,
-      "prev_candidates": 6,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "prev_candidates": 0,
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "cookevermall",
@@ -11826,8 +11827,8 @@
       "title": "정품인증",
       "sale_hits": 13,
       "prev_http": null,
-      "prev_candidates": 5,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "prev_candidates": 0,
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "silkn-co-kr",
@@ -11871,8 +11872,8 @@
       "title": "�񴩰��� õ���� õ��ȭ��ǰ ���� ��ǻ�� ������",
       "sale_hits": 2,
       "prev_http": null,
-      "prev_candidates": 4,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "prev_candidates": 0,
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "chungdamlife-com",
@@ -12051,8 +12052,8 @@
       "title": "�˵��� - �˵���ǰ�� ���� �˵���",
       "sale_hits": 0,
       "prev_http": null,
-      "prev_candidates": 3,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "prev_candidates": 0,
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "kumdomall-co-kr",
@@ -12066,8 +12067,8 @@
       "title": "KUMDOMALL",
       "sale_hits": 0,
       "prev_http": null,
-      "prev_candidates": 3,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "prev_candidates": 0,
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "cherrychu-com",
@@ -12096,8 +12097,8 @@
       "title": "랑스레",
       "sale_hits": 6,
       "prev_http": null,
-      "prev_candidates": 3,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "prev_candidates": 0,
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "cocobling-co-kr",
@@ -12171,8 +12172,8 @@
       "title": "MARHEN.J | 마르헨제이 공식 온라인스토어",
       "sale_hits": 4,
       "prev_http": null,
-      "prev_candidates": 3,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "prev_candidates": 0,
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "morrisplus-com",
@@ -12186,8 +12187,8 @@
       "title": "MORRIS",
       "sale_hits": 4,
       "prev_http": null,
-      "prev_candidates": 3,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "prev_candidates": 0,
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "leelin",
@@ -12201,8 +12202,8 @@
       "title": "오늘도 happier leelin~ 리린",
       "sale_hits": 57,
       "prev_http": null,
-      "prev_candidates": 3,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "prev_candidates": 0,
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "cafe57mall-co-kr",
@@ -12244,10 +12245,10 @@
       "method": "curl_cffi:chrome",
       "final_url": "https://mariangplus.co.kr/",
       "title": "������ �÷���",
-      "sale_hits": 45,
+      "sale_hits": 44,
       "prev_http": null,
-      "prev_candidates": 3,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "prev_candidates": 0,
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "brand260",
@@ -12396,8 +12397,8 @@
       "title": "오니츠카타이거 | 공식 홈페이지 | 무료배송·반품",
       "sale_hits": 7,
       "prev_http": null,
-      "prev_candidates": 6,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "prev_candidates": 0,
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "championkorea-com",
@@ -12516,8 +12517,8 @@
       "title": "라울루 공식몰 | 치약·가글·칫솔",
       "sale_hits": 5,
       "prev_http": null,
-      "prev_candidates": 2,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "prev_candidates": 0,
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "chungang-com",
@@ -12561,8 +12562,8 @@
       "title": "�ֹ��ǰ���θ� ����Űģ�Դϴ�",
       "sale_hits": 0,
       "prev_http": null,
-      "prev_candidates": 2,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "prev_candidates": 0,
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "mastideco-co-kr",
@@ -12576,8 +12577,8 @@
       "title": "매스티지데코",
       "sale_hits": 16,
       "prev_http": null,
-      "prev_candidates": 2,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "prev_candidates": 0,
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "dangdo-co-kr",
@@ -12621,8 +12622,8 @@
       "title": "엠베이비 공식몰 | 오이스터·맥시코시·타이니러브",
       "sale_hits": 0,
       "prev_http": null,
-      "prev_candidates": 2,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "prev_candidates": 0,
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "cotto-kr",
@@ -12651,8 +12652,8 @@
       "title": "MAKEHEAL (메이크힐)",
       "sale_hits": 5,
       "prev_http": null,
-      "prev_candidates": 2,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "prev_candidates": 0,
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "mindboardshop-com",
@@ -12666,8 +12667,8 @@
       "title": "Mind Board Shop",
       "sale_hits": 1,
       "prev_http": null,
-      "prev_candidates": 2,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "prev_candidates": 0,
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "midasb-co-kr",
@@ -12681,8 +12682,8 @@
       "title": "마이더스비",
       "sale_hits": 105,
       "prev_http": null,
-      "prev_candidates": 2,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "prev_candidates": 0,
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "matt",
@@ -12696,8 +12697,8 @@
       "title": "[마뜨] 프리미엄 천연가죽 남성지갑, 명함지갑,폰케이스 전문",
       "sale_hits": 19,
       "prev_http": null,
-      "prev_candidates": 2,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "prev_candidates": 0,
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "billblass-co-kr",
@@ -12711,8 +12712,8 @@
       "title": "Bill Blass 빌블라스",
       "sale_hits": 1,
       "prev_http": null,
-      "prev_candidates": 1,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "prev_candidates": 0,
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "biliwili-co-kr",
@@ -12786,8 +12787,8 @@
       "title": "������ �Ƹ��ٿ�, �����Ʒ�",
       "sale_hits": 6,
       "prev_http": null,
-      "prev_candidates": 2,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "prev_candidates": 0,
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "cybexkorea",
@@ -12876,8 +12877,8 @@
       "title": "누베리아 공식몰_ 아이의 일상에 친환경과 지속가능성을 담다",
       "sale_hits": 20,
       "prev_http": null,
-      "prev_candidates": 2,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "prev_candidates": 0,
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "carnamall",
@@ -13011,8 +13012,8 @@
       "title": "�񴩸���-õ����&ȭ��ǰ, ĵ��, ��ǻ�� ���������",
       "sale_hits": 0,
       "prev_http": null,
-      "prev_candidates": 1,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "prev_candidates": 0,
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "buff-kr",
@@ -13086,8 +13087,8 @@
       "title": "LOTREE",
       "sale_hits": 10,
       "prev_http": null,
-      "prev_candidates": 1,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "prev_candidates": 0,
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "daywalker-co-kr",
@@ -13116,8 +13117,8 @@
       "title": "",
       "sale_hits": 3,
       "prev_http": null,
-      "prev_candidates": 1,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "prev_candidates": 0,
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "esmn-co-kr",
@@ -13176,8 +13177,8 @@
       "title": "�ϵ��Žǳ���, �Ž� ����, ��, ����, ��, ���縮, ��, �����, ������",
       "sale_hits": 0,
       "prev_http": null,
-      "prev_candidates": 1,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "prev_candidates": 0,
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "mansskin",
@@ -13191,8 +13192,8 @@
       "title": "맨즈스킨: 성분이 착한, 순한 남성화장품",
       "sale_hits": 9,
       "prev_http": null,
-      "prev_candidates": 1,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "prev_candidates": 0,
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "celderma",
@@ -13236,8 +13237,8 @@
       "title": "코세드 | 미즌하임 공식몰",
       "sale_hits": 11,
       "prev_http": null,
-      "prev_candidates": 1,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "prev_candidates": 0,
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "homestaurant-co-kr",
@@ -13266,8 +13267,8 @@
       "title": "우자매한복 by 미니라벨",
       "sale_hits": 2,
       "prev_http": null,
-      "prev_candidates": 1,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "prev_candidates": 0,
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "tandy",
@@ -13297,7 +13298,7 @@
       "sale_hits": 29,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "7942camp-com",
@@ -13309,10 +13310,10 @@
       "method": "curl_cffi:chrome",
       "final_url": "https://7942camp.com/",
       "title": "7942캠프-자연과 함께하는 즐거움",
-      "sale_hits": 138,
+      "sale_hits": 147,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "aesop",
@@ -13327,7 +13328,7 @@
       "sale_hits": 0,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "aveda",
@@ -13342,7 +13343,7 @@
       "sale_hits": 0,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "alexandermcqueen",
@@ -13357,7 +13358,7 @@
       "sale_hits": 0,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "ischmied-com",
@@ -13369,10 +13370,10 @@
       "method": "curl_cffi:chrome",
       "final_url": "https://ischmied.com/",
       "title": "아이슈미드",
-      "sale_hits": 112,
+      "sale_hits": 90,
       "prev_http": null,
-      "prev_candidates": 1,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "prev_candidates": 0,
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "bestcurtainblind-com",
@@ -13387,7 +13388,7 @@
       "sale_hits": 0,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "blour",
@@ -13417,7 +13418,7 @@
       "sale_hits": 4,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "bluebluedaisy-co-kr",
@@ -13567,7 +13568,7 @@
       "sale_hits": 3,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "aritzia",
@@ -13582,7 +13583,7 @@
       "sale_hits": 3,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "balenciaga",
@@ -13597,7 +13598,7 @@
       "sale_hits": 8,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "bluff-kr",
@@ -13642,7 +13643,7 @@
       "sale_hits": 37,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "bmtl-seoul-kr",
@@ -13972,7 +13973,7 @@
       "sale_hits": 0,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "bodyco-kr",
@@ -15202,7 +15203,7 @@
       "sale_hits": 0,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "bottoom-com",
@@ -16447,7 +16448,7 @@
       "sale_hits": 6,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "bubilian-com",
@@ -16702,7 +16703,7 @@
       "sale_hits": 0,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "bugx-co-kr",
@@ -18395,9 +18396,9 @@
       "final_url": "https://campline.co.kr/",
       "title": "캠프라인 | 한국 산악 대표 등산화",
       "sale_hits": 19,
-      "prev_http": 403,
+      "prev_http": 404,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "candystone-co-kr",
@@ -18982,7 +18983,7 @@
       "sale_hits": 0,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "casomall-co-kr",
@@ -19102,7 +19103,7 @@
       "sale_hits": 1,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "casually-co-kr",
@@ -19846,13 +19847,13 @@
       "status": "ok",
       "http": 200,
       "url_kind": "sale_page",
-      "method": "curl_cffi:safari180",
+      "method": "curl_cffi:chrome150",
       "final_url": "https://www.celine.com/ko-kr/home",
       "title": "",
       "sale_hits": 0,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "celare-kr",
@@ -20902,7 +20903,7 @@
       "sale_hits": 0,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "chazra09-kr",
@@ -21784,10 +21785,10 @@
       "method": "curl_cffi:chrome",
       "final_url": "https://www.chrono24.kr/",
       "title": "Chrono24 | 세계 최대 규모의 명품 시계 마켓",
-      "sale_hits": 2,
+      "sale_hits": 3,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "cieskin-kr",
@@ -22837,7 +22838,7 @@
       "sale_hits": 100,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "cocolab-co-kr",
@@ -24397,7 +24398,7 @@
       "sale_hits": 0,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "cortte-com",
@@ -25117,7 +25118,7 @@
       "sale_hits": 2,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "cslfit-com",
@@ -25160,9 +25161,9 @@
       "final_url": "https://crescentseoul.co.kr/",
       "title": "크레센트서울 | 성수동 수제화·드레스에 맞춰 골라드리는 웨딩슈즈",
       "sale_hits": 43,
-      "prev_http": 403,
+      "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "cthulhu-kr",
@@ -25324,10 +25325,10 @@
       "method": "curl_cffi:chrome",
       "final_url": "https://www.cuckoo.co.kr/",
       "title": "CUCKOO",
-      "sale_hits": 82,
+      "sale_hits": 81,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "cuckoo-shop-co-kr",
@@ -26167,7 +26168,7 @@
       "sale_hits": 1,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "daibom-com",
@@ -27637,7 +27638,7 @@
       "sale_hits": 7,
       "prev_http": 429,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "dduk21-com",
@@ -27710,9 +27711,9 @@
       "final_url": "https://dearanne.kr/",
       "title": "dearanne",
       "sale_hits": 5,
-      "prev_http": 403,
+      "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "dchairmart-com",
@@ -27802,7 +27803,7 @@
       "sale_hits": 1,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "deareal-kr",
@@ -27892,7 +27893,7 @@
       "sale_hits": 3,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "dearglam-com",
@@ -27937,7 +27938,7 @@
       "sale_hits": 0,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "emart",
@@ -27952,7 +27953,7 @@
       "sale_hits": 0,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "drjart",
@@ -27967,7 +27968,7 @@
       "sale_hits": 0,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "debejarry-kr",
@@ -27997,7 +27998,7 @@
       "sale_hits": 42,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "ferragamo",
@@ -28012,7 +28013,7 @@
       "sale_hits": 0,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "deartintsanta-com",
@@ -28038,11 +28039,11 @@
       "url_kind": "sale_page",
       "method": "curl_cffi:chrome",
       "final_url": "https://www.dolce-gusto.co.kr/",
-      "title": "홈페이지 | 네스카페 돌체구스토 - NESCAFÉ® Dolce Gusto®",
-      "sale_hits": 5,
+      "title": "",
+      "sale_hits": 0,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "footjoy",
@@ -28057,7 +28058,7 @@
       "sale_hits": 17,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "esteelauder",
@@ -28072,7 +28073,7 @@
       "sale_hits": 0,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "barrel",
@@ -28087,7 +28088,7 @@
       "sale_hits": 4,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "gigabyte",
@@ -28102,7 +28103,7 @@
       "sale_hits": 0,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "gamakatsukorea-com",
@@ -28117,7 +28118,7 @@
       "sale_hits": 2,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "hansgrohe-asia-com",
@@ -28132,7 +28133,7 @@
       "sale_hits": 1,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "fredperry",
@@ -28147,7 +28148,7 @@
       "sale_hits": 73,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "goraesa-com",
@@ -28162,7 +28163,7 @@
       "sale_hits": 74,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "glamira-kr",
@@ -28177,7 +28178,7 @@
       "sale_hits": 3,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "hermanmiller",
@@ -28192,7 +28193,7 @@
       "sale_hits": 0,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "givenchy",
@@ -28207,7 +28208,7 @@
       "sale_hits": 1,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "hillspet",
@@ -28222,7 +28223,7 @@
       "sale_hits": 1,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "gshock",
@@ -28231,13 +28232,13 @@
       "status": "ok",
       "http": 200,
       "url_kind": "sale_page",
-      "method": "curl_cffi:chrome150",
+      "method": "curl_cffi:chrome",
       "final_url": "https://gshock.casio.com/us/",
       "title": "",
       "sale_hits": 0,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "freepeople",
@@ -28249,10 +28250,10 @@
       "method": "curl_cffi:chrome",
       "final_url": "https://www.freepeople.com/",
       "title": "Free People - Women’s Boho Clothing + Elevated Fashion",
-      "sale_hits": 26,
+      "sale_hits": 24,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "jcrew",
@@ -28267,7 +28268,7 @@
       "sale_hits": 10,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "jinjooshell-com",
@@ -28282,7 +28283,7 @@
       "sale_hits": 1,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "jomalone",
@@ -28297,7 +28298,7 @@
       "sale_hits": 0,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "hwankour-com",
@@ -28312,7 +28313,7 @@
       "sale_hits": 2,
       "prev_http": 429,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "kiehls",
@@ -28327,7 +28328,7 @@
       "sale_hits": 25,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "kingston",
@@ -28342,7 +28343,7 @@
       "sale_hits": 0,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "jilsander",
@@ -28357,7 +28358,7 @@
       "sale_hits": 2,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "jacquemus-com",
@@ -28372,7 +28373,7 @@
       "sale_hits": 0,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "coach",
@@ -28387,7 +28388,7 @@
       "sale_hits": 17,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "labseries",
@@ -28402,7 +28403,7 @@
       "sale_hits": 0,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "lacoste",
@@ -28417,7 +28418,7 @@
       "sale_hits": 25,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "kr3",
@@ -28432,7 +28433,7 @@
       "sale_hits": 2,
       "prev_http": 429,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "lancome",
@@ -28447,7 +28448,7 @@
       "sale_hits": 5,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "gopro",
@@ -28462,7 +28463,7 @@
       "sale_hits": 2,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "msi",
@@ -28477,7 +28478,7 @@
       "sale_hits": 4,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "lguplus-com",
@@ -28492,7 +28493,7 @@
       "sale_hits": 64,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "brand222",
@@ -28567,7 +28568,7 @@
       "sale_hits": 6,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "humanmade",
@@ -28582,7 +28583,7 @@
       "sale_hits": 1,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "lotteshopping",
@@ -28594,10 +28595,10 @@
       "method": "curl_cffi:chrome",
       "final_url": "https://m.lotteshopping.com/main",
       "title": "메인",
-      "sale_hits": 33,
+      "sale_hits": 47,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "cellinstem",
@@ -28657,7 +28658,7 @@
       "sale_hits": 0,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "mac",
@@ -28672,7 +28673,7 @@
       "sale_hits": 0,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "mango",
@@ -28687,7 +28688,7 @@
       "sale_hits": 45,
       "prev_http": 429,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "margiela",
@@ -28702,7 +28703,7 @@
       "sale_hits": 0,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "mcm",
@@ -28717,7 +28718,7 @@
       "sale_hits": 6,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "katespade",
@@ -28732,7 +28733,7 @@
       "sale_hits": 16,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "miele",
@@ -28747,7 +28748,7 @@
       "sale_hits": 1,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "maxmara",
@@ -28762,7 +28763,7 @@
       "sale_hits": 63,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "marni-com",
@@ -28777,7 +28778,7 @@
       "sale_hits": 14,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "moncler",
@@ -28792,7 +28793,7 @@
       "sale_hits": 19,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "moonoks-com",
@@ -28807,7 +28808,7 @@
       "sale_hits": 0,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "mitchellness",
@@ -28819,10 +28820,10 @@
       "method": "curl_cffi:chrome",
       "final_url": "https://www.mitchellandness.com/en/",
       "title": "Authentic Sports Apparel &amp; Vintage Jerseys | Mitchell &amp; Ness",
-      "sale_hits": 22,
+      "sale_hits": 26,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "lee",
@@ -28837,7 +28838,7 @@
       "sale_hits": 9,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "newbalance",
@@ -28852,7 +28853,7 @@
       "sale_hits": 0,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "monicavinader",
@@ -28867,7 +28868,7 @@
       "sale_hits": 106,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "mymusic5-com",
@@ -28882,7 +28883,7 @@
       "sale_hits": 0,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "niceclaup",
@@ -28897,7 +28898,7 @@
       "sale_hits": 11,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "nyx",
@@ -28912,7 +28913,7 @@
       "sale_hits": 3,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "hoka",
@@ -28922,7 +28923,7 @@
       "http": 403,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "poloralphlauren",
@@ -28937,7 +28938,7 @@
       "sale_hits": 0,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "pepejeans",
@@ -28952,7 +28953,7 @@
       "sale_hits": 0,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "posterstore-kr",
@@ -28967,7 +28968,7 @@
       "sale_hits": 19,
       "prev_http": 429,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "mercedes-benz-co-kr",
@@ -28982,7 +28983,7 @@
       "sale_hits": 2,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "rankingdak-com",
@@ -28994,10 +28995,10 @@
       "method": "curl_cffi:chrome",
       "final_url": "https://www.rankingdak.com:443/",
       "title": "랭킹닭컴",
-      "sale_hits": 85,
+      "sale_hits": 89,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "origins",
@@ -29012,7 +29013,7 @@
       "sale_hits": 3,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "samyangcorp-com",
@@ -29027,7 +29028,7 @@
       "sale_hits": 0,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "ship24-com",
@@ -29042,7 +29043,7 @@
       "sale_hits": 0,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "sony",
@@ -29057,7 +29058,7 @@
       "sale_hits": 10,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "skechers",
@@ -29072,7 +29073,7 @@
       "sale_hits": 1,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "andotherstories",
@@ -29084,10 +29085,10 @@
       "method": "curl_cffi:chrome",
       "final_url": "https://www.stories.com/kr_krw",
       "title": "&amp; Other Stories 앤아더스토리즈 공식 온라인스토어",
-      "sale_hits": 112,
+      "sale_hits": 116,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "subway-co-kr",
@@ -29102,7 +29103,7 @@
       "sale_hits": 2,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "steemit-com",
@@ -29117,22 +29118,17 @@
       "sale_hits": 1,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "tagheuer",
       "brand": "태그호이어",
       "domain": "tagheuer.com",
-      "status": "ok",
-      "http": 200,
-      "url_kind": "sale_page",
-      "method": "curl_cffi:safari180",
-      "final_url": "https://www.tagheuer.com/us/en/",
-      "title": "",
-      "sale_hits": 0,
+      "status": "blocked",
+      "http": 403,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "stoneisland",
@@ -29147,7 +29143,7 @@
       "sale_hits": 1,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "teko-co-kr",
@@ -29172,7 +29168,7 @@
       "http": 403,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "swarovski",
@@ -29187,7 +29183,7 @@
       "sale_hits": 0,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "northface",
@@ -29202,7 +29198,7 @@
       "sale_hits": 0,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "rayban",
@@ -29210,14 +29206,14 @@
       "domain": "ray-ban.com",
       "status": "ok",
       "http": 200,
-      "url_kind": "home",
+      "url_kind": "sale_page",
       "method": "curl_cffi:chrome131_android",
-      "final_url": "https://www.ray-ban.com/korea",
-      "title": "",
-      "sale_hits": 0,
+      "final_url": "https://www.ray-ban.com/global",
+      "title": "Ray-Ban® Official site GLOBAL",
+      "sale_hits": 10,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "tiffany",
@@ -29232,7 +29228,7 @@
       "sale_hits": 3,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "titleist",
@@ -29247,7 +29243,7 @@
       "sale_hits": 15,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "fossil",
@@ -29262,7 +29258,7 @@
       "sale_hits": 0,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "tiffany-kr",
@@ -29277,7 +29273,7 @@
       "sale_hits": 3,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "twosome-co-kr",
@@ -29292,7 +29288,7 @@
       "sale_hits": 0,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "tntnfarm-com",
@@ -29322,7 +29318,7 @@
       "sale_hits": 103,
       "prev_http": 418,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "tomford",
@@ -29337,7 +29333,7 @@
       "sale_hits": 0,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "topbox-co-kr",
@@ -29367,7 +29363,7 @@
       "sale_hits": 27,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "toofaced",
@@ -29382,7 +29378,7 @@
       "sale_hits": 8,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "tommyhilfiger",
@@ -29394,10 +29390,10 @@
       "method": "curl_cffi:chrome",
       "final_url": "https://www.hfashionmall.com/display/brand?brndCtgryNo=BDMA08",
       "title": "H FASHION",
-      "sale_hits": 16,
+      "sale_hits": 18,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "teva",
@@ -29412,7 +29408,7 @@
       "sale_hits": 91,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "vans",
@@ -29427,7 +29423,7 @@
       "sale_hits": 36,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "warbyparker",
@@ -29439,10 +29435,10 @@
       "method": "curl_cffi:chrome131_android",
       "final_url": "https://www.warbyparker.com/",
       "title": "Eyewear Online | Glasses, Sunglasses &amp; Contacts | Warby Parker",
-      "sale_hits": 13,
+      "sale_hits": 14,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "uniqlo",
@@ -29450,14 +29446,14 @@
       "domain": "uniqlo.com",
       "status": "ok",
       "http": 200,
-      "url_kind": "home",
+      "url_kind": "sale_page",
       "method": "curl_cffi:chrome131_android",
       "final_url": "https://www.uniqlo.com/kr/ko/",
       "title": "여성 남성 및 키즈&베이비 의류 | 유니클로 공식 온라인 스토어",
       "sale_hits": 2,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "versace",
@@ -29472,7 +29468,7 @@
       "sale_hits": 3,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "vitra",
@@ -29487,7 +29483,7 @@
       "sale_hits": 0,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "bountiful",
@@ -29517,7 +29513,7 @@
       "sale_hits": 9,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "chefwin",
@@ -29553,11 +29549,16 @@
       "id": "marcjacobs",
       "brand": "마크제이콥스",
       "domain": "marcjacobs.com",
-      "status": "blocked",
-      "http": 403,
+      "status": "ok",
+      "http": 200,
+      "url_kind": "home",
+      "method": "curl_cffi:chrome",
+      "final_url": "https://www.marcjacobs.com/kr-en/home",
+      "title": "Marc Jacobs | Official Site",
+      "sale_hits": 29,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "cuddlycuco",
@@ -29617,7 +29618,7 @@
       "sale_hits": 0,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "yuhankimberly",
@@ -29632,7 +29633,7 @@
       "sale_hits": 3,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "com-3",
@@ -29688,7 +29689,7 @@
       "sale_hits": 277,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "2ne4-co-kr",
@@ -29715,7 +29716,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "com-4",
@@ -29740,7 +29741,7 @@
       "http": 403,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "acco-kr",
@@ -29756,7 +29757,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "abeautyegg-com",
@@ -29771,7 +29772,7 @@
       "sale_hits": 0,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "a1pc-co-kr",
@@ -29787,7 +29788,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "1golf-co-kr",
@@ -29802,7 +29803,7 @@
       "sale_hits": 25,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "adamspet-co-kr",
@@ -29818,7 +29819,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "brand248",
@@ -29834,7 +29835,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "allschool-co-kr",
@@ -29850,7 +29851,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "aeternojewel-com",
@@ -29866,7 +29867,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "amueu-com",
@@ -29882,7 +29883,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "basemoment-com",
@@ -29898,7 +29899,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "bandimarket-co-kr",
@@ -29914,7 +29915,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "weekday",
@@ -29924,7 +29925,7 @@
       "http": 403,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "bbcearthapparel-com",
@@ -29939,7 +29940,7 @@
       "sale_hits": 0,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "arastore-kr",
@@ -29954,7 +29955,7 @@
       "sale_hits": 23,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "beipril-com",
@@ -29970,7 +29971,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "bike0-co-kr",
@@ -30001,7 +30002,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "bananabird-co-kr",
@@ -30017,7 +30018,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "biken-co-kr",
@@ -30063,7 +30064,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "bizsys-co-kr",
@@ -30078,7 +30079,7 @@
       "sale_hits": 0,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "bikeparts-co-kr",
@@ -30094,7 +30095,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "bigsisters-kr",
@@ -30110,7 +30111,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "blancdecor-com",
@@ -30122,10 +30123,10 @@
       "method": "curl_cffi:chrome",
       "final_url": "https://blancdecor.com/",
       "title": "Blancdecor",
-      "sale_hits": 7,
+      "sale_hits": 5,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "bkstamp-co-kr",
@@ -30150,7 +30151,7 @@
       "http": 403,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "bluegram-kr",
@@ -30180,7 +30181,7 @@
       "sale_hits": 1,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "blundstone",
@@ -30195,7 +30196,7 @@
       "sale_hits": 8,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "bmsys-co-kr",
@@ -30211,7 +30212,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "blissc-co-kr",
@@ -30271,7 +30272,7 @@
       "sale_hits": 2,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "boardgamemall-co-kr",
@@ -30287,7 +30288,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "bodyup-co-kr",
@@ -30332,7 +30333,7 @@
       "sale_hits": 2,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "bomttrak-mysoho-com",
@@ -30347,7 +30348,7 @@
       "sale_hits": 2,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "ugg",
@@ -30357,7 +30358,7 @@
       "http": 403,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "biss-co-kr",
@@ -30372,7 +30373,7 @@
       "sale_hits": 24,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "boutupet",
@@ -30387,7 +30388,7 @@
       "sale_hits": 18,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "boned-co-kr",
@@ -30403,7 +30404,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "bremaice-co-kr",
@@ -30419,7 +30420,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "borntoroad",
@@ -30449,7 +30450,7 @@
       "sale_hits": 0,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "bricktogether-co-kr",
@@ -30479,7 +30480,7 @@
       "sale_hits": 4,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "bnbshop-co-kr",
@@ -30494,7 +30495,7 @@
       "sale_hits": 1,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "bristik-co-kr",
@@ -30539,7 +30540,7 @@
       "sale_hits": 0,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "btdcompany-godomall-com",
@@ -30629,7 +30630,7 @@
       "sale_hits": 1,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "buyplus-kr",
@@ -30645,7 +30646,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "busuk",
@@ -30675,7 +30676,7 @@
       "sale_hits": 4,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "brshop-kr",
@@ -30705,7 +30706,7 @@
       "sale_hits": 9,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "cafetera-co-kr",
@@ -30720,7 +30721,7 @@
       "sale_hits": 7,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "byssiny-co-kr",
@@ -30735,7 +30736,7 @@
       "sale_hits": 2,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "bymogu-com",
@@ -30750,7 +30751,7 @@
       "sale_hits": 13,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "campingpapa-co-kr",
@@ -30765,7 +30766,7 @@
       "sale_hits": 0,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "candlea",
@@ -30780,7 +30781,7 @@
       "sale_hits": 3,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "buylux-co-kr",
@@ -30840,7 +30841,7 @@
       "sale_hits": 69,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "cakesoap",
@@ -30855,7 +30856,7 @@
       "sale_hits": 4,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "carlynmall-com",
@@ -30867,10 +30868,10 @@
       "method": "curl_cffi:chrome",
       "final_url": "https://carlynmall.com/",
       "title": "CARLYN",
-      "sale_hits": 0,
+      "sale_hits": 1,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "care-well-co-kr",
@@ -30885,7 +30886,7 @@
       "sale_hits": 15,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "brand268",
@@ -30900,7 +30901,7 @@
       "sale_hits": 10,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "carrun-kr",
@@ -30930,7 +30931,7 @@
       "sale_hits": 1,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "cgol",
@@ -30945,7 +30946,7 @@
       "sale_hits": 0,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "cats-eye-co-kr",
@@ -30976,7 +30977,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "cbmall-co-kr",
@@ -31006,7 +31007,7 @@
       "sale_hits": 1,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "chabatree-kr",
@@ -31037,7 +31038,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "changsinliving-com",
@@ -31053,7 +31054,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "catpang-com",
@@ -31065,20 +31066,25 @@
       "method": "curl_cffi:chrome",
       "final_url": "https://www.catpang.com/",
       "title": "고양이용품 전문 쇼핑몰 | 캣팡",
-      "sale_hits": 23,
+      "sale_hits": 24,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "oakley",
       "brand": "오클리",
       "domain": "oakley.com",
-      "status": "blocked",
-      "http": 403,
+      "status": "ok",
+      "http": 200,
+      "url_kind": "sale_page",
+      "method": "curl_cffi:chrome150",
+      "final_url": "https://www.oakley.com/ko-kr",
+      "title": "",
+      "sale_hits": 0,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "catskingdom",
@@ -31108,7 +31114,7 @@
       "sale_hits": 3,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "charmzone",
@@ -31123,7 +31129,7 @@
       "sale_hits": 14,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "charmscience-co-kr",
@@ -31168,7 +31174,7 @@
       "sale_hits": 33,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "cas-mall-com",
@@ -31198,7 +31204,7 @@
       "sale_hits": 0,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "chungdamahm-co-kr",
@@ -31213,7 +31219,7 @@
       "sale_hits": 9,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "chaye-kr",
@@ -31228,7 +31234,7 @@
       "sale_hits": 0,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "coffeebreak119-com",
@@ -31244,7 +31250,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "coleman",
@@ -31275,7 +31281,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "cobraanchors-kr",
@@ -31305,7 +31311,7 @@
       "sale_hits": 11,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "cooingkorea-com",
@@ -31321,7 +31327,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "chagal-co-kr",
@@ -31366,7 +31372,7 @@
       "sale_hits": 96,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "chicfox-co-kr",
@@ -31381,7 +31387,7 @@
       "sale_hits": 71,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "corelle",
@@ -31396,7 +31402,7 @@
       "sale_hits": 6,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "cosegg-co-kr",
@@ -31411,7 +31417,7 @@
       "sale_hits": 0,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "cooltrack-co-kr",
@@ -31426,7 +31432,7 @@
       "sale_hits": 2,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "comsonnot-com",
@@ -31441,7 +31447,7 @@
       "sale_hits": 94,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "cottonday-co-kr",
@@ -31456,7 +31462,7 @@
       "sale_hits": 0,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "costcatcher-k-posting-info",
@@ -31516,7 +31522,7 @@
       "sale_hits": 10,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "cozycotton",
@@ -31531,7 +31537,7 @@
       "sale_hits": 141,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "couple-ring-com",
@@ -31576,7 +31582,7 @@
       "sale_hits": 51,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "creampet-com",
@@ -31592,7 +31598,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "crekoo-com",
@@ -31622,7 +31628,7 @@
       "sale_hits": 3,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "cubeent-co-kr",
@@ -31638,7 +31644,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "custommood-co-kr",
@@ -31653,7 +31659,7 @@
       "sale_hits": 36,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "cupnala-co-kr",
@@ -31693,7 +31699,7 @@
       "http": 403,
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "cushionstory-com",
@@ -31708,7 +31714,7 @@
       "sale_hits": 0,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "dalcho-com",
@@ -31768,7 +31774,7 @@
       "sale_hits": 27,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "damga-co-kr",
@@ -31843,7 +31849,7 @@
       "sale_hits": 0,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "delidi-co-kr",
@@ -31859,7 +31865,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "dattami-com",
@@ -31874,7 +31880,7 @@
       "sale_hits": 0,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "deco",
@@ -31901,10 +31907,10 @@
       "method": "curl_cffi:chrome",
       "final_url": "https://ddfmall.co.kr/",
       "title": "화과방",
-      "sale_hits": 8,
+      "sale_hits": 11,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "dnhangwa",
@@ -31935,7 +31941,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "dasolfishing-co-kr",
@@ -31950,7 +31956,7 @@
       "sale_hits": 2,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "eppah-co-kr",
@@ -31965,7 +31971,7 @@
       "sale_hits": 0,
       "prev_http": 202,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "danmijeong-com",
@@ -31981,7 +31987,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "danggunmall-com",
@@ -32027,7 +32033,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "finuts-co-kr",
@@ -32043,7 +32049,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "eurowings-co-kr",
@@ -32059,7 +32065,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "eshop-parkland-co-kr",
@@ -32074,7 +32080,7 @@
       "sale_hits": 17,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "freet-co-kr",
@@ -32089,7 +32095,7 @@
       "sale_hits": 14,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "duli-co-kr",
@@ -32105,7 +32111,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "brand251",
@@ -32120,7 +32126,7 @@
       "sale_hits": 0,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "firstclimbing",
@@ -32135,7 +32141,7 @@
       "sale_hits": 13,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "filltime-co-kr",
@@ -32151,7 +32157,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "earthus-co-kr",
@@ -32167,7 +32173,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "goziptong-com",
@@ -32183,7 +32189,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "ginipet-co-kr",
@@ -32199,7 +32205,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "goodchef-kr",
@@ -32215,7 +32221,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "ebonia-co-kr",
@@ -32227,11 +32233,11 @@
       "method": "curl_cffi:chrome",
       "final_url": "https://ebonia.co.kr/",
       "title": "에보니아 쇼핑몰 | 사랑을 담은가구 에보니아",
-      "sale_hits": 32,
+      "sale_hits": 27,
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "haeeum-kr",
@@ -32247,7 +32253,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "gluhwein-co-kr",
@@ -32263,7 +32269,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "hansolhomedeco-com",
@@ -32279,7 +32285,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "happy21-co-kr",
@@ -32294,7 +32300,7 @@
       "sale_hits": 0,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "hesuda-co-kr",
@@ -32310,7 +32316,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "brand257",
@@ -32341,7 +32347,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "hsegreen-co-kr",
@@ -32357,7 +32363,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "hauyon-net",
@@ -32373,7 +32379,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "hbsan-com",
@@ -32389,7 +32395,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "hiuu-kr",
@@ -32416,7 +32422,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "hypebeast-kr",
@@ -32431,7 +32437,7 @@
       "sale_hits": 8,
       "prev_http": 202,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "brand244",
@@ -32446,7 +32452,7 @@
       "sale_hits": 4,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "intermmall-co-kr",
@@ -32462,7 +32468,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "dandimall-com",
@@ -32493,7 +32499,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "jeju-love-com",
@@ -32509,7 +32515,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "kaeamfood-co-kr",
@@ -32525,7 +32531,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "iamgreen-co-kr",
@@ -32541,7 +32547,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "kalorik-co-kr",
@@ -32557,7 +32563,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "juagift-com",
@@ -32572,7 +32578,7 @@
       "sale_hits": 7,
       "prev_http": 405,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "katadynkorea-co-kr",
@@ -32588,7 +32594,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "korea-lightcom-co-kr",
@@ -32604,7 +32610,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "kugakki-com",
@@ -32619,7 +32625,7 @@
       "sale_hits": 0,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "kocpic-com",
@@ -32645,7 +32651,7 @@
       "sale_hits": 2,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "lacuisine-kr",
@@ -32660,7 +32666,7 @@
       "sale_hits": 2,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "le-bebe-co-kr",
@@ -32676,7 +32682,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "isorimall-com",
@@ -32691,7 +32697,7 @@
       "sale_hits": 72,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "lindenleaves-co-kr",
@@ -32707,7 +32713,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "lesel-co-kr",
@@ -32734,7 +32740,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "lionkoreamall-co-kr",
@@ -32749,7 +32755,7 @@
       "sale_hits": 0,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "libresu-com",
@@ -32764,7 +32770,7 @@
       "sale_hits": 4,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "livinggoodkorea-co-kr",
@@ -32779,7 +32785,7 @@
       "sale_hits": 2,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "lovedeli-co-kr",
@@ -32794,7 +32800,7 @@
       "sale_hits": 1,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "loveappeal-co-kr",
@@ -32809,7 +32815,7 @@
       "sale_hits": 7,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "lora-co-kr",
@@ -32824,7 +32830,7 @@
       "sale_hits": 33,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "lovehair-co-kr",
@@ -32839,7 +32845,7 @@
       "sale_hits": 2,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "jangapfactory-com",
@@ -32881,7 +32887,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "lynxmall-co-kr",
@@ -32896,7 +32902,7 @@
       "sale_hits": 0,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "marumibagel-com",
@@ -32911,7 +32917,7 @@
       "sale_hits": 3,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "maddang-com",
@@ -32927,7 +32933,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "maknaettaljip-com",
@@ -32943,7 +32949,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "evezary2",
@@ -32958,7 +32964,7 @@
       "sale_hits": 6,
       "prev_http": 500,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "medi-self-com",
@@ -32984,7 +32990,7 @@
       "sale_hits": 7,
       "prev_http": 502,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "mg1234-kr",
@@ -33000,7 +33006,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "meissen-co-kr",
@@ -33016,7 +33022,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "mggamhong-kr",
@@ -33032,7 +33038,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "missha",
@@ -33048,7 +33054,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "megalux-kr",
@@ -33063,7 +33069,7 @@
       "sale_hits": 1,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "mgood-co-kr",
@@ -33079,7 +33085,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "monsterfactory-co-kr",
@@ -33094,7 +33100,7 @@
       "sale_hits": 18,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "momnuri-com",
@@ -33109,7 +33115,7 @@
       "sale_hits": 101,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "mssool-co-kr",
@@ -33136,7 +33142,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "mgstory-co-kr",
@@ -33152,7 +33158,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "montane-co-kr",
@@ -33168,7 +33174,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "namsangift-com",
@@ -33199,7 +33205,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "nitori",
@@ -33229,7 +33235,7 @@
       "sale_hits": 10,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "panicbutton-co-kr",
@@ -33244,7 +33250,7 @@
       "sale_hits": 16,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "photonics-mall-net",
@@ -33260,7 +33266,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "omegawatches",
@@ -33275,7 +33281,7 @@
       "sale_hits": 7,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "potpot-kr",
@@ -33291,7 +33297,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "newwrap-co-kr",
@@ -33307,7 +33313,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "pulmuone2",
@@ -33322,7 +33328,7 @@
       "sale_hits": 11,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "powertube-co-kr",
@@ -33338,7 +33344,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "quadcoffee-co-kr",
@@ -33369,7 +33375,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "radiwell-com",
@@ -33400,7 +33406,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "rclife-co-kr",
@@ -33416,7 +33422,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "rolarola-com",
@@ -33477,7 +33483,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "sdwoori-co-kr",
@@ -33493,7 +33499,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "sigongsa",
@@ -33509,7 +33515,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "skeda",
@@ -33525,7 +33531,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "brand247",
@@ -33540,7 +33546,7 @@
       "sale_hits": 24,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "slimminggomall-com",
@@ -33556,7 +33562,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "smartzzang-com",
@@ -33572,7 +33578,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "sodam-kr",
@@ -33603,7 +33609,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "songwolbest-com",
@@ -33619,7 +33625,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "sokimapet-com",
@@ -33635,7 +33641,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "ninewest",
@@ -33650,7 +33656,7 @@
       "sale_hits": 1,
       "prev_http": 404,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "sujinpet-special460-freesell-co-kr",
@@ -33666,7 +33672,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "rockport",
@@ -33675,13 +33681,13 @@
       "status": "ok",
       "http": 200,
       "url_kind": "home",
-      "method": "curl_cffi:chrome124",
+      "method": "curl_cffi:safari180",
       "final_url": "https://www.rockport.com/",
       "title": "Rockport® | Comfortable Shoes &amp; Boots For Men &amp; Women",
       "sale_hits": 2,
       "prev_http": 404,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "sumifru-co-kr",
@@ -33697,7 +33703,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "sunhanmall-com",
@@ -33713,7 +33719,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "sshine-kr",
@@ -33729,7 +33735,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "tate-co-kr",
@@ -33745,7 +33751,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "the-modernable-com",
@@ -33761,7 +33767,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "thiscommall-co-kr",
@@ -33807,7 +33813,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "gu",
@@ -33822,7 +33828,7 @@
       "sale_hits": 0,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "tomntoms-com",
@@ -33838,7 +33844,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "trueliving-co-kr",
@@ -33853,7 +33859,7 @@
       "sale_hits": 3,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "turtlewax-co-kr",
@@ -33868,7 +33874,7 @@
       "sale_hits": 9,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "timbuk2",
@@ -33883,7 +33889,7 @@
       "sale_hits": 1,
       "prev_http": 404,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "volvik-wivismall-com",
@@ -33914,7 +33920,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "wellbedding-co-kr",
@@ -33930,7 +33936,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "whirlpool",
@@ -33946,7 +33952,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "tramontina",
@@ -33955,13 +33961,13 @@
       "status": "ok",
       "http": 200,
       "url_kind": "home",
-      "method": "curl_cffi:chrome131_android",
+      "method": "curl_cffi:safari180",
       "final_url": "https://www.tramontina.com/",
       "title": "Quality Cookware, Bakeware, Cutlery, and More | Tramontina USA",
       "sale_hits": 6,
       "prev_http": 404,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "win1golf-com",
@@ -33977,7 +33983,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "wivismall-com",
@@ -34008,7 +34014,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "wellsmall",
@@ -34038,7 +34044,7 @@
       "sale_hits": 4,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "brand267",
@@ -34069,7 +34075,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "xn-v69ao7jiogrwrlqf-kr",
@@ -34081,10 +34087,10 @@
       "method": "curl_cffi:chrome",
       "final_url": "https://www.xn--v69ao7jiogrwrlqf.kr/",
       "title": "카담라이프",
-      "sale_hits": 2,
+      "sale_hits": 8,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "xn-ok0b20vkxsg9b-xn-3e0b707e",
@@ -34100,7 +34106,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "dove",
@@ -34111,7 +34117,7 @@
       "error": "cffi:chrome150:ValueError: too many redirects",
       "prev_http": 403,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "zalman",
@@ -34127,7 +34133,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "brand261",
@@ -34158,7 +34164,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "zeroluggage-co-kr",
@@ -34173,7 +34179,7 @@
       "sale_hits": 9,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "siku-shop",
@@ -34188,7 +34194,7 @@
       "sale_hits": 26,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "xn-ok0bu9h89sids4z-kr",
@@ -34204,7 +34210,7 @@
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "ssabongchocolate-com",
@@ -34213,14 +34219,14 @@
       "status": "ok",
       "http": 200,
       "url_kind": "sale_page",
-      "method": "curl_cffi:chrome131_android",
+      "method": "curl_cffi:chrome",
       "final_url": "http://ssabongchocolate.com/",
       "title": "샵봉초콜릿",
       "sale_hits": 0,
       "prev_http": null,
       "prev_candidates": 0,
       "ssl_fallback": true,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "tedbaker-co-kr",
@@ -34235,7 +34241,7 @@
       "sale_hits": 0,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "cuore-co-kr",
@@ -34250,7 +34256,7 @@
       "sale_hits": 0,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "hongjin-co-kr",
@@ -34265,7 +34271,7 @@
       "sale_hits": 0,
       "prev_http": null,
       "prev_candidates": 0,
-      "source_diff": "candidates/diff-2026-12-30-00.json"
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     },
     {
       "id": "mcnultykorea-com",
@@ -34281,6 +34287,383 @@
       "prev_http": null,
       "prev_candidates": 0,
       "source_diff": "candidates/diff-2026-12-30-00.json"
+    },
+    {
+      "id": "blistex-kr",
+      "brand": "블리스텍스",
+      "domain": "blistex.kr",
+      "status": "ok",
+      "http": 200,
+      "url_kind": "sale_page",
+      "method": "curl_cffi:chrome",
+      "final_url": "https://blistex.kr/",
+      "title": "Blistex | 블리스텍스",
+      "sale_hits": 1,
+      "prev_http": null,
+      "prev_candidates": 1,
+      "source_diff": "candidates/diff-2026-12-30-18.json"
+    },
+    {
+      "id": "motovelo-co-kr",
+      "brand": "모토벨로",
+      "domain": "motovelo.co.kr",
+      "status": "ok",
+      "http": 200,
+      "url_kind": "sale_page",
+      "method": "curl_cffi:chrome",
+      "final_url": "https://motovelo.co.kr/",
+      "title": "모토벨로",
+      "sale_hits": 15,
+      "prev_http": null,
+      "prev_candidates": 4,
+      "source_diff": "candidates/diff-2026-12-30-18.json"
+    },
+    {
+      "id": "licorne",
+      "brand": "리꼼",
+      "domain": "licorne.co.kr",
+      "status": "failed",
+      "http": null,
+      "error": "cffi:chrome150:DNSError: Failed to perform, curl: (6) Could not resolve host: www.licorne.co.kr. See https://curl.se/libcurl/",
+      "prev_http": null,
+      "prev_candidates": 1,
+      "source_diff": "candidates/diff-2026-12-30-18.json"
+    },
+    {
+      "id": "acontt-com",
+      "brand": "에이컨",
+      "domain": "acontt.com",
+      "status": "ok",
+      "http": 200,
+      "url_kind": "sale_page",
+      "method": "curl_cffi:chrome",
+      "final_url": "https://www.acontt.com/",
+      "title": "에이컨/ACONTT",
+      "sale_hits": 2,
+      "prev_http": null,
+      "prev_candidates": 1,
+      "source_diff": "candidates/diff-2026-12-30-18.json"
+    },
+    {
+      "id": "sowerium-com",
+      "brand": "진리를 새기다. 소어리움",
+      "domain": "sowerium.com",
+      "status": "failed",
+      "http": null,
+      "error": "cffi:chrome150:DNSError: Failed to perform, curl: (6) Could not resolve host: www.sowerium.com. See https://curl.se/libcurl/c",
+      "prev_http": null,
+      "prev_candidates": 1,
+      "source_diff": "candidates/diff-2026-12-30-18.json"
+    },
+    {
+      "id": "angpark-com",
+      "brand": "앵파크 앵무새 반려동물",
+      "domain": "angpark.com",
+      "status": "ok",
+      "http": 200,
+      "url_kind": "sale_page",
+      "method": "curl_cffi:chrome",
+      "final_url": "https://www.angpark.com/",
+      "title": "앵파크 공식몰 · 앵무새용품 새용품 앵무새사료 전문",
+      "sale_hits": 14,
+      "prev_http": null,
+      "prev_candidates": 1,
+      "source_diff": "candidates/diff-2026-12-30-18.json"
+    },
+    {
+      "id": "0549-co-kr",
+      "brand": "잉글리쉬북랜드",
+      "domain": "0549.co.kr",
+      "status": "ok",
+      "http": 200,
+      "url_kind": "sale_page",
+      "method": "curl_cffi:chrome",
+      "final_url": "https://www.0549.co.kr/",
+      "title": "잉글리쉬북랜드 - 영어전문서점",
+      "sale_hits": 1,
+      "prev_http": null,
+      "prev_candidates": 1,
+      "source_diff": "candidates/diff-2026-12-30-18.json"
+    },
+    {
+      "id": "omen-irisluma-com",
+      "brand": "자격증 쿠쿠",
+      "domain": "omen.irisluma.com",
+      "status": "ok",
+      "http": 200,
+      "url_kind": "sale_page",
+      "method": "curl_cffi:chrome",
+      "final_url": "https://omen.irisluma.com/",
+      "title": "자격증 쿠쿠",
+      "sale_hits": 6,
+      "prev_http": 429,
+      "prev_candidates": 6,
+      "source_diff": "candidates/diff-2026-12-30-18.json"
+    },
+    {
+      "id": "badafood-co-kr",
+      "brand": "바다처럼",
+      "domain": "badafood.co.kr",
+      "status": "ok",
+      "http": 200,
+      "url_kind": "sale_page",
+      "method": "curl_cffi:chrome",
+      "final_url": "https://www.badafood.co.kr/",
+      "title": "바다처럼",
+      "sale_hits": 2,
+      "prev_http": null,
+      "prev_candidates": 1,
+      "source_diff": "candidates/diff-2026-12-30-18.json"
+    },
+    {
+      "id": "sungilchemical-com",
+      "brand": "성일화학(주)",
+      "domain": "sungilchemical.com",
+      "status": "blocked",
+      "http": 503,
+      "prev_http": 503,
+      "prev_candidates": 1,
+      "source_diff": "candidates/diff-2026-12-30-18.json"
+    },
+    {
+      "id": "dell",
+      "brand": "델",
+      "domain": "dell.com",
+      "status": "ok",
+      "http": 200,
+      "url_kind": "sale_page",
+      "method": "curl_cffi:chrome",
+      "final_url": "https://www.dell.com/ko-kr/shop/deals/dc",
+      "title": "베스트 본사정품 추천 | Dell 대한민국",
+      "sale_hits": 3,
+      "prev_http": 403,
+      "prev_candidates": 6,
+      "source_diff": "candidates/diff-2026-12-30-18.json"
+    },
+    {
+      "id": "brand241",
+      "brand": "CBT 기출 전기 소방 기계 안전",
+      "domain": "facilitye.kr",
+      "status": "ok",
+      "http": 200,
+      "url_kind": "sale_page",
+      "method": "curl_cffi:chrome",
+      "final_url": "https://www.facilitye.kr/",
+      "title": "CBT 기출 전기 소방 기계 안전",
+      "sale_hits": 1,
+      "prev_http": 429,
+      "prev_candidates": 6,
+      "source_diff": "candidates/diff-2026-12-30-18.json"
+    },
+    {
+      "id": "bylynn-shop",
+      "brand": "바이린",
+      "domain": "bylynn.shop",
+      "status": "ok",
+      "http": 200,
+      "url_kind": "sale_page",
+      "method": "curl_cffi:chrome",
+      "final_url": "https://bylynn.shop/",
+      "title": "[BYLYNNSHOP] 바이린샵, 시작을 완성하는 샵",
+      "sale_hits": 324,
+      "prev_http": 403,
+      "prev_candidates": 0,
+      "source_diff": "candidates/diff-2026-12-30-18.json"
+    },
+    {
+      "id": "starberryz-com",
+      "brand": "온에어노트",
+      "domain": "starberryz.com",
+      "status": "ok",
+      "http": 200,
+      "url_kind": "sale_page",
+      "method": "curl_cffi:chrome",
+      "final_url": "https://www.starberryz.com/",
+      "title": "온에어노트",
+      "sale_hits": 1,
+      "prev_http": 429,
+      "prev_candidates": 0,
+      "source_diff": "candidates/diff-2026-12-30-18.json"
+    },
+    {
+      "id": "aidatoy-co-kr",
+      "brand": "aidatoy",
+      "domain": "aidatoy.co.kr",
+      "status": "ok",
+      "http": 200,
+      "url_kind": "sale_page",
+      "method": "curl_cffi:chrome",
+      "final_url": "https://www.aidatoy.co.kr/",
+      "title": "아이다 쇼핑몰에 오신 것을 환영합니다!",
+      "sale_hits": 7,
+      "prev_http": null,
+      "prev_candidates": 0,
+      "source_diff": "candidates/diff-2026-12-30-18.json"
+    },
+    {
+      "id": "fuzzfuzz-kr",
+      "brand": "퍼즈퍼즈",
+      "domain": "fuzzfuzz.kr",
+      "status": "ok",
+      "http": 200,
+      "url_kind": "home",
+      "method": "curl_cffi:chrome",
+      "final_url": "http://fuzzfuzz.kr/",
+      "title": "삭스신드롬 | 패브릭 범퍼케이스 · 자수양말 소품샵",
+      "sale_hits": 2,
+      "prev_http": null,
+      "prev_candidates": 0,
+      "source_diff": "candidates/diff-2026-12-30-18.json"
+    },
+    {
+      "id": "ideneyewear-com",
+      "brand": "아이덴",
+      "domain": "ideneyewear.com",
+      "status": "ok",
+      "http": 200,
+      "url_kind": "sale_page",
+      "method": "curl_cffi:chrome",
+      "final_url": "https://ideneyewear.com/",
+      "title": "아이덴 | 가벼운 안경테 브랜드",
+      "sale_hits": 9,
+      "prev_http": null,
+      "prev_candidates": 0,
+      "source_diff": "candidates/diff-2026-12-30-18.json"
+    },
+    {
+      "id": "kimboknam-com",
+      "brand": "김복남맥주",
+      "domain": "kimboknam.com",
+      "status": "ok",
+      "http": 200,
+      "url_kind": "sale_page",
+      "method": "curl_cffi:chrome",
+      "final_url": "http://www.nesolution.com/msg/traffic_over.aspx?gno=174623",
+      "title": ":: 일일전송량 초과 안내 ::",
+      "sale_hits": 0,
+      "prev_http": null,
+      "prev_candidates": 0,
+      "source_diff": "candidates/diff-2026-12-30-18.json"
+    },
+    {
+      "id": "ktmmobile-com",
+      "brand": "압도적 1등 알뜰폰",
+      "domain": "ktmmobile.com",
+      "status": "ok",
+      "http": 200,
+      "url_kind": "sale_page",
+      "method": "curl_cffi:chrome",
+      "final_url": "http://mcp.ktmmobile.com/resources/error/common_error.html",
+      "title": "",
+      "sale_hits": 0,
+      "prev_http": null,
+      "prev_candidates": 0,
+      "source_diff": "candidates/diff-2026-12-30-18.json"
+    },
+    {
+      "id": "mindmuscleconnection-kr",
+      "brand": "마인드머슬커넥션",
+      "domain": "mindmuscleconnection.kr",
+      "status": "ok",
+      "http": 200,
+      "url_kind": "sale_page",
+      "method": "curl_cffi:chrome",
+      "final_url": "https://mindmuscleconnection.kr/",
+      "title": "MMC (마인드머슬커넥션) - 프리미엄 짐웨어 애슬레저 브랜드",
+      "sale_hits": 12,
+      "prev_http": null,
+      "prev_candidates": 0,
+      "source_diff": "candidates/diff-2026-12-30-18.json"
+    },
+    {
+      "id": "scandimom-co-kr",
+      "brand": "스칸디맘",
+      "domain": "scandimom.co.kr",
+      "status": "ok",
+      "http": 200,
+      "url_kind": "sale_page",
+      "method": "curl_cffi:chrome",
+      "final_url": "https://scandimom.co.kr/",
+      "title": "스칸디맘 공식 사이트 | 신생아 스와들·듀라론 | SCANDIMOM",
+      "sale_hits": 0,
+      "prev_http": null,
+      "prev_candidates": 0,
+      "source_diff": "candidates/diff-2026-12-30-18.json"
+    },
+    {
+      "id": "thewarld-com",
+      "brand": "더왈드",
+      "domain": "thewarld.com",
+      "status": "ok",
+      "http": 200,
+      "url_kind": "sale_page",
+      "method": "curl_cffi:chrome",
+      "final_url": "https://thewarld.com/",
+      "title": "The warld",
+      "sale_hits": 4,
+      "prev_http": null,
+      "prev_candidates": 0,
+      "source_diff": "candidates/diff-2026-12-30-18.json"
+    },
+    {
+      "id": "unipop-edu-co-kr",
+      "brand": "유니팝",
+      "domain": "unipop-edu.co.kr",
+      "status": "ok",
+      "http": 200,
+      "url_kind": "sale_page",
+      "method": "curl_cffi:chrome",
+      "final_url": "https://www.unipop-edu.co.kr/",
+      "title": "유니팝",
+      "sale_hits": 5,
+      "prev_http": null,
+      "prev_candidates": 0,
+      "source_diff": "candidates/diff-2026-12-30-18.json"
+    },
+    {
+      "id": "xn-2q1b59myb59w-kr",
+      "brand": "기독교 쇼핑몰 :",
+      "domain": "xn--2q1b59myb59w.kr",
+      "status": "ok",
+      "http": 200,
+      "url_kind": "sale_page",
+      "method": "curl_cffi:chrome",
+      "final_url": "https://xn--2q1b59myb59w.kr/",
+      "title": "기독교 쇼핑몰 :: 기독교 쇼핑몰",
+      "sale_hits": 4,
+      "prev_http": null,
+      "prev_candidates": 0,
+      "source_diff": "candidates/diff-2026-12-30-18.json"
+    },
+    {
+      "id": "youngjaecomputer-com",
+      "brand": "영재컴퓨터 PC",
+      "domain": "youngjaecomputer.com",
+      "status": "ok",
+      "http": 200,
+      "url_kind": "sale_page",
+      "method": "curl_cffi:chrome",
+      "final_url": "https://www.youngjaecomputer.com/",
+      "title": "YJMOD X 영재컴퓨터",
+      "sale_hits": 4,
+      "prev_http": null,
+      "prev_candidates": 0,
+      "source_diff": "candidates/diff-2026-12-30-18.json"
+    },
+    {
+      "id": "xn-bb0by98bdsa19noon-kr",
+      "brand": "해찬골벌꿀농원",
+      "domain": "xn--bb0by98bdsa19noon.kr",
+      "status": "ok",
+      "http": 200,
+      "url_kind": "sale_page",
+      "method": "curl_cffi:chrome",
+      "final_url": "https://xn--bb0by98bdsa19noon.kr/",
+      "title": "해찬골벌꿀농원",
+      "sale_hits": 13,
+      "prev_http": null,
+      "prev_candidates": 0,
+      "source_diff": "candidates/diff-2026-12-30-18.json"
     }
   ]
 }
