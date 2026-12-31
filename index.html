@@ -728,13 +728,10 @@
           <div class="emptyacts"><button class="btn ghost" id="homeEmptyFilter" type="button">필터 바꾸기</button><button class="btn" id="homeEmptyReset" type="button">모든 조건 해제</button></div>
         </div>
         <div class="tailend" id="tailEnd" hidden>
-          <div class="condbox">모든 공고를 확인했어요. 할인율은 대상 품목의 최대치입니다.</div>
+          <div class="condbox">모든 공고를 확인했어요.</div>
           <button class="lrow" type="button" data-panel="partner"><span class="lico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20.6 12.6l-7.7-7.7A1.5 1.5 0 0 0 11.8 4.5H5.5A1.5 1.5 0 0 0 4 6v6.3c0 .4.2.8.4 1.1l7.7 7.7a1.5 1.5 0 0 0 2.1 0l6.4-6.4a1.5 1.5 0 0 0 0-2.1z"/><circle cx="8.2" cy="8.2" r="1.2"/></svg></span><span class="ltxt"><b>브랜드 공식몰 입점 신청</b></span><svg class="lchev" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
-          <button class="lrow" type="button" data-panel="about"><span class="lico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 3.5h7l4 4V20a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V4.5a1 1 0 0 1 1-1z"/><path d="M14 3.5V8h4M9.5 12.5h5M9.5 16h5"/></svg></span><span class="ltxt"><b>정보 기준과 안내</b></span><svg class="lchev" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
-          <button class="lrow" type="button" data-panel="manual"><span class="lico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></svg></span><span class="ltxt"><b>추천 기준 보기</b></span><svg class="lchev" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
           <button class="btn" type="button" id="topBtn">맨 위로</button>
           <p class="footnote">데이터 기준일 2026.12.31 · 브랜드 공식몰 직링크 · 중간 수수료 0원<br>
-          할인율·재고·쿠폰 조건은 브랜드 사정에 따라 바뀔 수 있으니 구매 전 공식몰에서 확인하세요.<br>
           <a href="privacy.html">개인정보처리방침</a></p>
         </div>
       </div>
@@ -845,11 +842,11 @@
         </svg>
       </div>
       <h2 id="pnTitle">놓치기 아까운 세일만 콕</h2>
-      <p class="pndesc" id="pnDesc">공식몰 신규 세일과 오늘 마감 특가를<br>하루 3번 알려드려요.</p>
+      <p class="pndesc" id="pnDesc">오늘 마감·요약을 매일 아침 한 번,<br>새 세일이 올라오면 바로 알려드려요.</p>
       <ul class="pnlist">
         <li><span class="pnlico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 7.6V12l3 1.8"/></svg></span><span>오늘 마감 임박 특가</span></li>
         <li><span class="pnlico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20.6 12.6l-7.7-7.7A1.5 1.5 0 0 0 11.8 4.5H5.5A1.5 1.5 0 0 0 4 6v6.3c0 .4.2.8.4 1.1l7.7 7.7a1.5 1.5 0 0 0 2.1 0l6.4-6.4a1.5 1.5 0 0 0 0-2.1z"/><circle cx="8.2" cy="8.2" r="1.2"/></svg></span><span>인기 공식몰 신규 세일</span></li>
-        <li><span class="pnlico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M18 16H6c1.2-1.5 1.9-3.2 1.9-5.3a4.1 4.1 0 0 1 8.2 0c0 2.1.7 3.8 1.9 5.3z"/><path d="M10 19.2a2 2 0 0 0 4 0"/><path d="M12 4.4V6"/></svg></span><span>광고 없이 하루 3번만 · 언제든 끄기</span></li>
+        <li><span class="pnlico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M18 16H6c1.2-1.5 1.9-3.2 1.9-5.3a4.1 4.1 0 0 1 8.2 0c0 2.1.7 3.8 1.9 5.3z"/><path d="M10 19.2a2 2 0 0 0 4 0"/><path d="M12 4.4V6"/></svg></span><span>광고 없이 아침·새 세일만 · 언제든 끄기</span></li>
       </ul>
       <div class="pnactions">
         <button class="pnprimary" id="pnGo" type="button">알림 받기</button>
@@ -1855,7 +1852,7 @@ const PUSH_HUB = "https://push-hub.joowoopyung.workers.dev";
 const PUSH_VAPID = "BB6V9Z7DsZPmKhfW1CUEvcmecF-GL3RLlzj5dG4Zcgkq3n4A_CGgqaSjC0Dua6RCgeFvm-3kkZMUuPZeq7WyIA8";
 const PUSH_APP = "somun";
 const pushState = { mode: "unknown", busy: false };
-/* 앱(안드로이드 WebView · UA 에 ' SomunApp')에서는 웹 푸시 대신 앱이 하루 3번(아침·점심·저녁)
+/* 앱(안드로이드 WebView · UA 에 ' SomunApp')에서는 웹 푸시 대신 앱이 매일 아침 1번(오늘 마감·요약)과 새 세일이 올라올 때
    events.json 을 확인해 띄우는 로컬 알림을 쓴다. 상태·권한 요청·설정 이동은 MainActivity 의 SomunNotify 브릿지. */
 function appNotifyBridge(){
   if (!/ SomunApp/.test(navigator.userAgent)) return null;
@@ -1892,9 +1889,10 @@ function pushCardHTML(){
   const m = pushState.busy ? "busy" : pushState.mode;
   const on = m === "on" || m === "app_on";
   const off = m === "unsupported" || m === "denied" || m === "app_denied";
+  const sched = (m === "on" || m === "app_on" || m === "off" || m === "app_off") ? " · 매일 아침 요약과 새 세일" : "";
   return '<button class="lrow" type="button" data-push-toggle aria-pressed="' + on + '">'
     + '<span class="lico">' + ICON.bell + '</span>'
-    + '<span class="ltxt"><b>새 세일 알림 받기</b><span>' + esc(PUSH_TEXT[m] || PUSH_TEXT.off) + '</span></span>'
+    + '<span class="ltxt"><b>새 세일 알림 받기</b><span>' + esc(PUSH_TEXT[m] || PUSH_TEXT.off) + sched + '</span></span>'
     + (off ? "" : '<span class="sw" role="switch" aria-checked="' + on + '"><i></i></span>')
     + '</button>';
 }
@@ -2154,7 +2152,7 @@ function showToast(msg, actionLabel, actionFn){
 
 /* ───────── 패널(시트·페이지) ───────── */
 const SHEET_PANELS = { detail: 1, terms: 1, share: 1, external: 1, externalFail: 1, safe: 1, brand: 1, bundle: 1, filter: 1, sort: 1, view: 1, category: 1, mark: 1 };
-const PAGE_PANELS = { settings: 1, theme: 1, font: 1, notify: 1, quiet: 1, permission: 1, privacy: 1, about: 1, help: 1, manual: 1, homepref: 1, brandNotify: 1, search: 1, new: 1, read: 1, enddetail: 1, broken: 1, offline: 1, denied: 1, partner: 1, sold: 1 };
+const PAGE_PANELS = { settings: 1, theme: 1, font: 1, notify: 1, quiet: 1, permission: 1, privacy: 1, about: 1, help: 1, homepref: 1, brandNotify: 1, search: 1, new: 1, read: 1, enddetail: 1, broken: 1, offline: 1, denied: 1, partner: 1, sold: 1 };
 
 function focusEl(el){ if (!el || !document.contains(el)) return; try { el.focus({ preventScroll: true }); } catch (e) { try { el.focus(); } catch (e2) {} } }
 function topBodyScroll(){
@@ -2272,7 +2270,6 @@ function panelHTML(p){
     case "privacy": return privacyHTML();
     case "about": return aboutHTML();
     case "help": return helpHTML();
-    case "manual": return manualHTML();
     case "homepref": return homeprefHTML();
     case "brandNotify": return brandNotifyHTML(p.arg);
     case "search": return searchHTML();
@@ -2524,7 +2521,6 @@ function sortHTML(){
     + opt("latest", "최신순", "새로 올라온 순서", ICON.calendar)
     + opt("discount", "할인율 높은 순", "표시된 할인 상한 기준", ICON.tag)
     + opt("soon", "마감 임박순", "종료일이 가까운 순서 · 미정은 뒤로", ICON.clock)
-    + '<button class="lrow" type="button" data-panel="manual"><span class="lico">' + ICON.doc + '</span><span class="ltxt"><b>추천 기준 보기</b><span>지금 실제로 반영하는 항목</span></span>' + ICON.chev + '</button>'
     + '</div>';
 }
 function viewHTML(){
@@ -2644,13 +2640,12 @@ function settingsHTML(){
     + '<div class="pbody">'
     + '<button class="lrow" type="button" data-panel="font"><span class="lico" style="font-weight:800;font-size:14px">Aa</span><span class="ltxt"><b>글자 크기</b></span><span class="lval">' + FONT_LABEL[fontPref] + '</span>' + ICON.chev + '</button>'
     + '<button class="lrow" type="button" data-panel="theme"><span class="lico">' + ICON.gear + '</span><span class="ltxt"><b>화면 테마</b></span><span class="lval">' + themeLabel() + '</span>' + ICON.chev + '</button>'
-    + '<button class="lrow" type="button" data-vib><span class="lico">' + ICON.tag + '</span><span class="ltxt"><b>진동 피드백</b><span>기기 설정과 사용자 동의를 함께 따라요</span></span><span class="sw" role="switch" aria-checked="' + vibrateOn + '"><i></i></span></button>'
+    + '<button class="lrow" type="button" data-vib><span class="lico">' + ICON.tag + '</span><span class="ltxt"><b>진동 피드백</b></span><span class="sw" role="switch" aria-checked="' + vibrateOn + '"><i></i></span></button>'
     + '<button class="lrow" type="button" data-panel="help"><span class="lico">' + ICON.doc + '</span><span class="ltxt"><b>도움말</b></span>' + ICON.chev + '</button>'
     + '<button class="lrow" type="button" data-panel="privacy"><span class="lico">' + ICON.doc + '</span><span class="ltxt"><b>개인정보와 권한</b></span>' + ICON.chev + '</button>'
     + '<button class="lrow" type="button" data-panel="about"><span class="lico">' + ICON.doc + '</span><span class="ltxt"><b>앱 정보</b></span>' + ICON.chev + '</button>'
     + '<button class="lrow" type="button" data-panel="view"><span class="lico">' + ICON.grid + '</span><span class="ltxt"><b>보기 방식</b></span><span class="lval">' + VIEW_LABEL[state.view] + '</span>' + ICON.chev + '</button>'
     + '<button class="lrow" type="button" data-panel="homepref"><span class="lico">' + ICON.layers + '</span><span class="ltxt"><b>홈 기본 설정</b><span>기본 카테고리 · 카테고리 순서</span></span><span class="lval">' + (homePref.defaultCategories.length ? homePref.defaultCategories.length + "개" : "전체") + '</span>' + ICON.chev + '</button>'
-    + '<button class="lrow" type="button" data-panel="manual"><span class="lico">' + ICON.doc + '</span><span class="ltxt"><b>추천 기준</b></span>' + ICON.chev + '</button>'
     + '<button class="lrow" type="button" data-panel="notify"><span class="lico">' + ICON.bell + '</span><span class="ltxt"><b>할인 알림</b></span><span class="lval">' + (notifyPrefs.brandNew || notifyPrefs.dayBefore ? "앱 내 알림함" : "꺼짐") + '</span>' + ICON.chev + '</button>'
     + '<button class="lrow" type="button" data-toggle-hideexp><span class="lico">' + ICON.doc + '</span><span class="ltxt"><b>종료 공고 숨기기</b><span>찜한 할인의 종료 탭에서 숨겨요</span></span><span class="sw" role="switch" aria-checked="' + hideExpired + '"><i></i></span></button>'
     + '</div>';
@@ -2681,7 +2676,7 @@ function notifyHTML(){
   return pageHead("할인 알림")
     + '<div class="pbody">'
     + '<div data-push-box>' + pushCardHTML() + '</div>'
-    + '<div class="condbox">여기서 켜고 끄는 설정은 <b>앱 내 알림함</b>에 적용돼요. ' + (appNotifyBridge() ? '앱 알림(하루 3번)은 위의 <b>새 세일 알림 받기</b>에서 따로 켭니다.' : '브라우저 알림(웹 푸시)은 위의 <b>새 세일 알림 받기</b>에서 따로 켭니다.') + '</div>'
+    + '<div class="condbox">여기서 켜고 끄는 설정은 <b>앱 내 알림함</b>에 적용돼요. ' + (appNotifyBridge() ? '앱 알림(매일 아침 요약 + 새 세일)은 위의 <b>새 세일 알림 받기</b>에서 따로 켭니다.' : '브라우저 알림(웹 푸시)은 위의 <b>새 세일 알림 받기</b>에서 따로 켭니다.') + '</div>'
     + '<button class="lrow" type="button" data-ntog="brandNew"><span class="lico">' + ICON.heart + '</span><span class="ltxt"><b>관심 브랜드 새 행사</b><span>별표한 브랜드에 새 행사가 올라오면</span></span><span class="sw" role="switch" aria-checked="' + !!notifyPrefs.brandNew + '"><i></i></span></button>'
     + '<button class="lrow" type="button" data-ntog="dayBefore"><span class="lico">' + ICON.clock + '</span><span class="ltxt"><b>마감 하루 전</b><span>찜한 행사가 내일·오늘 끝나면</span></span><span class="sw" role="switch" aria-checked="' + !!notifyPrefs.dayBefore + '"><i></i></span></button>'
     + '<button class="lrow" type="button" data-panel="quiet"><span class="lico">' + ICON.clock + '</span><span class="ltxt"><b>방해 금지 시간</b></span><span class="lval">' + esc(quietLabel()) + '</span>' + ICON.chev + '</button>'
@@ -2704,7 +2699,7 @@ function quietHTML(){
 function permissionHTML(){
   return pageHead("알림을 받을까요")
     + '<div class="pbody">'
-    + '<div class="condbox">관심 브랜드와 찜한 행사 소식은 이 기기의 <b>앱 내 알림함</b>에 모아 드려요. ' + (appNotifyBridge() ? '새 세일을 하루 3번(아침·점심·저녁) 알림으로도 받으려면 알림 탭의 <b>새 세일 알림 받기</b>를 켜 주세요.' : '새 세일을 브라우저 알림(웹 푸시)으로도 받으려면 알림 탭의 <b>새 세일 알림 받기</b>를 켜 주세요.') + '</div>'
+    + '<div class="condbox">관심 브랜드와 찜한 행사 소식은 이 기기의 <b>앱 내 알림함</b>에 모아 드려요. ' + (appNotifyBridge() ? '매일 아침 1번(오늘 마감·요약)과 새 세일이 올라올 때 알림으로도 받으려면 알림 탭의 <b>새 세일 알림 받기</b>를 켜 주세요.' : '새 세일을 브라우저 알림(웹 푸시)으로도 받으려면 알림 탭의 <b>새 세일 알림 받기</b>를 켜 주세요.') + '</div>'
     + '<div style="padding:8px 0"><button class="btn" type="button" data-permit-ok>허용 요청</button></div>'
     + '<button class="lrow" type="button" data-permit-later><span class="ltxt"><b>나중에</b></span>' + ICON.chev + '</button>'
     + '</div>';
@@ -2713,13 +2708,9 @@ function privacyHTML(){
   return pageHead("개인정보와 권한")
     + '<div class="pbody">'
     + '<div class="condbox">' + (appNotifyBridge()
-      ? '소문은 회원가입이 없고, 찜·관심 브랜드·설정은 이 기기의 저장소에만 남습니다. 서버로 보내지 않아요. ‘새 세일 알림 받기’를 켜면 하루 3번(아침·점심·저녁) 앱이 새 세일을 확인해 기기 안에서만 알림을 띄우며, 알림 발송 서버로 보내는 정보는 없습니다.'
-      : '소문은 회원가입이 없고, 찜·관심 브랜드·설정은 이 기기의 브라우저 저장소에만 남습니다. 서버로 보내지 않아요. 다만 ‘새 세일 알림 받기’를 켜면 브라우저가 만든 푸시 구독 주소 하나만 알림 발송 서버(Cloudflare Workers)에 저장되고, 끄면 지워집니다.') + '</div>'
-    + '<a class="lrow" href="privacy.html" target="_blank" rel="noopener"><span class="lico">' + ICON.doc + '</span><span class="ltxt"><b>개인정보 처리방침</b><span>privacy.html</span></span>' + ICON.chev + '</a>'
-    + '<button class="lrow" type="button" data-perm-note><span class="lico">' + ICON.gear + '</span><span class="ltxt"><b>권한 관리</b><span>기기 설정에서 변경</span></span>' + ICON.chev + '</button>'
-    + '<p class="footnote">' + (appNotifyBridge()
-      ? '이 앱은 위치·연락처 권한을 요청하지 않습니다. 알림 권한은 ‘새 세일 알림 받기’를 직접 켤 때만 요청해요. 기기에 저장된 값은 기기 설정에서 지울 수 있어요.'
-      : '이 웹 버전은 위치·연락처 권한을 요청하지 않습니다. 알림 권한은 ‘새 세일 알림 받기’를 직접 켤 때만 요청해요. 기기에 저장된 값은 브라우저 설정에서 지울 수 있어요.') + '</p>'
+      ? '회원가입 없이 찜·관심 브랜드·설정은 이 기기에만 저장하고, 위치·연락처 권한은 쓰지 않아요. ‘새 세일 알림 받기’를 켜면 매일 아침 1번(오늘 마감·요약)과 새 세일이 올라올 때 앱이 기기 안에서만 알려드려요.'
+      : '회원가입 없이 찜·관심 브랜드·설정은 이 브라우저에만 저장하고, 위치·연락처 권한은 쓰지 않아요. ‘새 세일 알림 받기’를 켜면 매일 아침 1번(오늘 마감·요약)과 새 세일이 올라올 때 알림을 보내며, 이때 푸시 구독 주소 하나만 알림 발송 서버에 저장되고 끄면 지워져요.') + '</div>'
+    + '<a class="lrow" href="privacy.html" target="_blank" rel="noopener"><span class="lico">' + ICON.doc + '</span><span class="ltxt"><b>개인정보 처리방침</b></span>' + ICON.chev + '</a>'
     + '</div>';
 }
 function aboutHTML(){
@@ -2727,42 +2718,13 @@ function aboutHTML(){
     + '<div class="pbody">'
     + '<div class="bhero"><span class="wordmark" style="margin:0"><span class="ko">소문<i class="dot" aria-hidden="true"></i></span><span class="en">SOMUN</span></span>'
     + '<div class="btxt"><b style="font-size:calc(var(--fs) - 1px)">버전 5.0</b><span>데이터 기준일 ' + esc(AS_OF_LABEL) + '</span></div></div>'
-    + '<div class="condbox">브랜드 공식몰에서 진행 중인 할인과 대량의 브랜드 도감을 한곳에 모았습니다. 중간 수수료 0원 · 공식몰 직링크.</div>'
-    + '<button class="lrow" type="button" data-panel="help"><span class="lico">' + ICON.doc + '</span><span class="ltxt"><b>이용 도움말</b></span>' + ICON.chev + '</button>'
-    + '<button class="lrow" type="button" data-panel="privacy"><span class="lico">' + ICON.doc + '</span><span class="ltxt"><b>개인정보 처리방침</b></span>' + ICON.chev + '</button>'
-    + '<button class="lrow" type="button" data-panel="partner"><span class="lico">' + ICON.tag + '</span><span class="ltxt"><b>공식몰 입점 신청</b></span>' + ICON.chev + '</button>'
-    + '<p class="footnote">할인율·재고·쿠폰 조건은 브랜드 사정에 따라 바뀔 수 있으니 구매 전 공식몰에서 확인하세요.</p>'
+    + '<div class="condbox">브랜드 공식몰 직링크 · 중간 수수료 0원</div>'
     + '</div>';
 }
 function helpHTML(){
   return pageHead("사용 안내")
     + '<div class="pbody">'
     + '<div class="condbox">목록에서 행사를 누르면 상세와 조건을 볼 수 있고, 하트로 찜하면 ‘찜한 할인’에 모여요. 브랜드 탭에서는 대량의 공식몰 브랜드를 이름·영문·초성으로 찾을 수 있어요.</div>'
-    + '<button class="lrow" type="button" data-panel="view"><span class="lico">' + ICON.grid + '</span><span class="ltxt"><b>보기 방식</b><span>목록형 · 사진형 · 간편형</span></span>' + ICON.chev + '</button>'
-    + '<button class="lrow" type="button" data-panel="new"><span class="lico">' + ICON.tag + '</span><span class="ltxt"><b>공고 읽음 관리</b><span>새로운 할인 · 안 본 할인</span></span>' + ICON.chev + '</button>'
-    + '<button class="lrow" type="button" data-help-urgent><span class="lico">' + ICON.clock + '</span><span class="ltxt"><b>마감 임박</b><span>3일 안에 끝나는 할인만 보기</span></span>' + ICON.chev + '</button>'
-    + '<button class="lrow" type="button" data-panel="manual"><span class="lico">' + ICON.doc + '</span><span class="ltxt"><b>추천 기준</b><span>소문 추천순이 반영하는 항목</span></span>' + ICON.chev + '</button>'
-    + '<button class="lrow" type="button" data-panel="homepref"><span class="lico">' + ICON.layers + '</span><span class="ltxt"><b>홈 기본 설정</b><span>기본 카테고리 · 카테고리 순서</span></span>' + ICON.chev + '</button>'
-    + '<button class="lrow" type="button" data-panel="partner"><span class="lico">' + ICON.tag + '</span><span class="ltxt"><b>입점 신청</b></span>' + ICON.chev + '</button>'
-    + '</div>';
-}
-function manualHTML(){
-  return pageHead("추천 기준")
-    + '<div class="pbody">'
-    + '<div class="condbox">소문 추천순은 지금 실제로 쓸 수 있는 항목만 반영해요. 가격 이력과 이용 기록이 아직 없어서 그 기록이 필요한 배지·정렬·알림 기준은 숨겨 두었어요.</div>'
-    + '<section class="tsect"><h4>지금 반영하는 것</h4><ul>'
-    + '<li><b>최신성</b> — 새로 확인된 행사일수록 높아요(7일마다 약 절반으로 줄어요).</li>'
-    + '<li><b>관심도</b> — 관심 브랜드는 10점, 선택한 카테고리는 6점, 아무 선호도가 없을 때는 5점이에요.</li>'
-    + '<li><b>가격 항목 중립값</b> — 가격 기록이 없어 가치 15점·희소성 12.5점·경쟁력 7.5점·반응 5점으로 고정해요.</li>'
-    + '<li><b>다양성</b> — 처음 10곳은 같은 브랜드를 한 번, 30곳 안에는 두 번까지 보여 주고 같은 브랜드를 연달아 놓지 않아요.</li>'
-    + '</ul></section>'
-    + '<section class="tsect"><h4>기록이 쌓이면 켤 것</h4><ul>'
-    + '<li>같은 조건의 가격 관측이 충분히 쌓이면 가격 하락·희소성 배지와 관련 정렬을 켤 수 있어요.</li>'
-    + '<li>이용 기록이 쌓이면 인기 기준 알림도 함께 쓸 수 있어요.</li>'
-    + '<li>지금은 가격 이력이 없어 그 배지·정렬·알림 기준을 노출하지 않아요.</li>'
-    + '</ul></section>'
-    + '<button class="lrow" type="button" data-panel="homepref"><span class="lico">' + ICON.layers + '</span><span class="ltxt"><b>홈 기본 설정</b><span>기본 카테고리와 순서 바꾸기</span></span>' + ICON.chev + '</button>'
-    + '<p class="footnote">추천 점수는 내부 정렬용이며 앱 화면에 점수를 공개하지 않아요.</p>'
     + '</div>';
 }
 function homeprefHTML(){
@@ -2825,7 +2787,6 @@ function partnerHTML(){
     + '<div class="pbody">'
     + '<div class="condbox">브랜드 공식 운영사만 신청할 수 있습니다. 검토 후 등록됩니다.</div>'
     + '<div style="padding:8px 0"><button class="btn" type="button" data-panel="external" data-arg="form">신청 페이지 열기</button></div>'
-    + '<button class="lrow" type="button" data-panel="about"><span class="lico">' + ICON.tag + '</span><span class="ltxt"><b>입점 안내</b></span>' + ICON.chev + '</button>'
     + '</div>';
 }
 
