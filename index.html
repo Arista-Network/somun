@@ -3141,7 +3141,21 @@ document.addEventListener("click", ev => {
   if (catExtra && !catExtra.dataset.hpCat){ toggleCat(catExtra.dataset.cat5); return; }
   if (closest("[data-fold-open]")){ setFold(false, false); return; }
   if (closest("#filterBtn")){ openPanelByName("filter"); return; }
-  if (closest("#newLink")){ state.newSeg = "fresh"; ui.stack = []; pushPanel("new"); return; }
+  if (closest("#newLink")){
+    /* 12-31 사용자 요청: '새로운 할인 보기' 버튼을 누르면 별도 '읽음 처리' 단계 없이 바로 읽음 처리한다. */
+    const freshIds = newList("fresh").map(e => e.id);
+    const markNow = Date.now();
+    freshIds.forEach(id => {
+      const ev = EVENT_BY_ID[id];
+      if (!ev) return;
+      if (readMap[id] && readRev[id] === ev.rev) return;
+      readMap[id] = markNow; readRev[id] = ev.rev;
+    });
+    if (freshIds.length){ jset(K.READ, readMap); jset(K.READREV, readRev); }
+    state.newSeg = "fresh"; ui.stack = []; pushPanel("new");
+    if (freshIds.length) showToast("새 할인 " + freshIds.length + "개를 확인한 할인으로 표시했어요");
+    return;
+  }
   if (closest("#viewBtn")){ openPanelByName("view"); return; }
   if (closest("#sortBtn")){ openPanelByName("sort"); return; }
   if (closest("#moreBtn")){ state.limit += 24; renderHome(); return; }
