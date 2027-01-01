@@ -1,6 +1,6 @@
 {
   "as_of": "2027-01-01",
-  "as_of_time": "2027-01-01T11:22:13+09:00",
+  "as_of_time": "2027-01-01T19:00:07+09:00",
   "notice": "각 브랜드 공식몰과 보도자료를 2027-01-01에 점검한 값입니다. 할인율은 품목별 최대치이며, 재고·쿠폰 조건에 따라 달라질 수 있습니다. 종료일이 공식몰에 명시된 기간 한정 할인 행사만 싣습니다(종료일이 표기되지 않은 이벤트성 할인 행사는 '선착순 마감' 등으로 표시).",
   "events": [
     {
@@ -36,7 +36,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-01T11:20:11+09:00",
+        "checked_at": "2027-01-01T18:57:35+09:00",
         "discount_seen": [
           "80%",
           "100%",
@@ -83,7 +83,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "할인 표기 미확인 · 기간 표기 미확인",
-        "checked_at": "2027-01-01T11:20:10+09:00",
+        "checked_at": "2027-01-01T18:57:34+09:00",
         "discount_seen": [],
         "period_seen": []
       },
@@ -121,7 +121,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-01T11:20:10+09:00",
+        "checked_at": "2027-01-01T18:57:34+09:00",
         "discount_seen": [
           "쿠폰",
           "UP TO 70%",
@@ -171,7 +171,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-01T11:20:10+09:00",
+        "checked_at": "2027-01-01T18:57:34+09:00",
         "discount_seen": [
           "쿠폰",
           "0%",
@@ -220,7 +220,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-01T11:20:12+09:00",
+        "checked_at": "2027-01-01T18:57:34+09:00",
         "discount_seen": [
           "UP TO 73%",
           "100%",
@@ -264,11 +264,11 @@
       "check": {
         "http": 200,
         "final_url": "https://mellin.kr/product/list.html?cate_no=157",
-        "bytes": 1154633,
+        "bytes": 1137723,
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-01T11:20:11+09:00",
+        "checked_at": "2027-01-01T18:57:35+09:00",
         "discount_seen": [
           "100%",
           "333%",
@@ -312,11 +312,11 @@
       "check": {
         "http": 200,
         "final_url": "https://varzar.com/article/%EC%9D%B4%EB%B2%A4%ED%8A%B8/13/114834/",
-        "bytes": 210669,
+        "bytes": 210672,
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-01T11:20:11+09:00",
+        "checked_at": "2027-01-01T18:57:35+09:00",
         "discount_seen": [
           "최대 30%",
           "100%",
@@ -360,11 +360,11 @@
       "check": {
         "http": 200,
         "final_url": "https://m.lifepet.co.kr/article/event/8/4106/",
-        "bytes": 120003,
+        "bytes": 119992,
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-01T11:20:12+09:00",
+        "checked_at": "2027-01-01T18:57:36+09:00",
         "discount_seen": [
           "97% 할인",
           "50%",
@@ -413,7 +413,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "할인 표기 미확인",
-        "checked_at": "2027-01-01T11:20:12+09:00",
+        "checked_at": "2027-01-01T18:57:35+09:00",
         "discount_seen": [],
         "period_seen": [
           "2029-01-01",
@@ -451,13 +451,13 @@
       "verified_at": "2027-01-01",
       "manual_verify": "2027-01-01 실제 브라우저(Chrome) — /extra_sale '아울렛 최대 30% 추가 할인✨', '2개 이상 구매 시 30% 추가 할인 (~1/7)', '행사는 2026년 12월 5일부터 2027년 1월 7일까지 진행됩니다', 상품 -20~50% + 30% 추가 할인 태그 확인",
       "check": {
-        "http": 200,
+        "http": null,
         "final_url": "https://www.adidas.co.kr/extra_sale",
-        "bytes": 929,
-        "verdict": "ok",
-        "via": "reader",
-        "note": "requests HTTP 403 · curl 403 → 렌더링 텍스트 폴백 200 · 할인 표기 미확인 · 기간 표기 미확인",
-        "checked_at": "2027-01-01T11:20:18+09:00",
+        "bytes": 0,
+        "via": "requests",
+        "verdict": "error",
+        "note": "ReadTimeout: HTTPSConnectionPool(host='www.adidas.co.kr', port=443): Read timed out. (read timeout=12)",
+        "checked_at": "2027-01-01T18:57:46+09:00",
         "discount_seen": [],
         "period_seen": []
       }
@@ -498,7 +498,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-01T11:20:13+09:00",
+        "checked_at": "2027-01-01T18:57:36+09:00",
         "discount_seen": [
           "~70%",
           "UP TO 70%",
@@ -545,7 +545,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-01T11:20:14+09:00",
+        "checked_at": "2027-01-01T18:57:38+09:00",
         "discount_seen": [
           "쿠폰",
           "특가",
@@ -595,7 +595,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-01T11:20:13+09:00",
+        "checked_at": "2027-01-01T18:57:36+09:00",
         "discount_seen": [
           "100%",
           "~25%",
@@ -644,7 +644,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-01T11:20:13+09:00",
+        "checked_at": "2027-01-01T18:57:36+09:00",
         "discount_seen": [
           "UP TO 70%",
           "10% 할인",
@@ -689,11 +689,11 @@
       "check": {
         "http": 200,
         "final_url": "https://pet-beo.com/article/event/8/5083/",
-        "bytes": 125581,
+        "bytes": 125599,
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-01T11:20:13+09:00",
+        "checked_at": "2027-01-01T18:57:37+09:00",
         "discount_seen": [
           "최대 67%",
           "쿠폰",
@@ -742,7 +742,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-01T11:20:14+09:00",
+        "checked_at": "2027-01-01T18:57:37+09:00",
         "discount_seen": [
           "40%",
           "10%",
@@ -789,7 +789,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-01T11:20:14+09:00",
+        "checked_at": "2027-01-01T18:57:38+09:00",
         "discount_seen": [
           "50%",
           "100%",
@@ -838,7 +838,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-01T11:20:14+09:00",
+        "checked_at": "2027-01-01T18:57:38+09:00",
         "discount_seen": [
           "UP TO 73%",
           "쿠폰"
@@ -885,7 +885,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-01T11:20:14+09:00",
+        "checked_at": "2027-01-01T18:57:38+09:00",
         "discount_seen": [
           "최대 71%",
           "최대 36%",
@@ -895,14 +895,160 @@
           "2029-01-01"
         ]
       }
+    },
+    {
+      "id": "grandstage-a-rt-com",
+      "brand": "그랜드스테이지",
+      "brand_en": "GRAND STAGE",
+      "category": "패션",
+      "types": [
+        "신년",
+        "시즌오프"
+      ],
+      "title": "해피 뉴이어, 해피 반값! · 새해 첫 득템 최대 60% 특가",
+      "benefit": "최대 60%",
+      "benefit_detail": "해피 뉴이어, 해피 반값! 기획전 최대 60% 할인 · 2027.01.01 ~ 2027.01.07 · 인기 슈즈 반값 특가(아디다스·나이키·뉴발란스·푸마·반스 등, 품목 최대 67%)",
+      "tags": [
+        "최대 60%",
+        "~01.07",
+        "해피 반값"
+      ],
+      "start": "2027-01-01",
+      "end": "2027-01-07",
+      "url": "https://grandstage.a-rt.com/promotion/planning-display/detail?plndpNo=2000007430",
+      "link_kind": "sale",
+      "evidence_url": "https://grandstage.a-rt.com/promotion/planning-display/detail?plndpNo=2000007430",
+      "note_link": "공식몰 기획전 — 제목 '해피 뉴이어, 해피 반값!' · '2027.01.01 ~ 2027.01.07' · 'NEW YEAR, NEW CHANCE 인기 슈즈 반값 특가' · '새해 첫 득템의 기회 최대 60% 특가'",
+      "found_via": "2027-01-01 18:50 Actions diff(diff-2027-01-01-18) score3 후보 → 공식몰 기획전 모바일 렌더 직접 확인",
+      "evidence": "2027-01-01 grandstage.a-rt.com 기획전(plndpNo=2000007430, 모바일 렌더) — '해피 뉴이어, 해피 반값!' · '2027.01.01 ~ 2027.01.07' · 'NEW YEAR, NEW CHANCE / 인기 슈즈 반값 특가 / 새해 첫 득템의 기회 최대 60% 특가 / 단 7일간 만나는 새해 첫 특가' · 카운트다운 '05일 05시간' · 상품 '아디다스 블랑 149,000→74,000 [50%]'·'나이키 샥스 Z 159,000→52,000 [67%]'·'아디스타 컨트롤 5 159,000→53,000 [66%]' 등",
+      "note": "할인율은 페이지 배너 문구 '최대 60% 특가' 기준(품목 최대 67%) · 기간 2027.01.01~2027.01.07",
+      "first_seen": "2027-01-01",
+      "verified_at": "2027-01-01",
+      "manual_verify": "2027-01-01 모바일 렌더(그랜드스테이지 기획전) — '해피 뉴이어, 해피 반값!', 2027.01.01~2027.01.07, '최대 60% 특가', 카운트다운 05일",
+      "check": {
+        "http": 200,
+        "final_url": "https://m.grandstage.a-rt.com/promotion/planning-display/detail/main?plndpNo=2000007430",
+        "bytes": 569035,
+        "verdict": "ok",
+        "via": "requests",
+        "note": "",
+        "checked_at": "2027-01-01T18:57:41+09:00",
+        "discount_seen": [
+          "100%",
+          "128%",
+          "150%"
+        ],
+        "period_seen": [
+          "2027.01.01 ~ 2027.01.07",
+          "단 7일",
+          "01. 01 - 01. 07"
+        ]
+      }
+    },
+    {
+      "id": "costco-co-kr",
+      "brand": "코스트코",
+      "brand_en": "Costco",
+      "category": "라이프",
+      "types": [
+        "신년",
+        "특가"
+      ],
+      "title": "2027 Happy New Year, 새해 맞이 특별 할인 · Holiday DEALS 3일간",
+      "benefit": "3일간 특별 할인",
+      "benefit_detail": "2027 Holiday DEALS · 새해맞이 3일간 특별 할인 행사 2027.1.1 ~ 1.3 · 92개 상품 특별 할인가 판매(식품·생활·가전·패션 등)",
+      "tags": [
+        "3일간 특별 할인",
+        "~01.03",
+        "Holiday DEALS"
+      ],
+      "start": "2027-01-01",
+      "end": "2027-01-03",
+      "url": "https://www.costco.co.kr/c/FY27_P5W2_HolidayDeals",
+      "link_kind": "sale",
+      "evidence_url": "https://www.costco.co.kr/c/FY27_P5W2_HolidayDeals",
+      "note_link": "공식몰 '2027 Happy New Year, 새해 맞이 특별 할인' 카테고리 — 상단 배너 '2027 Holiday DEALS · 새해맞이 3일간 특별 할인 행사 2027.1.1 ~ 1.3'",
+      "found_via": "2027-01-01 18:50 Actions diff(diff-2027-01-01-18) score3 후보 → 공식몰 카테고리·배너 이미지 직접 확인",
+      "evidence": "2027-01-01 costco.co.kr 카테고리(c/FY27_P5W2_HolidayDeals) — 페이지 제목 '2027 Happy New Year, 새해 맞이 특별 할인' · 상단 배너 이미지 '2027 Holiday DEALS / 새해맞이 3일간 특별 할인 행사 / 2027.1.1 ~ 1.3' · 상품 1–48 / 92(삼진어묵·Snapik 트러플 크래커·네파 패딩 모자·리디아 바인 캐시미어 등 특별 할인가)",
+      "note": "배너에 정률 할인율 표기가 없어 '3일간 특별 할인'으로 표기(품목별 할인가는 상품 목록에 표시) · 기간 2027.01.01~2027.01.03",
+      "first_seen": "2027-01-01",
+      "verified_at": "2027-01-01",
+      "manual_verify": "2027-01-01 공식몰 카테고리 HTTP 200 + 배너 이미지 직접 확인 — '2027 Holiday DEALS · 새해맞이 3일간 특별 할인 행사 2027.1.1 ~ 1.3'",
+      "check": {
+        "http": 200,
+        "final_url": "https://www.costco.co.kr/c/FY27_P5W2_HolidayDeals",
+        "bytes": 1250606,
+        "verdict": "ok",
+        "via": "requests",
+        "note": "",
+        "checked_at": "2027-01-01T18:57:38+09:00",
+        "discount_seen": [
+          "50%",
+          "100%",
+          "150%"
+        ],
+        "period_seen": [
+          "1월 4일부터",
+          "2024.10.20 - 2027.10.19"
+        ]
+      }
+    },
+    {
+      "id": "lg",
+      "brand": "LG전자",
+      "brand_en": "LG Electronics",
+      "category": "가전·디지털",
+      "types": [
+        "특가",
+        "멤버십"
+      ],
+      "title": "구독 주말 특가 기획전 · 금요일에 찾아오는 구독 SALE 단 4일",
+      "benefit": "최대 5% 할인",
+      "benefit_detail": "구독주말특가 단 4일(2027.01.01 ~ 01.04) · 다품목 구독·재구독 최대 5% 할인 · 월 구독료 선납 추가 할인 + 첫 구독 LGE.COM 멤버십 10만P · 제휴카드 할인 2만원 · 교원 캐시백 최대 137.4만원",
+      "tags": [
+        "최대 5%",
+        "~01.04",
+        "구독주말특가"
+      ],
+      "start": "2027-01-01",
+      "end": "2027-01-04",
+      "url": "https://www.lge.co.kr/benefits/exhibitions/detail-PE01076002",
+      "link_kind": "sale",
+      "evidence_url": "https://www.lge.co.kr/benefits/exhibitions/detail-PE01076002",
+      "note_link": "공식몰 혜택/이벤트 '구독 주말 특가 기획전' — KV '금요일에 찾아오는 구독 SALE 구독주말특가 단 4일 LGE.COM' · '단 4일, 구독 한정 특가'",
+      "found_via": "2027-01-01 18:50 Actions diff(diff-2027-01-01-18) score3 후보 → 공식몰 기획전 페이지 직접 확인",
+      "evidence": "2027-01-01 lge.co.kr 혜택/이벤트(detail-PE01076002) — 제목 '구독 주말 특가 기획전' · KV 이미지 '금요일에 찾아오는 구독 SALE / 구독주말특가 / 단 4일' · 페이지 설명 '1월 1일부터 1월 4일까지 진행' · '다품목 구독 최대 5% 할인·재구독/다품목 구독 최대 5% 할인·첫 구독 LGE.COM 멤버십 10만P·제휴카드 할인 2만원·교원 캐시백 최대 137.4만원' · 상품 'LG 트롬 세탁기 F17HTPR 5% 월 27,200원(28,900원)'",
+      "note": "할인율은 '다품목 구독·재구독 최대 5% 할인' 기준(구독료 할인) · 기간 2027.01.01~2027.01.04(페이지 메타 datePublished 2027-01-01·expires 2027-01-04)",
+      "first_seen": "2027-01-01",
+      "verified_at": "2027-01-01",
+      "manual_verify": "2027-01-01 공식몰 HTTP 200 — '구독 주말 특가 기획전', '단 4일, 구독 한정 특가', JSON-LD 1/1~1/4, 다품목·재구독 최대 5% 할인",
+      "check": {
+        "http": 200,
+        "final_url": "https://www.lge.co.kr/benefits/exhibitions/detail-PE01076002",
+        "bytes": 324541,
+        "verdict": "ok",
+        "via": "requests",
+        "note": "",
+        "checked_at": "2027-01-01T18:57:39+09:00",
+        "discount_seen": [
+          "특가",
+          "최대 5%",
+          "100%"
+        ],
+        "period_seen": [
+          "1월 1일부터",
+          "1월 4일까지",
+          "2027-01-01"
+        ]
+      }
     }
   ],
   "stats": {
-    "events": 19,
+    "events": 22,
     "new_candidates": 6833,
-    "discovered_candidates": 0,
+    "discovered_candidates": 3,
     "archived_today": 0,
-    "checked": 19,
+    "checked": 22,
     "auto_added": 0,
     "chunks": {
       "expected": null,
