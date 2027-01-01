@@ -5375,11 +5375,11 @@
       "id": "hoka",
       "brand": "호카",
       "category": "패션",
-      "domain": "hoka.com",
-      "sale_page": "https://www.hoka.com/en/us/",
-      "home": "https://www.hoka.com/en/us/",
-      "listing": "js",
-      "note": "봇 차단 — 후보 수집 제한 · 해외 공식몰"
+      "domain": "hokakorea.co.kr",
+      "sale_page": "https://hokakorea.co.kr/",
+      "home": "https://hokakorea.co.kr/",
+      "listing": "html",
+      "note": "2027-01-01 이랜드글로벌스포츠 국내 공식몰 오픈(hokakorea.co.kr, HTTP 200) — 그랜드 오픈 1월 한정 크루 쿠폰·증정만 있고 할인 세일 없음 · 구 hoka.com은 미국 사이트"
     },
     {
       "id": "onrunning",
@@ -134290,7 +134290,7 @@
     {
       "id": "hyperreet-com",
       "brand": "하이퍼리트",
-      "category": "잡화",
+      "category": "패션",
       "domain": "hyperreet.com",
       "sale_page": "https://hyperreet.com/",
       "home": "https://hyperreet.com/",
