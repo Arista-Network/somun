@@ -1,6 +1,6 @@
 {
   "as_of": "2027-01-01",
-  "as_of_time": "2027-01-01T11:11:03+09:00",
+  "as_of_time": "2027-01-01T11:22:13+09:00",
   "notice": "각 브랜드 공식몰과 보도자료를 2027-01-01에 점검한 값입니다. 할인율은 품목별 최대치이며, 재고·쿠폰 조건에 따라 달라질 수 있습니다. 종료일이 공식몰에 명시된 기간 한정 할인 행사만 싣습니다(종료일이 표기되지 않은 이벤트성 할인 행사는 '선착순 마감' 등으로 표시).",
   "events": [
     {
@@ -36,7 +36,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-01T11:08:50+09:00",
+        "checked_at": "2027-01-01T11:20:11+09:00",
         "discount_seen": [
           "80%",
           "100%",
@@ -83,7 +83,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "할인 표기 미확인 · 기간 표기 미확인",
-        "checked_at": "2027-01-01T11:08:50+09:00",
+        "checked_at": "2027-01-01T11:20:10+09:00",
         "discount_seen": [],
         "period_seen": []
       },
@@ -121,7 +121,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-01T11:08:50+09:00",
+        "checked_at": "2027-01-01T11:20:10+09:00",
         "discount_seen": [
           "쿠폰",
           "UP TO 70%",
@@ -171,7 +171,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-01T11:08:50+09:00",
+        "checked_at": "2027-01-01T11:20:10+09:00",
         "discount_seen": [
           "쿠폰",
           "0%",
@@ -220,7 +220,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-01T11:08:52+09:00",
+        "checked_at": "2027-01-01T11:20:12+09:00",
         "discount_seen": [
           "UP TO 73%",
           "100%",
@@ -268,7 +268,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-01T11:08:51+09:00",
+        "checked_at": "2027-01-01T11:20:11+09:00",
         "discount_seen": [
           "100%",
           "333%",
@@ -312,11 +312,11 @@
       "check": {
         "http": 200,
         "final_url": "https://varzar.com/article/%EC%9D%B4%EB%B2%A4%ED%8A%B8/13/114834/",
-        "bytes": 210665,
+        "bytes": 210669,
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-01T11:08:51+09:00",
+        "checked_at": "2027-01-01T11:20:11+09:00",
         "discount_seen": [
           "최대 30%",
           "100%",
@@ -360,11 +360,11 @@
       "check": {
         "http": 200,
         "final_url": "https://m.lifepet.co.kr/article/event/8/4106/",
-        "bytes": 119994,
+        "bytes": 120003,
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-01T11:08:52+09:00",
+        "checked_at": "2027-01-01T11:20:12+09:00",
         "discount_seen": [
           "97% 할인",
           "50%",
@@ -413,7 +413,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "할인 표기 미확인",
-        "checked_at": "2027-01-01T11:08:51+09:00",
+        "checked_at": "2027-01-01T11:20:12+09:00",
         "discount_seen": [],
         "period_seen": [
           "2029-01-01",
@@ -448,8 +448,8 @@
       "evidence": "2026-12-27 adidas.co.kr 실제 브라우저 확인 — 메인 배너 '아울렛 최대 30% 추가 할인! 2개 이상 구매 시 30% 추가 할인 (~1/7)' → /extra_sale: 제목 '아울렛 최대 30% 추가 할인✨', '2개 이상 구매 시 30% 추가 할인! (~1/7)', 안내 '행사는 2026년 12월 5일부터 2027년 1월 7일까지 진행됩니다.', 상품 '30% 추가 할인✨' 태그 · 메인 Y-3 '기간 한정 Y-3 30% 스페셜 할인 (~12/31) → /y3_eoss'",
       "note": "상시 봇 차단(스캔 403) 소스지만 실제 브라우저에서 공식몰 정상 확인 · 아울렛 상품 2개 이상 구매 시 30% 추가 할인 조건",
       "first_seen": "2026-12-27",
-      "verified_at": "2026-12-27",
-      "manual_verify": "2026-12-27 실제 브라우저(Chrome) — adidas.co.kr 메인 배너·/extra_sale '아울렛 최대 30% 추가 할인✨ (2개 이상 구매 시 30% 추가 할인) · 2026.12.05~2027.01.07'",
+      "verified_at": "2027-01-01",
+      "manual_verify": "2027-01-01 실제 브라우저(Chrome) — /extra_sale '아울렛 최대 30% 추가 할인✨', '2개 이상 구매 시 30% 추가 할인 (~1/7)', '행사는 2026년 12월 5일부터 2027년 1월 7일까지 진행됩니다', 상품 -20~50% + 30% 추가 할인 태그 확인",
       "check": {
         "http": 200,
         "final_url": "https://www.adidas.co.kr/extra_sale",
@@ -457,7 +457,7 @@
         "verdict": "ok",
         "via": "reader",
         "note": "requests HTTP 403 · curl 403 → 렌더링 텍스트 폴백 200 · 할인 표기 미확인 · 기간 표기 미확인",
-        "checked_at": "2027-01-01T11:08:57+09:00",
+        "checked_at": "2027-01-01T11:20:18+09:00",
         "discount_seen": [],
         "period_seen": []
       }
@@ -498,7 +498,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-01T11:08:52+09:00",
+        "checked_at": "2027-01-01T11:20:13+09:00",
         "discount_seen": [
           "~70%",
           "UP TO 70%",
@@ -545,7 +545,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-01T11:08:54+09:00",
+        "checked_at": "2027-01-01T11:20:14+09:00",
         "discount_seen": [
           "쿠폰",
           "특가",
@@ -595,7 +595,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-01T11:08:52+09:00",
+        "checked_at": "2027-01-01T11:20:13+09:00",
         "discount_seen": [
           "100%",
           "~25%",
@@ -644,7 +644,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-01T11:08:53+09:00",
+        "checked_at": "2027-01-01T11:20:13+09:00",
         "discount_seen": [
           "UP TO 70%",
           "10% 할인",
@@ -689,11 +689,11 @@
       "check": {
         "http": 200,
         "final_url": "https://pet-beo.com/article/event/8/5083/",
-        "bytes": 125582,
+        "bytes": 125581,
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-01T11:08:53+09:00",
+        "checked_at": "2027-01-01T11:20:13+09:00",
         "discount_seen": [
           "최대 67%",
           "쿠폰",
@@ -742,7 +742,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-01T11:08:53+09:00",
+        "checked_at": "2027-01-01T11:20:14+09:00",
         "discount_seen": [
           "40%",
           "10%",
@@ -752,17 +752,160 @@
           "2029-01-01"
         ]
       }
+    },
+    {
+      "id": "210edit",
+      "brand": "210에디트",
+      "brand_en": "210 EDIT",
+      "category": "패션",
+      "types": [
+        "신년",
+        "시즌오프"
+      ],
+      "title": "NEW YEAR EDIT · 새해 첫 세일 UP TO 73% OFF",
+      "benefit": "최대 73%",
+      "benefit_detail": "NEW YEAR EDIT 기획전 최대 73% 할인 · 2027.01.01 ~ 01.10 · 상단 배너 '새해 첫 세일 UP TO 73% OFF ~1/10' · 222종(퀼팅 점퍼·패딩 스커트·퍼 무스탕·코트 등)",
+      "tags": [
+        "최대 73%",
+        "~01.10",
+        "NEW YEAR EDIT"
+      ],
+      "start": "2027-01-01",
+      "end": "2027-01-10",
+      "url": "https://210edit.com/category/NEW-YEAR-EDIT/496/",
+      "link_kind": "sale",
+      "evidence_url": "https://210edit.com/category/NEW-YEAR-EDIT/496/",
+      "note_link": "공식몰 NEW YEAR EDIT 카테고리 — 상단 배너 '새해 첫 세일 UP TO 73% OFF ~1/10' · 기획전 배너 'HAPPY NEW YEAR SALE New Year Edit · 210에디트 뉴이어 에딧 세일 최대 73% 1.1 – 1.10'",
+      "found_via": "2027-01-01 후보(candidates-2027-01-01) → 공식몰 NEW YEAR EDIT 카테고리 브라우저 직접 확인",
+      "evidence": "2027-01-01 210edit.com NEW YEAR EDIT 카테고리(category/NEW-YEAR-EDIT/496/) 브라우저 확인 — 상단 배너 '새해 첫 세일 UP TO 73% OFF ~1/10', 기획전 배너 'HAPPY NEW YEAR SALE · New Year Edit · 210에디트 뉴이어 에딧 세일 최대 73% 1.1 – 1.10', 상품 70%·72%·71% 할인 노출(222종)",
+      "note": "할인율은 배너 기준 최대 73% · 기간 2027.01.01~01.10(배너 표기 1.1–1.10) · 기존 OUTER SUPER SALE과 별개 카테고리",
+      "first_seen": "2027-01-01",
+      "verified_at": "2027-01-01",
+      "manual_verify": "2027-01-01 실제 브라우저(Chrome) — NEW YEAR EDIT, '새해 첫 세일 UP TO 73% OFF ~1/10', 배너 '최대 73% 1.1–1.10', 상품 64~72% 할인 노출",
+      "check": {
+        "http": 200,
+        "final_url": "https://210edit.com/category/NEW-YEAR-EDIT/496/",
+        "bytes": 205283,
+        "verdict": "ok",
+        "via": "requests",
+        "note": "",
+        "checked_at": "2027-01-01T11:20:14+09:00",
+        "discount_seen": [
+          "50%",
+          "100%",
+          "UP TO 73%"
+        ],
+        "period_seen": [
+          "2029-01-01",
+          "~1/10",
+          "~1/31"
+        ]
+      }
+    },
+    {
+      "id": "hyperreet-com",
+      "brand": "하이퍼리트",
+      "brand_en": "HYPERREET",
+      "category": "패션",
+      "types": [
+        "신년",
+        "시즌오프"
+      ],
+      "title": "2027 NEW YEAR SALE · 해피 뉴이어 해피 프라이스 UP TO 73%",
+      "benefit": "최대 73%",
+      "benefit_detail": "HAPPY PRICE 기획전 최대 73% 할인 · 2027.01.01 ~ 01.10 · 상단 배너 '새해 첫 세일 UP TO 73% OFF ~1/10' · 71종(퍼배색 스커트·점퍼·다운 점퍼 등)",
+      "tags": [
+        "최대 73%",
+        "~01.10",
+        "HAPPY PRICE"
+      ],
+      "start": "2027-01-01",
+      "end": "2027-01-10",
+      "url": "https://hyperreet.com/category/HAPPY-PRICE/258/",
+      "link_kind": "sale",
+      "evidence_url": "https://hyperreet.com/category/HAPPY-PRICE/258/",
+      "note_link": "공식몰 HAPPY PRICE 카테고리 — 상단 배너 '새해 첫 세일 UP TO 73% OFF ~1/10' · 기획전 배너 '2027 NEW YEAR SALE · 해피 뉴이어 해피 프라이스!'",
+      "found_via": "2027-01-01 후보(candidates-2027-01-01) → 공식몰 HAPPY PRICE 카테고리 브라우저 직접 확인",
+      "evidence": "2027-01-01 hyperreet.com HAPPY PRICE 카테고리(category/HAPPY-PRICE/258/) 브라우저 확인 — 상단 배너 '새해 첫 세일 UP TO 73% OFF ~1/10', 기획전 배너 '2027 NEW YEAR SALE · 해피 뉴이어 해피 프라이스!', 상품 74%·70%·55% 할인 노출(71종)",
+      "note": "할인율은 배너 기준 최대 73% · 기간 2027.01.01~01.10(배너 표기 ~1/10)",
+      "first_seen": "2027-01-01",
+      "verified_at": "2027-01-01",
+      "manual_verify": "2027-01-01 실제 브라우저(Chrome) — HAPPY PRICE, '새해 첫 세일 UP TO 73% OFF ~1/10', '2027 NEW YEAR SALE 해피 뉴이어 해피 프라이스!', 상품 55~74% 할인 노출",
+      "check": {
+        "http": 200,
+        "final_url": "https://hyperreet.com/category/HAPPY-PRICE/258/",
+        "bytes": 182008,
+        "verdict": "ok",
+        "via": "requests",
+        "note": "",
+        "checked_at": "2027-01-01T11:20:14+09:00",
+        "discount_seen": [
+          "UP TO 73%",
+          "쿠폰"
+        ],
+        "period_seen": [
+          "2029-01-01",
+          "~1/10"
+        ]
+      }
+    },
+    {
+      "id": "brighton",
+      "brand": "브라이튼",
+      "brand_en": "BRIGHTON",
+      "category": "잡화",
+      "types": [
+        "신년",
+        "시즌오프"
+      ],
+      "title": "2027 RED DROPS · 최대 71% 할인",
+      "benefit": "최대 71%",
+      "benefit_detail": "2027 RED DROPS 기획전 최대 71% 할인 · 2026.12.31 ~ 2027.01.10 · 캐리어·여행가방·백팩 등(배너 'UP TO 71% 12.31–1.10')",
+      "tags": [
+        "최대 71%",
+        "~01.10",
+        "RED DROPS"
+      ],
+      "start": "2026-12-31",
+      "end": "2027-01-10",
+      "url": "https://brightonmall.co.kr/promotion/reddrops",
+      "link_kind": "sale",
+      "evidence_url": "https://brightonmall.co.kr/promotion/reddrops",
+      "note_link": "공식몰 RED DROPS 기획전 — 상단 배너 '[2027 RED DROPS] - 최대 71% 할인' · 기획전 배너 '2027 RED DROPS UP TO 71% 12.31–1.10'",
+      "found_via": "2027-01-01 후보(candidates-2027-01-01) → 공식몰 RED DROPS 기획전 브라우저 직접 확인",
+      "evidence": "2027-01-01 brightonmall.co.kr 기획전(promotion/reddrops) 브라우저 확인 — 상단 배너 '[2027 RED DROPS] - 최대 71% 할인', 기획전 배너 '2027 RED DROPS / UP TO 71% / 12.31–1.10'",
+      "note": "할인율은 배너 기준 최대 71% · 기간 2026.12.31~2027.01.10(배너 표기 12.31–1.10)",
+      "first_seen": "2027-01-01",
+      "verified_at": "2027-01-01",
+      "manual_verify": "2027-01-01 실제 브라우저(Chrome) — RED DROPS 기획전, 배너 '2027 RED DROPS UP TO 71% 12.31–1.10', 상단 배너 '최대 71% 할인'",
+      "check": {
+        "http": 200,
+        "final_url": "https://m.brightonmall.co.kr/promotion/reddrops",
+        "bytes": 202317,
+        "verdict": "ok",
+        "via": "requests",
+        "note": "",
+        "checked_at": "2027-01-01T11:20:14+09:00",
+        "discount_seen": [
+          "최대 71%",
+          "최대 36%",
+          "최대 63%"
+        ],
+        "period_seen": [
+          "2029-01-01"
+        ]
+      }
     }
   ],
   "stats": {
-    "events": 16,
+    "events": 19,
     "new_candidates": 6833,
-    "discovered_candidates": 5,
-    "archived_today": 28,
-    "checked": 16,
+    "discovered_candidates": 0,
+    "archived_today": 0,
+    "checked": 19,
     "auto_added": 0,
     "chunks": {
-      "expected": 18,
+      "expected": null,
       "found": [
         1,
         2,
