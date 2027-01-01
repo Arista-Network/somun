@@ -1,7 +1,7 @@
 {
-  "as_of": "2027-01-01",
-  "as_of_time": "2027-01-01T19:00:07+09:00",
-  "notice": "각 브랜드 공식몰과 보도자료를 2027-01-01에 점검한 값입니다. 할인율은 품목별 최대치이며, 재고·쿠폰 조건에 따라 달라질 수 있습니다. 종료일이 공식몰에 명시된 기간 한정 할인 행사만 싣습니다(종료일이 표기되지 않은 이벤트성 할인 행사는 '선착순 마감' 등으로 표시).",
+  "as_of": "2027-01-02",
+  "as_of_time": "2027-01-02T08:06:15+09:00",
+  "notice": "각 브랜드 공식몰과 보도자료를 2027-01-02에 점검한 값입니다. 할인율은 품목별 최대치이며, 재고·쿠폰 조건에 따라 달라질 수 있습니다. 종료일이 공식몰에 명시된 기간 한정 할인 행사만 싣습니다(종료일이 표기되지 않은 이벤트성 할인 행사는 '선착순 마감' 등으로 표시).",
   "events": [
     {
       "id": "ceragem",
@@ -36,7 +36,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-01T18:57:35+09:00",
+        "checked_at": "2027-01-02T08:04:05+09:00",
         "discount_seen": [
           "80%",
           "100%",
@@ -49,45 +49,6 @@
         ]
       },
       "first_seen": "2026-12-06"
-    },
-    {
-      "id": "splashabout",
-      "brand": "스플래쉬어바웃",
-      "brand_en": "SPLASH ABOUT",
-      "category": "키즈·취미",
-      "types": [
-        "시즌오프",
-        "자사몰 단독"
-      ],
-      "title": "타임세일",
-      "benefit": "최대 30%",
-      "benefit_detail": "기획전 'TIME SALE' — 키즈 체온보호 SET(수영복+수영모자+수영조끼) 등 품목별 25~30% 할인. 타임세일 상품별 할인기간 2026-10-12 ~ 2027-01-01 표기.",
-      "tags": [
-        "수영복",
-        "세트 할인",
-        "2027.01.01까지"
-      ],
-      "start": "2026-10-12",
-      "end": "2027-01-01",
-      "url": "https://splashabout.co.kr/project/time-sale/133/",
-      "link_kind": "sale",
-      "evidence_url": "https://splashabout.co.kr/project/time-sale/133/",
-      "note_link": "공식몰 기획전 'TIME SALE' 페이지에서 상품별 '30% 할인', '2026-10-12 00:00 ~ 2027-01-01 00:00' 확인",
-      "found_via": "2026-12-08 워치리스트 확대분(kcfa.kr 키즈 디렉토리) → 공식몰 기획전 페이지 직접 확인",
-      "evidence": "2026-12-08 splashabout.co.kr/project/time-sale/133 — '✨타임세일✨' 기획전, 키즈 체온보호 SET 166,000→116,200원(30% 할인), 할인기간 '2026-10-12 00:00 ~ 2027-01-01 00:00' 표기 확인",
-      "note": "상품별 할인기간이 동일하게 2027-01-01 종료로 표기됨",
-      "check": {
-        "http": 200,
-        "final_url": "https://splashabout.co.kr/project/time-sale/133/",
-        "bytes": 102533,
-        "verdict": "ok",
-        "via": "requests",
-        "note": "할인 표기 미확인 · 기간 표기 미확인",
-        "checked_at": "2027-01-01T18:57:34+09:00",
-        "discount_seen": [],
-        "period_seen": []
-      },
-      "first_seen": "2026-12-08"
     },
     {
       "id": "mmlg",
@@ -121,14 +82,14 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-01T18:57:34+09:00",
+        "checked_at": "2027-01-02T08:04:05+09:00",
         "discount_seen": [
           "쿠폰",
           "UP TO 70%",
           "~70%"
         ],
         "period_seen": [
-          "2029-01-01",
+          "2029-01-02",
           "2026-10-11",
           "2026-08-22"
         ]
@@ -167,18 +128,18 @@
       "check": {
         "http": 200,
         "final_url": "https://hine.co.kr/category/all/81/",
-        "bytes": 322572,
+        "bytes": 323125,
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-01T18:57:34+09:00",
+        "checked_at": "2027-01-02T08:04:06+09:00",
         "discount_seen": [
           "쿠폰",
           "0%",
           "46%"
         ],
         "period_seen": [
-          "2029-01-01",
+          "2029-01-02",
           "~1/4",
           "2027-01-05"
         ]
@@ -220,7 +181,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-01T18:57:34+09:00",
+        "checked_at": "2027-01-02T08:04:05+09:00",
         "discount_seen": [
           "UP TO 73%",
           "100%",
@@ -264,18 +225,18 @@
       "check": {
         "http": 200,
         "final_url": "https://mellin.kr/product/list.html?cate_no=157",
-        "bytes": 1137723,
+        "bytes": 1137727,
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-01T18:57:35+09:00",
+        "checked_at": "2027-01-02T08:04:07+09:00",
         "discount_seen": [
           "100%",
           "333%",
           "0%"
         ],
         "period_seen": [
-          "2029-01-01",
+          "2029-01-02",
           "2026-10-01",
           "12.08 – 12.31"
         ]
@@ -312,18 +273,18 @@
       "check": {
         "http": 200,
         "final_url": "https://varzar.com/article/%EC%9D%B4%EB%B2%A4%ED%8A%B8/13/114834/",
-        "bytes": 210672,
+        "bytes": 210652,
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-01T18:57:35+09:00",
+        "checked_at": "2027-01-02T08:04:05+09:00",
         "discount_seen": [
           "최대 30%",
           "100%",
           "쿠폰"
         ],
         "period_seen": [
-          "2029-01-01",
+          "2029-01-02",
           "2026-12-17"
         ]
       }
@@ -360,64 +321,20 @@
       "check": {
         "http": 200,
         "final_url": "https://m.lifepet.co.kr/article/event/8/4106/",
-        "bytes": 119992,
+        "bytes": 119989,
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-01T18:57:36+09:00",
+        "checked_at": "2027-01-02T08:04:06+09:00",
         "discount_seen": [
           "97% 할인",
           "50%",
           "쿠폰"
         ],
         "period_seen": [
-          "2029-01-01",
+          "2029-01-02",
           "2026-11-13",
           "2026-12-30"
-        ]
-      }
-    },
-    {
-      "id": "plzproject",
-      "brand": "플리즈프로젝트",
-      "brand_en": "PLZPROJECT",
-      "category": "패션",
-      "types": [
-        "연말",
-        "자사몰 단독"
-      ],
-      "title": "PLZPROJECT HOLIDAY SALE · UP TO 60% OFF",
-      "benefit": "최대 60%",
-      "benefit_detail": "PLZPROJECT HOLIDAY SALE 2026.12.24 18:00 ~ 2027.01.01 23:55 · EVERY ITEM HOLIDAY SALE · UP TO 60% OFF · 공식몰 단독(on official website only)",
-      "tags": [
-        "최대 60%",
-        "~1.1",
-        "HOLIDAY SALE"
-      ],
-      "start": "2026-12-24",
-      "end": "2027-01-01",
-      "url": "https://plzproject.kr/",
-      "link_kind": "sale",
-      "evidence_url": "https://plzproject.kr/",
-      "note_link": "후보(candidates-2026-12-25)의 공식몰 메인 — 상단 띠 'PLZPROJECT HOLIDAY SALE 26.12.24 - 27.01.01'",
-      "found_via": "2026-12-25 후보(candidates-2026-12-25) → 공식몰 메인 모바일 390px 렌더·배너 확인",
-      "evidence": "2026-12-25 plzproject.kr 메인 — 상단 띠 'PLZPROJECT HOLIDAY SALE 26.12.24 - 27.01.01', 메인 배너 이미지 'UP TO 60%-OFF EVERY ITEM HOLIDAY SALE / date/time : 12.24 18:00 - 01.01 23:55 / on official website only up to 60% off', NEW ARRIVALS 상품 25% 할인(239,000→179,250원) (모바일 390px 렌더·배너 확인)",
-      "note": "최대 할인율은 메인 배너 'UP TO 60% OFF' 기준 · 메인 자체가 세일 화면이라 카드 링크는 공식몰 메인(link_kind home)",
-      "first_seen": "2026-12-25",
-      "verified_at": "2026-12-25",
-      "manual_verify": "2026-12-25 모바일 390px 렌더 — 배너 'UP TO 60%-OFF EVERY ITEM HOLIDAY SALE', date/time 12.24 18:00 - 01.01 23:55, 상단 띠 26.12.24 - 27.01.01",
-      "check": {
-        "http": 200,
-        "final_url": "https://plzproject.kr/",
-        "bytes": 102834,
-        "verdict": "ok",
-        "via": "requests",
-        "note": "할인 표기 미확인",
-        "checked_at": "2027-01-01T18:57:35+09:00",
-        "discount_seen": [],
-        "period_seen": [
-          "2029-01-01",
-          "12.24 - 27.01"
         ]
       }
     },
@@ -451,13 +368,13 @@
       "verified_at": "2027-01-01",
       "manual_verify": "2027-01-01 실제 브라우저(Chrome) — /extra_sale '아울렛 최대 30% 추가 할인✨', '2개 이상 구매 시 30% 추가 할인 (~1/7)', '행사는 2026년 12월 5일부터 2027년 1월 7일까지 진행됩니다', 상품 -20~50% + 30% 추가 할인 태그 확인",
       "check": {
-        "http": null,
+        "http": 200,
         "final_url": "https://www.adidas.co.kr/extra_sale",
-        "bytes": 0,
-        "via": "requests",
-        "verdict": "error",
-        "note": "ReadTimeout: HTTPSConnectionPool(host='www.adidas.co.kr', port=443): Read timed out. (read timeout=12)",
-        "checked_at": "2027-01-01T18:57:46+09:00",
+        "bytes": 929,
+        "verdict": "ok",
+        "via": "reader",
+        "note": "requests HTTP 403 · curl 403 → 렌더링 텍스트 폴백 200 · 할인 표기 미확인 · 기간 표기 미확인",
+        "checked_at": "2027-01-02T08:04:13+09:00",
         "discount_seen": [],
         "period_seen": []
       }
@@ -498,14 +415,14 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-01T18:57:36+09:00",
+        "checked_at": "2027-01-02T08:04:07+09:00",
         "discount_seen": [
           "~70%",
           "UP TO 70%",
           "10%"
         ],
         "period_seen": [
-          "2029-01-01"
+          "2029-01-02"
         ]
       }
     },
@@ -545,14 +462,14 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-01T18:57:38+09:00",
+        "checked_at": "2027-01-02T08:04:08+09:00",
         "discount_seen": [
           "쿠폰",
           "특가",
           "증정"
         ],
         "period_seen": [
-          "2029-01-01",
+          "2029-01-02",
           "12/23~1/3",
           "2027.09.15"
         ]
@@ -595,7 +512,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-01T18:57:36+09:00",
+        "checked_at": "2027-01-02T08:04:07+09:00",
         "discount_seen": [
           "100%",
           "~25%",
@@ -644,14 +561,14 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-01T18:57:36+09:00",
+        "checked_at": "2027-01-02T08:04:07+09:00",
         "discount_seen": [
           "UP TO 70%",
           "10% 할인",
           "쿠폰"
         ],
         "period_seen": [
-          "2029-01-01",
+          "2029-01-02",
           "2026-12-28",
           "2027-01-15"
         ]
@@ -689,11 +606,11 @@
       "check": {
         "http": 200,
         "final_url": "https://pet-beo.com/article/event/8/5083/",
-        "bytes": 125599,
+        "bytes": 125580,
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-01T18:57:37+09:00",
+        "checked_at": "2027-01-02T08:04:08+09:00",
         "discount_seen": [
           "최대 67%",
           "쿠폰",
@@ -742,14 +659,14 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-01T18:57:37+09:00",
+        "checked_at": "2027-01-02T08:04:08+09:00",
         "discount_seen": [
           "40%",
           "10%",
           "UP TO 50%"
         ],
         "period_seen": [
-          "2029-01-01"
+          "2029-01-02"
         ]
       }
     },
@@ -789,14 +706,14 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-01T18:57:38+09:00",
+        "checked_at": "2027-01-02T08:04:08+09:00",
         "discount_seen": [
           "50%",
           "100%",
           "UP TO 73%"
         ],
         "period_seen": [
-          "2029-01-01",
+          "2029-01-02",
           "~1/10",
           "~1/31"
         ]
@@ -838,13 +755,13 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-01T18:57:38+09:00",
+        "checked_at": "2027-01-02T08:04:09+09:00",
         "discount_seen": [
           "UP TO 73%",
           "쿠폰"
         ],
         "period_seen": [
-          "2029-01-01",
+          "2029-01-02",
           "~1/10"
         ]
       }
@@ -885,14 +802,14 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-01T18:57:38+09:00",
+        "checked_at": "2027-01-02T08:04:10+09:00",
         "discount_seen": [
           "최대 71%",
           "최대 36%",
           "최대 63%"
         ],
         "period_seen": [
-          "2029-01-01"
+          "2029-01-02"
         ]
       }
     },
@@ -932,7 +849,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-01T18:57:41+09:00",
+        "checked_at": "2027-01-02T08:04:12+09:00",
         "discount_seen": [
           "100%",
           "128%",
@@ -977,11 +894,11 @@
       "check": {
         "http": 200,
         "final_url": "https://www.costco.co.kr/c/FY27_P5W2_HolidayDeals",
-        "bytes": 1250606,
+        "bytes": 1242338,
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-01T18:57:38+09:00",
+        "checked_at": "2027-01-02T08:04:08+09:00",
         "discount_seen": [
           "50%",
           "100%",
@@ -1029,7 +946,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-01T18:57:39+09:00",
+        "checked_at": "2027-01-02T08:04:09+09:00",
         "discount_seen": [
           "특가",
           "최대 5%",
@@ -1041,60 +958,71 @@
           "2027-01-01"
         ]
       }
+    },
+    {
+      "id": "amoremall",
+      "brand": "아모레몰",
+      "brand_en": "AMORE MALL",
+      "category": "뷰티",
+      "types": [
+        "신년",
+        "특가"
+      ],
+      "title": "AMORE MALL BRAND DAY · 마더니아 스킨케어 최대 52% OFF",
+      "benefit": "최대 52%",
+      "benefit_detail": "아모레몰 'AMORE MALL BRAND DAY' 새해 마더니아 스킨케어 기획전 최대 52% OFF · 2027.01.01 ~ 2027.01.15 · 마더니아 벨리크림 150ml 2개입 176,000원 → 84,500원(52%) · 탄력 바디크림 58,000원 → 44,500원(23%) · 클렌징 샤워오일 70,000원 → 39,900원(43%) · 임신/출산 선물세트 4종 220,000원 → 124,500원(43%) · 내부사정에 따라 조기 종료될 수 있음",
+      "tags": [
+        "최대 52%",
+        "~01.15",
+        "브랜드데이"
+      ],
+      "start": "2027-01-01",
+      "end": "2027-01-15",
+      "url": "https://www.amoremall.com/kr/ko/display/event_detail?planDisplaySn=15449",
+      "link_kind": "sale",
+      "evidence_url": "https://www.amoremall.com/kr/ko/display/event_detail?planDisplaySn=15449",
+      "note_link": "아모레몰 이벤트 상세(planDisplaySn=15449) — 배너 'AMORE MALL BRAND DAY · 새해에도 놓칠 수 없는 마더니아 스킨케어 · [01.01 - 01.15] UP TO 52% OFF' · 페이지 메타 설명 '2027-01-01 ~ 2027-01-15'",
+      "found_via": "2027-01-02 00:50 Actions diff(diff-2027-01-02-00) score4 후보 → 공식몰 이벤트 페이지·배너 이미지 직접 확인",
+      "evidence": "2027-01-02 amoremall.com 이벤트 상세(planDisplaySn=15449) — 제목 '엄마가 되는, 특별한 케어#최대52%OFF' · 페이지 메타 description '2027-01-01 ~ 2027-01-15' · hidden eventStartDt 2027-01-01 00:00:00 / eventEndDt 2027-01-15 23:59:59 · displayStatus Progress · 배너 이미지 'AMORE MALL BRAND DAY / 새해에도 놓칠 수 없는 마더니아 스킨케어 / [01.01 - 01.15] UP TO 52% OFF' · 상품 '마더니아 벨리크림 150ml 2개입 176,000 → 84,500원'(52%), '탄력 바디크림 23% 44,500원', '클렌징 샤워오일 43% 39,900원', '임신/출산 선물세트 4종 43% 124,500원'",
+      "note": "할인율은 배너·제목의 'UP TO 52% OFF' 기준(품목 23~52%) · 기간 2027.01.01~2027.01.15 · 내부사정에 따라 조기 종료될 수 있음",
+      "first_seen": "2027-01-02",
+      "verified_at": "2027-01-02",
+      "manual_verify": "2027-01-02 공식몰 HTTP 200 — 배너 'AMORE MALL BRAND DAY … [01.01 - 01.15] UP TO 52% OFF', 메타 2027-01-01~2027-01-15, displayStatus Progress",
+      "check": {
+        "http": 200,
+        "final_url": "https://www.amoremall.com/kr/ko/display/event_detail?planDisplaySn=15449",
+        "bytes": 453861,
+        "verdict": "ok",
+        "via": "requests",
+        "note": "",
+        "checked_at": "2027-01-02T08:04:09+09:00",
+        "discount_seen": [
+          "최대52%",
+          "052%OFF",
+          "쿠폰"
+        ],
+        "period_seen": [
+          "2026-01-15",
+          "2025-04-10",
+          "2025-05-16"
+        ]
+      }
     }
   ],
   "stats": {
-    "events": 22,
-    "new_candidates": 6833,
+    "events": 21,
+    "new_candidates": 0,
     "discovered_candidates": 3,
-    "archived_today": 0,
-    "checked": 22,
+    "archived_today": 2,
+    "checked": 21,
     "auto_added": 0,
     "chunks": {
       "expected": null,
-      "found": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12,
-        13,
-        14,
-        15,
-        16,
-        17,
-        18
-      ],
+      "found": [],
       "missing": [],
       "incomplete": [],
-      "per_chunk": {
-        "1": 389,
-        "2": 389,
-        "3": 379,
-        "4": 411,
-        "5": 424,
-        "6": 374,
-        "7": 368,
-        "8": 357,
-        "9": 287,
-        "10": 421,
-        "11": 389,
-        "12": 393,
-        "13": 343,
-        "14": 366,
-        "15": 354,
-        "16": 375,
-        "17": 402,
-        "18": 412
-      },
-      "scanned_sources": 21334
+      "per_chunk": {},
+      "scanned_sources": 0
     },
     "platform_synced": 0,
     "platform_added": 0
