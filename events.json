@@ -1,6 +1,6 @@
 {
   "as_of": "2027-01-02",
-  "as_of_time": "2027-01-02T11:25:06+09:00",
+  "as_of_time": "2027-01-02T19:06:11+09:00",
   "notice": "각 브랜드 공식몰과 보도자료를 2027-01-02에 점검한 값입니다. 할인율은 품목별 최대치이며, 재고·쿠폰 조건에 따라 달라질 수 있습니다. 종료일이 공식몰에 명시된 기간 한정 할인 행사만 싣습니다(종료일이 표기되지 않은 이벤트성 할인 행사는 '선착순 마감' 등으로 표시).",
   "events": [
     {
@@ -36,7 +36,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-02T11:22:10+09:00",
+        "checked_at": "2027-01-02T19:03:53+09:00",
         "discount_seen": [
           "80%",
           "100%",
@@ -82,7 +82,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-02T11:22:10+09:00",
+        "checked_at": "2027-01-02T19:03:52+09:00",
         "discount_seen": [
           "쿠폰",
           "UP TO 70%",
@@ -132,7 +132,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-02T11:22:10+09:00",
+        "checked_at": "2027-01-02T19:03:52+09:00",
         "discount_seen": [
           "쿠폰",
           "0%",
@@ -181,7 +181,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-02T11:22:11+09:00",
+        "checked_at": "2027-01-02T19:03:53+09:00",
         "discount_seen": [
           "UP TO 73%",
           "100%",
@@ -229,7 +229,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-02T11:22:11+09:00",
+        "checked_at": "2027-01-02T19:03:52+09:00",
         "discount_seen": [
           "100%",
           "333%",
@@ -273,11 +273,11 @@
       "check": {
         "http": 200,
         "final_url": "https://varzar.com/article/%EC%9D%B4%EB%B2%A4%ED%8A%B8/13/114834/",
-        "bytes": 210655,
+        "bytes": 210659,
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-02T11:22:09+09:00",
+        "checked_at": "2027-01-02T19:03:52+09:00",
         "discount_seen": [
           "최대 30%",
           "100%",
@@ -321,11 +321,11 @@
       "check": {
         "http": 200,
         "final_url": "https://m.lifepet.co.kr/article/event/8/4106/",
-        "bytes": 120002,
+        "bytes": 120009,
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-02T11:22:10+09:00",
+        "checked_at": "2027-01-02T19:03:53+09:00",
         "discount_seen": [
           "97% 할인",
           "50%",
@@ -368,13 +368,13 @@
       "verified_at": "2027-01-02",
       "manual_verify": "2027-01-02 실제 브라우저(Chrome) — /extra_sale '아울렛 최대 30% 추가 할인✨', '2개 이상 구매 시 30% 추가 할인! (~1/7)', '행사는 2026년 12월 5일부터 2027년 1월 7일까지 진행됩니다', 상품 -20~50% + '30% 추가 할인✨' 태그 확인",
       "check": {
-        "http": 200,
+        "http": 403,
         "final_url": "https://www.adidas.co.kr/extra_sale",
-        "bytes": 929,
-        "verdict": "ok",
-        "via": "reader",
-        "note": "requests HTTP 403 · curl 403 → 렌더링 텍스트 폴백 200 · 할인 표기 미확인 · 기간 표기 미확인",
-        "checked_at": "2027-01-02T11:22:16+09:00",
+        "bytes": 3365,
+        "verdict": "blocked",
+        "via": "requests",
+        "note": "봇 차단/접근 제한(HTTP 403) · requests·curl 폴백 모두 차단(HTTP 403) · 렌더링 폴백 실패",
+        "checked_at": "2027-01-02T19:03:53+09:00",
         "discount_seen": [],
         "period_seen": []
       }
@@ -415,7 +415,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-02T11:22:12+09:00",
+        "checked_at": "2027-01-02T19:03:54+09:00",
         "discount_seen": [
           "~70%",
           "UP TO 70%",
@@ -462,7 +462,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-02T11:22:13+09:00",
+        "checked_at": "2027-01-02T19:03:55+09:00",
         "discount_seen": [
           "쿠폰",
           "특가",
@@ -512,7 +512,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-02T11:22:11+09:00",
+        "checked_at": "2027-01-02T19:03:53+09:00",
         "discount_seen": [
           "100%",
           "~25%",
@@ -561,7 +561,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-02T11:22:12+09:00",
+        "checked_at": "2027-01-02T19:03:54+09:00",
         "discount_seen": [
           "UP TO 70%",
           "10% 할인",
@@ -606,11 +606,11 @@
       "check": {
         "http": 200,
         "final_url": "https://pet-beo.com/article/event/8/5083/",
-        "bytes": 125595,
+        "bytes": 125584,
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-02T11:22:12+09:00",
+        "checked_at": "2027-01-02T19:03:54+09:00",
         "discount_seen": [
           "최대 67%",
           "쿠폰",
@@ -659,7 +659,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-02T11:22:13+09:00",
+        "checked_at": "2027-01-02T19:03:54+09:00",
         "discount_seen": [
           "40%",
           "10%",
@@ -702,11 +702,11 @@
       "check": {
         "http": 200,
         "final_url": "https://210edit.com/category/NEW-YEAR-EDIT/496/",
-        "bytes": 205283,
+        "bytes": 204442,
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-02T11:22:13+09:00",
+        "checked_at": "2027-01-02T19:03:55+09:00",
         "discount_seen": [
           "50%",
           "100%",
@@ -755,7 +755,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-02T11:22:13+09:00",
+        "checked_at": "2027-01-02T19:03:55+09:00",
         "discount_seen": [
           "UP TO 73%",
           "쿠폰"
@@ -802,7 +802,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-02T11:22:14+09:00",
+        "checked_at": "2027-01-02T19:03:56+09:00",
         "discount_seen": [
           "최대 71%",
           "최대 36%",
@@ -849,7 +849,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-02T11:22:16+09:00",
+        "checked_at": "2027-01-02T19:03:57+09:00",
         "discount_seen": [
           "100%",
           "128%",
@@ -898,7 +898,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-02T11:22:13+09:00",
+        "checked_at": "2027-01-02T19:03:55+09:00",
         "discount_seen": [
           "50%",
           "100%",
@@ -946,7 +946,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-02T11:22:14+09:00",
+        "checked_at": "2027-01-02T19:03:55+09:00",
         "discount_seen": [
           "특가",
           "최대 5%",
@@ -968,37 +968,37 @@
         "신년",
         "특가"
       ],
-      "title": "AMORE MALL BRAND DAY · 마더니아 스킨케어 최대 52% OFF",
-      "benefit": "최대 52%",
-      "benefit_detail": "아모레몰 'AMORE MALL BRAND DAY' 새해 마더니아 스킨케어 기획전 최대 52% OFF · 2027.01.01 ~ 2027.01.15 · 마더니아 벨리크림 150ml 2개입 176,000원 → 84,500원(52%) · 탄력 바디크림 58,000원 → 44,500원(23%) · 클렌징 샤워오일 70,000원 → 39,900원(43%) · 임신/출산 선물세트 4종 220,000원 → 124,500원(43%) · 내부사정에 따라 조기 종료될 수 있음",
+      "title": "새해 특별세일 · 자연의 향기로 채우는 일상 최대 62% OFF",
+      "benefit": "최대 62%",
+      "benefit_detail": "아모레몰 '자연의 향기로 채우는 일상' 새해 특별세일 · 2027.01.01 ~ 2027.01.15 · 헤이딘 'PICK Diffuser' 최대 62% Sale · 룸스프레이 100ml * 2ea(택1) 25,800원 → 9,800원(62%) · 화산송이 도자기 디퓨저 오일세트 벨라(택1) 73,000원 → 35,040원(52%) · 프리미엄 프래그런스 디퓨저 오일 50ml(택1) 44,900원 → 22,450원(50%) · 제주 화산송이 스톤디퓨저 오일세트 마운틴(택1) 72,900원 → 40,100원(45%) · 도자기 디퓨저 사쉐_복/부(택1) 29,900원 → 17,940원(40%) · 내부사정에 따라 조기 종료될 수 있음",
       "tags": [
-        "최대 52%",
+        "최대 62%",
         "~01.15",
-        "브랜드데이"
+        "새해 특별세일"
       ],
       "start": "2027-01-01",
       "end": "2027-01-15",
-      "url": "https://www.amoremall.com/kr/ko/display/event_detail?planDisplaySn=15449",
+      "url": "https://www.amoremall.com/kr/ko/display/event_detail?planDisplaySn=15448",
       "link_kind": "sale",
-      "evidence_url": "https://www.amoremall.com/kr/ko/display/event_detail?planDisplaySn=15449",
-      "note_link": "아모레몰 이벤트 상세(planDisplaySn=15449) — 배너 'AMORE MALL BRAND DAY · 새해에도 놓칠 수 없는 마더니아 스킨케어 · [01.01 - 01.15] UP TO 52% OFF' · 페이지 메타 설명 '2027-01-01 ~ 2027-01-15'",
-      "found_via": "2027-01-02 00:50 Actions diff(diff-2027-01-02-00) score4 후보 → 공식몰 이벤트 페이지·배너 이미지 직접 확인",
-      "evidence": "2027-01-02 amoremall.com 이벤트 상세(planDisplaySn=15449) — 제목 '엄마가 되는, 특별한 케어#최대52%OFF' · 페이지 메타 description '2027-01-01 ~ 2027-01-15' · hidden eventStartDt 2027-01-01 00:00:00 / eventEndDt 2027-01-15 23:59:59 · displayStatus Progress · 배너 이미지 'AMORE MALL BRAND DAY / 새해에도 놓칠 수 없는 마더니아 스킨케어 / [01.01 - 01.15] UP TO 52% OFF' · 상품 '마더니아 벨리크림 150ml 2개입 176,000 → 84,500원'(52%), '탄력 바디크림 23% 44,500원', '클렌징 샤워오일 43% 39,900원', '임신/출산 선물세트 4종 43% 124,500원'",
-      "note": "할인율은 배너·제목의 'UP TO 52% OFF' 기준(품목 23~52%) · 기간 2027.01.01~2027.01.15 · 내부사정에 따라 조기 종료될 수 있음",
+      "evidence_url": "https://www.amoremall.com/kr/ko/display/event_detail?planDisplaySn=15448",
+      "note_link": "아모레몰 이벤트 상세(planDisplaySn=15448) — 배너 '복과 해택을 듬뿍 받아 새해 특별세일 · 62% 할인 · 2027. 1. 01 ~ 2027. 1. 15' · 페이지 메타 설명 '2027-01-01 ~ 2027-01-15'",
+      "found_via": "2027-01-02 18:50 Actions diff(diff-2027-01-02-18) score4 후보 → 공식몰 이벤트 페이지·배너 이미지 직접 확인 → 사용자 승인으로 기존 52% 카드(planDisplaySn=15449) 교체",
+      "evidence": "2027-01-02 amoremall.com 이벤트 상세(planDisplaySn=15448) — 제목 '자연의 향기로 채우는 일상#최대62%OFF' · 페이지 메타 description '2027-01-01 ~ 2027-01-15' · hidden eventStartDt 2027-01-01 00:00:00 / eventEndDt 2027-01-15 23:59:59 · displayStatus Progress · 배너 이미지 '복과 해택을 듬뿍 받아 새해 특별세일 / 62% 할인 / 2027. 1. 01 ~ 2027. 1. 15' · '최대 62% Sale / PICK Diffuser' · 참여 브랜드 헤이딘 · 상품(배너 이미지) '룸스프레이 100ml * 2ea (택1)' 25,800 → 9,800원(62%), '도자기 디퓨저 사쉐_복/부 (택1)' 29,900 → 17,940원(40%), '프리미엄 프래그런스 디퓨저 오일 50ml (택1)' 44,900 → 22,450원(50%), '화산송이 도자기 디퓨저 오일세트 벨라 (택1)' 73,000 → 35,040원(52%), '제주 화산송이 스톤디퓨저 오일세트 마운틴 (택1)' 72,900 → 40,100원(45%) · 행사 상품 23종(아모레몰 상품 API totalCount 23, 전부 헤이딘)",
+      "note": "할인율은 배너·제목의 '최대 62% OFF' 기준(품목 40~62%) · 기간 2027.01.01~2027.01.15 · 내부사정에 따라 조기 종료될 수 있음 · 기존 카드(planDisplaySn=15449, 마더니아 최대 52%)는 2027-01-02 사용자 승인으로 이 카드로 교체",
       "first_seen": "2027-01-02",
       "verified_at": "2027-01-02",
-      "manual_verify": "2027-01-02 공식몰 HTTP 200 — 배너 'AMORE MALL BRAND DAY … [01.01 - 01.15] UP TO 52% OFF', 메타 2027-01-01~2027-01-15, displayStatus Progress",
+      "manual_verify": "2027-01-02 공식몰 HTTP 200 — 배너 '복과 해택을 듬뿍 받아 새해 특별세일 · 62% 할인 · 2027. 1. 01 ~ 2027. 1. 15', 메타 2027-01-01~2027-01-15, displayStatus Progress, 배너 '최대 62% Sale / PICK Diffuser' 상품 5종 확인",
       "check": {
         "http": 200,
-        "final_url": "https://www.amoremall.com/kr/ko/display/event_detail?planDisplaySn=15449",
-        "bytes": 453877,
+        "final_url": "https://www.amoremall.com/kr/ko/display/event_detail?planDisplaySn=15448",
+        "bytes": 453920,
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-02T11:22:14+09:00",
+        "checked_at": "2027-01-02T19:03:55+09:00",
         "discount_seen": [
-          "최대52%",
-          "052%OFF",
+          "최대62%",
+          "062%OFF",
           "쿠폰"
         ],
         "period_seen": [
@@ -1044,7 +1044,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-02T11:22:15+09:00",
+        "checked_at": "2027-01-02T19:03:56+09:00",
         "discount_seen": [
           "쿠폰",
           "100%",
@@ -1094,7 +1094,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-02T11:22:15+09:00",
+        "checked_at": "2027-01-02T19:03:57+09:00",
         "discount_seen": [
           "특가",
           "쿠폰",
@@ -1109,7 +1109,7 @@
   "stats": {
     "events": 23,
     "new_candidates": 6369,
-    "discovered_candidates": 0,
+    "discovered_candidates": 1,
     "archived_today": 0,
     "checked": 23,
     "auto_added": 0,
