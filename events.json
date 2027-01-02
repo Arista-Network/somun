@@ -1,6 +1,6 @@
 {
   "as_of": "2027-01-02",
-  "as_of_time": "2027-01-02T11:09:18+09:00",
+  "as_of_time": "2027-01-02T11:25:06+09:00",
   "notice": "각 브랜드 공식몰과 보도자료를 2027-01-02에 점검한 값입니다. 할인율은 품목별 최대치이며, 재고·쿠폰 조건에 따라 달라질 수 있습니다. 종료일이 공식몰에 명시된 기간 한정 할인 행사만 싣습니다(종료일이 표기되지 않은 이벤트성 할인 행사는 '선착순 마감' 등으로 표시).",
   "events": [
     {
@@ -36,7 +36,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-02T11:06:26+09:00",
+        "checked_at": "2027-01-02T11:22:10+09:00",
         "discount_seen": [
           "80%",
           "100%",
@@ -82,7 +82,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-02T11:06:26+09:00",
+        "checked_at": "2027-01-02T11:22:10+09:00",
         "discount_seen": [
           "쿠폰",
           "UP TO 70%",
@@ -128,11 +128,11 @@
       "check": {
         "http": 200,
         "final_url": "https://hine.co.kr/category/all/81/",
-        "bytes": 323125,
+        "bytes": 323117,
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-02T11:06:26+09:00",
+        "checked_at": "2027-01-02T11:22:10+09:00",
         "discount_seen": [
           "쿠폰",
           "0%",
@@ -181,7 +181,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-02T11:06:27+09:00",
+        "checked_at": "2027-01-02T11:22:11+09:00",
         "discount_seen": [
           "UP TO 73%",
           "100%",
@@ -229,7 +229,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-02T11:06:27+09:00",
+        "checked_at": "2027-01-02T11:22:11+09:00",
         "discount_seen": [
           "100%",
           "333%",
@@ -273,11 +273,11 @@
       "check": {
         "http": 200,
         "final_url": "https://varzar.com/article/%EC%9D%B4%EB%B2%A4%ED%8A%B8/13/114834/",
-        "bytes": 210675,
+        "bytes": 210655,
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-02T11:06:25+09:00",
+        "checked_at": "2027-01-02T11:22:09+09:00",
         "discount_seen": [
           "최대 30%",
           "100%",
@@ -321,11 +321,11 @@
       "check": {
         "http": 200,
         "final_url": "https://m.lifepet.co.kr/article/event/8/4106/",
-        "bytes": 119991,
+        "bytes": 120002,
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-02T11:06:26+09:00",
+        "checked_at": "2027-01-02T11:22:10+09:00",
         "discount_seen": [
           "97% 할인",
           "50%",
@@ -365,8 +365,8 @@
       "evidence": "2026-12-27 adidas.co.kr 실제 브라우저 확인 — 메인 배너 '아울렛 최대 30% 추가 할인! 2개 이상 구매 시 30% 추가 할인 (~1/7)' → /extra_sale: 제목 '아울렛 최대 30% 추가 할인✨', '2개 이상 구매 시 30% 추가 할인! (~1/7)', 안내 '행사는 2026년 12월 5일부터 2027년 1월 7일까지 진행됩니다.', 상품 '30% 추가 할인✨' 태그 · 메인 Y-3 '기간 한정 Y-3 30% 스페셜 할인 (~12/31) → /y3_eoss'",
       "note": "상시 봇 차단(스캔 403) 소스지만 실제 브라우저에서 공식몰 정상 확인 · 아울렛 상품 2개 이상 구매 시 30% 추가 할인 조건",
       "first_seen": "2026-12-27",
-      "verified_at": "2027-01-01",
-      "manual_verify": "2027-01-01 실제 브라우저(Chrome) — /extra_sale '아울렛 최대 30% 추가 할인✨', '2개 이상 구매 시 30% 추가 할인 (~1/7)', '행사는 2026년 12월 5일부터 2027년 1월 7일까지 진행됩니다', 상품 -20~50% + 30% 추가 할인 태그 확인",
+      "verified_at": "2027-01-02",
+      "manual_verify": "2027-01-02 실제 브라우저(Chrome) — /extra_sale '아울렛 최대 30% 추가 할인✨', '2개 이상 구매 시 30% 추가 할인! (~1/7)', '행사는 2026년 12월 5일부터 2027년 1월 7일까지 진행됩니다', 상품 -20~50% + '30% 추가 할인✨' 태그 확인",
       "check": {
         "http": 200,
         "final_url": "https://www.adidas.co.kr/extra_sale",
@@ -374,7 +374,7 @@
         "verdict": "ok",
         "via": "reader",
         "note": "requests HTTP 403 · curl 403 → 렌더링 텍스트 폴백 200 · 할인 표기 미확인 · 기간 표기 미확인",
-        "checked_at": "2027-01-02T11:06:35+09:00",
+        "checked_at": "2027-01-02T11:22:16+09:00",
         "discount_seen": [],
         "period_seen": []
       }
@@ -415,7 +415,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-02T11:06:29+09:00",
+        "checked_at": "2027-01-02T11:22:12+09:00",
         "discount_seen": [
           "~70%",
           "UP TO 70%",
@@ -462,7 +462,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-02T11:06:29+09:00",
+        "checked_at": "2027-01-02T11:22:13+09:00",
         "discount_seen": [
           "쿠폰",
           "특가",
@@ -512,7 +512,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-02T11:06:27+09:00",
+        "checked_at": "2027-01-02T11:22:11+09:00",
         "discount_seen": [
           "100%",
           "~25%",
@@ -561,7 +561,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-02T11:06:28+09:00",
+        "checked_at": "2027-01-02T11:22:12+09:00",
         "discount_seen": [
           "UP TO 70%",
           "10% 할인",
@@ -606,11 +606,11 @@
       "check": {
         "http": 200,
         "final_url": "https://pet-beo.com/article/event/8/5083/",
-        "bytes": 125613,
+        "bytes": 125595,
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-02T11:06:28+09:00",
+        "checked_at": "2027-01-02T11:22:12+09:00",
         "discount_seen": [
           "최대 67%",
           "쿠폰",
@@ -659,7 +659,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-02T11:06:29+09:00",
+        "checked_at": "2027-01-02T11:22:13+09:00",
         "discount_seen": [
           "40%",
           "10%",
@@ -706,7 +706,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-02T11:06:29+09:00",
+        "checked_at": "2027-01-02T11:22:13+09:00",
         "discount_seen": [
           "50%",
           "100%",
@@ -755,7 +755,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-02T11:06:29+09:00",
+        "checked_at": "2027-01-02T11:22:13+09:00",
         "discount_seen": [
           "UP TO 73%",
           "쿠폰"
@@ -802,7 +802,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-02T11:06:30+09:00",
+        "checked_at": "2027-01-02T11:22:14+09:00",
         "discount_seen": [
           "최대 71%",
           "최대 36%",
@@ -849,7 +849,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-02T11:06:32+09:00",
+        "checked_at": "2027-01-02T11:22:16+09:00",
         "discount_seen": [
           "100%",
           "128%",
@@ -898,7 +898,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-02T11:06:29+09:00",
+        "checked_at": "2027-01-02T11:22:13+09:00",
         "discount_seen": [
           "50%",
           "100%",
@@ -946,7 +946,7 @@
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-02T11:06:30+09:00",
+        "checked_at": "2027-01-02T11:22:14+09:00",
         "discount_seen": [
           "특가",
           "최대 5%",
@@ -991,11 +991,11 @@
       "check": {
         "http": 200,
         "final_url": "https://www.amoremall.com/kr/ko/display/event_detail?planDisplaySn=15449",
-        "bytes": 453861,
+        "bytes": 453877,
         "verdict": "ok",
         "via": "requests",
         "note": "",
-        "checked_at": "2027-01-02T11:06:30+09:00",
+        "checked_at": "2027-01-02T11:22:14+09:00",
         "discount_seen": [
           "최대52%",
           "052%OFF",
@@ -1007,17 +1007,114 @@
           "2025-05-16"
         ]
       }
+    },
+    {
+      "id": "yukgak-co-kr",
+      "brand": "육각",
+      "brand_en": "YUKGAK",
+      "category": "음식",
+      "types": [
+        "신년",
+        "특가"
+      ],
+      "title": "✨신년특가✨ · 삼겹살·등갈비·LA갈비 최대 18% 할인",
+      "benefit": "최대 18%",
+      "benefit_detail": "육각 '신년특가' 할인 · 2026.12.29 00:00 ~ 2027.01.11 10:00 · 프리미엄 듀록 삼겹살 구이용 3종 33,900원 → 27,500원(18%) · 듀록 등갈비 1.2kg 외 3종 35,900원 → 29,500원(17%) · 미국산 LA갈비 1kg 외 3종 71,300원 → 64,900원(8%)",
+      "tags": [
+        "최대 18%",
+        "~01.11 10:00",
+        "신년특가"
+      ],
+      "start": "2026-12-29",
+      "end": "2027-01-11",
+      "url": "https://yukgak.co.kr/category/%EC%8B%A0%EB%85%84%ED%8A%B9%EA%B0%80/158/",
+      "link_kind": "sale",
+      "evidence_url": "https://yukgak.co.kr/category/%EC%8B%A0%EB%85%84%ED%8A%B9%EA%B0%80/158/",
+      "note_link": "육각 공식몰 '✨신년특가✨' 카테고리(158) — 상품 3종 할인가와 할인기간 툴팁",
+      "found_via": "2027-01-02 데일리 청크 스캔(candidates-2027-01-02) score3 후보 → 공식몰 카테고리 페이지 직접 확인",
+      "evidence": "2027-01-02 yukgak.co.kr '✨신년특가✨' 카테고리(158) — 상품 3종: '💥육즙좔좔💥 프리미엄 듀록 삼겹살 구이용 3종' 33,900→27,500원(18% 할인) · '💥살밥많은💥 듀록 등갈비 (구이용/찜용) 1.2kg 외 3종' 35,900→29,500원(17% 할인) · '[탑초이스 등급] 미국산 LA갈비 구이용/양념용 꽃갈비 1kg 외 3종' 71,300→64,900원(8% 할인) · 각 상품 할인기간 툴팁 '할인기간 2026-12-29 00:00 ~ 2027-01-11 10:00'",
+      "note": "할인율은 상품 표시 기준 최대 18%(품목 8~18%) · 할인기간 2026-12-29 00:00 ~ 2027-01-11 10:00",
+      "first_seen": "2027-01-02",
+      "verified_at": "2027-01-02",
+      "manual_verify": "2027-01-02 공식몰 카테고리 200 — 신년특가 3종 17%/18%/8% 할인, 할인기간 2026-12-29 00:00 ~ 2027-01-11 10:00 확인",
+      "check": {
+        "http": 200,
+        "final_url": "https://yukgak.co.kr/category/%EC%8B%A0%EB%85%84%ED%8A%B9%EA%B0%80/158/",
+        "bytes": 193096,
+        "verdict": "ok",
+        "via": "requests",
+        "note": "",
+        "checked_at": "2027-01-02T11:22:15+09:00",
+        "discount_seen": [
+          "쿠폰",
+          "100%",
+          "특가"
+        ],
+        "period_seen": [
+          "2029-01-02",
+          "2026-12-29",
+          "2027-01-11"
+        ]
+      }
+    },
+    {
+      "id": "dottodot-co-kr",
+      "brand": "돗투돗 DOT TO DOT",
+      "brand_en": "DOT TO DOT",
+      "category": "키즈·취미",
+      "types": [
+        "신년",
+        "세일"
+      ],
+      "title": "2027 신년빅세일 · 최대 90% OFF",
+      "benefit": "최대 90%",
+      "benefit_detail": "돗투돗 '2027 신년빅세일' 최대 90% OFF · 2027 새해 배너 '신년 빅세일' · 아기띠·침받이·아기띠워머·수면조끼·턱받이·이너 티셔츠 등(예: 베이직 셔링 이너 티셔츠 29,900원 → 9,900원, 뉴 포그니 니트 69,000원 → 9,900원) · 종료일 표기 없음",
+      "tags": [
+        "최대 90%",
+        "신년빅세일",
+        "신년 시즌 한정"
+      ],
+      "start": null,
+      "end": null,
+      "end_note": "신년 시즌 한정",
+      "url": "https://dottodot.co.kr/category/%F0%9F%8E%81%EC%97%B0%EB%A7%90%EA%B0%90%EC%82%AC%EC%84%B8%EC%9D%BC%F0%9F%8E%81/628/",
+      "link_kind": "sale",
+      "evidence_url": "https://dottodot.co.kr/category/%F0%9F%8E%81%EC%97%B0%EB%A7%90%EA%B0%90%EC%82%AC%EC%84%B8%EC%9D%BC%F0%9F%8E%81/628/",
+      "note_link": "돗투돗 공식몰 상단 메뉴 '☀️신년빅세일 최대 90%OFF☀️' → 카테고리(628) · 메인 배너 '2027 신년빅세일'",
+      "found_via": "2027-01-02 데일리 청크 스캔(candidates-2027-01-02) score3 후보 → 공식몰 메인 배너·카테고리 직접 확인",
+      "evidence": "2027-01-02 dottodot.co.kr 메인 배너 '신년 빅세일 · 2027 새해' + '☀️2027 신년빅세일 최대 90%OFF☀️ · 새로운 시작을 더욱 특별한 가격으로!' · 상단 메뉴 '☀️신년빅세일 최대 90%OFF☀️' → 카테고리(628): '[신년빅세일] 베이직 셔링 이너 티셔츠' 29,900→9,900원, '[신년빅세일] 뉴 포그니 니트' 69,000→9,900원 등 다수 · 페이지에 행사 기간 표기 없음",
+      "note": "최대 할인율은 메인 배너·카테고리 '최대 90%OFF' 기준 · 종료일이 표기되지 않은 이벤트성 시즌 세일이라 end_note '신년 시즌 한정' 표기(2026-12-23 사용자 지시 예외)",
+      "first_seen": "2027-01-02",
+      "verified_at": "2027-01-02",
+      "manual_verify": "2027-01-02 브라우저 — 메인 배너 '2027 신년빅세일 최대 90%OFF', 카테고리(628) 신년빅세일 상품 다수, 종료일 표기 없음",
+      "check": {
+        "http": 200,
+        "final_url": "https://dottodot.co.kr/category/%F0%9F%8E%81%EC%97%B0%EB%A7%90%EA%B0%90%EC%82%AC%EC%84%B8%EC%9D%BC%F0%9F%8E%81/628/",
+        "bytes": 243921,
+        "verdict": "ok",
+        "via": "requests",
+        "note": "",
+        "checked_at": "2027-01-02T11:22:15+09:00",
+        "discount_seen": [
+          "특가",
+          "쿠폰",
+          "최대 90%"
+        ],
+        "period_seen": [
+          "2029-01-02"
+        ]
+      }
     }
   ],
   "stats": {
-    "events": 21,
+    "events": 23,
     "new_candidates": 6369,
-    "discovered_candidates": 2,
+    "discovered_candidates": 0,
     "archived_today": 0,
-    "checked": 21,
+    "checked": 23,
     "auto_added": 0,
     "chunks": {
-      "expected": 18,
+      "expected": null,
       "found": [
         1,
         2,
